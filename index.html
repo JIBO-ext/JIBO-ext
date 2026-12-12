@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="Turn Netflix, YouTube, Prime Video, Disney+ and HBO Max into your language learning tool. Study with dual subtitles, shadowing shortcuts, instant word cards, synced transcripts, and Anki export — 100% free on Chrome (PC) and Safari (Mac &amp; iPad).">
+    <title>LingoByLine · Learn languages with dual subtitles on Chrome &amp; Safari</title>
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="LingoByLine · Learn languages with dual subtitles on Chrome &amp; Safari">
+    <meta property="og:description" content="Turn the shows you love into real immersion. Watch with dual subtitles, practice line by line, look up words in context, and build a vocabulary deck for Anki — free and private on Chrome (PC) and Safari (Mac &amp; iPad).">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+    <link rel="icon" href="extension/icons/48.png" type="image/png">
+    <link rel="stylesheet" href="site/styles.css?v=3">
+    <script src="site/locales/en.js?v=3"></script>
+    <script src="site/i18n.js?v=3" defer></script>
+    <script src="site/features.js?v=3" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" data-i18n-aria-label="brandHomeAria" aria-label="LingoByLine home"><img class="brand-mark" src="extension/icons/48.png" width="26" height="26" alt="">LingoByLine</a>
+      <nav data-i18n-aria-label="mainNavAria" aria-label="Main navigation">
+        <a href="#how" data-i18n="navHow">How it works</a>
+        <a href="#features" data-i18n="navFeatures">Features</a>
+        <a href="#platforms" data-i18n="navPlatforms">Platforms</a>
+        <a href="#install" data-i18n="navInstall">Get started</a>
+      </nav>
+      <div class="topbar-actions">
+        <label class="sr-only" for="site-lang" data-i18n="langSwitcherLabel">Language</label>
+        <select id="site-lang" class="lang-select" data-i18n-aria-label="langSwitcherLabel" aria-label="Language"></select>
+        <a class="nav-cta" href="https://github.com/LingoByLine/LingoByLine"><span class="nav-cta-text" data-i18n="navGithub">View source on GitHub</span> <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> <span data-i18n="heroEyebrow">Chrome on PC · Safari on Mac · Safari on iPad</span></div>
+          <h1 data-i18n-rich="heroTitle">Watch to immerse.<br><em>Learn between the lines.</em></h1>
+          <p class="intro" data-i18n-rich="heroIntro">Turn Netflix, YouTube, Prime Video, Disney+ and HBO Max into an everyday language-learning lab. Follow your target language (including Taigi) alongside your own, pause to study any word in context, and turn real dialogue into Anki flashcards. <strong>100% free forever</strong> and open source.</p>
+
+          <div class="hero-platform-bar" role="tablist" data-i18n-aria-label="platformSwitcherAria" aria-label="Choose your device">
+            <button type="button" role="tab" aria-selected="true" data-platform-switch="chrome"><span data-i18n="platformChromeShort">Chrome · PC</span></button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-platform-switch="safari-mac"><span data-i18n="platformMacShort">Safari · Mac</span></button>
+            <button type="button" role="tab" aria-selected="false" tabindex="-1" data-platform-switch="safari-ipad"><span data-i18n="platformIpadShort">Safari · iPad</span></button>
+          </div>
+
+          <div class="hero-actions">
+            <a class="button button-dark" id="hero-primary-cta" href="https://chromewebstore.google.com/detail/lingobyline-%C2%B7-bilingual-s/anbohpbnbnmngbfdfadjegpfmnbnfoaj" target="_blank" rel="noopener"><span class="btn-label" data-i18n="storeCta">Add to Chrome</span> <span class="btn-arrow" aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#install"><span data-i18n="heroAllPlatforms">All install options</span> <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="compat"><span data-i18n="compatMadeFor">Made for</span><b>Netflix</b><span class="dotsep">·</span><b>Prime Video</b><span class="dotsep">·</span><b>HBO Max</b><span class="dotsep">·</span><b>Disney+</b><span class="dotsep">·</span><b>YouTube</b></div>
+        </div>
+
+        <div class="hero-art" data-hero-platform="chrome" data-i18n-aria-label="heroArtAria" aria-label="Player mockup showing dual subtitles across Chrome, Mac Safari, and iPad Safari">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="film-frame">
+            <div class="device-chrome-bar">
+              <div class="chrome-bar-chrome">
+                <span class="device-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="chrome-tab"><span data-i18n="heroBarChrome">Chrome · Desktop</span></span>
+                <span class="chrome-tab-plus" aria-hidden="true">+</span>
+              </div>
+              <div class="chrome-bar-mac">
+                <span class="device-dots mac-traffic-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="safari-url-pill"><span data-i18n="heroBarMac">Safari · macOS 26+</span></span>
+                <span class="chrome-bar-spacer" aria-hidden="true"></span>
+              </div>
+              <div class="chrome-bar-ipad">
+                <span class="ipad-status-time" aria-hidden="true">9:41</span>
+                <span class="safari-url-pill"><span data-i18n="heroBarIpad">Safari · iPadOS 26+</span></span>
+                <span class="ipad-status-bat" aria-hidden="true">100%</span>
+              </div>
+            </div>
+            <div class="scene">
+              <div class="moon"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+              <div class="scene-grain"></div>
+              <div class="scene-top"><span class="playing"><i></i> <span data-i18n="mockupPlaying">NOW PLAYING</span></span><span><span data-i18n="mockupEpisode">EPISODE 04</span> <span class="scene-divider">/</span> 38:12</span></div>
+
+              <div class="captions">
+                <div class="caption-main" lang="ja">今夜すべてを決めなくてもいい。</div>
+                <div class="caption-second" lang="en">We don’t have to decide everything tonight.</div>
+              </div>
+
+              <div class="scene-bottom"><div class="progress"><i></i></div><div class="player-controls"><span>Ⅱ</span><span>◖◖</span><span>◗◗</span><span class="control-spacer"></span><span>CC</span><span>⛶</span></div></div>
+            </div>
+            <div class="frame-footer">
+              <span><img class="mini-mark" src="extension/icons/16.png" width="12" height="12" alt=""> LingoByLine</span>
+              <span class="frame-footer-right"><span class="frame-dot"></span><span data-i18n="mockupTracks">TWO SUBTITLE TRACKS</span></span>
+            </div>
+            <div class="ipad-home-bar" aria-hidden="true"></div>
+          </div>
+          <div class="lang-tags">
+          <div class="float-tag tag-one"><span class="tag-icon" aria-hidden="true">あ</span><span><b lang="ja">日本語</b><small data-i18n="mockupLearning">Learning</small></span><span class="check">✓</span></div>
+          <div class="float-tag tag-two"><span class="tag-icon tag-icon-green" aria-hidden="true">A</span><span><b>English</b><small data-i18n="mockupYourLang">Your language</small></span><span class="check">✓</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker" data-i18n-aria-label="tickerAria" aria-label="LingoByLine features"><div class="ticker-track"><span data-i18n="ticker1">Learn from real dialogue</span><i>✳</i><span data-i18n="ticker2">Shadow, blur, and test yourself</span><i>✳</i><span data-i18n="ticker3">Build vocabulary from every scene</span></div></section>
+
+      <section class="intro-section" id="how">
+        <div class="section-kicker"><span class="kicker-text" data-i18n="howKicker">Immersion made effortless</span></div>
+        <div class="intro-grid"><h2 data-i18n-rich="howTitle">Turn every episode<br>into a language lesson.</h2><div><p data-i18n="howBody">Keep your target language on top for natural reading and your own language below as a safety net — or hide line 2 when you’re ready for pure listening practice.</p><a href="#features" class="under-link"><span class="under-link-text" data-i18n="howLink">Explore the study tools</span> <span aria-hidden="true">↘</span></a></div></div>
+        <div class="steps">
+          <article class="step-card"><div class="step-number">01</div><div class="step-icon icon-scan"><span lang="ja">日本語</span><i>⌕</i><span>EN</span></div><h3 data-i18n="step1Title">Start watching, start learning</h3><p data-i18n="step1Body">Open any show or video on Netflix, YouTube, Prime Video, Disney+ or HBO Max. LingoByLine loads the available subtitle languages right inside the player.</p></article>
+          <article class="step-card"><div class="step-number">02</div><div class="step-icon icon-pair"><span lang="ja">こんばんは。</span><span>Good evening.</span><i>↕</i></div><h3 data-i18n="step2Title">Set your study pair once</h3><p data-i18n="step2Body">Choose the language you’re learning (including Taigi) and your native language. Swap them in one click, or switch languages for a specific show without changing your defaults.</p></article>
+          <article class="step-card step-highlight"><div class="step-number">03</div><div class="step-icon icon-translate"><span lang="ja">どこですか？</span><i>→</i><span>Where is it?</span></div><h3 data-i18n="step3Title">Never miss a translation</h3><p data-i18n="step3Body">When a show doesn’t have subtitles in your language, your browser translates your target line on your device—ready smoothly as you jump around the episode.</p></article>
+        </div>
+      </section>
+
+      <section class="feature-band" id="features">
+        <div class="feature-header">
+          <div class="section-kicker section-kicker-light"><span class="kicker-text" data-i18n="featuresKicker">Built for real language learners</span></div>
+          <div class="feature-header-grid">
+            <h2 data-i18n-rich="featuresTitle">Less grinding.<br>More real <em>comprehension.</em></h2>
+            <div class="feature-header-copy">
+              <p data-i18n="featuresBody">Every tool you need for comprehensible input, active listening, and long-term retention—right inside the video player.</p>
+              <a class="button button-light" href="https://chromewebstore.google.com/detail/lingobyline-%C2%B7-bilingual-s/anbohpbnbnmngbfdfadjegpfmnbnfoaj" target="_blank" rel="noopener"><span class="btn-label" data-i18n="featuresCta">Try LingoByLine</span> <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-showcase">
+          <div class="feature-list" role="tablist" aria-label="Features">
+            <article class="feature-item is-active" role="tab" tabindex="0" aria-selected="true">
+              <span class="feature-num" aria-hidden="true">01</span>
+              <div class="feature-content">
+                <h3 data-i18n="feature1Title">Steady dual subtitles that keep your flow</h3>
+                <p data-i18n="feature1Body">Your target language and translation stay anchored in fixed spots so your eyes never lose their place. Adjust tracks, blur, or study modes on the fly from the player bar.</p>
+              </div>
+            </article>
+            <article class="feature-item" role="tab" tabindex="0" aria-selected="false">
+              <span class="feature-num" aria-hidden="true">02</span>
+              <div class="feature-content">
+                <h3 data-i18n="feature2Title">Shadowing, auto-pause &amp; active recall</h3>
+                <p data-i18n="feature2Body">Replay tough lines (R), jump backward or forward cue by cue (A / D), or auto-pause after every line (P) to shadow aloud. Blur or hide either line (1 / 2) to test your listening—hover on PC or tap on iPad to peek.</p>
+              </div>
+            </article>
+            <article class="feature-item" role="tab" tabindex="0" aria-selected="false">
+              <span class="feature-num" aria-hidden="true">03</span>
+              <div class="feature-content">
+                <h3 data-i18n="feature3Title">Study the whole episode with a live transcript</h3>
+                <p data-i18n="feature3Body">Press Q for a synced bilingual transcript beside the video. Read ahead, review tricky exchanges with timestamps, keep hidden lines masked, and click any sentence to rehear it.</p>
+              </div>
+            </article>
+            <article class="feature-item" role="tab" tabindex="0" aria-selected="false">
+              <span class="feature-num" aria-hidden="true">04</span>
+              <div class="feature-content">
+                <h3 data-i18n="feature4Title">Understand words &amp; phrases right in context</h3>
+                <p data-i18n="feature4Body">Pause and hover over a word (or tap on iPad) for its meaning in that exact scene, dictionary form, pronunciation, usage notes, and examples. Automatically recognizes idioms and Japanese &amp; Traditional Chinese word boundaries, powered by on-device AI in Chrome and Safari.</p>
+              </div>
+            </article>
+            <article class="feature-item" role="tab" tabindex="0" aria-selected="false">
+              <span class="feature-num" aria-hidden="true">05</span>
+              <div class="feature-content">
+                <h3 data-i18n="feature5Title">Turn scenes into lasting vocabulary</h3>
+                <p data-i18n="feature5Body">Star words to save them with the sentence and scene. Saved words—including Japanese verb stems—are underlined automatically whenever you meet them again in future shows. Review notes, jump back to the exact moment, or export to Anki (TSV) and CSV.</p>
+              </div>
+            </article>
+            <article class="feature-item" role="tab" tabindex="0" aria-selected="false">
+              <span class="feature-num" aria-hidden="true">06</span>
+              <div class="feature-content">
+                <h3 data-i18n="feature6Title">Any Google Font or local font, in 54 languages</h3>
+                <p data-i18n="feature6Body">Pick any Google Web Font or browse fonts installed on your device, and customize subtitle size, color, weight, outline, backdrop, spacing, and height with a live preview. Interface available in 54 languages.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="feature-stage" aria-hidden="true">
+            <div class="stage-frame">
+              <div class="stage-scene scene-dual is-active">
+                <div class="cinema-backdrop cinema-night">
+                  <div class="cinema-glow"></div>
+                  <div class="cinema-hills"></div>
+                  <div class="cinema-hud"><span><i></i> EPISODE 04</span><span>38:12 / 48:00</span></div>
+                  <div class="dual-loop">
+                    <div class="dual-cue cue-a"><span class="c1" lang="ja">今夜すべてを決めなくてもいい。</span><span class="c2" lang="en">We don’t have to decide everything tonight.</span></div>
+                    <div class="dual-cue cue-b"><span class="c1" lang="ja">少し風にあたろうか。</span><span class="c2" lang="en">Shall we get some fresh air?</span></div>
+                    <div class="dual-cue cue-c"><span class="c1" lang="ja">また明日、ゆっくり話そう。</span><span class="c2" lang="en">Let’s talk slowly again tomorrow.</span></div>
+                  </div>
+                  <div class="cinema-bar">
+                    <div class="cinema-progress"><i></i></div>
+                    <div class="cinema-controls">
+                      <span>Ⅱ</span><span>↻</span><span class="spacer"></span>
+                      <span class="lbl-pill"><span class="lbl-pill-l"><img src="extension/icons/16.png" width="12" height="12" alt=""> LingoByLine</span><span class="lbl-pill-r">☰</span></span>
+                      <span class="cc-btn">CC</span><span>⛶</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-scene scene-practice" hidden>
+                <div class="cinema-backdrop cinema-dusk">
+                  <div class="cinema-glow"></div>
+                  <div class="cinema-hills"></div>
+                  <div class="practice-badge"><i>Ⅱ</i> Auto-pause</div>
+                  <div class="practice-subs">
+                    <div class="c1" lang="ja">もう一度言ってもらえますか？</div>
+                    <div class="c2 practice-blur-target" lang="en">Could you say that one more time?</div>
+                  </div>
+                  <div class="practice-dock">
+                    <div class="keycap-row">
+                      <kbd class="k-a">A</kbd>
+                      <kbd class="k-r">R</kbd>
+                      <kbd class="k-d">D</kbd>
+                      <span class="k-sep"></span>
+                      <kbd class="k-p">P</kbd>
+                      <kbd class="k-1">1</kbd>
+                      <kbd class="k-2">2</kbd>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-scene scene-transcript" hidden>
+                <div class="transcript-layout">
+                  <div class="cinema-backdrop cinema-night transcript-video">
+                    <div class="cinema-glow"></div>
+                    <div class="cinema-hills"></div>
+                    <div class="tr-video-subs">
+                      <div class="c1" lang="ja">今夜すべてを決めなくてもいい。</div>
+                      <div class="c2" lang="en">We don’t have to decide everything tonight.</div>
+                    </div>
+                  </div>
+                  <div class="transcript-drawer">
+                    <div class="tr-head"><span>Transcript</span><kbd>Q</kbd></div>
+                    <div class="tr-list">
+                      <div class="tr-item tr-i1"><time>38:08</time><div><b lang="ja">少し休もうか。</b><small lang="en">Shall we take a short break?</small></div></div>
+                      <div class="tr-item tr-i2"><time>38:12</time><div><b lang="ja">今夜すべてを決めなくてもいい。</b><small lang="en">We don’t have to decide everything tonight.</small></div></div>
+                      <div class="tr-item tr-i3"><time>38:16</time><div><b lang="ja">また明日話そう。</b><small lang="en">Let’s talk again tomorrow.</small></div></div>
+                      <div class="tr-item tr-i4"><time>38:21</time><div><b lang="ja">おやすみ。</b><small lang="en">Good night.</small></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-scene scene-wordcard" hidden>
+                <div class="cinema-backdrop cinema-indigo">
+                  <div class="cinema-glow"></div>
+                  <div class="cinema-hills"></div>
+                  <div class="bilingual-card">
+                    <div class="bc-head">
+                      <div><strong lang="ja">決める</strong> <span class="bc-read" lang="ja">きめる</span></div>
+                      <span class="bc-star">★</span>
+                    </div>
+                    <div class="bc-cols">
+                      <div class="bc-col bc-col-learn" lang="ja">
+                        <span class="bc-tag">日本語 · 動詞</span>
+                        <p class="bc-mean">物事をはっきり選択すること。</p>
+                        <p class="bc-note">決めなくても（仮定の否定）</p>
+                      </div>
+                      <div class="bc-col bc-col-native" lang="en">
+                        <span class="bc-tag">English · verb</span>
+                        <p class="bc-mean">To decide; to make up one’s mind.</p>
+                        <p class="bc-note">Negative conditional (“even without deciding”)</p>
+                      </div>
+                    </div>
+                    <div class="bc-ex">
+                      <span lang="ja">明日までに決めます。</span>
+                      <span class="bc-ex-tr" lang="en">I’ll decide by tomorrow.</span>
+                    </div>
+                  </div>
+                  <div class="wc-subtitle" lang="ja">今夜すべてを<mark class="wc-hi">決めなくても</mark>いい。</div>
+                </div>
+              </div>
+
+              <div class="stage-scene scene-vocab" hidden>
+                <div class="cinema-backdrop cinema-night vocab-stage">
+                  <div class="cinema-glow"></div>
+                  <div class="vocab-top-cue">
+                    <span class="vocab-ep">EPISODE 07 · 14:22</span>
+                    <div class="c1" lang="ja">明日<u class="vocab-u">決める</u>ことにした。</div>
+                    <div class="c2" lang="en">I decided to make up my mind tomorrow.</div>
+                  </div>
+                  <div class="vocab-notebook">
+                    <div class="vn-head"><span>★ My words</span><span class="vn-btns"><i>Anki TSV ↓</i><i>CSV ↓</i></span></div>
+                    <div class="vn-row">
+                      <div><b lang="ja">決める</b> <span lang="ja">きめる</span></div>
+                      <div class="vn-def">to decide · EP 04 · 38:12 ↗</div>
+                    </div>
+                    <div class="vn-row">
+                      <div><b lang="ja">ゆっくり</b></div>
+                      <div class="vn-def">slowly, unhurriedly · EP 04 · 38:16 ↗</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="stage-scene scene-fonts" hidden>
+                <div class="cinema-backdrop cinema-dusk fonts-stage">
+                  <div class="cinema-glow"></div>
+                  <div class="cinema-hills"></div>
+                  <div class="font-cycle">
+                    <div class="fc-slide fc-1"><span class="fc-badge">Google Font · Huninn</span><div class="fc-l1" lang="ja">今夜すべてを決めなくてもいい。</div><div class="fc-l2" lang="en">We don’t have to decide everything tonight.</div></div>
+                    <div class="fc-slide fc-2"><span class="fc-badge">Serif · Georgia</span><div class="fc-l1" lang="ja">今夜すべてを決めなくてもいい。</div><div class="fc-l2" lang="en">We don’t have to decide everything tonight.</div></div>
+                    <div class="fc-slide fc-3"><span class="fc-badge">Local Font · Monospace</span><div class="fc-l1" lang="ja">今夜すべてを決めなくてもいい。</div><div class="fc-l2" lang="en">We don’t have to decide everything tonight.</div></div>
+                  </div>
+                  <div class="fonts-ribbon">
+                    <span>Google Fonts</span><span>Local Fonts</span><span>中文 · 日本語 · 한국어 · <bdi>العربية</bdi> · 54</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="privacy-note"><span class="privacy-symbol" aria-hidden="true">◈</span><span><b data-i18n="privacyTitle">Private, on-device language learning.</b><small data-i18n="privacyBody">No account, paywall, or tracking. Translations and AI word cards run directly on your device in Chrome or Safari, and your saved vocabulary stays safely in your browser.</small></span></div>
+      </section>
+
+      <section class="platforms-section" id="platforms">
+        <div class="section-kicker"><span class="kicker-text" data-i18n="platformsKicker">One extension, three native experiences</span></div>
+        <div class="intro-grid platforms-head">
+          <h2 data-i18n-rich="platformsTitle">Built for Chrome on PC,<br>Safari on Mac, and <em>iPad.</em></h2>
+          <p data-i18n="platformsBody">Every platform runs 100% free and on-device—using Chrome’s built-in AI on desktop or Apple Translation and Apple Intelligence on Mac and iPad.</p>
+        </div>
+        <div class="platforms-wrap">
+          <div class="platforms-grid">
+            <article class="platform-card platform-card-accent" data-platform-card="chrome">
+              <div class="platform-card-top">
+                <span class="platform-badge" data-i18n="platformChromeBadge">Windows · Mac · Linux</span>
+                <h3 data-i18n="platformChromeTitle">Chrome on PC</h3>
+              </div>
+              <ul class="platform-specs">
+                <li><strong data-i18n="specControls">Controls</strong><span data-i18n="specChromeControls">Keyboard shortcuts (A / D / R / S / 1 / 2 / P / Q) &amp; mouse hover</span></li>
+                <li><strong data-i18n="specTranslation">Translation</strong><span data-i18n="specChromeTranslation">Chrome on-device Translator (38 languages)</span></li>
+                <li><strong data-i18n="specWordCards">Word cards</strong><span data-i18n="specChromeCards">5 languages (EN, ES, JA, DE, FR) + Japanese word grouping</span></li>
+                <li><strong data-i18n="specInstall">Install</strong><span data-i18n="specChromeInstall">1-click Chrome Web Store or custom ZIP</span></li>
+              </ul>
+              <a class="under-link platform-jump" href="#install" data-platform-jump="chrome"><span data-i18n="platformChromeCta">Set up on Chrome</span> <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="platform-card" data-platform-card="safari-mac">
+              <div class="platform-card-top">
+                <span class="platform-badge" data-i18n="platformMacBadge">macOS 26+ · Apple Silicon</span>
+                <h3 data-i18n="platformMacTitle">Safari on Mac</h3>
+              </div>
+              <ul class="platform-specs">
+                <li><strong data-i18n="specControls">Controls</strong><span data-i18n="specMacControls">Keyboard shortcuts &amp; pointer hover</span></li>
+                <li><strong data-i18n="specTranslation">Translation</strong><span data-i18n="specMacTranslation">Apple on-device Translation (25 languages) + 1-click pack app</span></li>
+                <li><strong data-i18n="specWordCards">Word cards</strong><span data-i18n="specMacCards">Apple Intelligence (15 languages) + Japanese &amp; Traditional Chinese grouping</span></li>
+                <li><strong data-i18n="specInstall">Install</strong><span data-i18n="specMacInstall">Download LingoByLine-Safari-3.0.0.zip or build via swiftc / Xcode</span></li>
+              </ul>
+              <a class="under-link platform-jump" href="#install" data-platform-jump="safari-mac"><span data-i18n="platformMacCta">Set up on Mac Safari</span> <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="platform-card" data-platform-card="safari-ipad">
+              <div class="platform-card-top">
+                <span class="platform-badge" data-i18n="platformIpadBadge">iPadOS 26+ · Touch &amp; Keyboard</span>
+                <h3 data-i18n="platformIpadTitle">Safari on iPad</h3>
+              </div>
+              <ul class="platform-specs">
+                <li><strong data-i18n="specControls">Controls</strong><span data-i18n="specIpadControls">On-screen ⏮ / ↻ / ⏭ pill, tap-to-peek blur, tap-a-word &amp; m.youtube.com</span></li>
+                <li><strong data-i18n="specTranslation">Translation</strong><span data-i18n="specIpadTranslation">Apple on-device Translation (25 languages) + 1-click pack app</span></li>
+                <li><strong data-i18n="specWordCards">Word cards</strong><span data-i18n="specIpadCards">Apple Intelligence (15 languages) + Japanese &amp; Traditional Chinese grouping</span></li>
+                <li><strong data-i18n="specInstall">Install</strong><span data-i18n="specIpadInstall">Build &amp; install via Xcode on Mac (works with a free Apple ID)</span></li>
+              </ul>
+              <a class="under-link platform-jump" href="#install" data-platform-jump="safari-ipad"><span data-i18n="platformIpadCta">Set up on iPad Safari</span> <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="install-section" id="install">
+        <div class="section-kicker"><span class="kicker-text" data-i18n="installKicker">Start learning with your next episode</span></div>
+        <div class="install-grid">
+          <div class="install-lead">
+            <h2 data-i18n-rich="installTitle">Your next lesson<br>starts when you <em>press play.</em></h2>
+            <p data-i18n="installSubtitle">Free for Chrome on PC, Safari on Mac, and Safari on iPad.</p>
+            <div class="platform-tabs" role="tablist" data-i18n-aria-label="platformSwitcherAria" aria-label="Choose your device">
+              <button type="button" role="tab" id="tab-chrome" aria-selected="true" data-install-tab="chrome"><span data-i18n="platformChromeTitle">Chrome on PC</span></button>
+              <button type="button" role="tab" id="tab-safari-mac" aria-selected="false" tabindex="-1" data-install-tab="safari-mac"><span data-i18n="platformMacTitle">Safari on Mac</span></button>
+              <button type="button" role="tab" id="tab-safari-ipad" aria-selected="false" tabindex="-1" data-install-tab="safari-ipad"><span data-i18n="platformIpadTitle">Safari on iPad</span></button>
+            </div>
+          </div>
+
+          <div class="install-panels">
+            <div class="install-panel" role="tabpanel" id="panel-chrome" aria-labelledby="tab-chrome">
+              <div class="install-panel-inner">
+                <div class="install-method">
+                  <div class="install-method-head">
+                    <div>
+                      <span class="install-method-kicker">01</span>
+                      <h3 data-i18n="storeMethodTitle">Chrome Web Store (Recommended)</h3>
+                    </div>
+                    <a class="button button-dark" href="https://chromewebstore.google.com/detail/lingobyline-%C2%B7-bilingual-s/anbohpbnbnmngbfdfadjegpfmnbnfoaj" target="_blank" rel="noopener"><span class="btn-label" data-i18n="storeCta">Add to Chrome</span> <span aria-hidden="true">↗</span></a>
+                  </div>
+                  <div class="install-steps">
+                    <div><span>01</span><p data-i18n-rich="storeStep1">Open LingoByLine in the <b>Chrome Web Store</b> and click <b>Add to Chrome</b>.</p></div>
+                    <div><span>02</span><p data-i18n-rich="installStep4">Reload your streaming tab and play something. Choose your languages in the setup card. Use the <b>LingoByLine</b> button in the player to change your options.</p></div>
+                  </div>
+                </div>
+
+                <details class="custom-install" id="custom-install">
+                  <summary><span>02</span><span class="custom-install-title" data-i18n="customInstallTitle">Chrome custom install from ZIP (Developer mode)</span><span class="custom-install-toggle" aria-hidden="true">+</span></summary>
+                  <div class="custom-install-body">
+                    <p class="custom-zip-row"><a class="under-link" href="downloads/LingoByLine-Chrome-3.0.0.zip"><span data-i18n="installCta">Download for Chrome</span> (LingoByLine-Chrome-3.0.0.zip) <span aria-hidden="true">↓</span></a></p>
+                    <div class="install-steps">
+                      <div><span>01</span><p data-i18n="installStep1">Download LingoByLine and unzip the file.</p></div>
+                      <div><span>02</span><p data-i18n-rich="installStep2">Type <b>chrome://extensions</b> in the address bar, then turn on <b>Developer mode</b> at the top right.</p></div>
+                      <div><span>03</span><p data-i18n-rich="installStep3">Click <b>Load unpacked</b> and choose the LingoByLine folder you unzipped.</p></div>
+                      <div><span>04</span><p data-i18n-rich="installStep4">Reload your streaming tab and play something. Choose your languages in the setup card. Use the <b>LingoByLine</b> button in the player to change your options.</p></div>
+                    </div>
+                  </div>
+                </details>
+                <small class="install-note" data-i18n="chromeInstallNote">Requires desktop Chrome 120+ (Translation: 138+, Word cards: 148+).</small>
+              </div>
+            </div>
+
+            <div class="install-panel" role="tabpanel" id="panel-safari-mac" aria-labelledby="tab-safari-mac" hidden="until-found">
+              <div class="install-panel-inner">
+                <div class="install-method">
+                  <div class="install-method-head">
+                    <div>
+                      <span class="install-method-kicker">macOS 26+</span>
+                      <h3 data-i18n="safariMethodTitle">Safari on Mac (Apple Intelligence + Apple Translation)</h3>
+                    </div>
+                    <a class="button button-dark" href="downloads/LingoByLine-Safari-3.0.0.zip"><span class="btn-label" data-i18n="safariCta">Download for Mac Safari</span> <span aria-hidden="true">↓</span></a>
+                  </div>
+                  <div class="install-steps">
+                    <div><span>01</span><p data-i18n-rich="safariStep1">Download <b>LingoByLine-Safari-3.0.0.zip</b>, unzip it, and move <b>LingoByLine.app</b> to Applications.</p></div>
+                    <div><span>02</span><p data-i18n-rich="safariStep2">Open <b>LingoByLine.app</b> once. In Safari, turn on <b>Settings › Advanced › Show features for web developers</b> and <b>Settings › Developer › Allow unsigned extensions</b>.</p></div>
+                    <div><span>03</span><p data-i18n-rich="safariStep3">Enable <b>LingoByLine</b> in <b>Safari › Settings › Extensions</b> and grant access to your streaming sites.</p></div>
+                    <div><span>04</span><p data-i18n-rich="safariStep4">Reload your streaming tab and play something. Missing Apple Translation packs download in one click via the companion app.</p></div>
+                  </div>
+                </div>
+                <small class="install-note" data-i18n="macInstallNote">Requires macOS 26.0+ and Safari 26.0+. Building from source? Run npm run build:safari (no Xcode needed) or open safari/LingoByLine.xcodeproj.</small>
+              </div>
+            </div>
+
+            <div class="install-panel" role="tabpanel" id="panel-safari-ipad" aria-labelledby="tab-safari-ipad" hidden="until-found">
+              <div class="install-panel-inner">
+                <div class="install-method">
+                  <div class="install-method-head">
+                    <div>
+                      <span class="install-method-kicker">iPadOS 26+</span>
+                      <h3 data-i18n="ipadMethodTitle">Safari on iPad (Build via Xcode · Free Apple ID)</h3>
+                    </div>
+                    <a class="button button-dark" href="https://github.com/LingoByLine/LingoByLine/tree/main/safari" target="_blank" rel="noopener"><span class="btn-label" data-i18n="ipadCta">Open Safari Xcode project</span> <span aria-hidden="true">↗</span></a>
+                  </div>
+                  <p class="ipad-note" data-i18n="ipadExplainNote">iPadOS does not allow installing unsigned apps directly from a ZIP file. Until App Store release, install LingoByLine onto your iPad from a Mac using Xcode and a free Apple ID.</p>
+                  <div class="install-steps">
+                    <div><span>01</span><p data-i18n-rich="ipadStep1">Clone the repo on a Mac, run <b>npm run build:safari</b>, and open <b>safari/LingoByLine.xcodeproj</b> in Xcode.</p></div>
+                    <div><span>02</span><p data-i18n-rich="ipadStep2">Select the <b>LingoByLine (iPadOS)</b> scheme, connect your iPad, and pick your Apple ID team under <b>Signing &amp; Capabilities</b>.</p></div>
+                    <div><span>03</span><p data-i18n-rich="ipadStep3">Press <b>Run (⌘R)</b> to install <b>LingoByLine</b> onto your iPad, then trust your developer profile in <b>Settings › General › VPN &amp; Device Management</b>.</p></div>
+                    <div><span>04</span><p data-i18n-rich="ipadStep4">Turn on <b>LingoByLine</b> in <b>iPad Settings › Apps › Safari › Extensions</b> and allow your streaming sites (works on www.youtube.com &amp; m.youtube.com).</p></div>
+                  </div>
+                </div>
+                <small class="install-note" data-i18n="ipadInstallNote">Requires iPadOS 26.0+ and a Mac with Xcode for sideloading. Includes touch ⏮ / ↻ / ⏭ controls and tap-to-peek.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing"><img class="closing-mark" src="extension/icons/48.png" width="30" height="30" alt=""><p data-i18n="closingLine">Learn the way people actually speak—through the films, dramas, and videos you love to watch.</p><a href="#top" data-i18n-aria-label="backToTop" aria-label="Back to top">↑</a></section>
+    </main>
+    <footer class="footer"><a class="brand" href="#top"><img class="brand-mark" src="extension/icons/48.png" width="26" height="26" alt="">LingoByLine</a><span data-i18n="footerDisclaimer">Independent project. Not affiliated with streaming services.</span><div><a href="https://github.com/LingoByLine/LingoByLine"><span data-i18n="footerGithub">GitHub</span> ↗</a><span>© 2026</span></div></footer>
+  </body>
+</html>
