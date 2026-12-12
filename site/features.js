@@ -1,8 +1,8 @@
 (() => {
   const storeUrl =
-    'https://chromewebstore.google.com/detail/lingobyline-%C2%B7-bilingual-s/anbohpbnbnmngbfdfadjegpfmnbnfoaj';
-  const safariZipUrl = 'downloads/LingoByLine-Safari-3.0.0.zip';
-  const ipadRepoUrl = 'https://github.com/LingoByLine/LingoByLine/tree/main/safari';
+    'https://chromewebstore.google.com/detail/kbfdhgjmniakpjeamfgcnhbaeebafmga';
+  const safariZipUrl = 'downloads/JIBO-Safari-1.0.0.zip';
+  const ipadRepoUrl = 'https://github.com/JIBO-ext/JIBO-ext/tree/main/safari';
 
   function detectPlatform() {
     const param = new URLSearchParams(location.search).get('platform');

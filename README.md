@@ -22,7 +22,7 @@ For what’s new in **1.0.0**, see the [changelog](CHANGELOG.md).
 
 ### Chrome
 
-Install from the **[Chrome Web Store](https://chromewebstore.google.com/detail/lingobyline-%C2%B7-bilingual-s/anbohpbnbnmngbfdfadjegpfmnbnfoaj)** (recommended), then reload any open streaming tab and play something.
+Install from the **[Chrome Web Store](https://chromewebstore.google.com/detail/kbfdhgjmniakpjeamfgcnhbaeebafmga)** (recommended), then reload any open streaming tab and play something.
 
 Or install manually from the ZIP package:
 

@@ -93,7 +93,7 @@
     const fromQuery = normalizeLocale(params.get('lang'));
     if (fromQuery) return fromQuery;
     try {
-      const stored = normalizeLocale(localStorage.getItem('lingobyline.site.lang'));
+      const stored = normalizeLocale(localStorage.getItem('jibo.site.lang'));
       if (stored) return stored;
     } catch {}
     for (const candidate of navigator.languages || [navigator.language]) {
@@ -164,7 +164,7 @@
     const target = normalizeLocale(lang) || 'en';
     if (persist) {
       try {
-        localStorage.setItem('lingobyline.site.lang', target);
+        localStorage.setItem('jibo.site.lang', target);
       } catch {}
     }
     const select = document.getElementById('site-lang');
