@@ -43,7 +43,7 @@ window.__LingoSiteLocales["fi"] = {
   "featuresKicker": "TEHTY OIKEILLE KIELTENOPISKELIJOILLE",
   "featuresTitle": "Vähemmän pänttäämistä.{{br}}Enemmän aitoa {{em:ymmärrystä.}}",
   "featuresBody": "Kaikki työkalut ymmärrettävään kieliympäristöön, aktiiviseen kuunteluun ja pitkäkestoiseen muistamiseen — suoraan videosoittimessa.",
-  "featuresCta": "Kokeile JIBOä",
+  "featuresCta": "Kokeile JIBOa",
   "feature1Title": "Vakaat kaksoistekstitykset, jotka pitävät rytmin",
   "feature1Body": "Kohdekieli ja käännös pysyvät kiinteillä paikoillaan, joten katseesi ei koskaan eksy. Säädä raitoja, sumennusta tai opiskelutiloja lennosta soittimen palkista.",
   "feature2Title": "Varjostus, automaattitauko ja aktiivinen muistaminen",

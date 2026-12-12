@@ -1,13 +1,50 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import http from 'node:http';
 import { mkdtemp, readdir, readFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { extname, join, resolve } from 'node:path';
 import { runInNewContext } from 'node:vm';
 import { chromium } from 'playwright';
 
 const root = resolve(import.meta.dirname, '..');
 const extDir = resolve(root, 'extension');
+const storeUrl = 'https://chromewebstore.google.com/detail/kbfdhgjmniakpjeamfgcnhbaeebafmga';
+const chromeZipUrl = 'https://jibo-ext.github.io/downloads/JIBO-Chrome-1.0.0.zip';
+const safariZipUrl = 'https://jibo-ext.github.io/downloads/JIBO-Safari-1.0.0.zip';
+
+const mimeTypes = {
+  '.html': 'text/html; charset=utf-8',
+  '.css': 'text/css; charset=utf-8',
+  '.js': 'application/javascript; charset=utf-8',
+  '.png': 'image/png',
+  '.zip': 'application/zip'
+};
+
+function startStaticServer() {
+  const server = http.createServer(async (req, res) => {
+    try {
+      const reqPath = new URL(req.url, 'http://127.0.0.1').pathname;
+      const rel = reqPath === '/' ? 'index.html' : reqPath.replace(/^\/+/, '');
+      const fullPath = resolve(root, rel);
+      if (!fullPath.startsWith(root)) {
+        res.writeHead(403).end();
+        return;
+      }
+      const data = await readFile(fullPath);
+      res.writeHead(200, { 'Content-Type': mimeTypes[extname(fullPath)] || 'application/octet-stream' });
+      res.end(data);
+    } catch {
+      res.writeHead(404).end();
+    }
+  });
+  return new Promise((resolveServer) => {
+    server.listen(0, '127.0.0.1', () => {
+      const { port } = server.address();
+      resolveServer({ server, baseUrl: `http://127.0.0.1:${port}` });
+    });
+  });
+}
 
 async function launchExtension(locale) {
   const userDataDir = await mkdtemp(join(tmpdir(), 'lingo-i18n-'));
@@ -64,6 +101,50 @@ test('all 54 extension _locales messages.json files are complete and synced with
     for (const k of enKeys) {
       const resolved = bundles[loc]?.[k] ?? bundles.en[k];
       assert.equal(resolved, data[k].message, `locales.js mismatch at ${loc}.${k}`);
+    }
+  }
+});
+
+test('all 53 site locale files exist, evaluate cleanly, and match en.js keys and tokens (no zh-CN)', async () => {
+  const siteI18nSrc = await readFile(resolve(root, 'site', 'i18n.js'), 'utf8');
+  const siteWindow = {
+    location: { search: '' },
+    navigator: { languages: ['en'], language: 'en' },
+    document: { readyState: 'loading', addEventListener() {} }
+  };
+  runInNewContext(siteI18nSrc, {
+    window: siteWindow,
+    document: siteWindow.document,
+    location: siteWindow.location,
+    navigator: siteWindow.navigator,
+    URLSearchParams
+  });
+  const listedLocales = siteWindow.LingoSiteI18n.locales.map(([code]) => code);
+  assert.equal(listedLocales.length, 53);
+  assert.equal(listedLocales.includes('zh-CN'), false);
+
+  const enCtx = { window: {} };
+  runInNewContext(await readFile(resolve(root, 'site', 'locales', 'en.js'), 'utf8'), enCtx);
+  const enDict = enCtx.window.__LingoSiteLocales.en;
+  const enKeys = Object.keys(enDict).sort();
+  assert.equal(enKeys.length, 131);
+
+  const tokenShape = (str) =>
+    [...str.matchAll(/\{\{(strong|em|b):([^}]+)\}\}|\{\{br\}\}/g)].map((m) => m[1] || 'br').sort();
+
+  for (const code of listedLocales) {
+    const ctx = { window: {} };
+    runInNewContext(await readFile(resolve(root, 'site', 'locales', `${code}.js`), 'utf8'), ctx);
+    const dict = ctx.window.__LingoSiteLocales[code];
+    assert.ok(dict, `Missing dict for ${code}`);
+    assert.deepEqual(Object.keys(dict).sort(), enKeys, `${code} key mismatch`);
+    for (const k of enKeys) {
+      const val = dict[k];
+      assert.equal(typeof val, 'string', `${code}.${k} not string`);
+      assert.ok(val.length > 0, `${code}.${k} empty`);
+      assert.equal(/[<>]/.test(val), false, `${code}.${k} contains raw HTML angle brackets`);
+      assert.equal(/lingobyline/i.test(val), false, `${code}.${k} still references LingoByLine`);
+      assert.deepEqual(tokenShape(val), tokenShape(enDict[k]), `${code}.${k} token mismatch`);
     }
   }
 });
@@ -150,6 +231,191 @@ test('extension UI renders in Arabic (ar) with RTL direction and supports ?lang=
     await words.close();
   } finally {
     await ext.close();
+  }
+});
+
+test('product page defaults to Chrome Web Store with custom ZIP 2nd and supports 53 languages and RTL', async () => {
+  const { server, baseUrl } = await startStaticServer();
+  const userDataDir = await mkdtemp(join(tmpdir(), 'jibo-site-'));
+  let enCtx;
+  try {
+    enCtx = await chromium.launchPersistentContext(userDataDir, {
+      channel: 'chromium',
+      headless: true,
+      locale: 'en-US'
+    });
+    const page = await enCtx.newPage();
+    await page.goto(baseUrl);
+
+    assert.equal(await page.locator('#site-lang option').count(), 53);
+    assert.equal(await page.locator('.feature-item').count(), 6);
+    assert.ok(
+      (await page.locator('link[href*="family=Huninn"]').count()) > 0,
+      'Huninn font stylesheet link should be present'
+    );
+    const btnFont = await page.locator('.hero-actions .button-dark .btn-label').evaluate((el) => {
+      const s = getComputedStyle(el);
+      return { size: s.fontSize, weight: s.fontWeight };
+    });
+    assert.equal(btnFont.size, '12px');
+    assert.equal(btnFont.weight, '700');
+    assert.equal(await page.locator('.hero-actions .button-dark').getAttribute('href'), storeUrl);
+    assert.equal(await page.locator('.feature-band .button-light').getAttribute('href'), storeUrl);
+    assert.equal(await page.locator('#panel-chrome .button-dark').getAttribute('href'), storeUrl);
+
+    // Platforms section appears after Features in both nav and main flow
+    assert.deepEqual(
+      await page.locator('.topbar nav a').evaluateAll((els) => els.map((el) => el.getAttribute('href'))),
+      ['#how', '#features', '#platforms', '#install']
+    );
+    assert.deepEqual(
+      await page.locator('main > section[id]').evaluateAll((els) => els.map((el) => el.id)),
+      ['how', 'features', 'platforms', 'install']
+    );
+
+    // Switching hero platform tabs must not scroll the page, and the preview
+    // shows the same scene, subtitles and footer on every platform.
+    assert.equal(await page.locator('.hero-art .hero-card-pill').count(), 0);
+    assert.equal(await page.evaluate(() => window.scrollY), 0);
+    const previewTexts = new Set();
+    for (const platform of ['safari-mac', 'safari-ipad', 'chrome']) {
+      await page.locator(`[data-platform-switch="${platform}"]`).click();
+      await page.waitForTimeout(200);
+      assert.equal(await page.locator('.hero-art').getAttribute('data-hero-platform'), platform);
+      assert.equal(await page.evaluate(() => window.scrollY), 0);
+      const caption = page.locator('.hero-art .captions .caption-main');
+      const footer = page.locator('.hero-art .frame-footer-right');
+      assert.equal(await caption.isVisible(), true);
+      assert.equal(await footer.isVisible(), true);
+      previewTexts.add(`${await caption.textContent()}|${(await footer.textContent()).trim()}`);
+    }
+    assert.equal(previewTexts.size, 1);
+
+    const customDetails = page.locator('#custom-install');
+    assert.equal(await customDetails.evaluate((el) => el.open), false);
+    assert.equal(await customDetails.locator(`a[href="${chromeZipUrl}"]`).count(), 1);
+    await customDetails.locator('summary').click();
+    assert.equal(await customDetails.evaluate((el) => el.open), true);
+
+    // 3-platform tabs: Chrome on PC (default), Safari on Mac, Safari on iPad
+    const tabChrome = page.locator('#tab-chrome');
+    const tabMac = page.locator('#tab-safari-mac');
+    const tabIpad = page.locator('#tab-safari-ipad');
+    assert.equal(await tabChrome.getAttribute('aria-selected'), 'true');
+    assert.equal(await page.locator('#panel-safari-mac').getAttribute('hidden'), 'until-found');
+    assert.equal(await page.locator('#panel-safari-ipad').getAttribute('hidden'), 'until-found');
+
+    await tabChrome.focus();
+    await page.keyboard.press('ArrowRight');
+    assert.equal(await tabMac.getAttribute('aria-selected'), 'true');
+    assert.equal(await page.locator('#panel-safari-mac').isVisible(), true);
+    assert.equal(await page.locator(`#panel-safari-mac a[href="${safariZipUrl}"]`).count(), 1);
+    assert.equal(await page.locator('.hero-art').getAttribute('data-hero-platform'), 'safari-mac');
+
+    await page.keyboard.press('ArrowRight');
+    assert.equal(await tabIpad.getAttribute('aria-selected'), 'true');
+    assert.equal(await page.locator('#panel-safari-ipad').isVisible(), true);
+    assert.equal(await page.locator('.hero-art').getAttribute('data-hero-platform'), 'safari-ipad');
+    await tabChrome.click();
+    assert.equal(await tabChrome.getAttribute('aria-selected'), 'true');
+
+    // ?lang=ja
+    const jaCtx = { window: {} };
+    runInNewContext(await readFile(resolve(root, 'site', 'locales', 'ja.js'), 'utf8'), jaCtx);
+    const ja = jaCtx.window.__LingoSiteLocales.ja;
+    await page.goto(`${baseUrl}/?lang=ja`);
+    await page.waitForFunction(() => document.documentElement.lang === 'ja');
+    assert.equal(await page.evaluate(() => document.documentElement.dir), 'ltr');
+    assert.equal(await page.title(), ja.metaTitle);
+    assert.equal(await page.locator('meta[name="description"]').getAttribute('content'), ja.metaDescription);
+    assert.equal(await page.locator('#panel-chrome .button-dark .btn-label').textContent(), ja.storeCta);
+    assert.equal(await page.locator('#panel-chrome .install-method-head h3').textContent(), ja.storeMethodTitle);
+    assert.equal(await page.locator('#custom-install .custom-install-title').textContent(), ja.customInstallTitle);
+
+    // Switch to Arabic via #site-lang and verify RTL + localStorage persistence
+    const arCtx = { window: {} };
+    runInNewContext(await readFile(resolve(root, 'site', 'locales', 'ar.js'), 'utf8'), arCtx);
+    const ar = arCtx.window.__LingoSiteLocales.ar;
+    await page.selectOption('#site-lang', 'ar');
+    await page.waitForFunction(() => document.documentElement.dir === 'rtl');
+    assert.equal(await page.evaluate(() => document.documentElement.lang), 'ar');
+    assert.equal(await page.evaluate(() => localStorage.getItem('jibo.site.lang')), 'ar');
+    assert.equal(await page.locator('#panel-chrome .button-dark .btn-label').textContent(), ar.storeCta);
+
+    await page.goto(baseUrl);
+    await page.waitForFunction(() => document.documentElement.lang === 'ar');
+    assert.equal(await page.evaluate(() => document.documentElement.dir), 'rtl');
+    await enCtx.close();
+    enCtx = null;
+
+    // Auto-detect navigator.language = zh-TW
+    const zhDir = await mkdtemp(join(tmpdir(), 'jibo-site-zh-'));
+    const zhBrowser = await chromium.launchPersistentContext(zhDir, {
+      channel: 'chromium',
+      headless: true,
+      locale: 'zh-TW'
+    });
+    try {
+      const zhPage = await zhBrowser.newPage();
+      await zhPage.goto(baseUrl);
+      await zhPage.waitForFunction(() => document.documentElement.lang === 'zh-TW');
+      const zhCtx = { window: {} };
+      runInNewContext(await readFile(resolve(root, 'site', 'locales', 'zh-TW.js'), 'utf8'), zhCtx);
+      assert.equal(await zhPage.title(), zhCtx.window.__LingoSiteLocales['zh-TW'].metaTitle);
+    } finally {
+      await zhBrowser.close();
+      await rm(zhDir, { recursive: true, force: true });
+    }
+
+    // Auto-detect Mac Safari and iPadOS Safari on initial load
+    for (const { expected, touchPoints, expectedHref } of [
+      { expected: 'safari-mac', touchPoints: 0, expectedHref: safariZipUrl },
+      { expected: 'safari-ipad', touchPoints: 5, expectedHref: '#install' }
+    ]) {
+      const simDir = await mkdtemp(join(tmpdir(), `jibo-site-${expected}-`));
+      const simCtx = await chromium.launchPersistentContext(simDir, {
+        channel: 'chromium',
+        headless: true,
+        locale: 'en-US',
+        userAgent:
+          'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15'
+      });
+      try {
+        await simCtx.addInitScript((mtp) => {
+          Object.defineProperty(navigator, 'vendor', { get: () => 'Apple Computer, Inc.' });
+          Object.defineProperty(navigator, 'userAgentData', { get: () => undefined });
+          Object.defineProperty(navigator, 'maxTouchPoints', { get: () => mtp });
+        }, touchPoints);
+        const simPage = await simCtx.newPage();
+        await simPage.goto(baseUrl);
+        await simPage.waitForFunction(
+          (p) => document.querySelector('.hero-art')?.getAttribute('data-hero-platform') === p,
+          expected
+        );
+        assert.equal(
+          await simPage.locator(`[data-platform-switch="${expected}"]`).getAttribute('aria-selected'),
+          'true'
+        );
+        assert.equal(await simPage.locator(`#tab-${expected}`).getAttribute('aria-selected'), 'true');
+        assert.equal(await simPage.locator(`#panel-${expected}`).isVisible(), true);
+        assert.equal(await simPage.locator('#hero-primary-cta').getAttribute('href'), expectedHref);
+        assert.equal(
+          await simPage.locator(`[data-platform-card="${expected}"]`).evaluate((el) =>
+            el.classList.contains('platform-card-accent')
+          ),
+          true
+        );
+        assert.equal(await simPage.evaluate(() => window.scrollY), 0);
+      } finally {
+        await simCtx.close();
+        await rm(simDir, { recursive: true, force: true });
+      }
+    }
+  } finally {
+    await enCtx?.close().catch(() => {});
+    await rm(userDataDir, { recursive: true, force: true });
+    server.closeAllConnections?.();
+    await new Promise((resolveClose) => server.close(resolveClose));
   }
 });
 

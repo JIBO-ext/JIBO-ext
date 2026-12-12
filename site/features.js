@@ -1,7 +1,7 @@
 (() => {
   const storeUrl =
     'https://chromewebstore.google.com/detail/kbfdhgjmniakpjeamfgcnhbaeebafmga';
-  const safariZipUrl = 'downloads/JIBO-Safari-1.0.0.zip';
+  const safariZipUrl = 'https://jibo-ext.github.io/downloads/JIBO-Safari-1.0.0.zip';
   const ipadRepoUrl = 'https://github.com/JIBO-ext/JIBO-ext/tree/main/safari';
 
   function detectPlatform() {

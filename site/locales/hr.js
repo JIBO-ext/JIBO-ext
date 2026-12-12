@@ -26,7 +26,7 @@ window.__LingoSiteLocales["hr"] = {
   "indexWatch": "01 — URANJANJE",
   "indexUnderstand": "02 — RAZUMIJEVANJE",
   "indexRemember": "03 — PAMĆENJE",
-  "tickerAria": "Značajke JIBOa",
+  "tickerAria": "Značajke JIBO-a",
   "ticker1": "Učite iz stvarnih dijaloga",
   "ticker2": "Ponavljajte naglas, zamutite i testirajte se",
   "ticker3": "Gradite vokabular iz svake scene",
