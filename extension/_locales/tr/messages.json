@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Tüm diller"
+  },
+  "allSettings": {
+    "message": "Tüm ayarlar"
+  },
+  "alsoMeans": {
+    "message": "Diğer anlamı"
+  },
+  "appearanceBackdrop": {
+    "message": "Arka plan opaklığı"
+  },
+  "appearanceEdge": {
+    "message": "Metin kenarı"
+  },
+  "appearanceFirstColor": {
+    "message": "1. satır rengi"
+  },
+  "appearanceFirstSize": {
+    "message": "1. satır boyutu"
+  },
+  "appearanceFont": {
+    "message": "Yazı tipi"
+  },
+  "appearanceGap": {
+    "message": "Satır arası boşluk"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Birinci satır"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Konum ve kontrast"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "İkinci satır"
+  },
+  "appearanceGroupTypography": {
+    "message": "Tipografi"
+  },
+  "appearanceOffset": {
+    "message": "Alttan uzaklık"
+  },
+  "appearanceResetDone": {
+    "message": "Görünüm varsayılanlara sıfırlandı."
+  },
+  "appearanceSecondColor": {
+    "message": "2. satır rengi"
+  },
+  "appearanceSecondSize": {
+    "message": "2. satır boyutu"
+  },
+  "appearanceWeight": {
+    "message": "Yazı kalınlığı"
+  },
+  "applyFont": {
+    "message": "Uygula"
+  },
+  "applyToThisVideo": {
+    "message": "Bu videoya uygula"
+  },
+  "autoPauseOff": {
+    "message": "Otomatik duraklatma kapalı"
+  },
+  "autoPauseOn": {
+    "message": "Otomatik duraklatma açık"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Yüklüleri tara"
+  },
+  "cardDownloadPrompt": {
+    "message": "Kelime kartları bu bilgisayardaki tarayıcı yapay zekâsı tarafından yazılır. Tek seferlik indirme gerekir."
+  },
+  "cardNoteMissing": {
+    "message": "Kelime kartları için bilgisayarda tarayıcı veya üzeri gerekir."
+  },
+  "cardNoteUnavailable": {
+    "message": "tarayıcı'un cihaz içi yapay zekâsı burada çalışamıyor. Yaklaşık 22 GB boş alan ve güncel bir ekran kartı veya 16 GB bellek gerekir."
+  },
+  "cardNoteUnsupported": {
+    "message": "Bu dil için kelime kartları kullanılamıyor."
+  },
+  "cardUntranslatable": {
+    "message": "tarayıcı bu cihazda kartları $1 diline çeviremiyor. Genel'den başka bir dil seçin."
+  },
+  "checkingLanguagePacks": {
+    "message": "Bu cihazdaki dil paketleri denetleniyor…"
+  },
+  "chooseLanguage": {
+    "message": "Bir dil seçin"
+  },
+  "chooseLanguages": {
+    "message": "Dilleri seçin"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Ayarlardan dillerinizi seçin."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Bu video için altyazı seçin"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "Başlıkta parça olmadığında tarayıcı 2. satırı bu cihazda çevirir."
+  },
+  "closeSettings": {
+    "message": "Ayarları kapat"
+  },
+  "closeTranscript": {
+    "message": "Dökümü kapat"
+  },
+  "closeWordCard": {
+    "message": "Kelime kartını kapat"
+  },
+  "colExamples": {
+    "message": "Örnekler"
+  },
+  "colForm": {
+    "message": "Biçim"
+  },
+  "colLanguage": {
+    "message": "Dil"
+  },
+  "colLink": {
+    "message": "Bağlantı"
+  },
+  "colMeaning": {
+    "message": "Anlam"
+  },
+  "colMyNote": {
+    "message": "Notum"
+  },
+  "colOtherMeanings": {
+    "message": "Diğer anlamlar"
+  },
+  "colPartOfSpeech": {
+    "message": "Sözcük türü"
+  },
+  "colReading": {
+    "message": "Okunuş"
+  },
+  "colSaved": {
+    "message": "Kaydedildi"
+  },
+  "colSentence": {
+    "message": "Cümle"
+  },
+  "colSentenceTranslation": {
+    "message": "Cümle çevirisi"
+  },
+  "colSource": {
+    "message": "Kaynak"
+  },
+  "colUsage": {
+    "message": "Kullanım"
+  },
+  "colWord": {
+    "message": "Kelime"
+  },
+  "confirmDeleteAll": {
+    "message": "Kaydedilen tüm $1 kelime silinsin mi? Bu işlem geri alınamaz."
+  },
+  "customSelectionNote": {
+    "message": "Bu video özel seçim kullanıyor ve bu dilleri yok sayıyor."
+  },
+  "defaultLanguages": {
+    "message": "Varsayılan diller"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Varsayılan diller kaydedildi."
+  },
+  "deleteAll": {
+    "message": "Tümünü sil"
+  },
+  "deleteWord": {
+    "message": "Sil"
+  },
+  "deleteWordAria": {
+    "message": "$1 kelimesini sil"
+  },
+  "deletedWords": {
+    "message": "$1 kelime silindi."
+  },
+  "dismiss": {
+    "message": "Kapat"
+  },
+  "done": {
+    "message": "Bitti"
+  },
+  "download": {
+    "message": "İndir"
+  },
+  "downloadingAiModel": {
+    "message": "tarayıcı yapay zekâ modeli indiriliyor · %$1"
+  },
+  "downloadingLanguagePack": {
+    "message": "Dil paketi indiriliyor · %$1"
+  },
+  "edgeOutline": {
+    "message": "Dış çizgi"
+  },
+  "edgeShadow": {
+    "message": "Gölge"
+  },
+  "errAppearanceStorage": {
+    "message": "tarayıcı altyazı görünümünüzü kaydedemedi veya yükleyemedi."
+  },
+  "errDeleteAll": {
+    "message": "tarayıcı kelimeleri silemedi."
+  },
+  "errDeleteWord": {
+    "message": "tarayıcı bu kelimeyi silemedi."
+  },
+  "errDownloadAiModel": {
+    "message": "tarayıcı yapay zekâ modelini indiremedi. Bağlantınızı ve boş disk alanını kontrol edin."
+  },
+  "errLoadGoogleFont": {
+    "message": "“$1” Google Font yüklenemedi. Yazımı kontrol edin."
+  },
+  "errLoadSubtitles": {
+    "message": "Bu altyazılar yüklenemedi. Yeniden tarayıp tekrar deneyin."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Tarayıcı yüklü yazı tiplerini burada listeleyemedi. Yukarıya bir yazı tipi adı yazın."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "tarayıcı varsayılan dillerinizi kaydedemedi."
+  },
+  "errSaveNote": {
+    "message": "tarayıcı bu notu kaydedemedi."
+  },
+  "errSaveSetting": {
+    "message": "tarayıcı bu ayarı kaydedemedi."
+  },
+  "errSaveShortcut": {
+    "message": "tarayıcı kısayol ayarınızı kaydedemedi."
+  },
+  "errSaveWord": {
+    "message": "tarayıcı bu kelimeyi kaydedemedi."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Altyazı belgesi çok büyük."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Bu altyazı sunucusu oynatıcı üzerinden erişim gerektirir."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Altyazı sunucusu $1 döndürdü."
+  },
+  "errWriteCard": {
+    "message": "tarayıcı bu kartı yazamadı."
+  },
+  "examples": {
+    "message": "Örnekler"
+  },
+  "exportAnki": {
+    "message": "Anki için dışa aktar (TSV)"
+  },
+  "exportCsv": {
+    "message": "CSV dışa aktar"
+  },
+  "exportedMany": {
+    "message": "$1 kelime dışa aktarıldı."
+  },
+  "exportedOne": {
+    "message": "1 kelime dışa aktarıldı."
+  },
+  "extActionTitle": {
+    "message": "JIBO: açın ve dillerinizi seçin"
+  },
+  "extDescription": {
+    "message": "Netflix, YouTube, Prime, Disney+ ve HBO Max’te çift altyazı, kelime kartları, Anki ve özel yazı tipleriyle dil öğrenin."
+  },
+  "extName": {
+    "message": "JIBO · Çift dilli altyazılar"
+  },
+  "fontDefault": {
+    "message": "Varsayılan"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Yerel yazı tipi…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "Sistem"
+  },
+  "googleFontLabel": {
+    "message": "Google Font adı"
+  },
+  "googleFontPlaceholder": {
+    "message": "örn. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Kapalı"
+  },
+  "keyboardShortcuts": {
+    "message": "Klavye kısayolları"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Atanan tuşları koruyarak tüm kısayolları kapatın."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Video oynarken tuşlar"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · çevrildi"
+  },
+  "learningLanguage": {
+    "message": "Öğrenilen dil"
+  },
+  "learningLanguageLine1": {
+    "message": "Öğrenilen dil · 1. satır"
+  },
+  "line1": {
+    "message": "1. satır"
+  },
+  "line2": {
+    "message": "2. satır"
+  },
+  "lineVisibility": {
+    "message": "Satır görünürlüğü"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO $1 üzerinde kapalı"
+  },
+  "lingoIsOn": {
+    "message": "JIBO açık"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO açık. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO kapalı"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO kapalı · açmak için $1 tuşuna basın"
+  },
+  "lingoOn": {
+    "message": "JIBO açık"
+  },
+  "lingoOnSite": {
+    "message": "$1 üzerinde JIBO"
+  },
+  "lingoOptions": {
+    "message": "JIBO seçenekleri"
+  },
+  "lingoSettings": {
+    "message": "JIBO ayarları"
+  },
+  "loadedFont": {
+    "message": "$1 yüklendi."
+  },
+  "loadingFont": {
+    "message": "$1 yazı tipi yükleniyor…"
+  },
+  "loadingSubtitles": {
+    "message": "Altyazılar yükleniyor…"
+  },
+  "localFontLabel": {
+    "message": "Yüklü yazı tipi adı"
+  },
+  "localFontPlaceholder": {
+    "message": "örn. Arial, Segoe UI, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "$1 yüklü yazı tipi bulundu."
+  },
+  "lookingUp": {
+    "message": "Aranıyor…"
+  },
+  "modeCustomTab": {
+    "message": "Özel, bu sekmede önceden kaldı"
+  },
+  "modeCustomThisVideo": {
+    "message": "Bu video için özel"
+  },
+  "modeFollowingDefaults": {
+    "message": "Varsayılanları izliyor"
+  },
+  "moreSettings": {
+    "message": "Diğer ayarlar"
+  },
+  "myWords": {
+    "message": "Kelimelerim"
+  },
+  "nativeLanguage": {
+    "message": "Ana dil"
+  },
+  "nativeLanguageLine2": {
+    "message": "Ana dil · 2. satır"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix atlamayı kabul etmedi. Oynatıcı kontrollerini kullanın."
+  },
+  "noReadableSubtitles": {
+    "message": "Bu videoda okunabilir altyazı yok."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Bu başlık için henüz altyazı bulunamadı."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Oynatılan altyazı yok"
+  },
+  "noSubtitlesShowing": {
+    "message": "Gösterilen altyazı yok."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Henüz gösterilen altyazı yok."
+  },
+  "noTracksFound": {
+    "message": "Parça bulunamadı"
+  },
+  "none": {
+    "message": "Yok"
+  },
+  "notNow": {
+    "message": "Şimdi değil"
+  },
+  "openScene": {
+    "message": "Sahneyi aç"
+  },
+  "openSettings": {
+    "message": "Ayarları aç"
+  },
+  "openSupportedSite": {
+    "message": "Desteklenen bir site açın"
+  },
+  "openThisVideoToContinue": {
+    "message": "Devam etmek için Bu video sekmesini açın."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Diğer anlamlar ve örnekler"
+  },
+  "otherSites": {
+    "message": "Diğer siteler"
+  },
+  "otherSitesNote": {
+    "message": "JIBO açtığınız her sitede çalışır."
+  },
+  "packDownload": {
+    "message": "indir"
+  },
+  "packDownloading": {
+    "message": "indiriliyor"
+  },
+  "packReady": {
+    "message": "hazır"
+  },
+  "packUnavailable": {
+    "message": "kullanılamıyor"
+  },
+  "pauseAfterEachLine": {
+    "message": "Her satırdan sonra duraklat"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Devam etmek için oynatıcının oynat tuşuna basın."
+  },
+  "pickLearningHint": {
+    "message": "Öğrendiğiniz dili seçin."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · tarayıcı çevirisi"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · tarayıcı çevirisi durduruldu"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 altyazısı"
+  },
+  "popupNoPlayer": {
+    "message": "Netflix, Prime Video, HBO Max, Disney+ veya YouTube'da bir video oynatın. Kurulum sırasında sekme açıktıysa önce yenileyin."
+  },
+  "popupReloadTab": {
+    "message": "Yayın sekmesini yenileyip tekrar deneyin."
+  },
+  "popupYourLanguages": {
+    "message": "Dilleriniz"
+  },
+  "preparingAi": {
+    "message": "tarayıcı yapay zekâsı hazırlanıyor…"
+  },
+  "preparingTranslation": {
+    "message": "tarayıcı çevirisi hazırlanıyor…"
+  },
+  "pressAKey": {
+    "message": "bir tuşa basın"
+  },
+  "pressKeyForAction": {
+    "message": "$1 için bir tuşa basın."
+  },
+  "quickChromeTranslation": {
+    "message": "tarayıcı çevirisi · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Kelimelerimden kaldır"
+  },
+  "rescan": {
+    "message": "Yeniden tara"
+  },
+  "resetDefaults": {
+    "message": "Varsayılanları sıfırla"
+  },
+  "resetShortcuts": {
+    "message": "Kısayolları sıfırla"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Dilleri varsayılan olarak kaydet"
+  },
+  "saveToMyWords": {
+    "message": "Kelimelerime kaydet"
+  },
+  "savedClickToRemove": {
+    "message": "Kaydedildi. Kaldırmak için tıklayın."
+  },
+  "savedOnDate": {
+    "message": "$1 tarihinde kaydedildi"
+  },
+  "setUpLingo": {
+    "message": "JIBO'yu kur"
+  },
+  "shortcutAutoPause": {
+    "message": "Her satırdan sonra otomatik duraklat"
+  },
+  "shortcutFirst": {
+    "message": "1. satırı göster, bulanıklaştır veya gizle"
+  },
+  "shortcutInvalidKey": {
+    "message": "Değiştirici tuşlar olmadan harf, rakam veya noktalama tuşu kullanın."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1, artık kapalı olan $2 işlevinden taşındı."
+  },
+  "shortcutNext": {
+    "message": "Sonraki satır"
+  },
+  "shortcutPrevious": {
+    "message": "Önceki satır"
+  },
+  "shortcutRepeat": {
+    "message": "Satırı tekrarla"
+  },
+  "shortcutSecond": {
+    "message": "2. satırı göster, bulanıklaştır veya gizle"
+  },
+  "shortcutToggle": {
+    "message": "JIBO'yu aç veya kapat"
+  },
+  "shortcutTranscript": {
+    "message": "Dökümü göster veya gizle"
+  },
+  "shortcutsHint": {
+    "message": "Bir tuş seçip yenisine basın. Backspace kısayolu kapatır. Kısayollar oynatıcının kendi tuş kullanımının yerini alır."
+  },
+  "shortcutsResetDone": {
+    "message": "Kısayollar sıfırlandı."
+  },
+  "startVideoThenRescan": {
+    "message": "Videoyu başlatın, ardından altyazıları yeniden tarayın."
+  },
+  "stateOffSite": {
+    "message": "Kapalı · $1"
+  },
+  "stateOnSite": {
+    "message": "Açık · $1"
+  },
+  "subtitlePreview": {
+    "message": "Altyazı önizlemesi"
+  },
+  "subtitleSettings": {
+    "message": "Altyazı ayarları"
+  },
+  "swapLines": {
+    "message": "Satırları değiştir"
+  },
+  "tabAppearance": {
+    "message": "Görünüm"
+  },
+  "tabGeneral": {
+    "message": "Genel"
+  },
+  "tabShortcuts": {
+    "message": "Kısayollar"
+  },
+  "tabThisVideo": {
+    "message": "Bu video"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Bu başlıkta $1 altyazı yok."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Bu başlıkta $1 altyazı yok. tarayıcı bunları bu cihazda çevirebilir."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Bu başlıkta $1 altyazı yok ve tarayıcı burada bu dile çeviremiyor."
+  },
+  "toastChooseLanguages": {
+    "message": "JIBO'nun göstereceği dilleri seçin."
+  },
+  "toastLineBlurred": {
+    "message": "Satır $1: bulanık"
+  },
+  "toastLineHidden": {
+    "message": "Satır $1: gizli"
+  },
+  "toastLineShown": {
+    "message": "Satır $1: görünür"
+  },
+  "transcript": {
+    "message": "Döküm"
+  },
+  "transcriptEmpty": {
+    "message": "Bu başlığın satırlarını görmek için JIBO'yu açın."
+  },
+  "translateAction": {
+    "message": "Çevir"
+  },
+  "translateFrom": {
+    "message": "Kaynak dil"
+  },
+  "translateInto": {
+    "message": "Hedef dil"
+  },
+  "translateTo": {
+    "message": "$1 diline çevir"
+  },
+  "translateToUnavailable": {
+    "message": "$1 diline çevir · kullanılamıyor"
+  },
+  "translateWithChrome": {
+    "message": "tarayıcı ile çevir…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Altyazı parçası çevriliyor…"
+  },
+  "translatorDownloadHint": {
+    "message": "Bir çifti ilk kullandığınızda tarayıcı bir dil paketi indirebilir."
+  },
+  "translatorNoTarget": {
+    "message": "tarayıcı'da bu cihazdaki bu kaynak için kullanılabilir hedef yok."
+  },
+  "translatorUnavailable": {
+    "message": "tarayıcı'un yerleşik Çevirmeni burada kullanılamıyor. Masaüstü tarayıcı veya üzerini kullanın."
+  },
+  "tryAgain": {
+    "message": "Tekrar dene"
+  },
+  "turnLingoOff": {
+    "message": "JIBO'yu kapat"
+  },
+  "turnLingoOn": {
+    "message": "JIBO'yu aç"
+  },
+  "turnOn": {
+    "message": "Aç"
+  },
+  "turnOnFor": {
+    "message": "Şunun için aç"
+  },
+  "turnOnForSite": {
+    "message": "$1 için aç"
+  },
+  "turnOnLingo": {
+    "message": "JIBO'yu aç"
+  },
+  "unspecifiedLanguage": {
+    "message": "Belirtilmemiş dil"
+  },
+  "useDefaults": {
+    "message": "Varsayılanları kullan"
+  },
+  "useProviderTracks": {
+    "message": "Sağlayıcı parçalarını kullan"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Bulanık"
+  },
+  "visHide": {
+    "message": "Gizle"
+  },
+  "visShow": {
+    "message": "Göster"
+  },
+  "waitingForTracks": {
+    "message": "Parçalar bekleniyor…"
+  },
+  "weightBold": {
+    "message": "Kalın"
+  },
+  "weightRegular": {
+    "message": "Normal"
+  },
+  "weightSemibold": {
+    "message": "Yarı kalın"
+  },
+  "welcomeBody": {
+    "message": "Öğrendiğiniz dili ve kendi dilinizi seçin. JIBO, $1 ve desteklediği diğer sitelerde her iki satırı gösterir."
+  },
+  "welcomeHeading": {
+    "message": "Aynı anda iki altyazı"
+  },
+  "wordCard": {
+    "message": "Kelime kartı"
+  },
+  "wordCardAiNotice": {
+    "message": "tarayıcı'un cihaz içi yapay zekâsı tarafından yazıldı. Yanılabilir."
+  },
+  "wordCardTextSize": {
+    "message": "Metin boyutu"
+  },
+  "wordCards": {
+    "message": "Kelime kartları"
+  },
+  "wordCardsHint": {
+    "message": "Duraklatın, ardından imleci 1. satırdaki bir kelimenin üzerine getirin."
+  },
+  "wordCountMany": {
+    "message": "$1 kelime"
+  },
+  "wordCountOne": {
+    "message": "1 kelime"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "Bir kartı ilk açtığınızda tarayıcı gerekenleri indirir."
+  },
+  "wordsEmpty": {
+    "message": "Henüz kaydedilmiş kelime yok. Videoyu duraklatın, imleci 1. satırdaki bir kelimenin üzerine getirin ve kartındaki ☆ simgesini seçin."
+  },
+  "wordsLanguageAria": {
+    "message": "Dil"
+  },
+  "wordsNotAvailableFor": {
+    "message": "$1 için kullanılamıyor. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Kelimelerim · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Kaydedilen kelimelerde ara"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Kelime, anlam ve cümle ara"
+  },
+  "wordsSupportedHint": {
+    "message": "1. satır $1 olduğunda çalışır."
+  },
+  "wordsUntranslatable": {
+    "message": "tarayıcı bu cihazda kartları $1 diline çeviremiyor."
+  },
+  "writingExamples": {
+    "message": "Örnekler yazılıyor…"
+  },
+  "yourNote": {
+    "message": "Notunuz"
+  }
+}

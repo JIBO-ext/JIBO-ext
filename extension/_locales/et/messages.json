@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Kõik keeled"
+  },
+  "allSettings": {
+    "message": "Kõik seaded"
+  },
+  "alsoMeans": {
+    "message": "Tähendab ka"
+  },
+  "appearanceBackdrop": {
+    "message": "Tausta läbipaistmatus"
+  },
+  "appearanceEdge": {
+    "message": "Teksti serv"
+  },
+  "appearanceFirstColor": {
+    "message": "1. rea värv"
+  },
+  "appearanceFirstSize": {
+    "message": "1. rea suurus"
+  },
+  "appearanceFont": {
+    "message": "Fondipere"
+  },
+  "appearanceGap": {
+    "message": "Ridade vahe"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Esimene rida"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Paigutus ja kontrast"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Teine rida"
+  },
+  "appearanceGroupTypography": {
+    "message": "Tüpograafia"
+  },
+  "appearanceOffset": {
+    "message": "Kaugus allservast"
+  },
+  "appearanceResetDone": {
+    "message": "Välimus lähtestati vaikeväärtustele."
+  },
+  "appearanceSecondColor": {
+    "message": "2. rea värv"
+  },
+  "appearanceSecondSize": {
+    "message": "2. rea suurus"
+  },
+  "appearanceWeight": {
+    "message": "Fondi paksus"
+  },
+  "applyFont": {
+    "message": "Rakenda"
+  },
+  "applyToThisVideo": {
+    "message": "Rakenda sellele videole"
+  },
+  "autoPauseOff": {
+    "message": "Automaatpaus väljas"
+  },
+  "autoPauseOn": {
+    "message": "Automaatpaus sees"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Sirvi installituid"
+  },
+  "cardDownloadPrompt": {
+    "message": "Sõnakaardid loob brauser’i AI selles arvutis. See vajab ühekordset allalaadimist."
+  },
+  "cardNoteMissing": {
+    "message": "Sõnakaardid vajavad arvutis brauser või uuemat versiooni."
+  },
+  "cardNoteUnavailable": {
+    "message": "brauser’i seadmesisene AI ei saa siin töötada. See vajab umbes 22 GB vaba kettaruumi ja uuemat graafikakaarti või 16 GB mälu."
+  },
+  "cardNoteUnsupported": {
+    "message": "Sõnakaardid pole selle keele jaoks saadaval."
+  },
+  "cardUntranslatable": {
+    "message": "brauser ei saa kaarte selles seadmes keelde $1 tõlkida. Vali Üldseadetes teine keel."
+  },
+  "checkingLanguagePacks": {
+    "message": "Keelepakettide kontrollimine seadmes…"
+  },
+  "chooseLanguage": {
+    "message": "Vali keel"
+  },
+  "chooseLanguages": {
+    "message": "Vali keeled"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Vali oma keeled seadetes."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Vali selle video subtiitrid"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "brauser tõlgib 2. rea selles seadmes, kui teosel pole selle raja jaoks subtiitreid."
+  },
+  "closeSettings": {
+    "message": "Sulge seaded"
+  },
+  "closeTranscript": {
+    "message": "Sulge transkriptsioon"
+  },
+  "closeWordCard": {
+    "message": "Sulge sõnakaart"
+  },
+  "colExamples": {
+    "message": "Näited"
+  },
+  "colForm": {
+    "message": "Vorm"
+  },
+  "colLanguage": {
+    "message": "Keel"
+  },
+  "colLink": {
+    "message": "Link"
+  },
+  "colMeaning": {
+    "message": "Tähendus"
+  },
+  "colMyNote": {
+    "message": "Minu märkus"
+  },
+  "colOtherMeanings": {
+    "message": "Teised tähendused"
+  },
+  "colPartOfSpeech": {
+    "message": "Sõnaliik"
+  },
+  "colReading": {
+    "message": "Lugemine"
+  },
+  "colSaved": {
+    "message": "Salvestatud"
+  },
+  "colSentence": {
+    "message": "Lause"
+  },
+  "colSentenceTranslation": {
+    "message": "Lause tõlge"
+  },
+  "colSource": {
+    "message": "Allikas"
+  },
+  "colUsage": {
+    "message": "Kasutus"
+  },
+  "colWord": {
+    "message": "Sõna"
+  },
+  "confirmDeleteAll": {
+    "message": "Kas kustutada kõik $1 salvestatud sõna? Seda ei saa tagasi võtta."
+  },
+  "customSelectionNote": {
+    "message": "See video kasutab kohandatud valikut ja eirab neid keeli."
+  },
+  "defaultLanguages": {
+    "message": "Vaikekeeled"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Vaikekeeled salvestatud."
+  },
+  "deleteAll": {
+    "message": "Kustuta kõik"
+  },
+  "deleteWord": {
+    "message": "Kustuta"
+  },
+  "deleteWordAria": {
+    "message": "Kustuta $1"
+  },
+  "deletedWords": {
+    "message": "Kustutati $1 sõna."
+  },
+  "dismiss": {
+    "message": "Sule"
+  },
+  "done": {
+    "message": "Valmis"
+  },
+  "download": {
+    "message": "Laadi alla"
+  },
+  "downloadingAiModel": {
+    "message": "brauser’i AI-mudeli allalaadimine · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Keelepaketi allalaadimine · $1%"
+  },
+  "edgeOutline": {
+    "message": "Kontuur"
+  },
+  "edgeShadow": {
+    "message": "Vari"
+  },
+  "errAppearanceStorage": {
+    "message": "brauser ei saanud subtiitrite välimust salvestada ega laadida."
+  },
+  "errDeleteAll": {
+    "message": "brauser ei saanud sõnu kustutada."
+  },
+  "errDeleteWord": {
+    "message": "brauser ei saanud seda sõna kustutada."
+  },
+  "errDownloadAiModel": {
+    "message": "brauser ei saanud AI-mudelit alla laadida. Kontrolli ühendust ja vaba kettaruumi."
+  },
+  "errLoadGoogleFont": {
+    "message": "Google Fonti „$1“ ei saanud laadida. Kontrolli õigekirja."
+  },
+  "errLoadSubtitles": {
+    "message": "Neid subtiitreid ei saanud laadida. Otsi uuesti ja proovi veel."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Brauser ei saanud siin installitud fonte loetleda. Sisesta fondi nimi ülal."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "brauser ei saanud vaikekeeli salvestada."
+  },
+  "errSaveNote": {
+    "message": "brauser ei saanud seda märkust salvestada."
+  },
+  "errSaveSetting": {
+    "message": "brauser ei saanud seda seadet salvestada."
+  },
+  "errSaveShortcut": {
+    "message": "brauser ei saanud kiirklahvi seadet salvestada."
+  },
+  "errSaveWord": {
+    "message": "brauser ei saanud seda sõna salvestada."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Subtiitridokument on liiga suur."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "See subtiitriserver nõuab juurdepääsu pleieri kaudu."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Subtiitriserver tagastas $1."
+  },
+  "errWriteCard": {
+    "message": "brauser ei saanud seda kaarti kirjutada."
+  },
+  "examples": {
+    "message": "Näited"
+  },
+  "exportAnki": {
+    "message": "Ekspordi Anki jaoks (TSV)"
+  },
+  "exportCsv": {
+    "message": "Ekspordi CSV"
+  },
+  "exportedMany": {
+    "message": "Eksporditi $1 sõna."
+  },
+  "exportedOne": {
+    "message": "Eksporditi 1 sõna."
+  },
+  "extActionTitle": {
+    "message": "JIBO: lülita sisse ja vali keeled"
+  },
+  "extDescription": {
+    "message": "Õpi keeli Netflixis, YouTube’is, Prime’is, Disney+ ja HBO Maxis topeltsubtiitrite, sõnakaartide, Anki ja oma fontidega."
+  },
+  "extName": {
+    "message": "JIBO · Kakskeelsed subtiitrid"
+  },
+  "fontDefault": {
+    "message": "Vaikimisi"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Kohalik font…"
+  },
+  "fontMono": {
+    "message": "Ühelaiune"
+  },
+  "fontSerif": {
+    "message": "Seriif"
+  },
+  "fontSystem": {
+    "message": "Süsteemne"
+  },
+  "googleFontLabel": {
+    "message": "Google Fonti nimi"
+  },
+  "googleFontPlaceholder": {
+    "message": "nt Huninn, Noto Sans, Inter"
+  },
+  "keyOff": {
+    "message": "Väljas"
+  },
+  "keyboardShortcuts": {
+    "message": "Kiirklahvid"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Lülita kõik kiirklahvid välja ja säilita määratud klahvid."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Klahvid taasesituse ajal"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · tõlgitud"
+  },
+  "learningLanguage": {
+    "message": "Õpitav keel"
+  },
+  "learningLanguageLine1": {
+    "message": "Õpitav keel · 1. rida"
+  },
+  "line1": {
+    "message": "1. rida"
+  },
+  "line2": {
+    "message": "2. rida"
+  },
+  "lineVisibility": {
+    "message": "Ridade nähtavus"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO on saidil $1 välja lülitatud"
+  },
+  "lingoIsOn": {
+    "message": "JIBO on sees"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO on sees. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO väljas"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO väljas · sisselülitamiseks vajuta $1"
+  },
+  "lingoOn": {
+    "message": "JIBO sees"
+  },
+  "lingoOnSite": {
+    "message": "JIBO saidil $1"
+  },
+  "lingoOptions": {
+    "message": "JIBO valikud"
+  },
+  "lingoSettings": {
+    "message": "JIBO seaded"
+  },
+  "loadedFont": {
+    "message": "Laaditud: $1."
+  },
+  "loadingFont": {
+    "message": "Fondi $1 laadimine…"
+  },
+  "loadingSubtitles": {
+    "message": "Subtiitrite laadimine…"
+  },
+  "localFontLabel": {
+    "message": "Installitud fondi nimi"
+  },
+  "localFontPlaceholder": {
+    "message": "nt Arial, Segoe UI, Helvetica"
+  },
+  "localFontsLoaded": {
+    "message": "Leiti $1 installitud fonti."
+  },
+  "lookingUp": {
+    "message": "Otsimine…"
+  },
+  "modeCustomTab": {
+    "message": "Kohandatud, säilitatud selles vahekaardis"
+  },
+  "modeCustomThisVideo": {
+    "message": "Kohandatud sellele videole"
+  },
+  "modeFollowingDefaults": {
+    "message": "Järgib vaikeseadeid"
+  },
+  "moreSettings": {
+    "message": "Rohkem seadeid"
+  },
+  "myWords": {
+    "message": "Minu sõnad"
+  },
+  "nativeLanguage": {
+    "message": "Emakeel"
+  },
+  "nativeLanguageLine2": {
+    "message": "Emakeel · 2. rida"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix ei võtnud hüpet vastu. Kasuta mängija juhtnuppe."
+  },
+  "noReadableSubtitles": {
+    "message": "Sellel videol pole loetavaid subtiitreid."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Sellele teosele ei leitud veel subtiitreid."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Subtiitreid ei esitata"
+  },
+  "noSubtitlesShowing": {
+    "message": "Subtiitreid ei kuvata."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Subtiitreid veel ei kuvata."
+  },
+  "noTracksFound": {
+    "message": "Radu ei leitud"
+  },
+  "none": {
+    "message": "Puudub"
+  },
+  "notNow": {
+    "message": "Mitte praegu"
+  },
+  "openScene": {
+    "message": "Ava stseen"
+  },
+  "openSettings": {
+    "message": "Ava seaded"
+  },
+  "openSupportedSite": {
+    "message": "Ava toetatud sait"
+  },
+  "openThisVideoToContinue": {
+    "message": "Jätkamiseks ava See video."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Teised tähendused ja näited"
+  },
+  "otherSites": {
+    "message": "Muud saidid"
+  },
+  "otherSitesNote": {
+    "message": "JIBO töötab igal saidil, mille sisse lülitad."
+  },
+  "packDownload": {
+    "message": "laadi alla"
+  },
+  "packDownloading": {
+    "message": "allalaadimine"
+  },
+  "packReady": {
+    "message": "valmis"
+  },
+  "packUnavailable": {
+    "message": "pole saadaval"
+  },
+  "pauseAfterEachLine": {
+    "message": "Peata pärast iga rida"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Jätkamiseks vajuta mängija esitusklahvi."
+  },
+  "pickLearningHint": {
+    "message": "Vali keel, mida õpid."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · brauser’i tõlge"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · brauser’i tõlge peatatud"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 subtiitrid"
+  },
+  "popupNoPlayer": {
+    "message": "Esita videot teenuses Netflix, Prime Video, HBO Max, Disney+ või YouTube. Kui vahekaart oli paigaldamise ajal avatud, laadi see esmalt uuesti."
+  },
+  "popupReloadTab": {
+    "message": "Laadi voogedastuse vahekaart uuesti ja proovi siis uuesti."
+  },
+  "popupYourLanguages": {
+    "message": "Sinu keeled"
+  },
+  "preparingAi": {
+    "message": "brauser’i AI ettevalmistamine…"
+  },
+  "preparingTranslation": {
+    "message": "brauser’i tõlke ettevalmistamine…"
+  },
+  "pressAKey": {
+    "message": "vajuta klahvi"
+  },
+  "pressKeyForAction": {
+    "message": "Vajuta klahvi tegevusele $1."
+  },
+  "quickChromeTranslation": {
+    "message": "brauser’i tõlge · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Eemalda Minu sõnadest"
+  },
+  "rescan": {
+    "message": "Otsi uuesti"
+  },
+  "resetDefaults": {
+    "message": "Lähtesta vaikeväärtused"
+  },
+  "resetShortcuts": {
+    "message": "Lähtesta kiirklahvid"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Salvesta keeled vaikekeeltena"
+  },
+  "saveToMyWords": {
+    "message": "Salvesta Minu sõnadesse"
+  },
+  "savedClickToRemove": {
+    "message": "Salvestatud. Klõpsa eemaldamiseks."
+  },
+  "savedOnDate": {
+    "message": "Salvestatud $1"
+  },
+  "setUpLingo": {
+    "message": "Seadista JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Automaatpaus pärast iga rida"
+  },
+  "shortcutFirst": {
+    "message": "Kuva, hägusta või peida 1. rida"
+  },
+  "shortcutInvalidKey": {
+    "message": "Kasuta tähte, numbrit või kirjavahemärki ilma muuteklahvideta."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 teisaldati klahvilt $2, mis on nüüd väljas."
+  },
+  "shortcutNext": {
+    "message": "Järgmine rida"
+  },
+  "shortcutPrevious": {
+    "message": "Eelmine rida"
+  },
+  "shortcutRepeat": {
+    "message": "Korda rida"
+  },
+  "shortcutSecond": {
+    "message": "Kuva, hägusta või peida 2. rida"
+  },
+  "shortcutToggle": {
+    "message": "Lülita JIBO sisse või välja"
+  },
+  "shortcutTranscript": {
+    "message": "Kuva või peida transkriptsioon"
+  },
+  "shortcutsHint": {
+    "message": "Vali klahv ja vajuta uut. Backspace lülitab kiirklahvi välja. Kiirklahvid asendavad mängija enda klahvikasutuse."
+  },
+  "shortcutsResetDone": {
+    "message": "Kiirklahvid lähtestatud."
+  },
+  "startVideoThenRescan": {
+    "message": "Käivita video ja otsi siis subtiitreid uuesti."
+  },
+  "stateOffSite": {
+    "message": "Väljas · $1"
+  },
+  "stateOnSite": {
+    "message": "Sees · $1"
+  },
+  "subtitlePreview": {
+    "message": "Subtiitrite eelvaade"
+  },
+  "subtitleSettings": {
+    "message": "Subtiitrite seaded"
+  },
+  "swapLines": {
+    "message": "Vaheta read"
+  },
+  "tabAppearance": {
+    "message": "Välimus"
+  },
+  "tabGeneral": {
+    "message": "Üldine"
+  },
+  "tabShortcuts": {
+    "message": "Kiirklahvid"
+  },
+  "tabThisVideo": {
+    "message": "See video"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Sellel teosel pole $1 subtiitreid."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Sellel teosel pole $1 subtiitreid. brauser saab need selles seadmes tõlkida."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Sellel teosel pole $1 subtiitreid ja brauser ei saa sellesse keelde siin tõlkida."
+  },
+  "toastChooseLanguages": {
+    "message": "Vali keeled, mida JIBO peaks kuvama."
+  },
+  "toastLineBlurred": {
+    "message": "$1. rida: hägustatud"
+  },
+  "toastLineHidden": {
+    "message": "$1. rida: peidetud"
+  },
+  "toastLineShown": {
+    "message": "$1. rida: kuvatud"
+  },
+  "transcript": {
+    "message": "Transkriptsioon"
+  },
+  "transcriptEmpty": {
+    "message": "Selle teose ridade nägemiseks lülita JIBO sisse."
+  },
+  "translateAction": {
+    "message": "Tõlgi"
+  },
+  "translateFrom": {
+    "message": "Tõlgi keelest"
+  },
+  "translateInto": {
+    "message": "Tõlgi keelde"
+  },
+  "translateTo": {
+    "message": "Tõlgi keelde $1"
+  },
+  "translateToUnavailable": {
+    "message": "Tõlgi keelde $1 · pole saadaval"
+  },
+  "translateWithChrome": {
+    "message": "Tõlgi brauser’iga…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Subtiitriraja tõlkimine…"
+  },
+  "translatorDownloadHint": {
+    "message": "brauser võib keelepaari esmakordsel kasutamisel keelepaketi alla laadida."
+  },
+  "translatorNoTarget": {
+    "message": "brauser’il pole selles seadmes sellele lähtekeelele saadaval sihtkeelt."
+  },
+  "translatorUnavailable": {
+    "message": "brauser’i sisseehitatud tõlkija pole siin saadaval. Kasuta töölaua brauser või uuemat versiooni."
+  },
+  "tryAgain": {
+    "message": "Proovi uuesti"
+  },
+  "turnLingoOff": {
+    "message": "Lülita JIBO välja"
+  },
+  "turnLingoOn": {
+    "message": "Lülita JIBO sisse"
+  },
+  "turnOn": {
+    "message": "Lülita sisse"
+  },
+  "turnOnFor": {
+    "message": "Lülita sisse saidil"
+  },
+  "turnOnForSite": {
+    "message": "Lülita sisse saidil $1"
+  },
+  "turnOnLingo": {
+    "message": "Lülita JIBO sisse"
+  },
+  "unspecifiedLanguage": {
+    "message": "Määramata keel"
+  },
+  "useDefaults": {
+    "message": "Kasuta vaikekeeli"
+  },
+  "useProviderTracks": {
+    "message": "Kasuta pakkuja radu"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Hägusta"
+  },
+  "visHide": {
+    "message": "Peida"
+  },
+  "visShow": {
+    "message": "Kuva"
+  },
+  "waitingForTracks": {
+    "message": "Radade ootamine…"
+  },
+  "weightBold": {
+    "message": "Paks"
+  },
+  "weightRegular": {
+    "message": "Tavaline"
+  },
+  "weightSemibold": {
+    "message": "Poolpaks"
+  },
+  "welcomeBody": {
+    "message": "Vali keel, mida õpid, ja oma emakeel. JIBO kuvab mõlemad read saidil $1 ja teistel toetatud saitidel."
+  },
+  "welcomeHeading": {
+    "message": "Kaks subtiitrit korraga"
+  },
+  "wordCard": {
+    "message": "Sõnakaart"
+  },
+  "wordCardAiNotice": {
+    "message": "Kirjutatud brauser’i seadmesisese AI poolt. See võib eksida."
+  },
+  "wordCardTextSize": {
+    "message": "Teksti suurus"
+  },
+  "wordCards": {
+    "message": "Sõnakaardid"
+  },
+  "wordCardsHint": {
+    "message": "Peata video ja hoia kursorit 1. rea sõna kohal."
+  },
+  "wordCountMany": {
+    "message": "$1 sõna"
+  },
+  "wordCountOne": {
+    "message": "1 sõna"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "brauser laadib vajaliku alla esimesel kaardi avamisel."
+  },
+  "wordsEmpty": {
+    "message": "Salvestatud sõnu pole veel. Peata video, hoia kursorit 1. rea sõna kohal ja vali kaardil ☆."
+  },
+  "wordsLanguageAria": {
+    "message": "Keel"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Pole saadaval keele $1 jaoks. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Minu sõnad · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Otsi salvestatud sõnu"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Otsi sõnu, tähendusi ja lauseid"
+  },
+  "wordsSupportedHint": {
+    "message": "Töötab, kui 1. rida on keeles $1."
+  },
+  "wordsUntranslatable": {
+    "message": "brauser ei saa selles seadmes kaarte keelde $1 tõlkida."
+  },
+  "writingExamples": {
+    "message": "Näidete kirjutamine…"
+  },
+  "yourNote": {
+    "message": "Sinu märkus"
+  }
+}

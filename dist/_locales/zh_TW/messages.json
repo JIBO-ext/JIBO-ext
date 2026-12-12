@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "所有語言"
+  },
+  "allSettings": {
+    "message": "全部設定"
+  },
+  "alsoMeans": {
+    "message": "其他意思"
+  },
+  "appearanceBackdrop": {
+    "message": "背景不透明度"
+  },
+  "appearanceEdge": {
+    "message": "文字邊緣"
+  },
+  "appearanceFirstColor": {
+    "message": "第一行顏色"
+  },
+  "appearanceFirstSize": {
+    "message": "第一行字級"
+  },
+  "appearanceFont": {
+    "message": "字型"
+  },
+  "appearanceGap": {
+    "message": "行距"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "第一行"
+  },
+  "appearanceGroupPlacement": {
+    "message": "位置與對比度"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "第二行"
+  },
+  "appearanceGroupTypography": {
+    "message": "排版"
+  },
+  "appearanceOffset": {
+    "message": "距離底部"
+  },
+  "appearanceResetDone": {
+    "message": "外觀已重設為預設值。"
+  },
+  "appearanceSecondColor": {
+    "message": "第二行顏色"
+  },
+  "appearanceSecondSize": {
+    "message": "第二行字級"
+  },
+  "appearanceWeight": {
+    "message": "字重"
+  },
+  "applyFont": {
+    "message": "套用"
+  },
+  "applyToThisVideo": {
+    "message": "套用至此影片"
+  },
+  "autoPauseOff": {
+    "message": "自動暫停已關閉"
+  },
+  "autoPauseOn": {
+    "message": "自動暫停已開啟"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "瀏覽已安裝字型"
+  },
+  "cardDownloadPrompt": {
+    "message": "單字卡由裝置端 AI 生成，首次使用需要完成一次性設定。"
+  },
+  "cardNoteMissing": {
+    "message": "單字卡需要此裝置支援裝置端 AI。"
+  },
+  "cardNoteUnavailable": {
+    "message": "此裝置無法執行裝置端 AI，請確認系統需求與 AI 設定。"
+  },
+  "cardNoteUnsupported": {
+    "message": "此語言暫不支援單字卡。"
+  },
+  "cardUntranslatable": {
+    "message": "此裝置無法將單字卡翻譯為$1。請在「一般」中選擇其他語言。"
+  },
+  "checkingLanguagePacks": {
+    "message": "正在檢查此裝置上的語言套件…"
+  },
+  "chooseLanguage": {
+    "message": "選擇語言"
+  },
+  "chooseLanguages": {
+    "message": "選擇語言"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "請在設定中選擇您的語言。"
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "選擇此影片的字幕"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "當影片沒有第 2 行語言字幕時，將使用裝置端翻譯。"
+  },
+  "closeSettings": {
+    "message": "關閉設定"
+  },
+  "closeTranscript": {
+    "message": "關閉逐字稿"
+  },
+  "closeWordCard": {
+    "message": "關閉單字卡"
+  },
+  "colExamples": {
+    "message": "例句"
+  },
+  "colForm": {
+    "message": "詞形"
+  },
+  "colLanguage": {
+    "message": "語言"
+  },
+  "colLink": {
+    "message": "連結"
+  },
+  "colMeaning": {
+    "message": "字義"
+  },
+  "colMyNote": {
+    "message": "我的筆記"
+  },
+  "colOtherMeanings": {
+    "message": "其他意思"
+  },
+  "colPartOfSpeech": {
+    "message": "詞性"
+  },
+  "colReading": {
+    "message": "讀音"
+  },
+  "colSaved": {
+    "message": "已儲存"
+  },
+  "colSentence": {
+    "message": "例句"
+  },
+  "colSentenceTranslation": {
+    "message": "句子翻譯"
+  },
+  "colSource": {
+    "message": "來源"
+  },
+  "colUsage": {
+    "message": "用法"
+  },
+  "colWord": {
+    "message": "單字"
+  },
+  "confirmDeleteAll": {
+    "message": "確定要刪除全部 $1 個已儲存的單字嗎？此操作無法復原。"
+  },
+  "customSelectionNote": {
+    "message": "此影片使用自訂字幕選擇，並會忽略這些語言設定。"
+  },
+  "defaultLanguages": {
+    "message": "預設語言"
+  },
+  "defaultLanguagesSaved": {
+    "message": "已儲存預設語言。"
+  },
+  "deleteAll": {
+    "message": "全部刪除"
+  },
+  "deleteWord": {
+    "message": "刪除"
+  },
+  "deleteWordAria": {
+    "message": "刪除 $1"
+  },
+  "deletedWords": {
+    "message": "已刪除 $1 個單字。"
+  },
+  "dismiss": {
+    "message": "關閉"
+  },
+  "done": {
+    "message": "完成"
+  },
+  "download": {
+    "message": "下載"
+  },
+  "downloadingAiModel": {
+    "message": "正在下載裝置端 AI 模型 · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "正在下載語言套件 · $1%"
+  },
+  "edgeOutline": {
+    "message": "外框"
+  },
+  "edgeShadow": {
+    "message": "陰影"
+  },
+  "errAppearanceStorage": {
+    "message": "無法儲存或載入字幕外觀設定。"
+  },
+  "errDeleteAll": {
+    "message": "無法刪除這些單字。"
+  },
+  "errDeleteWord": {
+    "message": "無法刪除此單字。"
+  },
+  "errDownloadAiModel": {
+    "message": "無法下載裝置端 AI 模型，請檢查網路連線與可用空間。"
+  },
+  "errLoadGoogleFont": {
+    "message": "無法載入 Google 字型「$1」，請確認拼字是否正確。"
+  },
+  "errLoadSubtitles": {
+    "message": "無法載入這些字幕，請重新掃描後再試。"
+  },
+  "errLocalFontsUnavailable": {
+    "message": "瀏覽器無法在此列出已安裝字型，請直接在上方輸入字型名稱。"
+  },
+  "errSaveDefaultLanguages": {
+    "message": "無法儲存預設語言。"
+  },
+  "errSaveNote": {
+    "message": "無法儲存此筆記。"
+  },
+  "errSaveSetting": {
+    "message": "無法儲存此設定。"
+  },
+  "errSaveShortcut": {
+    "message": "無法儲存快捷鍵設定。"
+  },
+  "errSaveWord": {
+    "message": "無法儲存此單字。"
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "字幕檔案過大。"
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "此字幕伺服器需要透過播放器存取。"
+  },
+  "errSubtitleServerStatus": {
+    "message": "字幕伺服器回傳了 $1。"
+  },
+  "errWriteCard": {
+    "message": "無法生成此單字卡。"
+  },
+  "examples": {
+    "message": "例句"
+  },
+  "exportAnki": {
+    "message": "匯出給 Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "匯出 CSV"
+  },
+  "exportedMany": {
+    "message": "已匯出 $1 個單字。"
+  },
+  "exportedOne": {
+    "message": "已匯出 1 個單字。"
+  },
+  "extActionTitle": {
+    "message": "JIBO：開啟並選擇語言"
+  },
+  "extDescription": {
+    "message": "在 Netflix、YouTube、Prime、Disney+ 與 HBO Max 用雙語字幕、單字卡、Anki 匯出與自訂字型學語言。"
+  },
+  "extName": {
+    "message": "JIBO · 雙語字幕"
+  },
+  "fontDefault": {
+    "message": "預設"
+  },
+  "fontGoogle": {
+    "message": "Google 字型…"
+  },
+  "fontLocal": {
+    "message": "本機字型…"
+  },
+  "fontMono": {
+    "message": "等寬字型"
+  },
+  "fontSerif": {
+    "message": "襯線字型"
+  },
+  "fontSystem": {
+    "message": "系統字型"
+  },
+  "googleFontLabel": {
+    "message": "Google 字型名稱"
+  },
+  "googleFontPlaceholder": {
+    "message": "例如：Huninn、Noto Sans TC、Inter"
+  },
+  "keyOff": {
+    "message": "關閉"
+  },
+  "keyboardShortcuts": {
+    "message": "鍵盤快捷鍵"
+  },
+  "keyboardShortcutsHint": {
+    "message": "關閉所有快捷鍵，並保留您指派的按鍵。"
+  },
+  "keysWhileTitlePlays": {
+    "message": "播放時的按鍵"
+  },
+  "langTaigi": {
+    "message": "台語"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · 翻譯"
+  },
+  "learningLanguage": {
+    "message": "學習語言"
+  },
+  "learningLanguageLine1": {
+    "message": "學習語言 · 第 1 行"
+  },
+  "line1": {
+    "message": "第 1 行"
+  },
+  "line2": {
+    "message": "第 2 行"
+  },
+  "lineVisibility": {
+    "message": "字幕顯示"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO 在 $1 上已關閉"
+  },
+  "lingoIsOn": {
+    "message": "JIBO 已開啟"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO 已開啟。$1"
+  },
+  "lingoOff": {
+    "message": "JIBO 已關閉"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO 已關閉 · 按 $1 重新開啟"
+  },
+  "lingoOn": {
+    "message": "JIBO 已開啟"
+  },
+  "lingoOnSite": {
+    "message": "$1 上的 JIBO"
+  },
+  "lingoOptions": {
+    "message": "JIBO 選項"
+  },
+  "lingoSettings": {
+    "message": "JIBO 設定"
+  },
+  "loadedFont": {
+    "message": "已載入 $1。"
+  },
+  "loadingFont": {
+    "message": "正在載入字型 $1…"
+  },
+  "loadingSubtitles": {
+    "message": "正在載入字幕…"
+  },
+  "localFontLabel": {
+    "message": "已安裝的字型名稱"
+  },
+  "localFontPlaceholder": {
+    "message": "例如：PingFang TC、Hiragino Sans、Arial"
+  },
+  "localFontsLoaded": {
+    "message": "找到 $1 個已安裝字型。"
+  },
+  "lookingUp": {
+    "message": "查詢中…"
+  },
+  "modeCustomTab": {
+    "message": "自訂，沿用此分頁先前的設定"
+  },
+  "modeCustomThisVideo": {
+    "message": "目前影片自訂"
+  },
+  "modeFollowingDefaults": {
+    "message": "依照預設值"
+  },
+  "moreSettings": {
+    "message": "更多設定"
+  },
+  "myWords": {
+    "message": "我的單字"
+  },
+  "nativeLanguage": {
+    "message": "母語"
+  },
+  "nativeLanguageLine2": {
+    "message": "母語 · 第 2 行"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix 未接受跳轉，請使用播放器控制項。"
+  },
+  "noReadableSubtitles": {
+    "message": "此影片沒有可讀取的字幕。"
+  },
+  "noSubtitlesFoundYet": {
+    "message": "尚未找到此影片的字幕。"
+  },
+  "noSubtitlesPlaying": {
+    "message": "目前沒有播放字幕"
+  },
+  "noSubtitlesShowing": {
+    "message": "目前未顯示字幕。"
+  },
+  "noSubtitlesShowingYet": {
+    "message": "尚未顯示字幕。"
+  },
+  "noTracksFound": {
+    "message": "找不到字幕軌"
+  },
+  "none": {
+    "message": "無"
+  },
+  "notNow": {
+    "message": "稍後再說"
+  },
+  "openScene": {
+    "message": "開啟片段"
+  },
+  "openSettings": {
+    "message": "開啟設定"
+  },
+  "openSupportedSite": {
+    "message": "請開啟支援的網站"
+  },
+  "openThisVideoToContinue": {
+    "message": "開啟「目前影片」以繼續。"
+  },
+  "otherMeaningsAndExamples": {
+    "message": "其他意思與例句"
+  },
+  "otherSites": {
+    "message": "其他網站"
+  },
+  "otherSitesNote": {
+    "message": "JIBO 會在您開啟的每個網站上運作。"
+  },
+  "packDownload": {
+    "message": "下載"
+  },
+  "packDownloading": {
+    "message": "下載中"
+  },
+  "packReady": {
+    "message": "就緒"
+  },
+  "packUnavailable": {
+    "message": "無法使用"
+  },
+  "pauseAfterEachLine": {
+    "message": "每句後自動暫停"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "按播放器的播放鍵繼續。"
+  },
+  "pickLearningHint": {
+    "message": "選擇您正在學習的語言。"
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · 裝置端翻譯"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · 裝置端翻譯已停止"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 字幕"
+  },
+  "popupNoPlayer": {
+    "message": "請在 Netflix、Prime Video、HBO Max、Disney+ 或 YouTube 播放影片。若安裝時分頁已開啟，請先重新載入。"
+  },
+  "popupReloadTab": {
+    "message": "請重新載入串流分頁後再試。"
+  },
+  "popupYourLanguages": {
+    "message": "您的語言"
+  },
+  "preparingAi": {
+    "message": "正在準備裝置端 AI…"
+  },
+  "preparingTranslation": {
+    "message": "正在準備裝置端翻譯…"
+  },
+  "pressAKey": {
+    "message": "請按一個鍵"
+  },
+  "pressKeyForAction": {
+    "message": "請為「$1」按下一個鍵。"
+  },
+  "quickChromeTranslation": {
+    "message": "裝置端翻譯 · $1"
+  },
+  "removeFromMyWords": {
+    "message": "從我的單字中移除"
+  },
+  "rescan": {
+    "message": "重新掃描"
+  },
+  "resetDefaults": {
+    "message": "重設預設值"
+  },
+  "resetShortcuts": {
+    "message": "重設快捷鍵"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "將語言儲存為預設"
+  },
+  "saveToMyWords": {
+    "message": "儲存至我的單字"
+  },
+  "savedClickToRemove": {
+    "message": "已儲存。點擊移除。"
+  },
+  "savedOnDate": {
+    "message": "儲存於 $1"
+  },
+  "setUpLingo": {
+    "message": "設定 JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "每句後自動暫停"
+  },
+  "shortcutFirst": {
+    "message": "顯示、模糊或隱藏第 1 行"
+  },
+  "shortcutInvalidKey": {
+    "message": "請使用不含修飾鍵的字母、數字或標點符號鍵。"
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 已從「$2」移出，後者現已關閉。"
+  },
+  "shortcutNext": {
+    "message": "下一句"
+  },
+  "shortcutPrevious": {
+    "message": "上一句"
+  },
+  "shortcutRepeat": {
+    "message": "重播這一句"
+  },
+  "shortcutSecond": {
+    "message": "顯示、模糊或隱藏第 2 行"
+  },
+  "shortcutToggle": {
+    "message": "開啟或關閉 JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "顯示或隱藏逐字稿"
+  },
+  "shortcutsHint": {
+    "message": "選擇一個按鍵並按下新鍵。Backspace 可關閉快捷鍵。快捷鍵會取代播放器的原本按鍵功能。"
+  },
+  "shortcutsResetDone": {
+    "message": "快捷鍵已重設。"
+  },
+  "startVideoThenRescan": {
+    "message": "開始播放影片，然後重新掃描字幕。"
+  },
+  "stateOffSite": {
+    "message": "關閉 · $1"
+  },
+  "stateOnSite": {
+    "message": "開啟 · $1"
+  },
+  "subtitlePreview": {
+    "message": "字幕預覽"
+  },
+  "subtitleSettings": {
+    "message": "字幕設定"
+  },
+  "swapLines": {
+    "message": "交換上下行"
+  },
+  "tabAppearance": {
+    "message": "外觀"
+  },
+  "tabGeneral": {
+    "message": "一般"
+  },
+  "tabShortcuts": {
+    "message": "快捷鍵"
+  },
+  "tabThisVideo": {
+    "message": "目前影片"
+  },
+  "titleHasNoSubtitles": {
+    "message": "此影片沒有$1字幕。"
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "此影片沒有$1字幕，可在此裝置上進行翻譯。"
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "此影片沒有$1字幕，且此裝置無法翻譯為該語言。"
+  },
+  "toastChooseLanguages": {
+    "message": "選擇 JIBO 要顯示的語言。"
+  },
+  "toastLineBlurred": {
+    "message": "第 $1 行：已模糊"
+  },
+  "toastLineHidden": {
+    "message": "第 $1 行：已隱藏"
+  },
+  "toastLineShown": {
+    "message": "第 $1 行：已顯示"
+  },
+  "transcript": {
+    "message": "逐字稿"
+  },
+  "transcriptEmpty": {
+    "message": "開啟 JIBO 即可查看此影片的逐字稿。"
+  },
+  "translateAction": {
+    "message": "翻譯"
+  },
+  "translateFrom": {
+    "message": "來源語言"
+  },
+  "translateInto": {
+    "message": "目標語言"
+  },
+  "translateTo": {
+    "message": "翻譯為$1"
+  },
+  "translateToUnavailable": {
+    "message": "翻譯為$1 · 無法使用"
+  },
+  "translateWithChrome": {
+    "message": "在裝置上翻譯…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "正在翻譯字幕軌…"
+  },
+  "translatorDownloadHint": {
+    "message": "首次使用一對語言時，可能需要下載語言套件。"
+  },
+  "translatorNoTarget": {
+    "message": "此裝置上沒有可用於此來源的目標語言。"
+  },
+  "translatorUnavailable": {
+    "message": "此處無法使用內建裝置端翻譯。"
+  },
+  "tryAgain": {
+    "message": "再試一次"
+  },
+  "turnLingoOff": {
+    "message": "關閉 JIBO"
+  },
+  "turnLingoOn": {
+    "message": "開啟 JIBO"
+  },
+  "turnOn": {
+    "message": "開啟"
+  },
+  "turnOnFor": {
+    "message": "開啟網站"
+  },
+  "turnOnForSite": {
+    "message": "為 $1 開啟"
+  },
+  "turnOnLingo": {
+    "message": "開啟 JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "未指定語言"
+  },
+  "useDefaults": {
+    "message": "使用預設值"
+  },
+  "useProviderTracks": {
+    "message": "使用平台字幕軌"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "模糊"
+  },
+  "visHide": {
+    "message": "隱藏"
+  },
+  "visShow": {
+    "message": "顯示"
+  },
+  "waitingForTracks": {
+    "message": "正在等待字幕軌…"
+  },
+  "weightBold": {
+    "message": "粗體"
+  },
+  "weightRegular": {
+    "message": "標準"
+  },
+  "weightSemibold": {
+    "message": "半粗"
+  },
+  "welcomeBody": {
+    "message": "選擇您正在學習的語言與自己的母語。JIBO 會在 $1 與其他支援的網站上同時顯示雙語字幕。"
+  },
+  "welcomeHeading": {
+    "message": "雙語字幕同時看"
+  },
+  "wordCard": {
+    "message": "單字卡"
+  },
+  "wordCardAiNotice": {
+    "message": "由裝置端 AI 生成，內容可能有誤。"
+  },
+  "wordCardTextSize": {
+    "message": "文字大小"
+  },
+  "wordCards": {
+    "message": "單字卡"
+  },
+  "wordCardsHint": {
+    "message": "暫停影片，並將游標停在第 1 行的單字上。"
+  },
+  "wordCountMany": {
+    "message": "$1 個單字"
+  },
+  "wordCountOne": {
+    "message": "1 個單字"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "首次開啟單字卡時，系統會下載所需資源。"
+  },
+  "wordsEmpty": {
+    "message": "尚無已儲存的單字。請暫停影片，將游標停在第 1 行的單字上，再點選單字卡上的 ☆。"
+  },
+  "wordsLanguageAria": {
+    "message": "語言"
+  },
+  "wordsNotAvailableFor": {
+    "message": "不適用於 $1。$2"
+  },
+  "wordsPageTitle": {
+    "message": "我的單字 · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "搜尋已儲存的單字"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "搜尋單字、字義與例句"
+  },
+  "wordsSupportedHint": {
+    "message": "當第 1 行為$1時適用。"
+  },
+  "wordsUntranslatable": {
+    "message": "此裝置無法將單字卡翻譯為$1。"
+  },
+  "writingExamples": {
+    "message": "正在撰寫例句…"
+  },
+  "yourNote": {
+    "message": "您的筆記"
+  }
+}

@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Όλες οι γλώσσες"
+  },
+  "allSettings": {
+    "message": "Όλες οι ρυθμίσεις"
+  },
+  "alsoMeans": {
+    "message": "Σημαίνει επίσης"
+  },
+  "appearanceBackdrop": {
+    "message": "Αδιαφάνεια φόντου"
+  },
+  "appearanceEdge": {
+    "message": "Περίγραμμα κειμένου"
+  },
+  "appearanceFirstColor": {
+    "message": "Χρώμα 1ης γραμμής"
+  },
+  "appearanceFirstSize": {
+    "message": "Μέγεθος 1ης γραμμής"
+  },
+  "appearanceFont": {
+    "message": "Γραμματοσειρά"
+  },
+  "appearanceGap": {
+    "message": "Απόσταση γραμμών"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Πρώτη γραμμή"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Θέση και αντίθεση"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Δεύτερη γραμμή"
+  },
+  "appearanceGroupTypography": {
+    "message": "Τυπογραφία"
+  },
+  "appearanceOffset": {
+    "message": "Απόσταση από κάτω"
+  },
+  "appearanceResetDone": {
+    "message": "Η εμφάνιση επαναφέρθηκε."
+  },
+  "appearanceSecondColor": {
+    "message": "Χρώμα 2ης γραμμής"
+  },
+  "appearanceSecondSize": {
+    "message": "Μέγεθος 2ης γραμμής"
+  },
+  "appearanceWeight": {
+    "message": "Πάχος γραμματοσειράς"
+  },
+  "applyFont": {
+    "message": "Εφαρμογή"
+  },
+  "applyToThisVideo": {
+    "message": "Εφαρμογή σε αυτό το βίντεο"
+  },
+  "autoPauseOff": {
+    "message": "Αυτόματη παύση ανενεργή"
+  },
+  "autoPauseOn": {
+    "message": "Αυτόματη παύση ενεργή"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Περιήγηση εγκατεστημένων"
+  },
+  "cardDownloadPrompt": {
+    "message": "Οι κάρτες λέξεων γράφονται από το AI του το πρόγραμμα περιήγησης σε αυτόν τον υπολογιστή. Απαιτείται μία λήψη."
+  },
+  "cardNoteMissing": {
+    "message": "Οι κάρτες λέξεων απαιτούν το πρόγραμμα περιήγησης ή νεότερο σε υπολογιστή."
+  },
+  "cardNoteUnavailable": {
+    "message": "Το AI του το πρόγραμμα περιήγησης στη συσκευή δεν μπορεί να εκτελεστεί εδώ. Απαιτεί περίπου 22 GB ελεύθερου χώρου και πρόσφατη κάρτα γραφικών ή 16 GB μνήμης."
+  },
+  "cardNoteUnsupported": {
+    "message": "Οι κάρτες λέξεων δεν είναι διαθέσιμες για αυτή τη γλώσσα."
+  },
+  "cardUntranslatable": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπορεί να μεταφράσει κάρτες σε $1 σε αυτή τη συσκευή. Επιλέξτε άλλη γλώσσα στα Γενικά."
+  },
+  "checkingLanguagePacks": {
+    "message": "Έλεγχος πακέτων γλώσσας στη συσκευή…"
+  },
+  "chooseLanguage": {
+    "message": "Επιλέξτε γλώσσα"
+  },
+  "chooseLanguages": {
+    "message": "Επιλογή γλωσσών"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Επιλέξτε τις γλώσσες σας στις ρυθμίσεις."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Επιλογή υποτίτλων για αυτό το βίντεο"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "Το το πρόγραμμα περιήγησης μεταφράζει τη γραμμή 2 σε αυτή τη συσκευή όταν δεν υπάρχει διαθέσιμο κομμάτι."
+  },
+  "closeSettings": {
+    "message": "Κλείσιμο ρυθμίσεων"
+  },
+  "closeTranscript": {
+    "message": "Κλείσιμο απομαγνητοφώνησης"
+  },
+  "closeWordCard": {
+    "message": "Κλείσιμο κάρτας λέξης"
+  },
+  "colExamples": {
+    "message": "Παραδείγματα"
+  },
+  "colForm": {
+    "message": "Μορφή"
+  },
+  "colLanguage": {
+    "message": "Γλώσσα"
+  },
+  "colLink": {
+    "message": "Σύνδεσμος"
+  },
+  "colMeaning": {
+    "message": "Σημασία"
+  },
+  "colMyNote": {
+    "message": "Η σημείωσή μου"
+  },
+  "colOtherMeanings": {
+    "message": "Άλλες σημασίες"
+  },
+  "colPartOfSpeech": {
+    "message": "Μέρος του λόγου"
+  },
+  "colReading": {
+    "message": "Ανάγνωση"
+  },
+  "colSaved": {
+    "message": "Αποθηκεύτηκε"
+  },
+  "colSentence": {
+    "message": "Πρόταση"
+  },
+  "colSentenceTranslation": {
+    "message": "Μετάφραση πρότασης"
+  },
+  "colSource": {
+    "message": "Πηγή"
+  },
+  "colUsage": {
+    "message": "Χρήση"
+  },
+  "colWord": {
+    "message": "Λέξη"
+  },
+  "confirmDeleteAll": {
+    "message": "Διαγραφή όλων των $1 αποθηκευμένων λέξεων; Δεν είναι δυνατή η αναίρεση."
+  },
+  "customSelectionNote": {
+    "message": "Αυτό το βίντεο χρησιμοποιεί προσαρμοσμένη επιλογή και αγνοεί αυτές τις γλώσσες."
+  },
+  "defaultLanguages": {
+    "message": "Προεπιλεγμένες γλώσσες"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Οι προεπιλεγμένες γλώσσες αποθηκεύτηκαν."
+  },
+  "deleteAll": {
+    "message": "Διαγραφή όλων"
+  },
+  "deleteWord": {
+    "message": "Διαγραφή"
+  },
+  "deleteWordAria": {
+    "message": "Διαγραφή $1"
+  },
+  "deletedWords": {
+    "message": "Διαγράφηκαν $1 λέξεις."
+  },
+  "dismiss": {
+    "message": "Παράβλεψη"
+  },
+  "done": {
+    "message": "Τέλος"
+  },
+  "download": {
+    "message": "Λήψη"
+  },
+  "downloadingAiModel": {
+    "message": "Λήψη μοντέλου AI του το πρόγραμμα περιήγησης · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Λήψη πακέτου γλώσσας · $1%"
+  },
+  "edgeOutline": {
+    "message": "Περίγραμμα"
+  },
+  "edgeShadow": {
+    "message": "Σκιά"
+  },
+  "errAppearanceStorage": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπόρεσε να αποθηκεύσει ή να φορτώσει την εμφάνιση υποτίτλων."
+  },
+  "errDeleteAll": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπόρεσε να διαγράψει τις λέξεις."
+  },
+  "errDeleteWord": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπόρεσε να διαγράψει αυτή τη λέξη."
+  },
+  "errDownloadAiModel": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπόρεσε να κατεβάσει το μοντέλο AI. Ελέγξτε τη σύνδεση και τον ελεύθερο χώρο."
+  },
+  "errLoadGoogleFont": {
+    "message": "Αδυναμία φόρτωσης του Google Font «$1». Ελέγξτε την ορθογραφία."
+  },
+  "errLoadSubtitles": {
+    "message": "Αδυναμία φόρτωσης υποτίτλων. Σαρώστε ξανά και δοκιμάστε πάλι."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Το πρόγραμμα περιήγησης δεν μπόρεσε να εμφανίσει τις εγκατεστημένες γραμματοσειρές. Πληκτρολογήστε ένα όνομα παραπάνω."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπόρεσε να αποθηκεύσει τις προεπιλεγμένες γλώσσες."
+  },
+  "errSaveNote": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπόρεσε να αποθηκεύσει αυτή τη σημείωση."
+  },
+  "errSaveSetting": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπόρεσε να αποθηκεύσει αυτή τη ρύθμιση."
+  },
+  "errSaveShortcut": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπόρεσε να αποθηκεύσει τη συντόμευση."
+  },
+  "errSaveWord": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπόρεσε να αποθηκεύσει αυτή τη λέξη."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Το έγγραφο υποτίτλων είναι πολύ μεγάλο."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Αυτός ο διακομιστής υποτίτλων απαιτεί πρόσβαση μέσω του προγράμματος αναπαραγωγής."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Ο διακομιστής υποτίτλων επέστρεψε $1."
+  },
+  "errWriteCard": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπόρεσε να γράψει αυτή την κάρτα."
+  },
+  "examples": {
+    "message": "Παραδείγματα"
+  },
+  "exportAnki": {
+    "message": "Εξαγωγή για Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Εξαγωγή CSV"
+  },
+  "exportedMany": {
+    "message": "Εξήχθησαν $1 λέξεις."
+  },
+  "exportedOne": {
+    "message": "Εξήχθη 1 λέξη."
+  },
+  "extActionTitle": {
+    "message": "JIBO: ενεργοποίηση και επιλογή γλωσσών"
+  },
+  "extDescription": {
+    "message": "Μάθετε γλώσσες σε Netflix, YouTube, Prime, Disney+ & HBO Max με διπλούς υπότιτλους, κάρτες λέξεων, Anki & δικές σας γραμματοσειρές."
+  },
+  "extName": {
+    "message": "JIBO · Δίγλωσσοι υπότιτλοι"
+  },
+  "fontDefault": {
+    "message": "Προεπιλογή"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Τοπική γραμματοσειρά…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "Συστήματος"
+  },
+  "googleFontLabel": {
+    "message": "Όνομα Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "π.χ. Huninn, Noto Sans, Inter"
+  },
+  "keyOff": {
+    "message": "Ανενεργό"
+  },
+  "keyboardShortcuts": {
+    "message": "Συντομεύσεις πληκτρολογίου"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Απενεργοποιήστε όλες τις συντομεύσεις διατηρώντας τα πλήκτρα σας."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Πλήκτρα κατά την αναπαραγωγή"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · μεταφρασμένο"
+  },
+  "learningLanguage": {
+    "message": "Γλώσσα εκμάθησης"
+  },
+  "learningLanguageLine1": {
+    "message": "Γλώσσα εκμάθησης · γραμμή 1"
+  },
+  "line1": {
+    "message": "Γραμμή 1"
+  },
+  "line2": {
+    "message": "Γραμμή 2"
+  },
+  "lineVisibility": {
+    "message": "Ορατότητα γραμμών"
+  },
+  "lingoIsOffOn": {
+    "message": "Το JIBO είναι ανενεργό στο $1"
+  },
+  "lingoIsOn": {
+    "message": "Το JIBO είναι ενεργό"
+  },
+  "lingoIsOnReason": {
+    "message": "Το JIBO είναι ενεργό. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO ανενεργό"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO ανενεργό · πατήστε $1 για ενεργοποίηση"
+  },
+  "lingoOn": {
+    "message": "JIBO ενεργό"
+  },
+  "lingoOnSite": {
+    "message": "JIBO στο $1"
+  },
+  "lingoOptions": {
+    "message": "Επιλογές JIBO"
+  },
+  "lingoSettings": {
+    "message": "Ρυθμίσεις JIBO"
+  },
+  "loadedFont": {
+    "message": "Φορτώθηκε: $1."
+  },
+  "loadingFont": {
+    "message": "Φόρτωση γραμματοσειράς $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Φόρτωση υποτίτλων…"
+  },
+  "localFontLabel": {
+    "message": "Όνομα εγκατεστημένης γραμματοσειράς"
+  },
+  "localFontPlaceholder": {
+    "message": "π.χ. Arial, Helvetica, Segoe UI"
+  },
+  "localFontsLoaded": {
+    "message": "Βρέθηκαν $1 εγκατεστημένες γραμματοσειρές."
+  },
+  "lookingUp": {
+    "message": "Αναζήτηση…"
+  },
+  "modeCustomTab": {
+    "message": "Προσαρμοσμένο, διατηρήθηκε από αυτή την καρτέλα"
+  },
+  "modeCustomThisVideo": {
+    "message": "Προσαρμοσμένο για αυτό το βίντεο"
+  },
+  "modeFollowingDefaults": {
+    "message": "Βάσει προεπιλογών"
+  },
+  "moreSettings": {
+    "message": "Περισσότερες ρυθμίσεις"
+  },
+  "myWords": {
+    "message": "Οι λέξεις μου"
+  },
+  "nativeLanguage": {
+    "message": "Μητρική γλώσσα"
+  },
+  "nativeLanguageLine2": {
+    "message": "Μητρική γλώσσα · γραμμή 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Το Netflix απέρριψε την αναζήτηση. Χρησιμοποιήστε τα στοιχεία του player."
+  },
+  "noReadableSubtitles": {
+    "message": "Αυτό το βίντεο δεν έχει αναγνώσιμους υπότιτλους."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Δεν βρέθηκαν υπότιτλοι για αυτόν τον τίτλο ακόμα."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Δεν παίζουν υπότιτλοι"
+  },
+  "noSubtitlesShowing": {
+    "message": "Δεν εμφανίζονται υπότιτλοι."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Δεν εμφανίζονται υπότιτλοι ακόμα."
+  },
+  "noTracksFound": {
+    "message": "Δεν βρέθηκαν κομμάτια"
+  },
+  "none": {
+    "message": "Κανένα"
+  },
+  "notNow": {
+    "message": "Όχι τώρα"
+  },
+  "openScene": {
+    "message": "Άνοιγμα σκηνής"
+  },
+  "openSettings": {
+    "message": "Άνοιγμα ρυθμίσεων"
+  },
+  "openSupportedSite": {
+    "message": "Άνοιγμα υποστηριζόμενου ιστότοπου"
+  },
+  "openThisVideoToContinue": {
+    "message": "Ανοίξτε το Αυτό το βίντεο για συνέχεια."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Άλλες σημασίες και παραδείγματα"
+  },
+  "otherSites": {
+    "message": "Άλλοι ιστότοποι"
+  },
+  "otherSitesNote": {
+    "message": "Το JIBO λειτουργεί σε κάθε ιστότοπο που ενεργοποιείτε."
+  },
+  "packDownload": {
+    "message": "λήψη"
+  },
+  "packDownloading": {
+    "message": "λήψη σε εξέλιξη"
+  },
+  "packReady": {
+    "message": "έτοιμο"
+  },
+  "packUnavailable": {
+    "message": "μη διαθέσιμο"
+  },
+  "pauseAfterEachLine": {
+    "message": "Παύση μετά από κάθε γραμμή"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Πατήστε το πλήκτρο αναπαραγωγής του player για συνέχεια."
+  },
+  "pickLearningHint": {
+    "message": "Επιλέξτε τη γλώσσα που μαθαίνετε."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · Μετάφραση το πρόγραμμα περιήγησης"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · Η μετάφραση το πρόγραμμα περιήγησης σταμάτησε"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · υπότιτλοι $2"
+  },
+  "popupNoPlayer": {
+    "message": "Παίξτε έναν τίτλο σε Netflix, Prime Video, HBO Max, Disney+ ή YouTube. Αν η καρτέλα ήταν ανοιχτή κατά την εγκατάσταση, ανανεώστε την πρώτα."
+  },
+  "popupReloadTab": {
+    "message": "Ανανεώστε την καρτέλα και δοκιμάστε ξανά."
+  },
+  "popupYourLanguages": {
+    "message": "Οι γλώσσες σας"
+  },
+  "preparingAi": {
+    "message": "Προετοιμασία AI του το πρόγραμμα περιήγησης…"
+  },
+  "preparingTranslation": {
+    "message": "Προετοιμασία μετάφρασης το πρόγραμμα περιήγησης…"
+  },
+  "pressAKey": {
+    "message": "πατήστε ένα πλήκτρο"
+  },
+  "pressKeyForAction": {
+    "message": "Πατήστε ένα πλήκτρο για $1."
+  },
+  "quickChromeTranslation": {
+    "message": "Μετάφραση το πρόγραμμα περιήγησης · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Αφαίρεση από Οι λέξεις μου"
+  },
+  "rescan": {
+    "message": "Επανάληψη σάρωσης"
+  },
+  "resetDefaults": {
+    "message": "Επαναφορά προεπιλογών"
+  },
+  "resetShortcuts": {
+    "message": "Επαναφορά συντομεύσεων"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Αποθήκευση ως προεπιλογή"
+  },
+  "saveToMyWords": {
+    "message": "Αποθήκευση στις Λέξεις μου"
+  },
+  "savedClickToRemove": {
+    "message": "Αποθηκεύτηκε. Κλικ για αφαίρεση."
+  },
+  "savedOnDate": {
+    "message": "Αποθηκεύτηκε $1"
+  },
+  "setUpLingo": {
+    "message": "Ρύθμιση JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Αυτόματη παύση μετά από κάθε γραμμή"
+  },
+  "shortcutFirst": {
+    "message": "Εμφάνιση, θόλωμα ή απόκρυψη γραμμής 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Χρησιμοποιήστε γράμμα, ψηφίο ή σημείο στίξης χωρίς τροποποιητές."
+  },
+  "shortcutMovedFrom": {
+    "message": "Το $1 μετακινήθηκε από το $2, που είναι τώρα ανενεργό."
+  },
+  "shortcutNext": {
+    "message": "Επόμενη γραμμή"
+  },
+  "shortcutPrevious": {
+    "message": "Προηγούμενη γραμμή"
+  },
+  "shortcutRepeat": {
+    "message": "Επανάληψη γραμμής"
+  },
+  "shortcutSecond": {
+    "message": "Εμφάνιση, θόλωμα ή απόκρυψη γραμμής 2"
+  },
+  "shortcutToggle": {
+    "message": "Ενεργοποίηση ή απενεργοποίηση JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Εμφάνιση ή απόκρυψη απομαγνητοφώνησης"
+  },
+  "shortcutsHint": {
+    "message": "Επιλέξτε πλήκτρο και πατήστε ένα νέο. Το Backspace απενεργοποιεί μια συντόμευση. Οι συντομεύσεις αντικαθιστούν τα πλήκτρα του player."
+  },
+  "shortcutsResetDone": {
+    "message": "Οι συντομεύσεις επαναφέρθηκαν."
+  },
+  "startVideoThenRescan": {
+    "message": "Ξεκινήστε το βίντεο και σαρώστε ξανά για υπότιτλους."
+  },
+  "stateOffSite": {
+    "message": "Ανενεργό · $1"
+  },
+  "stateOnSite": {
+    "message": "Ενεργό · $1"
+  },
+  "subtitlePreview": {
+    "message": "Προεπισκόπηση υποτίτλων"
+  },
+  "subtitleSettings": {
+    "message": "Ρυθμίσεις υποτίτλων"
+  },
+  "swapLines": {
+    "message": "Εναλλαγή γραμμών"
+  },
+  "tabAppearance": {
+    "message": "Εμφάνιση"
+  },
+  "tabGeneral": {
+    "message": "Γενικά"
+  },
+  "tabShortcuts": {
+    "message": "Συντομεύσεις"
+  },
+  "tabThisVideo": {
+    "message": "Αυτό το βίντεο"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Αυτός ο τίτλος δεν έχει υπότιτλους σε $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Αυτός ο τίτλος δεν έχει υπότιτλους σε $1. Το το πρόγραμμα περιήγησης μπορεί να τους μεταφράσει σε αυτή τη συσκευή."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Αυτός ο τίτλος δεν έχει υπότιτλους σε $1 και το το πρόγραμμα περιήγησης δεν μπορεί να μεταφράσει σε αυτή τη γλώσσα εδώ."
+  },
+  "toastChooseLanguages": {
+    "message": "Επιλέξτε τις γλώσσες που θα εμφανίζει το JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "Γραμμή $1: θολωμένη"
+  },
+  "toastLineHidden": {
+    "message": "Γραμμή $1: κρυφή"
+  },
+  "toastLineShown": {
+    "message": "Γραμμή $1: ορατή"
+  },
+  "transcript": {
+    "message": "Απομαγνητοφώνηση"
+  },
+  "transcriptEmpty": {
+    "message": "Ενεργοποιήστε το JIBO για να δείτε τις γραμμές αυτού του τίτλου."
+  },
+  "translateAction": {
+    "message": "Μετάφραση"
+  },
+  "translateFrom": {
+    "message": "Μετάφραση από"
+  },
+  "translateInto": {
+    "message": "Μετάφραση σε"
+  },
+  "translateTo": {
+    "message": "Μετάφραση σε $1"
+  },
+  "translateToUnavailable": {
+    "message": "Μετάφραση σε $1 · μη διαθέσιμο"
+  },
+  "translateWithChrome": {
+    "message": "Μετάφραση με το πρόγραμμα περιήγησης…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Μετάφραση κομματιού υποτίτλων…"
+  },
+  "translatorDownloadHint": {
+    "message": "Το το πρόγραμμα περιήγησης ενδέχεται να κατεβάσει ένα πακέτο γλώσσας την πρώτη φορά που χρησιμοποιείτε ένα ζεύγος."
+  },
+  "translatorNoTarget": {
+    "message": "Το το πρόγραμμα περιήγησης δεν έχει διαθέσιμη γλώσσα-στόχο για αυτή την πηγή σε αυτή τη συσκευή."
+  },
+  "translatorUnavailable": {
+    "message": "Ο ενσωματωμένος μεταφραστής του το πρόγραμμα περιήγησης δεν είναι διαθέσιμος εδώ. Χρησιμοποιήστε το πρόγραμμα περιήγησης ή νεότερο για υπολογιστή."
+  },
+  "tryAgain": {
+    "message": "Δοκιμάστε ξανά"
+  },
+  "turnLingoOff": {
+    "message": "Απενεργοποίηση JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Ενεργοποίηση JIBO"
+  },
+  "turnOn": {
+    "message": "Ενεργοποίηση"
+  },
+  "turnOnFor": {
+    "message": "Ενεργοποίηση για"
+  },
+  "turnOnForSite": {
+    "message": "Ενεργοποίηση για $1"
+  },
+  "turnOnLingo": {
+    "message": "Ενεργοποίηση JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Μη καθορισμένη γλώσσα"
+  },
+  "useDefaults": {
+    "message": "Χρήση προεπιλογών"
+  },
+  "useProviderTracks": {
+    "message": "Χρήση κομματιών παρόχου"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Θόλωμα"
+  },
+  "visHide": {
+    "message": "Απόκρυψη"
+  },
+  "visShow": {
+    "message": "Εμφάνιση"
+  },
+  "waitingForTracks": {
+    "message": "Αναμονή για κομμάτια…"
+  },
+  "weightBold": {
+    "message": "Έντονα"
+  },
+  "weightRegular": {
+    "message": "Κανονικά"
+  },
+  "weightSemibold": {
+    "message": "Ημίεντονα"
+  },
+  "welcomeBody": {
+    "message": "Επιλέξτε τη γλώσσα που μαθαίνετε και τη δική σας. Το JIBO εμφανίζει και τις δύο γραμμές στο $1 και στους άλλους υποστηριζόμενους ιστότοπους."
+  },
+  "welcomeHeading": {
+    "message": "Δύο υπότιτλοι ταυτόχρονα"
+  },
+  "wordCard": {
+    "message": "Κάρτα λέξης"
+  },
+  "wordCardAiNotice": {
+    "message": "Γράφτηκε από το AI του το πρόγραμμα περιήγησης στη συσκευή. Μπορεί να περιέχει λάθη."
+  },
+  "wordCardTextSize": {
+    "message": "Μέγεθος κειμένου"
+  },
+  "wordCards": {
+    "message": "Κάρτες λέξεων"
+  },
+  "wordCardsHint": {
+    "message": "Κάντε παύση και περάστε τον δείκτη πάνω από μια λέξη στη γραμμή 1."
+  },
+  "wordCountMany": {
+    "message": "$1 λέξεις"
+  },
+  "wordCountOne": {
+    "message": "1 λέξη"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "Το το πρόγραμμα περιήγησης κατεβάζει ό,τι χρειάζεται την πρώτη φορά που ανοίγετε μια κάρτα."
+  },
+  "wordsEmpty": {
+    "message": "Δεν υπάρχουν αποθηκευμένες λέξεις ακόμα. Κάντε παύση, περάστε τον δείκτη πάνω από μια λέξη στη γραμμή 1 και επιλέξτε ☆."
+  },
+  "wordsLanguageAria": {
+    "message": "Γλώσσα"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Μη διαθέσιμο για $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Οι λέξεις μου · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Αναζήτηση αποθηκευμένων λέξεων"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Αναζήτηση λέξεων, σημασιών και προτάσεων"
+  },
+  "wordsSupportedHint": {
+    "message": "Λειτουργεί όταν η γραμμή 1 είναι $1."
+  },
+  "wordsUntranslatable": {
+    "message": "Το το πρόγραμμα περιήγησης δεν μπορεί να μεταφράσει κάρτες σε $1 σε αυτή τη συσκευή."
+  },
+  "writingExamples": {
+    "message": "Σύνταξη παραδειγμάτων…"
+  },
+  "yourNote": {
+    "message": "Η σημείωσή σας"
+  }
+}

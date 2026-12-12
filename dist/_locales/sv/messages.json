@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Alla språk"
+  },
+  "allSettings": {
+    "message": "Alla inställningar"
+  },
+  "alsoMeans": {
+    "message": "Betyder även"
+  },
+  "appearanceBackdrop": {
+    "message": "Bakgrundens opacitet"
+  },
+  "appearanceEdge": {
+    "message": "Textkant"
+  },
+  "appearanceFirstColor": {
+    "message": "Färg på rad 1"
+  },
+  "appearanceFirstSize": {
+    "message": "Storlek på rad 1"
+  },
+  "appearanceFont": {
+    "message": "Typsnitt"
+  },
+  "appearanceGap": {
+    "message": "Avstånd mellan rader"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Första raden"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Placering och kontrast"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Andra raden"
+  },
+  "appearanceGroupTypography": {
+    "message": "Typografi"
+  },
+  "appearanceOffset": {
+    "message": "Avstånd från botten"
+  },
+  "appearanceResetDone": {
+    "message": "Utseende återställt."
+  },
+  "appearanceSecondColor": {
+    "message": "Färg på rad 2"
+  },
+  "appearanceSecondSize": {
+    "message": "Storlek på rad 2"
+  },
+  "appearanceWeight": {
+    "message": "Teckensnittsvikt"
+  },
+  "applyFont": {
+    "message": "Använd"
+  },
+  "applyToThisVideo": {
+    "message": "Använd för denna video"
+  },
+  "autoPauseOff": {
+    "message": "Autopaus av"
+  },
+  "autoPauseOn": {
+    "message": "Autopaus på"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Bläddra installerade"
+  },
+  "cardDownloadPrompt": {
+    "message": "Ordkort skapas av webbläsarens AI på denna dator. En engångshämtning krävs."
+  },
+  "cardNoteMissing": {
+    "message": "Ordkort kräver webbläsaren eller senare på dator."
+  },
+  "cardNoteUnavailable": {
+    "message": "webbläsarens lokala AI kan inte köras här. Kräver cirka 22 GB ledigt diskutrymme och ett nyare grafikkort eller 16 GB minne."
+  },
+  "cardNoteUnsupported": {
+    "message": "Ordkort är inte tillgängliga för det här språket."
+  },
+  "cardUntranslatable": {
+    "message": "webbläsaren kan inte översätta kort till $1 på den här enheten. Välj ett annat språk under Allmänt."
+  },
+  "checkingLanguagePacks": {
+    "message": "Kontrollerar språkpaket på enheten…"
+  },
+  "chooseLanguage": {
+    "message": "Välj ett språk"
+  },
+  "chooseLanguages": {
+    "message": "Välj språk"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Välj dina språk i inställningarna."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Välj undertexter för denna video"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "webbläsaren översätter rad 2 på enheten när en video saknar spår för språket."
+  },
+  "closeSettings": {
+    "message": "Stäng inställningar"
+  },
+  "closeTranscript": {
+    "message": "Stäng transkript"
+  },
+  "closeWordCard": {
+    "message": "Stäng ordkort"
+  },
+  "colExamples": {
+    "message": "Exempel"
+  },
+  "colForm": {
+    "message": "Form"
+  },
+  "colLanguage": {
+    "message": "Språk"
+  },
+  "colLink": {
+    "message": "Länk"
+  },
+  "colMeaning": {
+    "message": "Betydelse"
+  },
+  "colMyNote": {
+    "message": "Min anteckning"
+  },
+  "colOtherMeanings": {
+    "message": "Andra betydelser"
+  },
+  "colPartOfSpeech": {
+    "message": "Ordklass"
+  },
+  "colReading": {
+    "message": "Uttal"
+  },
+  "colSaved": {
+    "message": "Sparad"
+  },
+  "colSentence": {
+    "message": "Mening"
+  },
+  "colSentenceTranslation": {
+    "message": "Meningsöversättning"
+  },
+  "colSource": {
+    "message": "Källa"
+  },
+  "colUsage": {
+    "message": "Användning"
+  },
+  "colWord": {
+    "message": "Ord"
+  },
+  "confirmDeleteAll": {
+    "message": "Ta bort alla $1 sparade ord? Detta kan inte ångras."
+  },
+  "customSelectionNote": {
+    "message": "Denna video använder ett eget val och ignorerar dessa språk."
+  },
+  "defaultLanguages": {
+    "message": "Standardspråk"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Standardspråk sparade."
+  },
+  "deleteAll": {
+    "message": "Ta bort alla"
+  },
+  "deleteWord": {
+    "message": "Ta bort"
+  },
+  "deleteWordAria": {
+    "message": "Ta bort $1"
+  },
+  "deletedWords": {
+    "message": "Tog bort $1 ord."
+  },
+  "dismiss": {
+    "message": "Stäng"
+  },
+  "done": {
+    "message": "Klar"
+  },
+  "download": {
+    "message": "Hämta"
+  },
+  "downloadingAiModel": {
+    "message": "Hämtar webbläsarens AI-modell · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Hämtar språkpaket · $1%"
+  },
+  "edgeOutline": {
+    "message": "Kontur"
+  },
+  "edgeShadow": {
+    "message": "Skugga"
+  },
+  "errAppearanceStorage": {
+    "message": "webbläsaren kunde inte spara eller läsa in textutseendet."
+  },
+  "errDeleteAll": {
+    "message": "webbläsaren kunde inte ta bort orden."
+  },
+  "errDeleteWord": {
+    "message": "webbläsaren kunde inte ta bort det här ordet."
+  },
+  "errDownloadAiModel": {
+    "message": "webbläsaren kunde inte hämta sin AI-modell. Kontrollera anslutning och diskutrymme."
+  },
+  "errLoadGoogleFont": {
+    "message": "Kunde inte läsa in Google Font “$1”. Kontrollera stavningen."
+  },
+  "errLoadSubtitles": {
+    "message": "Kunde inte läsa in undertexterna. Sök igen och försök på nytt."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Webbläsaren kunde inte lista installerade typsnitt här. Skriv ett namn ovan."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "webbläsaren kunde inte spara dina standardspråk."
+  },
+  "errSaveNote": {
+    "message": "webbläsaren kunde inte spara anteckningen."
+  },
+  "errSaveSetting": {
+    "message": "webbläsaren kunde inte spara inställningen."
+  },
+  "errSaveShortcut": {
+    "message": "webbläsaren kunde inte spara genvägsinställningen."
+  },
+  "errSaveWord": {
+    "message": "webbläsaren kunde inte spara det här ordet."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Undertextdokumentet är för stort."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Den här undertextservern kräver åtkomst via spelaren."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Undertextservern returnerade $1."
+  },
+  "errWriteCard": {
+    "message": "webbläsaren kunde inte skapa det här kortet."
+  },
+  "examples": {
+    "message": "Exempel"
+  },
+  "exportAnki": {
+    "message": "Exportera för Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Exportera CSV"
+  },
+  "exportedMany": {
+    "message": "Exporterade $1 ord."
+  },
+  "exportedOne": {
+    "message": "Exporterade 1 ord."
+  },
+  "extActionTitle": {
+    "message": "JIBO: slå på och välj språk"
+  },
+  "extDescription": {
+    "message": "Lär dig språk på Netflix, YouTube, Prime, Disney+ & HBO Max med dubbla undertexter, ordkort, Anki & egna typsnitt."
+  },
+  "extName": {
+    "message": "JIBO · Tvåspråkiga undertexter"
+  },
+  "fontDefault": {
+    "message": "Standard"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Lokalt typsnitt…"
+  },
+  "fontMono": {
+    "message": "Fast bredd"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "System"
+  },
+  "googleFontLabel": {
+    "message": "Namn på Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "t.ex. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Av"
+  },
+  "keyboardShortcuts": {
+    "message": "Tangentbordsgenvägar"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Stäng av alla genvägar och behåll dina tilldelade tangenter."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Tangenter under uppspelning"
+  },
+  "langTaigi": {
+    "message": "Taiwanesiska (Taigi)"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · översatt"
+  },
+  "learningLanguage": {
+    "message": "Språk du lär dig"
+  },
+  "learningLanguageLine1": {
+    "message": "Inlärningsspråk · rad 1"
+  },
+  "line1": {
+    "message": "Rad 1"
+  },
+  "line2": {
+    "message": "Rad 2"
+  },
+  "lineVisibility": {
+    "message": "Radsynlighet"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO är av på $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO är på"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO är på. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO av"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO av · tryck på $1 för att slå på"
+  },
+  "lingoOn": {
+    "message": "JIBO på"
+  },
+  "lingoOnSite": {
+    "message": "JIBO på $1"
+  },
+  "lingoOptions": {
+    "message": "Alternativ för JIBO"
+  },
+  "lingoSettings": {
+    "message": "Inställningar för JIBO"
+  },
+  "loadedFont": {
+    "message": "Läste in $1."
+  },
+  "loadingFont": {
+    "message": "Läser in typsnittet $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Läser in undertexter…"
+  },
+  "localFontLabel": {
+    "message": "Namn på installerat typsnitt"
+  },
+  "localFontPlaceholder": {
+    "message": "t.ex. Arial, Helvetica, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "Hittade $1 installerade typsnitt."
+  },
+  "lookingUp": {
+    "message": "Slår upp…"
+  },
+  "modeCustomTab": {
+    "message": "Anpassad, sparad från denna flik"
+  },
+  "modeCustomThisVideo": {
+    "message": "Anpassad för denna video"
+  },
+  "modeFollowingDefaults": {
+    "message": "Följer standard"
+  },
+  "moreSettings": {
+    "message": "Fler inställningar"
+  },
+  "myWords": {
+    "message": "Mina ord"
+  },
+  "nativeLanguage": {
+    "message": "Modersmål"
+  },
+  "nativeLanguageLine2": {
+    "message": "Modersmål · rad 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix nekade spolningen. Använd spelarens kontroller."
+  },
+  "noReadableSubtitles": {
+    "message": "Den här videon har inga läsbara undertexter."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Inga undertexter hittades för denna titel ännu."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Inga undertexter spelas"
+  },
+  "noSubtitlesShowing": {
+    "message": "Inga undertexter visas."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Inga undertexter visas ännu."
+  },
+  "noTracksFound": {
+    "message": "Inga spår hittades"
+  },
+  "none": {
+    "message": "Inget"
+  },
+  "notNow": {
+    "message": "Inte nu"
+  },
+  "openScene": {
+    "message": "Öppna scen"
+  },
+  "openSettings": {
+    "message": "Öppna inställningar"
+  },
+  "openSupportedSite": {
+    "message": "Öppna en webbplats som stöds"
+  },
+  "openThisVideoToContinue": {
+    "message": "Öppna Denna video för att fortsätta."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Andra betydelser och exempel"
+  },
+  "otherSites": {
+    "message": "Andra webbplatser"
+  },
+  "otherSitesNote": {
+    "message": "JIBO fungerar på varje webbplats du slår på."
+  },
+  "packDownload": {
+    "message": "hämta"
+  },
+  "packDownloading": {
+    "message": "hämtar"
+  },
+  "packReady": {
+    "message": "redo"
+  },
+  "packUnavailable": {
+    "message": "otillgängligt"
+  },
+  "pauseAfterEachLine": {
+    "message": "Pausa efter varje rad"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Tryck på spelarens uppspelningsknapp för att fortsätta."
+  },
+  "pickLearningHint": {
+    "message": "Välj språket du lär dig."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · översättning"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · översättning stoppad"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2-undertexter"
+  },
+  "popupNoPlayer": {
+    "message": "Spela en titel på Netflix, Prime Video, HBO Max, Disney+ eller YouTube. Om fliken var öppen vid installationen, ladda om den först."
+  },
+  "popupReloadTab": {
+    "message": "Ladda om videofliken och försök igen."
+  },
+  "popupYourLanguages": {
+    "message": "Dina språk"
+  },
+  "preparingAi": {
+    "message": "Förbereder webbläsarens AI…"
+  },
+  "preparingTranslation": {
+    "message": "Förbereder översättning…"
+  },
+  "pressAKey": {
+    "message": "tryck på en tangent"
+  },
+  "pressKeyForAction": {
+    "message": "Tryck på en tangent för $1."
+  },
+  "quickChromeTranslation": {
+    "message": "översättning · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Ta bort från Mina ord"
+  },
+  "rescan": {
+    "message": "Sök igen"
+  },
+  "resetDefaults": {
+    "message": "Återställ standard"
+  },
+  "resetShortcuts": {
+    "message": "Återställ genvägar"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Spara som standard"
+  },
+  "saveToMyWords": {
+    "message": "Spara i Mina ord"
+  },
+  "savedClickToRemove": {
+    "message": "Sparad. Klicka för att ta bort."
+  },
+  "savedOnDate": {
+    "message": "Sparad $1"
+  },
+  "setUpLingo": {
+    "message": "Ställ in JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Autopaus efter varje rad"
+  },
+  "shortcutFirst": {
+    "message": "Visa, sudda ut eller dölj rad 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Använd en bokstav, siffra eller skiljetecken utan modifierare."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 flyttades från $2, som nu är av."
+  },
+  "shortcutNext": {
+    "message": "Nästa rad"
+  },
+  "shortcutPrevious": {
+    "message": "Föregående rad"
+  },
+  "shortcutRepeat": {
+    "message": "Upprepa rad"
+  },
+  "shortcutSecond": {
+    "message": "Visa, sudda ut eller dölj rad 2"
+  },
+  "shortcutToggle": {
+    "message": "Slå på eller av JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Visa eller dölj transkript"
+  },
+  "shortcutsHint": {
+    "message": "Välj en tangent och tryck på en ny. Backsteg stänger av en genväg. Genvägar ersätter spelarens egna tangenter."
+  },
+  "shortcutsResetDone": {
+    "message": "Genvägar återställda."
+  },
+  "startVideoThenRescan": {
+    "message": "Starta videon och sök sedan efter undertexter igen."
+  },
+  "stateOffSite": {
+    "message": "Av · $1"
+  },
+  "stateOnSite": {
+    "message": "På · $1"
+  },
+  "subtitlePreview": {
+    "message": "Förhandsgranskning"
+  },
+  "subtitleSettings": {
+    "message": "Undertextinställningar"
+  },
+  "swapLines": {
+    "message": "Byt plats på rader"
+  },
+  "tabAppearance": {
+    "message": "Utseende"
+  },
+  "tabGeneral": {
+    "message": "Allmänt"
+  },
+  "tabShortcuts": {
+    "message": "Genvägar"
+  },
+  "tabThisVideo": {
+    "message": "Denna video"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Denna titel har inga undertexter på $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Denna titel har inga undertexter på $1. webbläsaren kan översätta dem på enheten."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Denna titel har inga undertexter på $1, och webbläsaren kan inte översätta till det här."
+  },
+  "toastChooseLanguages": {
+    "message": "Välj vilka språk JIBO ska visa."
+  },
+  "toastLineBlurred": {
+    "message": "Rad $1: suddig"
+  },
+  "toastLineHidden": {
+    "message": "Rad $1: dold"
+  },
+  "toastLineShown": {
+    "message": "Rad $1: visad"
+  },
+  "transcript": {
+    "message": "Transkript"
+  },
+  "transcriptEmpty": {
+    "message": "Slå på JIBO för att se raderna i den här titeln."
+  },
+  "translateAction": {
+    "message": "Översätt"
+  },
+  "translateFrom": {
+    "message": "Översätt från"
+  },
+  "translateInto": {
+    "message": "Översätt till"
+  },
+  "translateTo": {
+    "message": "Översätt till $1"
+  },
+  "translateToUnavailable": {
+    "message": "Översätt till $1 · otillgänglig"
+  },
+  "translateWithChrome": {
+    "message": "Översätt med webbläsaren…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Översätter undertextspåret…"
+  },
+  "translatorDownloadHint": {
+    "message": "webbläsaren kan hämta ett språkpaket första gången du använder ett par."
+  },
+  "translatorNoTarget": {
+    "message": "webbläsaren har inget tillgängligt målspråk för denna källa på enheten."
+  },
+  "translatorUnavailable": {
+    "message": "webbläsarens inbyggda översättare är otillgänglig här. Använd webbläsaren eller senare på dator."
+  },
+  "tryAgain": {
+    "message": "Försök igen"
+  },
+  "turnLingoOff": {
+    "message": "Stäng av JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Slå på JIBO"
+  },
+  "turnOn": {
+    "message": "Slå på"
+  },
+  "turnOnFor": {
+    "message": "Slå på för"
+  },
+  "turnOnForSite": {
+    "message": "Slå på för $1"
+  },
+  "turnOnLingo": {
+    "message": "Slå på JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Ospecificerat språk"
+  },
+  "useDefaults": {
+    "message": "Använd standard"
+  },
+  "useProviderTracks": {
+    "message": "Använd webbplatsens spår"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Sudda ut"
+  },
+  "visHide": {
+    "message": "Dölj"
+  },
+  "visShow": {
+    "message": "Visa"
+  },
+  "waitingForTracks": {
+    "message": "Väntar på spår…"
+  },
+  "weightBold": {
+    "message": "Fet"
+  },
+  "weightRegular": {
+    "message": "Normal"
+  },
+  "weightSemibold": {
+    "message": "Halvfet"
+  },
+  "welcomeBody": {
+    "message": "Välj språket du lär dig och ditt eget. JIBO visar båda raderna på $1 och övriga webbplatser som stöds."
+  },
+  "welcomeHeading": {
+    "message": "Två undertexter samtidigt"
+  },
+  "wordCard": {
+    "message": "Ordkort"
+  },
+  "wordCardAiNotice": {
+    "message": "Skrivet av webbläsarens lokala AI. Kan innehålla fel."
+  },
+  "wordCardTextSize": {
+    "message": "Textstorlek"
+  },
+  "wordCards": {
+    "message": "Ordkort"
+  },
+  "wordCardsHint": {
+    "message": "Pausa och håll pekaren över ett ord på rad 1."
+  },
+  "wordCountMany": {
+    "message": "$1 ord"
+  },
+  "wordCountOne": {
+    "message": "1 ord"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "webbläsaren hämtar det som behövs första gången du öppnar ett kort."
+  },
+  "wordsEmpty": {
+    "message": "Inga sparade ord ännu. Pausa en video, håll pekaren över ett ord på rad 1 och välj ☆ på kortet."
+  },
+  "wordsLanguageAria": {
+    "message": "Språk"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Inte tillgängligt för $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Mina ord · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Sök sparade ord"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Sök ord, betydelser och meningar"
+  },
+  "wordsSupportedHint": {
+    "message": "Fungerar när rad 1 är $1."
+  },
+  "wordsUntranslatable": {
+    "message": "webbläsaren kan inte översätta kort till $1 på den här enheten."
+  },
+  "writingExamples": {
+    "message": "Skriver exempel…"
+  },
+  "yourNote": {
+    "message": "Din anteckning"
+  }
+}

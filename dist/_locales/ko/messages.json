@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "모든 언어"
+  },
+  "allSettings": {
+    "message": "모든 설정"
+  },
+  "alsoMeans": {
+    "message": "다른 뜻"
+  },
+  "appearanceBackdrop": {
+    "message": "배경 불투명도"
+  },
+  "appearanceEdge": {
+    "message": "텍스트 외곽선"
+  },
+  "appearanceFirstColor": {
+    "message": "첫 번째 줄 색상"
+  },
+  "appearanceFirstSize": {
+    "message": "첫 번째 줄 크기"
+  },
+  "appearanceFont": {
+    "message": "글꼴"
+  },
+  "appearanceGap": {
+    "message": "줄 간격"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "첫 번째 줄"
+  },
+  "appearanceGroupPlacement": {
+    "message": "위치 및 대비"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "두 번째 줄"
+  },
+  "appearanceGroupTypography": {
+    "message": "타이포그래피"
+  },
+  "appearanceOffset": {
+    "message": "하단 여백"
+  },
+  "appearanceResetDone": {
+    "message": "모양이 기본값으로 재설정되었습니다."
+  },
+  "appearanceSecondColor": {
+    "message": "두 번째 줄 색상"
+  },
+  "appearanceSecondSize": {
+    "message": "두 번째 줄 크기"
+  },
+  "appearanceWeight": {
+    "message": "글꼴 굵기"
+  },
+  "applyFont": {
+    "message": "적용"
+  },
+  "applyToThisVideo": {
+    "message": "이 동영상에 적용"
+  },
+  "autoPauseOff": {
+    "message": "자동 일시정지 꺼짐"
+  },
+  "autoPauseOn": {
+    "message": "자동 일시정지 켜짐"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "설치된 글꼴 찾기"
+  },
+  "cardDownloadPrompt": {
+    "message": "단어 카드는 이 컴퓨터의 브라우저 AI가 작성합니다. 한 번만 다운로드하면 됩니다."
+  },
+  "cardNoteMissing": {
+    "message": "단어 카드를 사용하려면 컴퓨터에 브라우저 이상이 필요합니다."
+  },
+  "cardNoteUnavailable": {
+    "message": "여기서 브라우저 기기 내 AI를 실행할 수 없습니다. 약 22GB의 여유 디스크 공간과 최신 그래픽 카드 또는 16GB 메모리가 필요합니다."
+  },
+  "cardNoteUnsupported": {
+    "message": "이 언어에서는 단어 카드를 사용할 수 없습니다."
+  },
+  "cardUntranslatable": {
+    "message": "이 기기에서 브라우저이 카드를 $1(으)로 번역할 수 없습니다. 일반에서 다른 언어를 선택하세요."
+  },
+  "checkingLanguagePacks": {
+    "message": "이 기기의 언어 팩 확인 중…"
+  },
+  "chooseLanguage": {
+    "message": "언어 선택"
+  },
+  "chooseLanguages": {
+    "message": "언어 선택"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "설정에서 언어를 선택하세요."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "이 동영상의 자막 선택"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "작품에 트랙이 없으면 브라우저이 이 기기에서 2번째 줄을 번역합니다."
+  },
+  "closeSettings": {
+    "message": "설정 닫기"
+  },
+  "closeTranscript": {
+    "message": "자막 목록 닫기"
+  },
+  "closeWordCard": {
+    "message": "단어 카드 닫기"
+  },
+  "colExamples": {
+    "message": "예문"
+  },
+  "colForm": {
+    "message": "형태"
+  },
+  "colLanguage": {
+    "message": "언어"
+  },
+  "colLink": {
+    "message": "링크"
+  },
+  "colMeaning": {
+    "message": "뜻"
+  },
+  "colMyNote": {
+    "message": "내 메모"
+  },
+  "colOtherMeanings": {
+    "message": "다른 뜻"
+  },
+  "colPartOfSpeech": {
+    "message": "품사"
+  },
+  "colReading": {
+    "message": "읽기"
+  },
+  "colSaved": {
+    "message": "저장됨"
+  },
+  "colSentence": {
+    "message": "문장"
+  },
+  "colSentenceTranslation": {
+    "message": "문장 번역"
+  },
+  "colSource": {
+    "message": "출처"
+  },
+  "colUsage": {
+    "message": "용법"
+  },
+  "colWord": {
+    "message": "단어"
+  },
+  "confirmDeleteAll": {
+    "message": "저장된 단어 $1개를 모두 삭제할까요? 되돌릴 수 없습니다."
+  },
+  "customSelectionNote": {
+    "message": "이 동영상은 사용자 지정 선택을 사용하며 이 언어 설정을 무시합니다."
+  },
+  "defaultLanguages": {
+    "message": "기본 언어"
+  },
+  "defaultLanguagesSaved": {
+    "message": "기본 언어가 저장되었습니다."
+  },
+  "deleteAll": {
+    "message": "모두 삭제"
+  },
+  "deleteWord": {
+    "message": "삭제"
+  },
+  "deleteWordAria": {
+    "message": "$1 삭제"
+  },
+  "deletedWords": {
+    "message": "단어 $1개를 삭제했습니다."
+  },
+  "dismiss": {
+    "message": "닫기"
+  },
+  "done": {
+    "message": "완료"
+  },
+  "download": {
+    "message": "다운로드"
+  },
+  "downloadingAiModel": {
+    "message": "브라우저 AI 모델 다운로드 중 · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "언어 팩 다운로드 중 · $1%"
+  },
+  "edgeOutline": {
+    "message": "윤곽선"
+  },
+  "edgeShadow": {
+    "message": "그림자"
+  },
+  "errAppearanceStorage": {
+    "message": "브라우저에서 자막 모양을 저장하거나 불러오지 못했습니다."
+  },
+  "errDeleteAll": {
+    "message": "브라우저에서 단어를 삭제하지 못했습니다."
+  },
+  "errDeleteWord": {
+    "message": "브라우저에서 이 단어를 삭제하지 못했습니다."
+  },
+  "errDownloadAiModel": {
+    "message": "브라우저이 AI 모델을 다운로드하지 못했습니다. 연결과 디스크 여유 공간을 확인하세요."
+  },
+  "errLoadGoogleFont": {
+    "message": "Google 글꼴 “$1”을(를) 불러올 수 없습니다. 철자를 확인하세요."
+  },
+  "errLoadSubtitles": {
+    "message": "이 자막을 불러오지 못했습니다. 다시 검색 후 시도하세요."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "여기에서 설치된 글꼴 목록을 불러올 수 없습니다. 위에 글꼴 이름을 직접 입력하세요."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "브라우저에서 기본 언어를 저장하지 못했습니다."
+  },
+  "errSaveNote": {
+    "message": "브라우저에서 이 메모를 저장하지 못했습니다."
+  },
+  "errSaveSetting": {
+    "message": "브라우저에서 이 설정을 저장하지 못했습니다."
+  },
+  "errSaveShortcut": {
+    "message": "브라우저에서 단축키 설정을 저장하지 못했습니다."
+  },
+  "errSaveWord": {
+    "message": "브라우저에서 이 단어를 저장하지 못했습니다."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "자막 문서가 너무 큽니다."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "이 자막 서버는 플레이어를 통해 접근해야 합니다."
+  },
+  "errSubtitleServerStatus": {
+    "message": "자막 서버가 $1을(를) 반환했습니다."
+  },
+  "errWriteCard": {
+    "message": "브라우저에서 이 카드를 작성하지 못했습니다."
+  },
+  "examples": {
+    "message": "예문"
+  },
+  "exportAnki": {
+    "message": "Anki용 내보내기 (TSV)"
+  },
+  "exportCsv": {
+    "message": "CSV 내보내기"
+  },
+  "exportedMany": {
+    "message": "단어 $1개를 내보냈습니다."
+  },
+  "exportedOne": {
+    "message": "단어 1개를 내보냈습니다."
+  },
+  "extActionTitle": {
+    "message": "JIBO: 켜기 및 언어 선택"
+  },
+  "extDescription": {
+    "message": "Netflix, YouTube, Prime, Disney+, HBO Max에서 이중 자막, 단어 카드, Anki 내보내기, 자유로운 글꼴로 언어 학습."
+  },
+  "extName": {
+    "message": "JIBO · 이중 자막"
+  },
+  "fontDefault": {
+    "message": "기본"
+  },
+  "fontGoogle": {
+    "message": "Google 글꼴…"
+  },
+  "fontLocal": {
+    "message": "로컬 글꼴…"
+  },
+  "fontMono": {
+    "message": "고정폭"
+  },
+  "fontSerif": {
+    "message": "명조체"
+  },
+  "fontSystem": {
+    "message": "시스템"
+  },
+  "googleFontLabel": {
+    "message": "Google 글꼴 이름"
+  },
+  "googleFontPlaceholder": {
+    "message": "예: Huninn, Noto Sans KR, Inter"
+  },
+  "keyOff": {
+    "message": "꺼짐"
+  },
+  "keyboardShortcuts": {
+    "message": "키보드 단축키"
+  },
+  "keyboardShortcutsHint": {
+    "message": "모든 단축키를 끄되 지정한 키는 유지합니다."
+  },
+  "keysWhileTitlePlays": {
+    "message": "재생 중 단축키"
+  },
+  "langTaigi": {
+    "message": "대만어(Taigi)"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · 번역됨"
+  },
+  "learningLanguage": {
+    "message": "학습 언어"
+  },
+  "learningLanguageLine1": {
+    "message": "학습 언어 · 1번째 줄"
+  },
+  "line1": {
+    "message": "1번째 줄"
+  },
+  "line2": {
+    "message": "2번째 줄"
+  },
+  "lineVisibility": {
+    "message": "줄 표시"
+  },
+  "lingoIsOffOn": {
+    "message": "$1에서 JIBO 꺼짐"
+  },
+  "lingoIsOn": {
+    "message": "JIBO 켜짐"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO가 켜져 있습니다. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO 꺼짐"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO 꺼짐 · $1 키로 다시 켜기"
+  },
+  "lingoOn": {
+    "message": "JIBO 켜짐"
+  },
+  "lingoOnSite": {
+    "message": "$1에서 JIBO 켜짐"
+  },
+  "lingoOptions": {
+    "message": "JIBO 옵션"
+  },
+  "lingoSettings": {
+    "message": "JIBO 설정"
+  },
+  "loadedFont": {
+    "message": "$1을(를) 불러왔습니다."
+  },
+  "loadingFont": {
+    "message": "$1 글꼴 불러오는 중…"
+  },
+  "loadingSubtitles": {
+    "message": "자막 불러오는 중…"
+  },
+  "localFontLabel": {
+    "message": "설치된 글꼴 이름"
+  },
+  "localFontPlaceholder": {
+    "message": "예: Apple SD Gothic Neo, Malgun Gothic, Arial"
+  },
+  "localFontsLoaded": {
+    "message": "설치된 글꼴 $1개를 찾았습니다."
+  },
+  "lookingUp": {
+    "message": "찾는 중…"
+  },
+  "modeCustomTab": {
+    "message": "사용자 지정, 이 탭의 이전 설정 유지"
+  },
+  "modeCustomThisVideo": {
+    "message": "이 동영상에 대한 사용자 지정"
+  },
+  "modeFollowingDefaults": {
+    "message": "기본값 따름"
+  },
+  "moreSettings": {
+    "message": "추가 설정"
+  },
+  "myWords": {
+    "message": "내 단어"
+  },
+  "nativeLanguage": {
+    "message": "모국어"
+  },
+  "nativeLanguageLine2": {
+    "message": "모국어 · 2번째 줄"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix에서 탐색을 수락하지 않았습니다. 플레이어 컨트롤을 사용하세요."
+  },
+  "noReadableSubtitles": {
+    "message": "이 동영상에는 읽을 수 있는 자막이 없습니다."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "이 작품에서 아직 자막을 찾지 못했습니다."
+  },
+  "noSubtitlesPlaying": {
+    "message": "재생 중인 자막 없음"
+  },
+  "noSubtitlesShowing": {
+    "message": "표시되는 자막이 없습니다."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "아직 표시되는 자막이 없습니다."
+  },
+  "noTracksFound": {
+    "message": "트랙을 찾을 수 없음"
+  },
+  "none": {
+    "message": "없음"
+  },
+  "notNow": {
+    "message": "나중에"
+  },
+  "openScene": {
+    "message": "장면 열기"
+  },
+  "openSettings": {
+    "message": "설정 열기"
+  },
+  "openSupportedSite": {
+    "message": "지원되는 사이트 열기"
+  },
+  "openThisVideoToContinue": {
+    "message": "계속하려면 이 동영상을 여세요."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "다른 뜻과 예문"
+  },
+  "otherSites": {
+    "message": "다른 사이트"
+  },
+  "otherSitesNote": {
+    "message": "JIBO는 켠 각 사이트에서 작동합니다."
+  },
+  "packDownload": {
+    "message": "다운로드"
+  },
+  "packDownloading": {
+    "message": "다운로드 중"
+  },
+  "packReady": {
+    "message": "준비됨"
+  },
+  "packUnavailable": {
+    "message": "사용 불가"
+  },
+  "pauseAfterEachLine": {
+    "message": "각 줄 후 일시정지"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "계속하려면 플레이어의 재생 키를 누르세요."
+  },
+  "pickLearningHint": {
+    "message": "학습 중인 언어를 선택하세요."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · 브라우저 번역"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · 브라우저 번역 중지됨"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 자막"
+  },
+  "popupNoPlayer": {
+    "message": "Netflix, Prime Video, HBO Max, Disney+ 또는 YouTube에서 작품을 재생하세요. 설치 중 탭이 열려 있었다면 먼저 새로고침하세요."
+  },
+  "popupReloadTab": {
+    "message": "스트리밍 탭을 새로고침한 후 다시 시도하세요."
+  },
+  "popupYourLanguages": {
+    "message": "내 언어"
+  },
+  "preparingAi": {
+    "message": "브라우저 AI 준비 중…"
+  },
+  "preparingTranslation": {
+    "message": "브라우저 번역 준비 중…"
+  },
+  "pressAKey": {
+    "message": "키 입력"
+  },
+  "pressKeyForAction": {
+    "message": "$1의 키를 누르세요."
+  },
+  "quickChromeTranslation": {
+    "message": "브라우저 번역 · $1"
+  },
+  "removeFromMyWords": {
+    "message": "내 단어에서 제거"
+  },
+  "rescan": {
+    "message": "다시 검색"
+  },
+  "resetDefaults": {
+    "message": "기본값 재설정"
+  },
+  "resetShortcuts": {
+    "message": "단축키 재설정"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "언어를 기본값으로 저장"
+  },
+  "saveToMyWords": {
+    "message": "내 단어에 저장"
+  },
+  "savedClickToRemove": {
+    "message": "저장됨. 클릭하여 제거."
+  },
+  "savedOnDate": {
+    "message": "$1 저장됨"
+  },
+  "setUpLingo": {
+    "message": "JIBO 설정"
+  },
+  "shortcutAutoPause": {
+    "message": "각 줄 후 자동 일시정지"
+  },
+  "shortcutFirst": {
+    "message": "1번째 줄 표시, 흐리게 또는 숨기기"
+  },
+  "shortcutInvalidKey": {
+    "message": "보조 키 없이 문자, 숫자 또는 문장 부호 키를 사용하세요."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 키가 $2에서 이동되어 해당 기능은 꺼졌습니다."
+  },
+  "shortcutNext": {
+    "message": "다음 줄"
+  },
+  "shortcutPrevious": {
+    "message": "이전 줄"
+  },
+  "shortcutRepeat": {
+    "message": "현재 줄 반복"
+  },
+  "shortcutSecond": {
+    "message": "2번째 줄 표시, 흐리게 또는 숨기기"
+  },
+  "shortcutToggle": {
+    "message": "JIBO 켜기 또는 끄기"
+  },
+  "shortcutTranscript": {
+    "message": "자막 목록 표시 또는 숨기기"
+  },
+  "shortcutsHint": {
+    "message": "키를 선택한 다음 새 키를 누르세요. Backspace는 단축키를 끕니다. 단축키는 플레이어의 기본 키 동작을 대체합니다."
+  },
+  "shortcutsResetDone": {
+    "message": "단축키가 재설정되었습니다."
+  },
+  "startVideoThenRescan": {
+    "message": "동영상을 시작한 다음 자막을 다시 검색하세요."
+  },
+  "stateOffSite": {
+    "message": "꺼짐 · $1"
+  },
+  "stateOnSite": {
+    "message": "켜짐 · $1"
+  },
+  "subtitlePreview": {
+    "message": "자막 미리보기"
+  },
+  "subtitleSettings": {
+    "message": "자막 설정"
+  },
+  "swapLines": {
+    "message": "줄 바꾸기"
+  },
+  "tabAppearance": {
+    "message": "모양"
+  },
+  "tabGeneral": {
+    "message": "일반"
+  },
+  "tabShortcuts": {
+    "message": "단축키"
+  },
+  "tabThisVideo": {
+    "message": "이 동영상"
+  },
+  "titleHasNoSubtitles": {
+    "message": "이 작품에는 $1 자막이 없습니다."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "이 작품에는 $1 자막이 없습니다. 브라우저이 이 기기에서 번역할 수 있습니다."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "이 작품에는 $1 자막이 없으며, 브라우저이 여기서 해당 언어로 번역할 수 없습니다."
+  },
+  "toastChooseLanguages": {
+    "message": "JIBO에 표시할 언어를 선택하세요."
+  },
+  "toastLineBlurred": {
+    "message": "$1번째 줄: 흐리게"
+  },
+  "toastLineHidden": {
+    "message": "$1번째 줄: 숨김"
+  },
+  "toastLineShown": {
+    "message": "$1번째 줄: 표시"
+  },
+  "transcript": {
+    "message": "자막 목록"
+  },
+  "transcriptEmpty": {
+    "message": "이 작품의 대사를 보려면 JIBO를 켜세요."
+  },
+  "translateAction": {
+    "message": "번역"
+  },
+  "translateFrom": {
+    "message": "원본 언어"
+  },
+  "translateInto": {
+    "message": "번역 언어"
+  },
+  "translateTo": {
+    "message": "$1(으)로 번역"
+  },
+  "translateToUnavailable": {
+    "message": "$1(으)로 번역 · 사용 불가"
+  },
+  "translateWithChrome": {
+    "message": "브라우저으로 번역…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "자막 트랙 번역 중…"
+  },
+  "translatorDownloadHint": {
+    "message": "언어 쌍을 처음 사용할 때 브라우저이 언어 팩을 다운로드할 수 있습니다."
+  },
+  "translatorNoTarget": {
+    "message": "이 기기에서 이 원본 언어에 사용 가능한 대상 언어가 브라우저에 없습니다."
+  },
+  "translatorUnavailable": {
+    "message": "여기서 브라우저 내장 번역기를 사용할 수 없습니다. 데스크톱 브라우저 이상을 사용하세요."
+  },
+  "tryAgain": {
+    "message": "다시 시도"
+  },
+  "turnLingoOff": {
+    "message": "JIBO 끄기"
+  },
+  "turnLingoOn": {
+    "message": "JIBO 켜기"
+  },
+  "turnOn": {
+    "message": "켜기"
+  },
+  "turnOnFor": {
+    "message": "적용할 사이트"
+  },
+  "turnOnForSite": {
+    "message": "$1에서 켜기"
+  },
+  "turnOnLingo": {
+    "message": "JIBO 켜기"
+  },
+  "unspecifiedLanguage": {
+    "message": "지정되지 않은 언어"
+  },
+  "useDefaults": {
+    "message": "기본값 사용"
+  },
+  "useProviderTracks": {
+    "message": "제공업체 트랙 사용"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "흐리게"
+  },
+  "visHide": {
+    "message": "숨기기"
+  },
+  "visShow": {
+    "message": "표시"
+  },
+  "waitingForTracks": {
+    "message": "트랙 대기 중…"
+  },
+  "weightBold": {
+    "message": "굵게"
+  },
+  "weightRegular": {
+    "message": "보통"
+  },
+  "weightSemibold": {
+    "message": "중간 굵게"
+  },
+  "welcomeBody": {
+    "message": "학습할 언어와 모국어를 선택하세요. JIBO는 $1 및 지원하는 다른 사이트에서 두 줄을 모두 표시합니다."
+  },
+  "welcomeHeading": {
+    "message": "두 개의 자막을 동시에"
+  },
+  "wordCard": {
+    "message": "단어 카드"
+  },
+  "wordCardAiNotice": {
+    "message": "브라우저 기기 내 AI가 작성했습니다. 오류가 있을 수 있습니다."
+  },
+  "wordCardTextSize": {
+    "message": "텍스트 크기"
+  },
+  "wordCards": {
+    "message": "단어 카드"
+  },
+  "wordCardsHint": {
+    "message": "일시정지한 다음 1번째 줄의 단어 위에 포인터를 올리세요."
+  },
+  "wordCountMany": {
+    "message": "단어 $1개"
+  },
+  "wordCountOne": {
+    "message": "단어 1개"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "카드를 처음 열 때 브라우저이 필요한 항목을 다운로드합니다."
+  },
+  "wordsEmpty": {
+    "message": "저장된 단어가 아직 없습니다. 동영상을 일시정지하고 1번째 줄의 단어 위에 포인터를 올린 다음 카드에서 ☆를 선택하세요."
+  },
+  "wordsLanguageAria": {
+    "message": "언어"
+  },
+  "wordsNotAvailableFor": {
+    "message": "$1에서 사용할 수 없습니다. $2"
+  },
+  "wordsPageTitle": {
+    "message": "내 단어 · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "저장된 단어 검색"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "단어, 뜻 및 문장 검색"
+  },
+  "wordsSupportedHint": {
+    "message": "1번째 줄이 $1일 때 작동합니다."
+  },
+  "wordsUntranslatable": {
+    "message": "이 기기에서 브라우저이 카드를 $1(으)로 번역할 수 없습니다."
+  },
+  "writingExamples": {
+    "message": "예문 작성 중…"
+  },
+  "yourNote": {
+    "message": "내 메모"
+  }
+}

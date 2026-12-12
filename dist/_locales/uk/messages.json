@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Усі мови"
+  },
+  "allSettings": {
+    "message": "Усі налаштування"
+  },
+  "alsoMeans": {
+    "message": "Також означає"
+  },
+  "appearanceBackdrop": {
+    "message": "Непрозорість фону"
+  },
+  "appearanceEdge": {
+    "message": "Контур тексту"
+  },
+  "appearanceFirstColor": {
+    "message": "Колір 1-го рядка"
+  },
+  "appearanceFirstSize": {
+    "message": "Розмір 1-го рядка"
+  },
+  "appearanceFont": {
+    "message": "Шрифт"
+  },
+  "appearanceGap": {
+    "message": "Інтервал між рядками"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Перший рядок"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Розміщення і контраст"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Другий рядок"
+  },
+  "appearanceGroupTypography": {
+    "message": "Типографіка"
+  },
+  "appearanceOffset": {
+    "message": "Відступ знизу"
+  },
+  "appearanceResetDone": {
+    "message": "Вигляд скинуто до стандартного."
+  },
+  "appearanceSecondColor": {
+    "message": "Колір 2-го рядка"
+  },
+  "appearanceSecondSize": {
+    "message": "Розмір 2-го рядка"
+  },
+  "appearanceWeight": {
+    "message": "Насиченість шрифту"
+  },
+  "applyFont": {
+    "message": "Застосувати"
+  },
+  "applyToThisVideo": {
+    "message": "Застосувати до цього відео"
+  },
+  "autoPauseOff": {
+    "message": "Автопаузу вимкнено"
+  },
+  "autoPauseOn": {
+    "message": "Автопаузу ввімкнено"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Огляд встановлених"
+  },
+  "cardDownloadPrompt": {
+    "message": "Картки слів створює ШІ браузер на цьому комп’ютері. Потрібне разове завантаження."
+  },
+  "cardNoteMissing": {
+    "message": "Для карток слів потрібен браузер або новіший на комп’ютері."
+  },
+  "cardNoteUnavailable": {
+    "message": "Локальний ШІ браузер тут не працює. Потрібно близько 22 ГБ вільного місця та сучасна відеокарта або 16 ГБ пам’яті."
+  },
+  "cardNoteUnsupported": {
+    "message": "Картки слів недоступні для цієї мови."
+  },
+  "cardUntranslatable": {
+    "message": "браузер не може перекласти картки мовою $1 на цьому пристрої. Виберіть іншу мову в Загальних."
+  },
+  "checkingLanguagePacks": {
+    "message": "Перевірка мовних пакетів на цьому пристрої…"
+  },
+  "chooseLanguage": {
+    "message": "Виберіть мову"
+  },
+  "chooseLanguages": {
+    "message": "Виберіть мови"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Виберіть мови в налаштуваннях."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Виберіть субтитри для цього відео"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "браузер перекладає 2-й рядок на цьому пристрої, якщо відео не має потрібної доріжки."
+  },
+  "closeSettings": {
+    "message": "Закрити налаштування"
+  },
+  "closeTranscript": {
+    "message": "Закрити транскрипт"
+  },
+  "closeWordCard": {
+    "message": "Закрити картку слова"
+  },
+  "colExamples": {
+    "message": "Приклади"
+  },
+  "colForm": {
+    "message": "Форма"
+  },
+  "colLanguage": {
+    "message": "Мова"
+  },
+  "colLink": {
+    "message": "Посилання"
+  },
+  "colMeaning": {
+    "message": "Значення"
+  },
+  "colMyNote": {
+    "message": "Моя нотатка"
+  },
+  "colOtherMeanings": {
+    "message": "Інші значення"
+  },
+  "colPartOfSpeech": {
+    "message": "Частина мови"
+  },
+  "colReading": {
+    "message": "Читання"
+  },
+  "colSaved": {
+    "message": "Збережено"
+  },
+  "colSentence": {
+    "message": "Речення"
+  },
+  "colSentenceTranslation": {
+    "message": "Переклад речення"
+  },
+  "colSource": {
+    "message": "Джерело"
+  },
+  "colUsage": {
+    "message": "Вживання"
+  },
+  "colWord": {
+    "message": "Слово"
+  },
+  "confirmDeleteAll": {
+    "message": "Видалити всі $1 збережені слова? Це не можна скасувати."
+  },
+  "customSelectionNote": {
+    "message": "Це відео використовує власний вибір і ігнорує ці мови."
+  },
+  "defaultLanguages": {
+    "message": "Мови за замовчуванням"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Мови за замовчуванням збережено."
+  },
+  "deleteAll": {
+    "message": "Видалити все"
+  },
+  "deleteWord": {
+    "message": "Видалити"
+  },
+  "deleteWordAria": {
+    "message": "Видалити $1"
+  },
+  "deletedWords": {
+    "message": "Видалено слів: $1."
+  },
+  "dismiss": {
+    "message": "Закрити"
+  },
+  "done": {
+    "message": "Готово"
+  },
+  "download": {
+    "message": "Завантажити"
+  },
+  "downloadingAiModel": {
+    "message": "Завантаження моделі ШІ браузер · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Завантаження мовного пакета · $1%"
+  },
+  "edgeOutline": {
+    "message": "Контур"
+  },
+  "edgeShadow": {
+    "message": "Тінь"
+  },
+  "errAppearanceStorage": {
+    "message": "браузер не зміг зберегти або завантажити вигляд субтитрів."
+  },
+  "errDeleteAll": {
+    "message": "браузер не зміг видалити слова."
+  },
+  "errDeleteWord": {
+    "message": "браузер не зміг видалити це слово."
+  },
+  "errDownloadAiModel": {
+    "message": "браузер не зміг завантажити модель ШІ. Перевірте з’єднання та вільне місце."
+  },
+  "errLoadGoogleFont": {
+    "message": "Не вдалося завантажити Google Font «$1». Перевірте написання."
+  },
+  "errLoadSubtitles": {
+    "message": "Не вдалося завантажити ці субтитри. Повторіть пошук і спробуйте знову."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Браузер не зміг показати список встановлених шрифтів. Введіть назву шрифту вище."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "браузер не зміг зберегти мови за замовчуванням."
+  },
+  "errSaveNote": {
+    "message": "браузер не зміг зберегти цю нотатку."
+  },
+  "errSaveSetting": {
+    "message": "браузер не зміг зберегти це налаштування."
+  },
+  "errSaveShortcut": {
+    "message": "браузер не зміг зберегти налаштування клавіш."
+  },
+  "errSaveWord": {
+    "message": "браузер не зміг зберегти це слово."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Файл субтитрів завеликий."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Цей сервер субтитрів потребує доступу через плеєр."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Сервер субтитрів повернув $1."
+  },
+  "errWriteCard": {
+    "message": "браузер не зміг створити цю картку."
+  },
+  "examples": {
+    "message": "Приклади"
+  },
+  "exportAnki": {
+    "message": "Експорт для Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Експорт CSV"
+  },
+  "exportedMany": {
+    "message": "Експортовано слів: $1."
+  },
+  "exportedOne": {
+    "message": "Експортовано 1 слово."
+  },
+  "extActionTitle": {
+    "message": "JIBO: увімкніть і виберіть мови"
+  },
+  "extDescription": {
+    "message": "Вивчайте мови на Netflix, YouTube, Prime, Disney+ і HBO Max: подвійні субтитри, картки слів, Anki та будь-які шрифти."
+  },
+  "extName": {
+    "message": "JIBO · Двомовні субтитри"
+  },
+  "fontDefault": {
+    "message": "За замовчуванням"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Локальний шрифт…"
+  },
+  "fontMono": {
+    "message": "Моноширинний"
+  },
+  "fontSerif": {
+    "message": "Із засічками"
+  },
+  "fontSystem": {
+    "message": "Системний"
+  },
+  "googleFontLabel": {
+    "message": "Назва Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "напр. Huninn, Noto Sans, Inter"
+  },
+  "keyOff": {
+    "message": "Вимк."
+  },
+  "keyboardShortcuts": {
+    "message": "Сполучення клавіш"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Вимкніть усі клавіші, зберігши призначені значення."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Клавіші під час відтворення"
+  },
+  "langTaigi": {
+    "message": "Тайгі"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · переклад"
+  },
+  "learningLanguage": {
+    "message": "Мова навчання"
+  },
+  "learningLanguageLine1": {
+    "message": "Мова навчання · 1-й рядок"
+  },
+  "line1": {
+    "message": "Рядок 1"
+  },
+  "line2": {
+    "message": "Рядок 2"
+  },
+  "lineVisibility": {
+    "message": "Видимість рядків"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO вимкнено на $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO увімкнено"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO увімкнено. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO вимк."
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO вимк. · натисніть $1, щоб увімкнути"
+  },
+  "lingoOn": {
+    "message": "JIBO увімк."
+  },
+  "lingoOnSite": {
+    "message": "JIBO на $1"
+  },
+  "lingoOptions": {
+    "message": "Параметри JIBO"
+  },
+  "lingoSettings": {
+    "message": "Налаштування JIBO"
+  },
+  "loadedFont": {
+    "message": "Завантажено $1."
+  },
+  "loadingFont": {
+    "message": "Завантаження шрифту $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Завантаження субтитрів…"
+  },
+  "localFontLabel": {
+    "message": "Назва встановленого шрифту"
+  },
+  "localFontPlaceholder": {
+    "message": "напр. Arial, Segoe UI, Helvetica"
+  },
+  "localFontsLoaded": {
+    "message": "Знайдено встановлених шрифтів: $1."
+  },
+  "lookingUp": {
+    "message": "Пошук…"
+  },
+  "modeCustomTab": {
+    "message": "Власний, збережений у цій вкладці"
+  },
+  "modeCustomThisVideo": {
+    "message": "Власний для цього відео"
+  },
+  "modeFollowingDefaults": {
+    "message": "За замовчуванням"
+  },
+  "moreSettings": {
+    "message": "Більше налаштувань"
+  },
+  "myWords": {
+    "message": "Мої слова"
+  },
+  "nativeLanguage": {
+    "message": "Рідна мова"
+  },
+  "nativeLanguageLine2": {
+    "message": "Рідна мова · 2-й рядок"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix відхилив перемотування. Скористайтеся плеєром."
+  },
+  "noReadableSubtitles": {
+    "message": "Це відео не має придатних для читання субтитрів."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Субтитри для цього відео ще не знайдено."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Субтитри не відтворюються"
+  },
+  "noSubtitlesShowing": {
+    "message": "Субтитри не відображаються."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Субтитри ще не відображаються."
+  },
+  "noTracksFound": {
+    "message": "Доріжок не знайдено"
+  },
+  "none": {
+    "message": "Немає"
+  },
+  "notNow": {
+    "message": "Не зараз"
+  },
+  "openScene": {
+    "message": "Відкрити сцену"
+  },
+  "openSettings": {
+    "message": "Відкрити налаштування"
+  },
+  "openSupportedSite": {
+    "message": "Відкрийте підтримуваний сайт"
+  },
+  "openThisVideoToContinue": {
+    "message": "Відкрийте «Це відео», щоб продовжити."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Інші значення та приклади"
+  },
+  "otherSites": {
+    "message": "Інші сайти"
+  },
+  "otherSitesNote": {
+    "message": "JIBO працює на кожному увімкненому сайті."
+  },
+  "packDownload": {
+    "message": "завантажити"
+  },
+  "packDownloading": {
+    "message": "завантаження"
+  },
+  "packReady": {
+    "message": "готово"
+  },
+  "packUnavailable": {
+    "message": "недоступно"
+  },
+  "pauseAfterEachLine": {
+    "message": "Пауза після кожного рядка"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Натисніть кнопку відтворення плеєра, щоб продовжити."
+  },
+  "pickLearningHint": {
+    "message": "Виберіть мову, яку вивчаєте."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · переклад браузер"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · переклад браузер зупинено"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · субтитри $2"
+  },
+  "popupNoPlayer": {
+    "message": "Увімкніть відео на Netflix, Prime Video, HBO Max, Disney+ або YouTube. Якщо вкладка була відкрита під час встановлення, спершу перезавантажте її."
+  },
+  "popupReloadTab": {
+    "message": "Перезавантажте вкладку з відео й спробуйте знову."
+  },
+  "popupYourLanguages": {
+    "message": "Ваші мови"
+  },
+  "preparingAi": {
+    "message": "Підготовка ШІ браузер…"
+  },
+  "preparingTranslation": {
+    "message": "Підготовка перекладу браузер…"
+  },
+  "pressAKey": {
+    "message": "натисніть клавішу"
+  },
+  "pressKeyForAction": {
+    "message": "Натисніть клавішу для: $1."
+  },
+  "quickChromeTranslation": {
+    "message": "Переклад браузер · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Видалити з Моїх слів"
+  },
+  "rescan": {
+    "message": "Повторити пошук"
+  },
+  "resetDefaults": {
+    "message": "Скинути до стандартних"
+  },
+  "resetShortcuts": {
+    "message": "Скинути клавіші"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Зберегти як мови за замовчуванням"
+  },
+  "saveToMyWords": {
+    "message": "Зберегти в Мої слова"
+  },
+  "savedClickToRemove": {
+    "message": "Збережено. Натисніть, щоб видалити."
+  },
+  "savedOnDate": {
+    "message": "Збережено $1"
+  },
+  "setUpLingo": {
+    "message": "Налаштувати JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Автопауза після кожного рядка"
+  },
+  "shortcutFirst": {
+    "message": "Показати, розмити або сховати 1-й рядок"
+  },
+  "shortcutInvalidKey": {
+    "message": "Використовуйте літеру, цифру або розділовий знак без модифікаторів."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 перенесено з «$2», який тепер вимкнено."
+  },
+  "shortcutNext": {
+    "message": "Наступний рядок"
+  },
+  "shortcutPrevious": {
+    "message": "Попередній рядок"
+  },
+  "shortcutRepeat": {
+    "message": "Повторити рядок"
+  },
+  "shortcutSecond": {
+    "message": "Показати, розмити або сховати 2-й рядок"
+  },
+  "shortcutToggle": {
+    "message": "Увімкнути або вимкнути JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Показати або сховати транскрипт"
+  },
+  "shortcutsHint": {
+    "message": "Виберіть клавішу й натисніть нову. Backspace вимикає дію. Клавіші замінюють стандартні клавіші плеєра."
+  },
+  "shortcutsResetDone": {
+    "message": "Клавіші скинуто."
+  },
+  "startVideoThenRescan": {
+    "message": "Запустіть відео й повторіть пошук субтитрів."
+  },
+  "stateOffSite": {
+    "message": "Вимк. · $1"
+  },
+  "stateOnSite": {
+    "message": "Увімк. · $1"
+  },
+  "subtitlePreview": {
+    "message": "Попередній перегляд субтитрів"
+  },
+  "subtitleSettings": {
+    "message": "Налаштування субтитрів"
+  },
+  "swapLines": {
+    "message": "Поміняти рядки місцями"
+  },
+  "tabAppearance": {
+    "message": "Вигляд"
+  },
+  "tabGeneral": {
+    "message": "Загальні"
+  },
+  "tabShortcuts": {
+    "message": "Клавіші"
+  },
+  "tabThisVideo": {
+    "message": "Це відео"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Це відео не має субтитрів мовою: $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Це відео не має субтитрів мовою: $1. браузер може перекласти їх на цьому пристрої."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Це відео не має субтитрів мовою: $1, і браузер не може перекласти на неї тут."
+  },
+  "toastChooseLanguages": {
+    "message": "Виберіть мови для відображення в JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "Рядок $1: розмито"
+  },
+  "toastLineHidden": {
+    "message": "Рядок $1: приховано"
+  },
+  "toastLineShown": {
+    "message": "Рядок $1: показано"
+  },
+  "transcript": {
+    "message": "Транскрипт"
+  },
+  "transcriptEmpty": {
+    "message": "Увімкніть JIBO, щоб бачити рядки цього відео."
+  },
+  "translateAction": {
+    "message": "Перекласти"
+  },
+  "translateFrom": {
+    "message": "Перекласти з"
+  },
+  "translateInto": {
+    "message": "Перекласти на"
+  },
+  "translateTo": {
+    "message": "Перекласти мовою: $1"
+  },
+  "translateToUnavailable": {
+    "message": "Перекласти мовою: $1 · недоступно"
+  },
+  "translateWithChrome": {
+    "message": "Перекласти через браузер…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Переклад доріжки субтитрів…"
+  },
+  "translatorDownloadHint": {
+    "message": "браузер може завантажити мовний пакет під час першого використання пари."
+  },
+  "translatorNoTarget": {
+    "message": "У браузер немає доступної цільової мови для цього джерела на цьому пристрої."
+  },
+  "translatorUnavailable": {
+    "message": "Вбудований перекладач браузер тут недоступний. Використовуйте браузер+ для комп’ютера."
+  },
+  "tryAgain": {
+    "message": "Спробувати знову"
+  },
+  "turnLingoOff": {
+    "message": "Вимкнути JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Увімкнути JIBO"
+  },
+  "turnOn": {
+    "message": "Увімкнути"
+  },
+  "turnOnFor": {
+    "message": "Увімкнути для"
+  },
+  "turnOnForSite": {
+    "message": "Увімкнути для $1"
+  },
+  "turnOnLingo": {
+    "message": "Увімкнути JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Невизначена мова"
+  },
+  "useDefaults": {
+    "message": "За замовчуванням"
+  },
+  "useProviderTracks": {
+    "message": "Доріжки сервісу"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Розмити"
+  },
+  "visHide": {
+    "message": "Сховати"
+  },
+  "visShow": {
+    "message": "Показати"
+  },
+  "waitingForTracks": {
+    "message": "Очікування доріжок…"
+  },
+  "weightBold": {
+    "message": "Жирний"
+  },
+  "weightRegular": {
+    "message": "Звичайний"
+  },
+  "weightSemibold": {
+    "message": "Напівжирний"
+  },
+  "welcomeBody": {
+    "message": "Виберіть мову, яку вивчаєте, і свою рідну мову. JIBO показує обидва рядки на $1 та інших підтримуваних сайтах."
+  },
+  "welcomeHeading": {
+    "message": "Два субтитри одночасно"
+  },
+  "wordCard": {
+    "message": "Картка слова"
+  },
+  "wordCardAiNotice": {
+    "message": "Створено локальним ШІ браузер. Можливі помилки."
+  },
+  "wordCardTextSize": {
+    "message": "Розмір тексту"
+  },
+  "wordCards": {
+    "message": "Картки слів"
+  },
+  "wordCardsHint": {
+    "message": "Поставте на паузу й наведіть вказівник на слово в 1-му рядку."
+  },
+  "wordCountMany": {
+    "message": "Слів: $1"
+  },
+  "wordCountOne": {
+    "message": "1 слово"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "браузер завантажить усе необхідне під час першого відкриття картки."
+  },
+  "wordsEmpty": {
+    "message": "Збережених слів ще немає. Поставте відео на паузу, наведіть вказівник на слово в 1-му рядку та натисніть ☆ на його картці."
+  },
+  "wordsLanguageAria": {
+    "message": "Мова"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Недоступно для $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Мої слова · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Пошук збережених слів"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Пошук слів, значень і речень"
+  },
+  "wordsSupportedHint": {
+    "message": "Працює, коли 1-й рядок — $1."
+  },
+  "wordsUntranslatable": {
+    "message": "браузер не може перекласти картки мовою $1 на цьому пристрої."
+  },
+  "writingExamples": {
+    "message": "Створення прикладів…"
+  },
+  "yourNote": {
+    "message": "Ваша нотатка"
+  }
+}

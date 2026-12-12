@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "ሁሉም ቋንቋዎች"
+  },
+  "allSettings": {
+    "message": "ሁሉም ቅንብሮች"
+  },
+  "alsoMeans": {
+    "message": "ተጨማሪ ትርጉም"
+  },
+  "appearanceBackdrop": {
+    "message": "የጀርባ ግልጽነት"
+  },
+  "appearanceEdge": {
+    "message": "የጽሑፍ ጠርዝ"
+  },
+  "appearanceFirstColor": {
+    "message": "የመጀመሪያ መስመር ቀለም"
+  },
+  "appearanceFirstSize": {
+    "message": "የመጀመሪያ መስመር መጠን"
+  },
+  "appearanceFont": {
+    "message": "የፊደል ዓይነት"
+  },
+  "appearanceGap": {
+    "message": "በመስመሮች መካከል ክፍተት"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "መጀመሪያ መስመር"
+  },
+  "appearanceGroupPlacement": {
+    "message": "አቀማመጥ እና ንጽጽር"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "ሁለተኛ መስመር"
+  },
+  "appearanceGroupTypography": {
+    "message": "የጽሑፍ ቅርጽ"
+  },
+  "appearanceOffset": {
+    "message": "ከታች ያለው ርቀት"
+  },
+  "appearanceResetDone": {
+    "message": "መልኩ ወደ ነባሪ ተመልሷል።"
+  },
+  "appearanceSecondColor": {
+    "message": "የሁለተኛ መስመር ቀለም"
+  },
+  "appearanceSecondSize": {
+    "message": "የሁለተኛ መስመር መጠን"
+  },
+  "appearanceWeight": {
+    "message": "የፊደል ውፍረት"
+  },
+  "applyFont": {
+    "message": "ተግብር"
+  },
+  "applyToThisVideo": {
+    "message": "ለዚህ ቪዲዮ ተግብር"
+  },
+  "autoPauseOff": {
+    "message": "ራስ-አቁም ጠፍቷል"
+  },
+  "autoPauseOn": {
+    "message": "ራስ-አቁም በርቷል"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "የተጫኑትን አስስ"
+  },
+  "cardDownloadPrompt": {
+    "message": "የቃላት ካርዶች በዚህ ኮምፒውተር ላይ በአሳሹ AI ይጻፋሉ። የአንድ ጊዜ ማውረድ ያስፈልጋል።"
+  },
+  "cardNoteMissing": {
+    "message": "የቃላት ካርዶች በኮምፒውተር ላይ አሳሹ ወይም ከዚያ በላይ ይፈልጋሉ።"
+  },
+  "cardNoteUnavailable": {
+    "message": "የአሳሹ በመሣሪያ ላይ ያለ AI እዚህ መስራት አይችልም። ወደ 22 GB ነፃ ቦታ እና ዘመናዊ ግራፊክስ ካርድ ወይም 16 GB ማህደረ ትውስታ ያስፈልጋል።"
+  },
+  "cardNoteUnsupported": {
+    "message": "ለዚህ ቋንቋ የቃላት ካርዶች አይገኙም።"
+  },
+  "cardUntranslatable": {
+    "message": "አሳሹ በዚህ መሣሪያ ላይ ካርዶችን ወደ $1 መተርጎም አይችልም። በአጠቃላይ ውስጥ ሌላ ቋንቋ ይምረጡ።"
+  },
+  "checkingLanguagePacks": {
+    "message": "በዚህ መሣሪያ ላይ የቋንቋ ጥቅሎችን በመፈተሽ ላይ…"
+  },
+  "chooseLanguage": {
+    "message": "ቋንቋ ይምረጡ"
+  },
+  "chooseLanguages": {
+    "message": "ቋንቋዎችን ይምረጡ"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "በቅንብሮች ውስጥ ቋንቋዎችዎን ይምረጡ።"
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "ለዚህ ቪዲዮ የግርጌ ጽሑፍ ይምረጡ"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "ርዕሱ ትራክ ከሌለው አሳሹ በዚህ መሣሪያ ላይ መስመር 2ን ይተረጉማል።"
+  },
+  "closeSettings": {
+    "message": "ቅንብሮችን ዝጋ"
+  },
+  "closeTranscript": {
+    "message": "ግልባጭን ዝጋ"
+  },
+  "closeWordCard": {
+    "message": "የቃል ካርድ ዝጋ"
+  },
+  "colExamples": {
+    "message": "ምሳሌዎች"
+  },
+  "colForm": {
+    "message": "ቅርጽ"
+  },
+  "colLanguage": {
+    "message": "ቋንቋ"
+  },
+  "colLink": {
+    "message": "አገናኝ"
+  },
+  "colMeaning": {
+    "message": "ትርጉም"
+  },
+  "colMyNote": {
+    "message": "የእኔ ማስታወሻ"
+  },
+  "colOtherMeanings": {
+    "message": "ሌሎች ትርጉሞች"
+  },
+  "colPartOfSpeech": {
+    "message": "የቃል ክፍል"
+  },
+  "colReading": {
+    "message": "ንባብ"
+  },
+  "colSaved": {
+    "message": "ተቀምጧል"
+  },
+  "colSentence": {
+    "message": "ዓረፍተ ነገር"
+  },
+  "colSentenceTranslation": {
+    "message": "የዓረፍተ ነገር ትርጉም"
+  },
+  "colSource": {
+    "message": "ምንጭ"
+  },
+  "colUsage": {
+    "message": "አጠቃቀም"
+  },
+  "colWord": {
+    "message": "ቃል"
+  },
+  "confirmDeleteAll": {
+    "message": "ሁሉም $1 የተቀመጡ ቃላት ይሰረዙ? ይህን መመለስ አይቻልም።"
+  },
+  "customSelectionNote": {
+    "message": "ይህ ቪዲዮ ብጁ ምርጫ ይጠቀማል እና እነዚህን ቋንቋዎች ችላ ይላል።"
+  },
+  "defaultLanguages": {
+    "message": "ነባሪ ቋንቋዎች"
+  },
+  "defaultLanguagesSaved": {
+    "message": "ነባሪ ቋንቋዎች ተቀምጠዋል።"
+  },
+  "deleteAll": {
+    "message": "ሁሉንም ሰርዝ"
+  },
+  "deleteWord": {
+    "message": "ሰርዝ"
+  },
+  "deleteWordAria": {
+    "message": "$1ን ሰርዝ"
+  },
+  "deletedWords": {
+    "message": "$1 ቃላት ተሰርዘዋል።"
+  },
+  "dismiss": {
+    "message": "አሰናብት"
+  },
+  "done": {
+    "message": "ተከናውኗል"
+  },
+  "download": {
+    "message": "አውርድ"
+  },
+  "downloadingAiModel": {
+    "message": "የአሳሹ AI ሞዴል በማውረድ ላይ · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "የቋንቋ ጥቅል በማውረድ ላይ · $1%"
+  },
+  "edgeOutline": {
+    "message": "ውጫዊ መስመር"
+  },
+  "edgeShadow": {
+    "message": "ጥላ"
+  },
+  "errAppearanceStorage": {
+    "message": "አሳሹ የግርጌ ጽሑፍ መልክዎን ማስቀመጥ ወይም መጫን አልቻለም።"
+  },
+  "errDeleteAll": {
+    "message": "አሳሹ ቃላቱን መሰረዝ አልቻለም።"
+  },
+  "errDeleteWord": {
+    "message": "አሳሹ ይህን ቃል መሰረዝ አልቻለም።"
+  },
+  "errDownloadAiModel": {
+    "message": "አሳሹ የAI ሞዴሉን ማውረድ አልቻለም። ግንኙነትዎን እና ነፃ ቦታን ያረጋግጡ።"
+  },
+  "errLoadGoogleFont": {
+    "message": "Google ቅርጸ ቁምፊ “$1” መጫን አልተቻለም። አጻጻፉን ያረጋግጡ።"
+  },
+  "errLoadSubtitles": {
+    "message": "እነዚህን የግርጌ ጽሑፎች መጫን አልተቻለም። እንደገና ይቃኙና ይሞክሩ።"
+  },
+  "errLocalFontsUnavailable": {
+    "message": "አሳሹ የተጫኑ ቅርጸ ቁምፊዎችን እዚህ መዘርዘር አልቻለም። ከላይ ማንኛውንም የተጫነ ቅርጸ ቁምፊ ስም ይጻፉ።"
+  },
+  "errSaveDefaultLanguages": {
+    "message": "አሳሹ ነባሪ ቋንቋዎችዎን ማስቀመጥ አልቻለም።"
+  },
+  "errSaveNote": {
+    "message": "አሳሹ ይህን ማስታወሻ ማስቀመጥ አልቻለም።"
+  },
+  "errSaveSetting": {
+    "message": "አሳሹ ይህን ቅንብር ማስቀመጥ አልቻለም።"
+  },
+  "errSaveShortcut": {
+    "message": "አሳሹ የአቋራጭ ቅንብርዎን ማስቀመጥ አልቻለም።"
+  },
+  "errSaveWord": {
+    "message": "አሳሹ ይህን ቃል ማስቀመጥ አልቻለም።"
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "የትርጉም ጽሑፍ ሰነዱ በጣም ትልቅ ነው።"
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "ይህ የትርጉም ጽሑፍ አገልጋይ በማጫወቻው በኩል መዳረስን ይፈልጋል።"
+  },
+  "errSubtitleServerStatus": {
+    "message": "የትርጉም ጽሑፍ አገልጋዩ $1 መልሷል።"
+  },
+  "errWriteCard": {
+    "message": "አሳሹ ይህን ካርድ መጻፍ አልቻለም።"
+  },
+  "examples": {
+    "message": "ምሳሌዎች"
+  },
+  "exportAnki": {
+    "message": "ለAnki ላክ (TSV)"
+  },
+  "exportCsv": {
+    "message": "CSV ላክ"
+  },
+  "exportedMany": {
+    "message": "$1 ቃላት ተልከዋል።"
+  },
+  "exportedOne": {
+    "message": "1 ቃል ተልኳል።"
+  },
+  "extActionTitle": {
+    "message": "JIBO: አብራና ቋንቋዎችህን ምረጥ"
+  },
+  "extDescription": {
+    "message": "በNetflix፣ YouTube፣ Prime፣ Disney+ እና HBO Max በሁለት ቋንቋ ጽሑፍ፣ ቃል ካርድ፣ Anki እና በፈለጉት ቅርጸ ቁምፊ ቋንቋ ይማሩ።"
+  },
+  "extName": {
+    "message": "JIBO · ባለሁለት ቋንቋ የግርጌ ጽሑፎች"
+  },
+  "fontDefault": {
+    "message": "ነባሪ"
+  },
+  "fontGoogle": {
+    "message": "Google ቅርጸ ቁምፊ…"
+  },
+  "fontLocal": {
+    "message": "የተጫነ ቅርጸ ቁምፊ…"
+  },
+  "fontMono": {
+    "message": "ሞኖስፔስ"
+  },
+  "fontSerif": {
+    "message": "ሴሪፍ"
+  },
+  "fontSystem": {
+    "message": "ስርዓት"
+  },
+  "googleFontLabel": {
+    "message": "የGoogle ቅርጸ ቁምፊ ስም"
+  },
+  "googleFontPlaceholder": {
+    "message": "ለምሳሌ: Huninn, Noto Sans, Inter"
+  },
+  "keyOff": {
+    "message": "ጠፍቷል"
+  },
+  "keyboardShortcuts": {
+    "message": "የቁልፍ ሰሌዳ አቋራጮች"
+  },
+  "keyboardShortcutsHint": {
+    "message": "ሁሉንም አቋራጮች ያጥፉ እና የተመደቡ ቁልፎችዎን ያቆዩ።"
+  },
+  "keysWhileTitlePlays": {
+    "message": "ቪዲዮ ሲጫወት ያሉ ቁልፎች"
+  },
+  "langTaigi": {
+    "message": "ታይጊ"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · የተተረጎመ"
+  },
+  "learningLanguage": {
+    "message": "የሚማሩት ቋንቋ"
+  },
+  "learningLanguageLine1": {
+    "message": "የሚማሩት ቋንቋ · መስመር 1"
+  },
+  "line1": {
+    "message": "መስመር 1"
+  },
+  "line2": {
+    "message": "መስመር 2"
+  },
+  "lineVisibility": {
+    "message": "የመስመር ታይነት"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO በ$1 ላይ ጠፍቷል"
+  },
+  "lingoIsOn": {
+    "message": "JIBO በርቷል"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO በርቷል። $1"
+  },
+  "lingoOff": {
+    "message": "JIBO ጠፍቷል"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO ጠፍቷል · መልሰው ለማብራት $1ን ይጫኑ"
+  },
+  "lingoOn": {
+    "message": "JIBO በርቷል"
+  },
+  "lingoOnSite": {
+    "message": "JIBO በ$1 ላይ"
+  },
+  "lingoOptions": {
+    "message": "የJIBO አማራጮች"
+  },
+  "lingoSettings": {
+    "message": "የJIBO ቅንብሮች"
+  },
+  "loadedFont": {
+    "message": "$1 ተጭኗል።"
+  },
+  "loadingFont": {
+    "message": "$1 ቅርጸ ቁምፊ በመጫን ላይ…"
+  },
+  "loadingSubtitles": {
+    "message": "የግርጌ ጽሑፎችን በመጫን ላይ…"
+  },
+  "localFontLabel": {
+    "message": "የተጫነ ቅርጸ ቁምፊ ስም"
+  },
+  "localFontPlaceholder": {
+    "message": "ለምሳሌ: Arial, Nyala, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "$1 የተጫኑ ቅርጸ ቁምፊዎች ተገኝተዋል።"
+  },
+  "lookingUp": {
+    "message": "በመፈለግ ላይ…"
+  },
+  "modeCustomTab": {
+    "message": "ብጁ፣ በዚህ ትር ውስጥ ቀደም ብሎ የተያዘ"
+  },
+  "modeCustomThisVideo": {
+    "message": "ለዚህ ቪዲዮ ብጁ"
+  },
+  "modeFollowingDefaults": {
+    "message": "ነባሪዎችን በመከተል ላይ"
+  },
+  "moreSettings": {
+    "message": "ተጨማሪ ቅንብሮች"
+  },
+  "myWords": {
+    "message": "የእኔ ቃላት"
+  },
+  "nativeLanguage": {
+    "message": "የአፍ መፍቻ ቋንቋ"
+  },
+  "nativeLanguageLine2": {
+    "message": "የአፍ መፍቻ ቋንቋ · መስመር 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix መዝለሉን አልተቀበለም። የማጫወቻውን መቆጣጠሪያዎች ይጠቀሙ።"
+  },
+  "noReadableSubtitles": {
+    "message": "ይህ ቪዲዮ የሚነበቡ የግርጌ ጽሑፎች የሉትም።"
+  },
+  "noSubtitlesFoundYet": {
+    "message": "ለዚህ ርዕስ ገና ምንም የግርጌ ጽሑፍ አልተገኘም።"
+  },
+  "noSubtitlesPlaying": {
+    "message": "ምንም የግርጌ ጽሑፍ እየተጫወተ አይደለም"
+  },
+  "noSubtitlesShowing": {
+    "message": "ምንም የግርጌ ጽሑፍ እየታየ አይደለም።"
+  },
+  "noSubtitlesShowingYet": {
+    "message": "ገና ምንም የግርጌ ጽሑፍ እየታየ አይደለም።"
+  },
+  "noTracksFound": {
+    "message": "ምንም ትራኮች አልተገኙም"
+  },
+  "none": {
+    "message": "ምንም"
+  },
+  "notNow": {
+    "message": "አሁን አይደለም"
+  },
+  "openScene": {
+    "message": "ትዕይንት ክፈት"
+  },
+  "openSettings": {
+    "message": "ቅንብሮችን ክፈት"
+  },
+  "openSupportedSite": {
+    "message": "የሚደገፍ ጣቢያ ይክፈቱ"
+  },
+  "openThisVideoToContinue": {
+    "message": "ለመቀጠል «ይህ ቪዲዮ»ን ይክፈቱ።"
+  },
+  "otherMeaningsAndExamples": {
+    "message": "ሌሎች ትርጉሞች እና ምሳሌዎች"
+  },
+  "otherSites": {
+    "message": "ሌሎች ጣቢያዎች"
+  },
+  "otherSitesNote": {
+    "message": "JIBO በሚያበሩት እያንዳንዱ ጣቢያ ላይ ይሰራል።"
+  },
+  "packDownload": {
+    "message": "አውርድ"
+  },
+  "packDownloading": {
+    "message": "በማውረድ ላይ"
+  },
+  "packReady": {
+    "message": "ዝግጁ"
+  },
+  "packUnavailable": {
+    "message": "አይገኝም"
+  },
+  "pauseAfterEachLine": {
+    "message": "ከእያንዳንዱ መስመር በኋላ አቁም"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "ለመቀጠል የማጫወቻውን የማጫወት ቁልፍ ይጫኑ።"
+  },
+  "pickLearningHint": {
+    "message": "እየተማሩ ያሉትን ቋንቋ ይምረጡ።"
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · የአሳሹ ትርጉም"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · የአሳሹ ትርጉም ቆሟል"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 የግርጌ ጽሑፎች"
+  },
+  "popupNoPlayer": {
+    "message": "በNetflix፣ Prime Video፣ HBO Max፣ Disney+ ወይም YouTube ላይ ቪዲዮ ያጫውቱ። ሲጫን ትሩ ክፍት ከነበረ መጀመሪያ ዳግም ይጫኑት።"
+  },
+  "popupReloadTab": {
+    "message": "የዥረት ትሩን ዳግም ይጫኑና እንደገና ይሞክሩ።"
+  },
+  "popupYourLanguages": {
+    "message": "ቋንቋዎችዎ"
+  },
+  "preparingAi": {
+    "message": "የአሳሹ AIን በማዘጋጀት ላይ…"
+  },
+  "preparingTranslation": {
+    "message": "የአሳሹ ትርጉምን በማዘጋጀት ላይ…"
+  },
+  "pressAKey": {
+    "message": "ቁልፍ ይጫኑ"
+  },
+  "pressKeyForAction": {
+    "message": "ለ«$1» ቁልፍ ይጫኑ።"
+  },
+  "quickChromeTranslation": {
+    "message": "የአሳሹ ትርጉም · $1"
+  },
+  "removeFromMyWords": {
+    "message": "ከየእኔ ቃላት አስወግድ"
+  },
+  "rescan": {
+    "message": "ዳግም ቃኝ"
+  },
+  "resetDefaults": {
+    "message": "ወደ ነባሪ መልስ"
+  },
+  "resetShortcuts": {
+    "message": "አቋራጮችን ዳግም አስጀምር"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "ቋንቋዎችን እንደ ነባሪ አስቀምጥ"
+  },
+  "saveToMyWords": {
+    "message": "ወደ የእኔ ቃላት አስቀምጥ"
+  },
+  "savedClickToRemove": {
+    "message": "ተቀምጧል። ለማስወገድ ጠቅ ያድርጉ።"
+  },
+  "savedOnDate": {
+    "message": "$1 ላይ ተቀምጧል"
+  },
+  "setUpLingo": {
+    "message": "JIBOን ያዋቅሩ"
+  },
+  "shortcutAutoPause": {
+    "message": "ከእያንዳንዱ መስመር በኋላ ራስ-አቁም"
+  },
+  "shortcutFirst": {
+    "message": "መስመር 1ን አሳይ፣ አደብዝዝ ወይም ደብቅ"
+  },
+  "shortcutInvalidKey": {
+    "message": "ያለ ማስተካከያ ቁልፎች ፊደል፣ አሃዝ ወይም ሥርዓተ ነጥብ ይጠቀሙ።"
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 ከ$2 ተዛውሯል፤ ያ አሁን ጠፍቷል።"
+  },
+  "shortcutNext": {
+    "message": "ቀጣይ መስመር"
+  },
+  "shortcutPrevious": {
+    "message": "ቀዳሚ መስመር"
+  },
+  "shortcutRepeat": {
+    "message": "መስመሩን ድገም"
+  },
+  "shortcutSecond": {
+    "message": "መስመር 2ን አሳይ፣ አደብዝዝ ወይም ደብቅ"
+  },
+  "shortcutToggle": {
+    "message": "JIBOን አብራ ወይም አጥፋ"
+  },
+  "shortcutTranscript": {
+    "message": "ግልባጭን አሳይ ወይም ደብቅ"
+  },
+  "shortcutsHint": {
+    "message": "ቁልፍ ይምረጡና አዲስ ይጫኑ። Backspace አቋራጩን ያጠፋል። አቋራጮች የማጫወቻውን የቁልፍ አጠቃቀም ይተካሉ።"
+  },
+  "shortcutsResetDone": {
+    "message": "አቋራጮች ዳግም ተጀምረዋል።"
+  },
+  "startVideoThenRescan": {
+    "message": "ቪዲዮውን ይጀምሩና የግርጌ ጽሑፎችን ዳግም ይቃኙ።"
+  },
+  "stateOffSite": {
+    "message": "ጠፍቷል · $1"
+  },
+  "stateOnSite": {
+    "message": "በርቷል · $1"
+  },
+  "subtitlePreview": {
+    "message": "የግርጌ ጽሑፍ ቅድመ-ዕይታ"
+  },
+  "subtitleSettings": {
+    "message": "የግርጌ ጽሑፍ ቅንብሮች"
+  },
+  "swapLines": {
+    "message": "መስመሮችን ቀያይር"
+  },
+  "tabAppearance": {
+    "message": "መልክ"
+  },
+  "tabGeneral": {
+    "message": "አጠቃላይ"
+  },
+  "tabShortcuts": {
+    "message": "አቋራጮች"
+  },
+  "tabThisVideo": {
+    "message": "ይህ ቪዲዮ"
+  },
+  "titleHasNoSubtitles": {
+    "message": "ይህ ርዕስ የ$1 የግርጌ ጽሑፎች የሉትም።"
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "ይህ ርዕስ የ$1 የግርጌ ጽሑፎች የሉትም። አሳሹ በዚህ መሣሪያ ላይ መተርጎም ይችላል።"
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "ይህ ርዕስ የ$1 የግርጌ ጽሑፎች የሉትም፣ እና አሳሹ እዚህ ወደ እሱ መተርጎም አይችልም።"
+  },
+  "toastChooseLanguages": {
+    "message": "JIBO የሚያሳያቸውን ቋንቋዎች ይምረጡ።"
+  },
+  "toastLineBlurred": {
+    "message": "መስመር $1: ደብዛዛ"
+  },
+  "toastLineHidden": {
+    "message": "መስመር $1: ተደብቋል"
+  },
+  "toastLineShown": {
+    "message": "መስመር $1: ታይቷል"
+  },
+  "transcript": {
+    "message": "ግልባጭ"
+  },
+  "transcriptEmpty": {
+    "message": "የዚህን ርዕስ መስመሮች ለማየት JIBOን ያብሩ።"
+  },
+  "translateAction": {
+    "message": "ተርጉም"
+  },
+  "translateFrom": {
+    "message": "መተርጎም ከ"
+  },
+  "translateInto": {
+    "message": "መተርጎም ወደ"
+  },
+  "translateTo": {
+    "message": "ወደ $1 ተርጉም"
+  },
+  "translateToUnavailable": {
+    "message": "ወደ $1 ተርጉም · አይገኝም"
+  },
+  "translateWithChrome": {
+    "message": "በአሳሹ ተርጉም…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "የግርጌ ጽሑፍ ትራኩን በመተርጎም ላይ…"
+  },
+  "translatorDownloadHint": {
+    "message": "አንድ ጥንድ ለመጀመሪያ ጊዜ ሲጠቀሙ አሳሹ የቋንቋ ጥቅል ሊያወርድ ይችላል።"
+  },
+  "translatorNoTarget": {
+    "message": "አሳሹ በዚህ መሣሪያ ላይ ለዚህ ምንጭ የሚገኝ ዒላማ የለውም።"
+  },
+  "translatorUnavailable": {
+    "message": "የአሳሹ አብሮገነብ ተርጓሚ እዚህ አይገኝም። የዴስክቶፕ አሳሹ ወይም ከዚያ በላይ ይጠቀሙ።"
+  },
+  "tryAgain": {
+    "message": "እንደገና ሞክር"
+  },
+  "turnLingoOff": {
+    "message": "JIBOን አጥፋ"
+  },
+  "turnLingoOn": {
+    "message": "JIBOን አብራ"
+  },
+  "turnOn": {
+    "message": "አብራ"
+  },
+  "turnOnFor": {
+    "message": "አብራ ለ"
+  },
+  "turnOnForSite": {
+    "message": "ለ$1 አብራ"
+  },
+  "turnOnLingo": {
+    "message": "JIBOን አብራ"
+  },
+  "unspecifiedLanguage": {
+    "message": "ያልተገለጸ ቋንቋ"
+  },
+  "useDefaults": {
+    "message": "ነባሪዎችን ተጠቀም"
+  },
+  "useProviderTracks": {
+    "message": "የአቅራቢ ትራኮችን ተጠቀም"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "አደብዝዝ"
+  },
+  "visHide": {
+    "message": "ደብቅ"
+  },
+  "visShow": {
+    "message": "አሳይ"
+  },
+  "waitingForTracks": {
+    "message": "ትራኮችን በመጠበቅ ላይ…"
+  },
+  "weightBold": {
+    "message": "ደማቅ"
+  },
+  "weightRegular": {
+    "message": "መደበኛ"
+  },
+  "weightSemibold": {
+    "message": "ከፊል ደማቅ"
+  },
+  "welcomeBody": {
+    "message": "የሚማሩትን ቋንቋ እና የራስዎን ይምረጡ። JIBO በ$1 እና በሚደግፋቸው ሌሎች ጣቢያዎች ላይ ሁለቱንም መስመሮች ያሳያል።"
+  },
+  "welcomeHeading": {
+    "message": "ሁለት የግርጌ ጽሑፎች በአንድ ጊዜ"
+  },
+  "wordCard": {
+    "message": "የቃል ካርድ"
+  },
+  "wordCardAiNotice": {
+    "message": "በመሣሪያ ላይ ባለው የአሳሹ AI የተጻፈ። ስህተት ሊኖረው ይችላል።"
+  },
+  "wordCardTextSize": {
+    "message": "የጽሑፍ መጠን"
+  },
+  "wordCards": {
+    "message": "የቃላት ካርዶች"
+  },
+  "wordCardsHint": {
+    "message": "ለአፍታ ያቁሙና ጠቋሚውን በመስመር 1 ላይ ባለ ቃል ላይ ያሳርፉ።"
+  },
+  "wordCountMany": {
+    "message": "$1 ቃላት"
+  },
+  "wordCountOne": {
+    "message": "1 ቃል"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "ለመጀመሪያ ጊዜ ካርድ ሲከፍቱ አሳሹ የሚያስፈልገውን ያወርዳል።"
+  },
+  "wordsEmpty": {
+    "message": "ገና የተቀመጡ ቃላት የሉም። ቪዲዮ ያቁሙ፣ ጠቋሚውን በመስመር 1 ቃል ላይ ያሳርፉ እና በካርዱ ላይ ☆ ይምረጡ።"
+  },
+  "wordsLanguageAria": {
+    "message": "ቋንቋ"
+  },
+  "wordsNotAvailableFor": {
+    "message": "ለ$1 አይገኝም። $2"
+  },
+  "wordsPageTitle": {
+    "message": "የእኔ ቃላት · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "የተቀመጡ ቃላትን ፈልግ"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "ቃላትን፣ ትርጉሞችን እና ዓረፍተ ነገሮችን ፈልግ"
+  },
+  "wordsSupportedHint": {
+    "message": "መስመር 1 $1 ሲሆን ይሰራል።"
+  },
+  "wordsUntranslatable": {
+    "message": "አሳሹ በዚህ መሣሪያ ላይ ካርዶችን ወደ $1 መተርጎም አይችልም።"
+  },
+  "writingExamples": {
+    "message": "ምሳሌዎችን በመጻፍ ላይ…"
+  },
+  "yourNote": {
+    "message": "የእርስዎ ማስታወሻ"
+  }
+}

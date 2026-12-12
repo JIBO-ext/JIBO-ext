@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "అన్ని భాషలు"
+  },
+  "allSettings": {
+    "message": "అన్ని సెట్టింగ్‌లు"
+  },
+  "alsoMeans": {
+    "message": "ఇతర అర్థాలు"
+  },
+  "appearanceBackdrop": {
+    "message": "నేపథ్య అపారదర్శకత"
+  },
+  "appearanceEdge": {
+    "message": "టెక్స్ట్ అంచు"
+  },
+  "appearanceFirstColor": {
+    "message": "మొదటి వరుస రంగు"
+  },
+  "appearanceFirstSize": {
+    "message": "మొదటి వరుస పరిమాణం"
+  },
+  "appearanceFont": {
+    "message": "ఫాంట్ రకం"
+  },
+  "appearanceGap": {
+    "message": "వరుసల మధ్య ఖాళీ"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "మొదటి వరుస"
+  },
+  "appearanceGroupPlacement": {
+    "message": "స్థానం మరియు కాంట్రాస్ట్"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "రెండవ వరుస"
+  },
+  "appearanceGroupTypography": {
+    "message": "టైపోగ్రఫీ"
+  },
+  "appearanceOffset": {
+    "message": "కింది నుండి దూరం"
+  },
+  "appearanceResetDone": {
+    "message": "రూపం డిఫాల్ట్‌లకు రీసెట్ చేయబడింది."
+  },
+  "appearanceSecondColor": {
+    "message": "రెండవ వరుస రంగు"
+  },
+  "appearanceSecondSize": {
+    "message": "రెండవ వరుస పరిమాణం"
+  },
+  "appearanceWeight": {
+    "message": "ఫాంట్ మందం"
+  },
+  "applyFont": {
+    "message": "వర్తింపజేయి"
+  },
+  "applyToThisVideo": {
+    "message": "ఈ వీడియోకు వర్తింపజేయండి"
+  },
+  "autoPauseOff": {
+    "message": "స్వయంచాలక పాజ్ ఆఫ్"
+  },
+  "autoPauseOn": {
+    "message": "స్వయంచాలక పాజ్ ఆన్"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "ఇన్‌స్టాల్ చేసినవి చూడు"
+  },
+  "cardDownloadPrompt": {
+    "message": "ఈ కంప్యూటర్‌లో బ్రౌజర్ AI ద్వారా పద కార్డులు రాయబడతాయి. దీనికి ఒకసారి డౌన్‌లోడ్ అవసరం."
+  },
+  "cardNoteMissing": {
+    "message": "పద కార్డులకు కంప్యూటర్‌లో బ్రౌజర్ లేదా కొత్తది అవసరం."
+  },
+  "cardNoteUnavailable": {
+    "message": "బ్రౌజర్ పరికర AI ఇక్కడ పని చేయదు. దీనికి దాదాపు 22 GB ఖాళీ స్థలం మరియు కొత్త గ్రాఫిక్స్ కార్డ్ లేదా 16 GB మెమరీ అవసరం."
+  },
+  "cardNoteUnsupported": {
+    "message": "ఈ భాషకు పద కార్డులు అందుబాటులో లేవు."
+  },
+  "cardUntranslatable": {
+    "message": "ఈ పరికరంలో బ్రౌజర్ కార్డులను $1 లోకి అనువదించలేదు. సాధారణంలో వేరే భాషను ఎంచుకోండి."
+  },
+  "checkingLanguagePacks": {
+    "message": "ఈ పరికరంలో భాషా ప్యాక్‌లను తనిఖీ చేస్తోంది…"
+  },
+  "chooseLanguage": {
+    "message": "భాషను ఎంచుకోండి"
+  },
+  "chooseLanguages": {
+    "message": "భాషలను ఎంచుకోండి"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "సెట్టింగ్‌లలో మీ భాషలను ఎంచుకోండి."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "ఈ వీడియోకు ఉపశీర్షికలను ఎంచుకోండి"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "వీడియోకు ట్రాక్ లేనప్పుడు బ్రౌజర్ ఈ పరికరంలో వరుస 2ని అనువదిస్తుంది."
+  },
+  "closeSettings": {
+    "message": "సెట్టింగ్‌లను మూసివేయండి"
+  },
+  "closeTranscript": {
+    "message": "ట్రాన్స్‌క్రిప్ట్‌ను మూసివేయండి"
+  },
+  "closeWordCard": {
+    "message": "పద కార్డును మూసివేయండి"
+  },
+  "colExamples": {
+    "message": "ఉదాహరణలు"
+  },
+  "colForm": {
+    "message": "రూపం"
+  },
+  "colLanguage": {
+    "message": "భాష"
+  },
+  "colLink": {
+    "message": "లింక్"
+  },
+  "colMeaning": {
+    "message": "అర్థం"
+  },
+  "colMyNote": {
+    "message": "నా గమనిక"
+  },
+  "colOtherMeanings": {
+    "message": "ఇతర అర్థాలు"
+  },
+  "colPartOfSpeech": {
+    "message": "భాషా భాగం"
+  },
+  "colReading": {
+    "message": "ఉచ్చారణ"
+  },
+  "colSaved": {
+    "message": "సేవ్ చేయబడింది"
+  },
+  "colSentence": {
+    "message": "వాక్యం"
+  },
+  "colSentenceTranslation": {
+    "message": "వాక్య అనువాదం"
+  },
+  "colSource": {
+    "message": "మూలం"
+  },
+  "colUsage": {
+    "message": "వినియోగం"
+  },
+  "colWord": {
+    "message": "పదం"
+  },
+  "confirmDeleteAll": {
+    "message": "సేవ్ చేసిన మొత్తం $1 పదాలను తొలగించాలా? దీనిని రద్దు చేయలేరు."
+  },
+  "customSelectionNote": {
+    "message": "ఈ వీడియో అనుకూల ఎంపికను ఉపయోగిస్తుంది మరియు ఈ భాషలను విస్మరిస్తుంది."
+  },
+  "defaultLanguages": {
+    "message": "డిఫాల్ట్ భాషలు"
+  },
+  "defaultLanguagesSaved": {
+    "message": "డిఫాల్ట్ భాషలు సేవ్ చేయబడ్డాయి."
+  },
+  "deleteAll": {
+    "message": "అన్నీ తొలగించండి"
+  },
+  "deleteWord": {
+    "message": "తొలగించండి"
+  },
+  "deleteWordAria": {
+    "message": "$1ని తొలగించండి"
+  },
+  "deletedWords": {
+    "message": "$1 పదాలు తొలగించబడ్డాయి."
+  },
+  "dismiss": {
+    "message": "తీసివేయండి"
+  },
+  "done": {
+    "message": "పూర్తయింది"
+  },
+  "download": {
+    "message": "డౌన్‌లోడ్"
+  },
+  "downloadingAiModel": {
+    "message": "బ్రౌజర్ AI మోడల్ డౌన్‌లోడ్ అవుతోంది · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "భాషా ప్యాక్ డౌన్‌లోడ్ అవుతోంది · $1%"
+  },
+  "edgeOutline": {
+    "message": "అవుట్‌లైన్"
+  },
+  "edgeShadow": {
+    "message": "నీడ"
+  },
+  "errAppearanceStorage": {
+    "message": "బ్రౌజర్ మీ ఉపశీర్షిక రూపాన్ని సేవ్ చేయలేకపోయింది లేదా లోడ్ చేయలేకపోయింది."
+  },
+  "errDeleteAll": {
+    "message": "బ్రౌజర్ పదాలను తొలగించలేకపోయింది."
+  },
+  "errDeleteWord": {
+    "message": "బ్రౌజర్ ఈ పదాన్ని తొలగించలేకపోయింది."
+  },
+  "errDownloadAiModel": {
+    "message": "బ్రౌజర్ తన AI మోడల్‌ను డౌన్‌లోడ్ చేయలేకపోయింది. మీ కనెక్షన్ మరియు ఖాళీ స్థలాన్ని తనిఖీ చేయండి."
+  },
+  "errLoadGoogleFont": {
+    "message": "Google ఫాంట్ “$1” లోడ్ కాలేదు. స్పెల్లింగ్ తనిఖీ చేయండి."
+  },
+  "errLoadSubtitles": {
+    "message": "ఈ ఉపశీర్షికలను లోడ్ చేయలేకపోయింది. మళ్లీ స్కాన్ చేసి ప్రయత్నించండి."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "బ్రౌజర్ ఇక్కడ ఇన్‌స్టాల్ చేసిన ఫాంట్‌లను జాబితా చేయలేకపోయింది. పైన ఫాంట్ పేరు టైప్ చేయండి."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "బ్రౌజర్ మీ డిఫాల్ట్ భాషలను సేవ్ చేయలేకపోయింది."
+  },
+  "errSaveNote": {
+    "message": "బ్రౌజర్ ఈ గమనికను సేవ్ చేయలేకపోయింది."
+  },
+  "errSaveSetting": {
+    "message": "బ్రౌజర్ ఈ సెట్టింగ్‌ను సేవ్ చేయలేకపోయింది."
+  },
+  "errSaveShortcut": {
+    "message": "బ్రౌజర్ మీ షార్ట్‌కట్ సెట్టింగ్‌ను సేవ్ చేయలేకపోయింది."
+  },
+  "errSaveWord": {
+    "message": "బ్రౌజర్ ఈ పదాన్ని సేవ్ చేయలేకపోయింది."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "సబ్‌టైటిల్ పత్రం చాలా పెద్దదిగా ఉంది."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "ఈ సబ్‌టైటిల్ సర్వర్‌కు ప్లేయర్ ద్వారా యాక్సెస్ అవసరం."
+  },
+  "errSubtitleServerStatus": {
+    "message": "సబ్‌టైటిల్ సర్వర్ $1 ని తిరిగి ఇచ్చింది."
+  },
+  "errWriteCard": {
+    "message": "బ్రౌజర్ ఈ కార్డును రాయలేకపోయింది."
+  },
+  "examples": {
+    "message": "ఉదాహరణలు"
+  },
+  "exportAnki": {
+    "message": "Anki కోసం ఎగుమతి (TSV)"
+  },
+  "exportCsv": {
+    "message": "CSV ఎగుమతి"
+  },
+  "exportedMany": {
+    "message": "$1 పదాలు ఎగుమతి చేయబడ్డాయి."
+  },
+  "exportedOne": {
+    "message": "1 పదం ఎగుమతి చేయబడింది."
+  },
+  "extActionTitle": {
+    "message": "JIBO: ఆన్ చేసి మీ భాషలను ఎంచుకోండి"
+  },
+  "extDescription": {
+    "message": "Netflix, YouTube, Prime, Disney+ & HBO Max లో డ్యూయల్ సబ్‌టైటిల్స్, వర్డ్ కార్డ్స్, Anki & కస్టమ్ ఫాంట్‌లతో భాష నేర్చుకోండి."
+  },
+  "extName": {
+    "message": "JIBO · ద్విభాషా ఉపశీర్షికలు"
+  },
+  "fontDefault": {
+    "message": "డిఫాల్ట్"
+  },
+  "fontGoogle": {
+    "message": "Google ఫాంట్…"
+  },
+  "fontLocal": {
+    "message": "స్థానిక ఫాంట్…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "సిస్టమ్"
+  },
+  "googleFontLabel": {
+    "message": "Google ఫాంట్ పేరు"
+  },
+  "googleFontPlaceholder": {
+    "message": "ఉదా. Huninn, Noto Sans Telugu, Inter"
+  },
+  "keyOff": {
+    "message": "ఆఫ్"
+  },
+  "keyboardShortcuts": {
+    "message": "కీబోర్డ్ షార్ట్‌కట్‌లు"
+  },
+  "keyboardShortcutsHint": {
+    "message": "అన్ని షార్ట్‌కట్‌లను ఆఫ్ చేసి, కేటాయించిన కీలను ఉంచండి."
+  },
+  "keysWhileTitlePlays": {
+    "message": "వీడియో ప్లే అవుతున్నప్పుడు కీలు"
+  },
+  "langTaigi": {
+    "message": "టైగి"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · అనువదించబడింది"
+  },
+  "learningLanguage": {
+    "message": "నేర్చుకుంటున్న భాష"
+  },
+  "learningLanguageLine1": {
+    "message": "నేర్చుకుంటున్న భాష · వరుస 1"
+  },
+  "line1": {
+    "message": "వరుస 1"
+  },
+  "line2": {
+    "message": "వరుస 2"
+  },
+  "lineVisibility": {
+    "message": "వరుస దృశ్యమానత"
+  },
+  "lingoIsOffOn": {
+    "message": "$1 లో JIBO ఆఫ్‌లో ఉంది"
+  },
+  "lingoIsOn": {
+    "message": "JIBO ఆన్‌లో ఉంది"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO ఆన్‌లో ఉంది. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO ఆఫ్"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO ఆఫ్ · మళ్లీ ఆన్ చేయడానికి $1 నొక్కండి"
+  },
+  "lingoOn": {
+    "message": "JIBO ఆన్"
+  },
+  "lingoOnSite": {
+    "message": "$1 లో JIBO"
+  },
+  "lingoOptions": {
+    "message": "JIBO ఎంపికలు"
+  },
+  "lingoSettings": {
+    "message": "JIBO సెట్టింగ్‌లు"
+  },
+  "loadedFont": {
+    "message": "$1 లోడ్ అయింది."
+  },
+  "loadingFont": {
+    "message": "$1 ఫాంట్ లోడ్ అవుతోంది…"
+  },
+  "loadingSubtitles": {
+    "message": "ఉపశీర్షికలు లోడ్ అవుతున్నాయి…"
+  },
+  "localFontLabel": {
+    "message": "ఇన్‌స్టాల్ చేసిన ఫాంట్ పేరు"
+  },
+  "localFontPlaceholder": {
+    "message": "ఉదా. Arial, Gautami, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "$1 ఇన్‌స్టాల్ చేసిన ఫాంట్‌లు కనుగొనబడ్డాయి."
+  },
+  "lookingUp": {
+    "message": "వెతుకుతోంది…"
+  },
+  "modeCustomTab": {
+    "message": "అనుకూలం, ఈ ట్యాబ్‌లో మునుపటి నుండి"
+  },
+  "modeCustomThisVideo": {
+    "message": "ఈ వీడియో కోసం అనుకూలం"
+  },
+  "modeFollowingDefaults": {
+    "message": "డిఫాల్ట్‌లను అనుసరిస్తోంది"
+  },
+  "moreSettings": {
+    "message": "మరిన్ని సెట్టింగ్‌లు"
+  },
+  "myWords": {
+    "message": "నా పదాలు"
+  },
+  "nativeLanguage": {
+    "message": "మాతృభాష"
+  },
+  "nativeLanguageLine2": {
+    "message": "మాతృభాష · వరుస 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix సీక్‌ను అంగీకరించలేదు. ప్లేయర్ నియంత్రణలను ఉపయోగించండి."
+  },
+  "noReadableSubtitles": {
+    "message": "ఈ వీడియోలో చదవగల ఉపశీర్షికలు లేవు."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "ఈ వీడియోకు ఇంకా ఉపశీర్షికలు కనబడలేదు."
+  },
+  "noSubtitlesPlaying": {
+    "message": "ఉపశీర్షికలు ఏవీ ప్లే కావడం లేదు"
+  },
+  "noSubtitlesShowing": {
+    "message": "ఉపశీర్షికలు ఏవీ కనిపించడం లేదు."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "ఇంకా ఉపశీర్షికలు కనిపించడం లేదు."
+  },
+  "noTracksFound": {
+    "message": "ట్రాక్‌లు కనబడలేదు"
+  },
+  "none": {
+    "message": "ఏదీ లేదు"
+  },
+  "notNow": {
+    "message": "ఇప్పుడు కాదు"
+  },
+  "openScene": {
+    "message": "సన్నివేశాన్ని తెరవండి"
+  },
+  "openSettings": {
+    "message": "సెట్టింగ్‌లను తెరవండి"
+  },
+  "openSupportedSite": {
+    "message": "మద్దతు ఉన్న సైట్‌ను తెరవండి"
+  },
+  "openThisVideoToContinue": {
+    "message": "కొనసాగించడానికి ఈ వీడియోను తెరవండి."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "ఇతర అర్థాలు మరియు ఉదాహరణలు"
+  },
+  "otherSites": {
+    "message": "ఇతర సైట్‌లు"
+  },
+  "otherSitesNote": {
+    "message": "మీరు ఆన్ చేసే ప్రతి సైట్‌లో JIBO పనిచేస్తుంది."
+  },
+  "packDownload": {
+    "message": "డౌన్‌లోడ్"
+  },
+  "packDownloading": {
+    "message": "డౌన్‌లోడ్ అవుతోంది"
+  },
+  "packReady": {
+    "message": "సిద్ధం"
+  },
+  "packUnavailable": {
+    "message": "అందుబాటులో లేదు"
+  },
+  "pauseAfterEachLine": {
+    "message": "ప్రతి వరుస తర్వాత పాజ్ చేయండి"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "కొనసాగించడానికి ప్లేయర్ ప్లే కీని నొక్కండి."
+  },
+  "pickLearningHint": {
+    "message": "మీరు నేర్చుకుంటున్న భాషను ఎంచుకోండి."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · బ్రౌజర్ అనువాదం"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · బ్రౌజర్ అనువాదం ఆగింది"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 ఉపశీర్షికలు"
+  },
+  "popupNoPlayer": {
+    "message": "Netflix, Prime Video, HBO Max, Disney+ లేదా YouTube లో వీడియో ప్లే చేయండి. ఇన్‌స్టాలేషన్ సమయంలో ట్యాబ్ తెరిచి ఉంటే ముందుగా రీలోడ్ చేయండి."
+  },
+  "popupReloadTab": {
+    "message": "స్ట్రీమింగ్ ట్యాబ్‌ను రీలోడ్ చేసి మళ్లీ ప్రయత్నించండి."
+  },
+  "popupYourLanguages": {
+    "message": "మీ భాషలు"
+  },
+  "preparingAi": {
+    "message": "బ్రౌజర్ AI సిద్ధమవుతోంది…"
+  },
+  "preparingTranslation": {
+    "message": "బ్రౌజర్ అనువాదం సిద్ధమవుతోంది…"
+  },
+  "pressAKey": {
+    "message": "ఒక కీని నొక్కండి"
+  },
+  "pressKeyForAction": {
+    "message": "$1 కోసం కీని నొక్కండి."
+  },
+  "quickChromeTranslation": {
+    "message": "బ్రౌజర్ అనువాదం · $1"
+  },
+  "removeFromMyWords": {
+    "message": "నా పదాల నుండి తీసివేయండి"
+  },
+  "rescan": {
+    "message": "మళ్లీ స్కాన్"
+  },
+  "resetDefaults": {
+    "message": "డిఫాల్ట్‌లకు రీసెట్"
+  },
+  "resetShortcuts": {
+    "message": "షార్ట్‌కట్‌లను రీసెట్ చేయండి"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "భాషలను డిఫాల్ట్‌లుగా సేవ్ చేయండి"
+  },
+  "saveToMyWords": {
+    "message": "నా పదాలలో సేవ్ చేయండి"
+  },
+  "savedClickToRemove": {
+    "message": "సేవ్ చేయబడింది. తీసివేయడానికి క్లిక్ చేయండి."
+  },
+  "savedOnDate": {
+    "message": "$1 న సేవ్ చేయబడింది"
+  },
+  "setUpLingo": {
+    "message": "JIBO సెట్ చేయండి"
+  },
+  "shortcutAutoPause": {
+    "message": "ప్రతి వరుస తర్వాత స్వయంచాలక పాజ్"
+  },
+  "shortcutFirst": {
+    "message": "వరుస 1ని చూపు, బ్లర్ లేదా దాచు"
+  },
+  "shortcutInvalidKey": {
+    "message": "మాడిఫైయర్లు లేకుండా అక్షరం, అంకె లేదా విరామచిహ్న కీని ఉపయోగించండి."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 అనేది $2 నుండి మార్చబడింది, అది ఇప్పుడు ఆఫ్‌లో ఉంది."
+  },
+  "shortcutNext": {
+    "message": "తదుపరి వరుస"
+  },
+  "shortcutPrevious": {
+    "message": "మునుపటి వరుస"
+  },
+  "shortcutRepeat": {
+    "message": "వరుసను పునరావృతం చేయండి"
+  },
+  "shortcutSecond": {
+    "message": "వరుస 2ని చూపు, బ్లర్ లేదా దాచు"
+  },
+  "shortcutToggle": {
+    "message": "JIBO ఆన్ లేదా ఆఫ్ చేయండి"
+  },
+  "shortcutTranscript": {
+    "message": "ట్రాన్స్‌క్రిప్ట్ చూపు లేదా దాచు"
+  },
+  "shortcutsHint": {
+    "message": "ఒక కీని ఎంచుకుని కొత్తది నొక్కండి. Backspace షార్ట్‌కట్‌ను ఆఫ్ చేస్తుంది. షార్ట్‌కట్‌లు ప్లేయర్ కీలను భర్తీ చేస్తాయి."
+  },
+  "shortcutsResetDone": {
+    "message": "షార్ట్‌కట్‌లు రీసెట్ చేయబడ్డాయి."
+  },
+  "startVideoThenRescan": {
+    "message": "వీడియోను ప్రారంభించి, ఉపశీర్షికల కోసం మళ్లీ స్కాన్ చేయండి."
+  },
+  "stateOffSite": {
+    "message": "ఆఫ్ · $1"
+  },
+  "stateOnSite": {
+    "message": "ఆన్ · $1"
+  },
+  "subtitlePreview": {
+    "message": "ఉపశీర్షిక పరిదృశ్యం"
+  },
+  "subtitleSettings": {
+    "message": "ఉపశీర్షిక సెట్టింగ్‌లు"
+  },
+  "swapLines": {
+    "message": "వరుసలను మార్చండి"
+  },
+  "tabAppearance": {
+    "message": "రూపం"
+  },
+  "tabGeneral": {
+    "message": "సాధారణం"
+  },
+  "tabShortcuts": {
+    "message": "షార్ట్‌కట్‌లు"
+  },
+  "tabThisVideo": {
+    "message": "ఈ వీడియో"
+  },
+  "titleHasNoSubtitles": {
+    "message": "ఈ వీడియోకు $1 ఉపశీర్షికలు లేవు."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "ఈ వీడియోకు $1 ఉపశీర్షికలు లేవు. బ్రౌజర్ వాటిని ఈ పరికరంలో అనువదించగలదు."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "ఈ వీడియోకు $1 ఉపశీర్షికలు లేవు, మరియు బ్రౌజర్ ఇక్కడ దానిలోకి అనువదించలేదు."
+  },
+  "toastChooseLanguages": {
+    "message": "JIBO చూపించాల్సిన భాషలను ఎంచుకోండి."
+  },
+  "toastLineBlurred": {
+    "message": "వరుస $1: బ్లర్ చేయబడింది"
+  },
+  "toastLineHidden": {
+    "message": "వరుస $1: దాచబడింది"
+  },
+  "toastLineShown": {
+    "message": "వరుస $1: చూపబడింది"
+  },
+  "transcript": {
+    "message": "ట్రాన్స్‌క్రిప్ట్"
+  },
+  "transcriptEmpty": {
+    "message": "ఈ వీడియో వరుసలను చూడటానికి JIBO ఆన్ చేయండి."
+  },
+  "translateAction": {
+    "message": "అనువదించు"
+  },
+  "translateFrom": {
+    "message": "దీని నుండి అనువదించు"
+  },
+  "translateInto": {
+    "message": "దీనిలోకి అనువదించు"
+  },
+  "translateTo": {
+    "message": "$1 లోకి అనువదించు"
+  },
+  "translateToUnavailable": {
+    "message": "$1 లోకి అనువదించు · అందుబాటులో లేదు"
+  },
+  "translateWithChrome": {
+    "message": "బ్రౌజర్ తో అనువదించు…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "ఉపశీర్షిక ట్రాక్ అనువదించబడుతోంది…"
+  },
+  "translatorDownloadHint": {
+    "message": "మీరు ఒక జంటను మొదటిసారి ఉపయోగించినప్పుడు బ్రౌజర్ భాషా ప్యాక్‌ను డౌన్‌లోడ్ చేయవచ్చు."
+  },
+  "translatorNoTarget": {
+    "message": "ఈ పరికరంలో ఈ మూలానికి బ్రౌజర్ వద్ద లక్ష్య భాష లేదు."
+  },
+  "translatorUnavailable": {
+    "message": "బ్రౌజర్ అంతర్నిర్మిత అనువాదకుడు ఇక్కడ అందుబాటులో లేదు. డెస్క్‌టాప్ బ్రౌజర్ లేదా కొత్తది ఉపయోగించండి."
+  },
+  "tryAgain": {
+    "message": "మళ్లీ ప్రయత్నించండి"
+  },
+  "turnLingoOff": {
+    "message": "JIBO ఆఫ్ చేయండి"
+  },
+  "turnLingoOn": {
+    "message": "JIBO ఆన్ చేయండి"
+  },
+  "turnOn": {
+    "message": "ఆన్ చేయండి"
+  },
+  "turnOnFor": {
+    "message": "వీటికి ఆన్ చేయండి"
+  },
+  "turnOnForSite": {
+    "message": "$1 కోసం ఆన్ చేయండి"
+  },
+  "turnOnLingo": {
+    "message": "JIBO ఆన్ చేయండి"
+  },
+  "unspecifiedLanguage": {
+    "message": "పేర్కొనని భాష"
+  },
+  "useDefaults": {
+    "message": "డిఫాల్ట్‌లు వాడండి"
+  },
+  "useProviderTracks": {
+    "message": "ప్రొవైడర్ ట్రాక్‌లు వాడండి"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "బ్లర్"
+  },
+  "visHide": {
+    "message": "దాచు"
+  },
+  "visShow": {
+    "message": "చూపు"
+  },
+  "waitingForTracks": {
+    "message": "ట్రాక్‌ల కోసం వేచి ఉంది…"
+  },
+  "weightBold": {
+    "message": "బోల్డ్"
+  },
+  "weightRegular": {
+    "message": "సాధారణ"
+  },
+  "weightSemibold": {
+    "message": "సెమీబోల్డ్"
+  },
+  "welcomeBody": {
+    "message": "మీరు నేర్చుకుంటున్న భాషను మరియు మీ భాషను ఎంచుకోండి. JIBO $1 మరియు మద్దతు ఉన్న ఇతర సైట్‌లలో రెండు వరుసలను చూపుతుంది."
+  },
+  "welcomeHeading": {
+    "message": "ఒకేసారి రెండు ఉపశీర్షికలు"
+  },
+  "wordCard": {
+    "message": "పద కార్డు"
+  },
+  "wordCardAiNotice": {
+    "message": "బ్రౌజర్ పరికర AI ద్వారా రాయబడింది. తప్పులు ఉండవచ్చు."
+  },
+  "wordCardTextSize": {
+    "message": "వచన పరిమాణం"
+  },
+  "wordCards": {
+    "message": "పద కార్డులు"
+  },
+  "wordCardsHint": {
+    "message": "పాజ్ చేసి, వరుస 1 లోని పదంపై పాయింటర్ ఉంచండి."
+  },
+  "wordCountMany": {
+    "message": "$1 పదాలు"
+  },
+  "wordCountOne": {
+    "message": "1 పదం"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "మీరు మొదటిసారి కార్డు తెరిచినప్పుడు బ్రౌజర్ అవసరమైన వాటిని డౌన్‌లోడ్ చేస్తుంది."
+  },
+  "wordsEmpty": {
+    "message": "ఇంకా సేవ్ చేసిన పదాలు లేవు. వీడియోను పాజ్ చేసి, వరుస 1 లోని పదంపై పాయింటర్ ఉంచి, దాని కార్డుపై ☆ ఎంచుకోండి."
+  },
+  "wordsLanguageAria": {
+    "message": "భాష"
+  },
+  "wordsNotAvailableFor": {
+    "message": "$1 కోసం అందుబాటులో లేదు. $2"
+  },
+  "wordsPageTitle": {
+    "message": "నా పదాలు · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "సేవ్ చేసిన పదాలను వెతకండి"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "పదాలు, అర్థాలు మరియు వాక్యాలను వెతకండి"
+  },
+  "wordsSupportedHint": {
+    "message": "వరుస 1 $1 అయినప్పుడు పనిచేస్తుంది."
+  },
+  "wordsUntranslatable": {
+    "message": "ఈ పరికరంలో బ్రౌజర్ కార్డులను $1 లోకి అనువదించలేదు."
+  },
+  "writingExamples": {
+    "message": "ఉదాహరణలు రాస్తోంది…"
+  },
+  "yourNote": {
+    "message": "మీ గమనిక"
+  }
+}

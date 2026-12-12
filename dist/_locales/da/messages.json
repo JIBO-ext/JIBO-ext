@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Alle sprog"
+  },
+  "allSettings": {
+    "message": "Alle indstillinger"
+  },
+  "alsoMeans": {
+    "message": "Betyder også"
+  },
+  "appearanceBackdrop": {
+    "message": "Baggrundens opacitet"
+  },
+  "appearanceEdge": {
+    "message": "Tekstkant"
+  },
+  "appearanceFirstColor": {
+    "message": "Farve på 1. linje"
+  },
+  "appearanceFirstSize": {
+    "message": "Størrelse på 1. linje"
+  },
+  "appearanceFont": {
+    "message": "Skrifttype"
+  },
+  "appearanceGap": {
+    "message": "Afstand mellem linjer"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Første linje"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Placering og kontrast"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Anden linje"
+  },
+  "appearanceGroupTypography": {
+    "message": "Typografi"
+  },
+  "appearanceOffset": {
+    "message": "Afstand fra bunden"
+  },
+  "appearanceResetDone": {
+    "message": "Udseende nulstillet til standard."
+  },
+  "appearanceSecondColor": {
+    "message": "Farve på 2. linje"
+  },
+  "appearanceSecondSize": {
+    "message": "Størrelse på 2. linje"
+  },
+  "appearanceWeight": {
+    "message": "Skriftvægt"
+  },
+  "applyFont": {
+    "message": "Anvend"
+  },
+  "applyToThisVideo": {
+    "message": "Anvend på denne video"
+  },
+  "autoPauseOff": {
+    "message": "Autopause fra"
+  },
+  "autoPauseOn": {
+    "message": "Autopause til"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Gennemse installerede"
+  },
+  "cardDownloadPrompt": {
+    "message": "Ordkort skrives af browseren AI på denne computer. Det kræver én download."
+  },
+  "cardNoteMissing": {
+    "message": "Ordkort kræver browseren eller nyere på en computer."
+  },
+  "cardNoteUnavailable": {
+    "message": "browseren indbyggede AI kan ikke køre her. Den kræver ca. 22 GB ledig diskplads og et nyere grafikkort eller 16 GB hukommelse."
+  },
+  "cardNoteUnsupported": {
+    "message": "Ordkort er ikke tilgængelige for dette sprog."
+  },
+  "cardUntranslatable": {
+    "message": "browseren kan ikke oversætte kort til $1 på denne enhed. Vælg et andet sprog under Generelt."
+  },
+  "checkingLanguagePacks": {
+    "message": "Tjekker sprogpakker på denne enhed…"
+  },
+  "chooseLanguage": {
+    "message": "Vælg et sprog"
+  },
+  "chooseLanguages": {
+    "message": "Vælg sprog"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Vælg dine sprog i indstillingerne."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Vælg undertekster til denne video"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "browseren oversætter linje 2 på denne enhed, når en titel mangler et spor til det."
+  },
+  "closeSettings": {
+    "message": "Luk indstillinger"
+  },
+  "closeTranscript": {
+    "message": "Luk udskrift"
+  },
+  "closeWordCard": {
+    "message": "Luk ordkort"
+  },
+  "colExamples": {
+    "message": "Eksempler"
+  },
+  "colForm": {
+    "message": "Form"
+  },
+  "colLanguage": {
+    "message": "Sprog"
+  },
+  "colLink": {
+    "message": "Link"
+  },
+  "colMeaning": {
+    "message": "Betydning"
+  },
+  "colMyNote": {
+    "message": "Min note"
+  },
+  "colOtherMeanings": {
+    "message": "Andre betydninger"
+  },
+  "colPartOfSpeech": {
+    "message": "Ordklasse"
+  },
+  "colReading": {
+    "message": "Udtale"
+  },
+  "colSaved": {
+    "message": "Gemt"
+  },
+  "colSentence": {
+    "message": "Sætning"
+  },
+  "colSentenceTranslation": {
+    "message": "Oversættelse af sætning"
+  },
+  "colSource": {
+    "message": "Kilde"
+  },
+  "colUsage": {
+    "message": "Brug"
+  },
+  "colWord": {
+    "message": "Ord"
+  },
+  "confirmDeleteAll": {
+    "message": "Vil du slette alle $1 gemte ord? Dette kan ikke fortrydes."
+  },
+  "customSelectionNote": {
+    "message": "Denne video bruger et tilpasset valg og ignorerer disse sprog."
+  },
+  "defaultLanguages": {
+    "message": "Standardsprog"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Standardsprog gemt."
+  },
+  "deleteAll": {
+    "message": "Slet alle"
+  },
+  "deleteWord": {
+    "message": "Slet"
+  },
+  "deleteWordAria": {
+    "message": "Slet $1"
+  },
+  "deletedWords": {
+    "message": "Slettede $1 ord."
+  },
+  "dismiss": {
+    "message": "Afvis"
+  },
+  "done": {
+    "message": "Færdig"
+  },
+  "download": {
+    "message": "Download"
+  },
+  "downloadingAiModel": {
+    "message": "Downloader browseren AI-model · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Downloader sprogpakke · $1%"
+  },
+  "edgeOutline": {
+    "message": "Kontur"
+  },
+  "edgeShadow": {
+    "message": "Skygge"
+  },
+  "errAppearanceStorage": {
+    "message": "browseren kunne ikke gemme eller indlæse underteksternes udseende."
+  },
+  "errDeleteAll": {
+    "message": "browseren kunne ikke slette ordene."
+  },
+  "errDeleteWord": {
+    "message": "browseren kunne ikke slette dette ord."
+  },
+  "errDownloadAiModel": {
+    "message": "browseren kunne ikke downloade sin AI-model. Tjek din forbindelse og ledige diskplads."
+  },
+  "errLoadGoogleFont": {
+    "message": "Kunne ikke indlæse Google Font “$1”. Tjek stavningen."
+  },
+  "errLoadSubtitles": {
+    "message": "Kunne ikke indlæse disse undertekster. Scan igen og prøv på ny."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Browseren kunne ikke liste installerede skrifttyper her. Skriv et skrifttypenavn ovenfor."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "browseren kunne ikke gemme dine standardsprog."
+  },
+  "errSaveNote": {
+    "message": "browseren kunne ikke gemme denne note."
+  },
+  "errSaveSetting": {
+    "message": "browseren kunne ikke gemme denne indstilling."
+  },
+  "errSaveShortcut": {
+    "message": "browseren kunne ikke gemme din genvejsindstilling."
+  },
+  "errSaveWord": {
+    "message": "browseren kunne ikke gemme dette ord."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Undertekstdokumentet er for stort."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Denne undertekstserver kræver adgang via afspilleren."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Undertekstserveren returnerede $1."
+  },
+  "errWriteCard": {
+    "message": "browseren kunne ikke skrive dette kort."
+  },
+  "examples": {
+    "message": "Eksempler"
+  },
+  "exportAnki": {
+    "message": "Eksporter til Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Eksporter CSV"
+  },
+  "exportedMany": {
+    "message": "Eksporterede $1 ord."
+  },
+  "exportedOne": {
+    "message": "Eksporterede 1 ord."
+  },
+  "extActionTitle": {
+    "message": "JIBO: slå til og vælg dine sprog"
+  },
+  "extDescription": {
+    "message": "Lær sprog på Netflix, YouTube, Prime, Disney+ & HBO Max med dobbelte undertekster, ordkort, Anki & egne skrifttyper."
+  },
+  "extName": {
+    "message": "JIBO · Tosprogede undertekster"
+  },
+  "fontDefault": {
+    "message": "Standard"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Lokal skrifttype…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "System"
+  },
+  "googleFontLabel": {
+    "message": "Navn på Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "f.eks. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Fra"
+  },
+  "keyboardShortcuts": {
+    "message": "Tastaturgenveje"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Slå alle genveje fra, og behold dine tildelte taster."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Taster under afspilning"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · oversat"
+  },
+  "learningLanguage": {
+    "message": "Sprog der læres"
+  },
+  "learningLanguageLine1": {
+    "message": "Læringssprog · linje 1"
+  },
+  "line1": {
+    "message": "Linje 1"
+  },
+  "line2": {
+    "message": "Linje 2"
+  },
+  "lineVisibility": {
+    "message": "Linjesynlighed"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO er slået fra på $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO er slået til"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO er slået til. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO fra"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO fra · tryk på $1 for at slå til igen"
+  },
+  "lingoOn": {
+    "message": "JIBO til"
+  },
+  "lingoOnSite": {
+    "message": "JIBO på $1"
+  },
+  "lingoOptions": {
+    "message": "JIBO-indstillinger"
+  },
+  "lingoSettings": {
+    "message": "JIBO-indstillinger"
+  },
+  "loadedFont": {
+    "message": "Indlæste $1."
+  },
+  "loadingFont": {
+    "message": "Indlæser skrifttypen $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Indlæser undertekster…"
+  },
+  "localFontLabel": {
+    "message": "Navn på installeret skrifttype"
+  },
+  "localFontPlaceholder": {
+    "message": "f.eks. Arial, Helvetica, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "Fandt $1 installerede skrifttyper."
+  },
+  "lookingUp": {
+    "message": "Slår op…"
+  },
+  "modeCustomTab": {
+    "message": "Tilpasset, gemt fra tidligere i denne fane"
+  },
+  "modeCustomThisVideo": {
+    "message": "Tilpasset denne video"
+  },
+  "modeFollowingDefaults": {
+    "message": "Følger standarder"
+  },
+  "moreSettings": {
+    "message": "Flere indstillinger"
+  },
+  "myWords": {
+    "message": "Mine ord"
+  },
+  "nativeLanguage": {
+    "message": "Modersmål"
+  },
+  "nativeLanguageLine2": {
+    "message": "Modersmål · linje 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix accepterede ikke spoling. Brug afspillerens knapper."
+  },
+  "noReadableSubtitles": {
+    "message": "Denne video har ingen læsbare undertekster."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Ingen undertekster fundet til denne titel endnu."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Ingen undertekster afspilles"
+  },
+  "noSubtitlesShowing": {
+    "message": "Ingen undertekster vises."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Ingen undertekster vises endnu."
+  },
+  "noTracksFound": {
+    "message": "Ingen spor fundet"
+  },
+  "none": {
+    "message": "Ingen"
+  },
+  "notNow": {
+    "message": "Ikke nu"
+  },
+  "openScene": {
+    "message": "Åbn scene"
+  },
+  "openSettings": {
+    "message": "Åbn indstillinger"
+  },
+  "openSupportedSite": {
+    "message": "Åbn et understøttet websted"
+  },
+  "openThisVideoToContinue": {
+    "message": "Åbn Denne video for at fortsætte."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Andre betydninger og eksempler"
+  },
+  "otherSites": {
+    "message": "Andre websteder"
+  },
+  "otherSitesNote": {
+    "message": "JIBO virker på hvert websted, du slår til."
+  },
+  "packDownload": {
+    "message": "download"
+  },
+  "packDownloading": {
+    "message": "downloader"
+  },
+  "packReady": {
+    "message": "klar"
+  },
+  "packUnavailable": {
+    "message": "utilgængelig"
+  },
+  "pauseAfterEachLine": {
+    "message": "Sæt på pause efter hver linje"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Tryk på afspillerens afspil-tast for at fortsætte."
+  },
+  "pickLearningHint": {
+    "message": "Vælg det sprog, du er ved at lære."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · oversættelse"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · oversættelse stoppet"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2-undertekster"
+  },
+  "popupNoPlayer": {
+    "message": "Afspil en titel på Netflix, Prime Video, HBO Max, Disney+ eller YouTube. Hvis fanen var åben under installationen, skal du genindlæse den først."
+  },
+  "popupReloadTab": {
+    "message": "Genindlæs streamingfanen, og prøv igen."
+  },
+  "popupYourLanguages": {
+    "message": "Dine sprog"
+  },
+  "preparingAi": {
+    "message": "Forbereder browseren AI…"
+  },
+  "preparingTranslation": {
+    "message": "Forbereder oversættelse…"
+  },
+  "pressAKey": {
+    "message": "tryk på en tast"
+  },
+  "pressKeyForAction": {
+    "message": "Tryk på en tast for $1."
+  },
+  "quickChromeTranslation": {
+    "message": "oversættelse · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Fjern fra Mine ord"
+  },
+  "rescan": {
+    "message": "Scan igen"
+  },
+  "resetDefaults": {
+    "message": "Nulstil standarder"
+  },
+  "resetShortcuts": {
+    "message": "Nulstil genveje"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Gem sprog som standard"
+  },
+  "saveToMyWords": {
+    "message": "Gem i Mine ord"
+  },
+  "savedClickToRemove": {
+    "message": "Gemt. Klik for at fjerne."
+  },
+  "savedOnDate": {
+    "message": "Gemt $1"
+  },
+  "setUpLingo": {
+    "message": "Konfigurer JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Autopause efter hver linje"
+  },
+  "shortcutFirst": {
+    "message": "Vis, slør eller skjul linje 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Brug et bogstav, tal eller tegnsætningstast uden modifikatortaster."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 flyttet fra $2, som nu er slået fra."
+  },
+  "shortcutNext": {
+    "message": "Næste linje"
+  },
+  "shortcutPrevious": {
+    "message": "Forrige linje"
+  },
+  "shortcutRepeat": {
+    "message": "Gentag linje"
+  },
+  "shortcutSecond": {
+    "message": "Vis, slør eller skjul linje 2"
+  },
+  "shortcutToggle": {
+    "message": "Slå JIBO til eller fra"
+  },
+  "shortcutTranscript": {
+    "message": "Vis eller skjul udskriften"
+  },
+  "shortcutsHint": {
+    "message": "Vælg en tast, og tryk derefter på en ny. Backspace slår en genvej fra. Genveje erstatter afspillerens egen brug af tasten."
+  },
+  "shortcutsResetDone": {
+    "message": "Genveje nulstillet."
+  },
+  "startVideoThenRescan": {
+    "message": "Start videoen, og scan derefter igen efter undertekster."
+  },
+  "stateOffSite": {
+    "message": "Fra · $1"
+  },
+  "stateOnSite": {
+    "message": "Til · $1"
+  },
+  "subtitlePreview": {
+    "message": "Forhåndsvisning"
+  },
+  "subtitleSettings": {
+    "message": "Undertekstindstillinger"
+  },
+  "swapLines": {
+    "message": "Byt linjer"
+  },
+  "tabAppearance": {
+    "message": "Udseende"
+  },
+  "tabGeneral": {
+    "message": "Generelt"
+  },
+  "tabShortcuts": {
+    "message": "Genveje"
+  },
+  "tabThisVideo": {
+    "message": "Denne video"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Denne titel har ingen undertekster på $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Denne titel har ingen undertekster på $1. browseren kan oversætte dem på denne enhed."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Denne titel har ingen undertekster på $1, og browseren kan ikke oversætte til det her."
+  },
+  "toastChooseLanguages": {
+    "message": "Vælg de sprog, JIBO skal vise."
+  },
+  "toastLineBlurred": {
+    "message": "Linje $1: sløret"
+  },
+  "toastLineHidden": {
+    "message": "Linje $1: skjult"
+  },
+  "toastLineShown": {
+    "message": "Linje $1: vist"
+  },
+  "transcript": {
+    "message": "Udskrift"
+  },
+  "transcriptEmpty": {
+    "message": "Slå JIBO til for at se linjerne i denne titel."
+  },
+  "translateAction": {
+    "message": "Oversæt"
+  },
+  "translateFrom": {
+    "message": "Oversæt fra"
+  },
+  "translateInto": {
+    "message": "Oversæt til"
+  },
+  "translateTo": {
+    "message": "Oversæt til $1"
+  },
+  "translateToUnavailable": {
+    "message": "Oversæt til $1 · utilgængelig"
+  },
+  "translateWithChrome": {
+    "message": "Oversæt med browseren…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Oversætter undertekstsporet…"
+  },
+  "translatorDownloadHint": {
+    "message": "browseren kan downloade en sprogpakke, første gang du bruger et sprogpar."
+  },
+  "translatorNoTarget": {
+    "message": "browseren har intet tilgængeligt målsprog til denne kilde på denne enhed."
+  },
+  "translatorUnavailable": {
+    "message": "browseren indbyggede oversætter er utilgængelig her. Brug browseren eller nyere til computer."
+  },
+  "tryAgain": {
+    "message": "Prøv igen"
+  },
+  "turnLingoOff": {
+    "message": "Slå JIBO fra"
+  },
+  "turnLingoOn": {
+    "message": "Slå JIBO til"
+  },
+  "turnOn": {
+    "message": "Slå til"
+  },
+  "turnOnFor": {
+    "message": "Slå til for"
+  },
+  "turnOnForSite": {
+    "message": "Slå til for $1"
+  },
+  "turnOnLingo": {
+    "message": "Slå JIBO til"
+  },
+  "unspecifiedLanguage": {
+    "message": "Uspecificeret sprog"
+  },
+  "useDefaults": {
+    "message": "Brug standarder"
+  },
+  "useProviderTracks": {
+    "message": "Brug udbyderens spor"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Slør"
+  },
+  "visHide": {
+    "message": "Skjul"
+  },
+  "visShow": {
+    "message": "Vis"
+  },
+  "waitingForTracks": {
+    "message": "Venter på spor…"
+  },
+  "weightBold": {
+    "message": "Fed"
+  },
+  "weightRegular": {
+    "message": "Almindelig"
+  },
+  "weightSemibold": {
+    "message": "Halvfed"
+  },
+  "welcomeBody": {
+    "message": "Vælg det sprog, du lærer, og dit eget sprog. JIBO viser begge linjer på $1 og de andre understøttede websteder."
+  },
+  "welcomeHeading": {
+    "message": "To undertekster på én gang"
+  },
+  "wordCard": {
+    "message": "Ordkort"
+  },
+  "wordCardAiNotice": {
+    "message": "Skrevet af browseren AI på enheden. Kan indeholde fejl."
+  },
+  "wordCardTextSize": {
+    "message": "Tekststørrelse"
+  },
+  "wordCards": {
+    "message": "Ordkort"
+  },
+  "wordCardsHint": {
+    "message": "Sæt på pause, og hold markøren over et ord i linje 1."
+  },
+  "wordCountMany": {
+    "message": "$1 ord"
+  },
+  "wordCountOne": {
+    "message": "1 ord"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "browseren downloader det nødvendige, første gang du åbner et kort."
+  },
+  "wordsEmpty": {
+    "message": "Ingen gemte ord endnu. Sæt en video på pause, hold markøren over et ord i linje 1, og vælg ☆ på kortet."
+  },
+  "wordsLanguageAria": {
+    "message": "Sprog"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Ikke tilgængelig for $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Mine ord · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Søg i gemte ord"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Søg i ord, betydninger og sætninger"
+  },
+  "wordsSupportedHint": {
+    "message": "Virker når linje 1 er $1."
+  },
+  "wordsUntranslatable": {
+    "message": "browseren kan ikke oversætte kort til $1 på denne enhed."
+  },
+  "writingExamples": {
+    "message": "Skriver eksempler…"
+  },
+  "yourNote": {
+    "message": "Din note"
+  }
+}

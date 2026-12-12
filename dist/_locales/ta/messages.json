@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "எல்லா மொழிகளும்"
+  },
+  "allSettings": {
+    "message": "அனைத்து அமைப்புகள்"
+  },
+  "alsoMeans": {
+    "message": "மற்றொரு பொருள்"
+  },
+  "appearanceBackdrop": {
+    "message": "பின்னணி ஒளிபுகாநிலை"
+  },
+  "appearanceEdge": {
+    "message": "எழுத்து விளிம்பு"
+  },
+  "appearanceFirstColor": {
+    "message": "முதல் வரி நிறம்"
+  },
+  "appearanceFirstSize": {
+    "message": "முதல் வரி அளவு"
+  },
+  "appearanceFont": {
+    "message": "எழுத்துரு வகை"
+  },
+  "appearanceGap": {
+    "message": "வரிகளுக்கு இடையிலான இடைவெளி"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "முதல் வரி"
+  },
+  "appearanceGroupPlacement": {
+    "message": "இடம் மற்றும் மாறுபாடு"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "இரண்டாம் வரி"
+  },
+  "appearanceGroupTypography": {
+    "message": "எழுத்து வடிவமைப்பு"
+  },
+  "appearanceOffset": {
+    "message": "கீழிருந்து தூரம்"
+  },
+  "appearanceResetDone": {
+    "message": "தோற்றம் இயல்புநிலைக்கு மீட்டமைக்கப்பட்டது."
+  },
+  "appearanceSecondColor": {
+    "message": "இரண்டாம் வரி நிறம்"
+  },
+  "appearanceSecondSize": {
+    "message": "இரண்டாம் வரி அளவு"
+  },
+  "appearanceWeight": {
+    "message": "எழுத்துரு தடிமன்"
+  },
+  "applyFont": {
+    "message": "பயன்படுத்து"
+  },
+  "applyToThisVideo": {
+    "message": "இந்த வீடியோவிற்குப் பயன்படுத்து"
+  },
+  "autoPauseOff": {
+    "message": "தானியங்கி இடைநிறுத்தம் முடக்கப்பட்டது"
+  },
+  "autoPauseOn": {
+    "message": "தானியங்கி இடைநிறுத்தம் இயக்கப்பட்டது"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "நிறுவப்பட்டவற்றைக் காண்க"
+  },
+  "cardDownloadPrompt": {
+    "message": "சொல் அட்டைகள் இந்தக் கணினியில் உள்ள உலாவி AI ஆல் எழுதப்படுகின்றன. இதற்கு ஒருமுறை பதிவிறக்கம் தேவை."
+  },
+  "cardNoteMissing": {
+    "message": "சொல் அட்டைகளுக்குக் கணினியில் உலாவி அல்லது புதிய பதிப்பு தேவை."
+  },
+  "cardNoteUnavailable": {
+    "message": "இன் சாதன AI இங்கு இயங்காது. சுமார் 22 GB காலி இடமும் சமீபத்திய கிராபிக்ஸ் கார்டு அல்லது 16 GB நினைவகமும் தேவை."
+  },
+  "cardNoteUnsupported": {
+    "message": "இந்த மொழிக்குச் சொல் அட்டைகள் கிடைக்கவில்லை."
+  },
+  "cardUntranslatable": {
+    "message": "இந்தச் சாதனத்தில் அட்டைகளை $1 ஆக ஆல் மொழிபெயர்க்க முடியவில்லை. பொது அமைப்புகளில் வேறு மொழியைத் தேர்ந்தெடுக்கவும்."
+  },
+  "checkingLanguagePacks": {
+    "message": "இந்தச் சாதனத்தில் மொழித் தொகுப்புகளைச் சரிபார்க்கிறது…"
+  },
+  "chooseLanguage": {
+    "message": "மொழியைத் தேர்ந்தெடுக்கவும்"
+  },
+  "chooseLanguages": {
+    "message": "மொழிகளைத் தேர்ந்தெடுக்கவும்"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "அமைப்புகளில் உங்கள் மொழிகளைத் தேர்ந்தெடுக்கவும்."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "இந்த வீடியோவிற்கான வசனங்களைத் தேர்ந்தெடுக்கவும்"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "தலைப்பில் தடம் இல்லாதபோது உலாவி வரி 2-ஐ இந்தச் சாதனத்திலேயே மொழிபெயர்க்கும்."
+  },
+  "closeSettings": {
+    "message": "அமைப்புகளை மூடு"
+  },
+  "closeTranscript": {
+    "message": "உரைப்படியை மூடு"
+  },
+  "closeWordCard": {
+    "message": "சொல் அட்டையை மூடு"
+  },
+  "colExamples": {
+    "message": "உதாரணங்கள்"
+  },
+  "colForm": {
+    "message": "வடிவம்"
+  },
+  "colLanguage": {
+    "message": "மொழி"
+  },
+  "colLink": {
+    "message": "இணைப்பு"
+  },
+  "colMeaning": {
+    "message": "பொருள்"
+  },
+  "colMyNote": {
+    "message": "என் குறிப்பு"
+  },
+  "colOtherMeanings": {
+    "message": "பிற பொருள்கள்"
+  },
+  "colPartOfSpeech": {
+    "message": "சொல் வகை"
+  },
+  "colReading": {
+    "message": "உச்சரிப்பு"
+  },
+  "colSaved": {
+    "message": "சேமிக்கப்பட்டது"
+  },
+  "colSentence": {
+    "message": "வாக்கியம்"
+  },
+  "colSentenceTranslation": {
+    "message": "வாக்கிய மொழிபெயர்ப்பு"
+  },
+  "colSource": {
+    "message": "மூலம்"
+  },
+  "colUsage": {
+    "message": "பயன்பாடு"
+  },
+  "colWord": {
+    "message": "சொல்"
+  },
+  "confirmDeleteAll": {
+    "message": "சேமிக்கப்பட்ட அனைத்து $1 சொற்களையும் நீக்கவா? இதைத் திரும்பப் பெற முடியாது."
+  },
+  "customSelectionNote": {
+    "message": "இந்த வீடியோ தனிப்பயன் தேர்வைப் பயன்படுத்துகிறது மற்றும் இந்த மொழிகளைப் புறக்கணிக்கிறது."
+  },
+  "defaultLanguages": {
+    "message": "இயல்புநிலை மொழிகள்"
+  },
+  "defaultLanguagesSaved": {
+    "message": "இயல்புநிலை மொழிகள் சேமிக்கப்பட்டன."
+  },
+  "deleteAll": {
+    "message": "அனைத்தையும் நீக்கு"
+  },
+  "deleteWord": {
+    "message": "நீக்கு"
+  },
+  "deleteWordAria": {
+    "message": "$1-ஐ நீக்கு"
+  },
+  "deletedWords": {
+    "message": "$1 சொற்கள் நீக்கப்பட்டன."
+  },
+  "dismiss": {
+    "message": "நிராகரி"
+  },
+  "done": {
+    "message": "முடிந்தது"
+  },
+  "download": {
+    "message": "பதிவிறக்கு"
+  },
+  "downloadingAiModel": {
+    "message": "உலாவி AI மாதிரி பதிவிறக்கப்படுகிறது · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "மொழித் தொகுப்பு பதிவிறக்கப்படுகிறது · $1%"
+  },
+  "edgeOutline": {
+    "message": "வெளிக்கோடு"
+  },
+  "edgeShadow": {
+    "message": "நிழல்"
+  },
+  "errAppearanceStorage": {
+    "message": "உங்கள் வசனத் தோற்றத்தை ஆல் சேமிக்கவோ ஏற்றவோ முடியவில்லை."
+  },
+  "errDeleteAll": {
+    "message": "சொற்களை ஆல் நீக்க முடியவில்லை."
+  },
+  "errDeleteWord": {
+    "message": "இந்தச் சொல்லை ஆல் நீக்க முடியவில்லை."
+  },
+  "errDownloadAiModel": {
+    "message": "உலாவி தனது AI மாதிரியைப் பதிவிறக்க முடியவில்லை. இணைய இணைப்பையும் காலி இடத்தையும் சரிபார்க்கவும்."
+  },
+  "errLoadGoogleFont": {
+    "message": "Google எழுத்துரு “$1”-ஐ ஏற்ற முடியவில்லை. எழுத்துப்பிழையைச் சரிபார்க்கவும்."
+  },
+  "errLoadSubtitles": {
+    "message": "இந்த வசனங்களை ஏற்ற முடியவில்லை. மீண்டும் தேடி முயற்சிக்கவும்."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "நிறுவப்பட்ட எழுத்துருக்களை இங்கே பட்டியலிட முடியவில்லை. மேலே எழுத்துரு பெயரை உள்ளிடவும்."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "உங்கள் இயல்புநிலை மொழிகளை ஆல் சேமிக்க முடியவில்லை."
+  },
+  "errSaveNote": {
+    "message": "இந்தக் குறிப்பை ஆல் சேமிக்க முடியவில்லை."
+  },
+  "errSaveSetting": {
+    "message": "இந்த அமைப்பை ஆல் சேமிக்க முடியவில்லை."
+  },
+  "errSaveShortcut": {
+    "message": "உங்கள் குறுக்குவழி அமைப்பை ஆல் சேமிக்க முடியவில்லை."
+  },
+  "errSaveWord": {
+    "message": "இந்தச் சொல்லை ஆல் சேமிக்க முடியவில்லை."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "வசன ஆவணம் மிகப் பெரியது."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "இந்த வசன சர்வரை பிளேயர் வழியாக அணுக வேண்டும்."
+  },
+  "errSubtitleServerStatus": {
+    "message": "வசன சர்வர் $1 ஐத் திருப்பி அனுப்பியது."
+  },
+  "errWriteCard": {
+    "message": "இந்த அட்டையை ஆல் எழுத முடியவில்லை."
+  },
+  "examples": {
+    "message": "உதாரணங்கள்"
+  },
+  "exportAnki": {
+    "message": "Anki-க்கு ஏற்றுமதி (TSV)"
+  },
+  "exportCsv": {
+    "message": "CSV ஏற்றுமதி"
+  },
+  "exportedMany": {
+    "message": "$1 சொற்கள் ஏற்றுமதி செய்யப்பட்டன."
+  },
+  "exportedOne": {
+    "message": "1 சொல் ஏற்றுமதி செய்யப்பட்டது."
+  },
+  "extActionTitle": {
+    "message": "JIBO: இயக்கி உங்கள் மொழிகளைத் தேர்ந்தெடுக்கவும்"
+  },
+  "extDescription": {
+    "message": "Netflix, YouTube, Prime, Disney+ & HBO Max-இல் இருமொழி வசனங்கள், சொல் அட்டைகள், Anki & விருப்ப எழுத்துருவுடன் மொழி கற்க."
+  },
+  "extName": {
+    "message": "JIBO · இருமொழி வசனங்கள்"
+  },
+  "fontDefault": {
+    "message": "இயல்புநிலை"
+  },
+  "fontGoogle": {
+    "message": "Google எழுத்துரு…"
+  },
+  "fontLocal": {
+    "message": "உள்ளூர் எழுத்துரு…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "கணினி"
+  },
+  "googleFontLabel": {
+    "message": "Google எழுத்துரு பெயர்"
+  },
+  "googleFontPlaceholder": {
+    "message": "எ.கா. Huninn, Noto Sans Tamil, Inter"
+  },
+  "keyOff": {
+    "message": "முடக்கு"
+  },
+  "keyboardShortcuts": {
+    "message": "விசைப்பலகை குறுக்குவழிகள்"
+  },
+  "keyboardShortcutsHint": {
+    "message": "எல்லா குறுக்குவழிகளையும் முடக்கி ஒதுக்கிய விசைகளைத் தக்கவைக்கவும்."
+  },
+  "keysWhileTitlePlays": {
+    "message": "வீடியோ இயங்கும்போது விசைகள்"
+  },
+  "langTaigi": {
+    "message": "தைகி"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · மொழிபெயர்க்கப்பட்டது"
+  },
+  "learningLanguage": {
+    "message": "கற்கும் மொழி"
+  },
+  "learningLanguageLine1": {
+    "message": "கற்கும் மொழி · வரி 1"
+  },
+  "line1": {
+    "message": "வரி 1"
+  },
+  "line2": {
+    "message": "வரி 2"
+  },
+  "lineVisibility": {
+    "message": "வரித் தெரிவுநிலை"
+  },
+  "lingoIsOffOn": {
+    "message": "$1 இல் JIBO முடக்கப்பட்டுள்ளது"
+  },
+  "lingoIsOn": {
+    "message": "JIBO இயக்கப்பட்டுள்ளது"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO இயக்கப்பட்டுள்ளது. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO முடக்கம்"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO முடக்கப்பட்டது · மீண்டும் இயக்க $1 அழுத்தவும்"
+  },
+  "lingoOn": {
+    "message": "JIBO இயக்கம்"
+  },
+  "lingoOnSite": {
+    "message": "$1 இல் JIBO"
+  },
+  "lingoOptions": {
+    "message": "JIBO விருப்பங்கள்"
+  },
+  "lingoSettings": {
+    "message": "JIBO அமைப்புகள்"
+  },
+  "loadedFont": {
+    "message": "$1 ஏற்றப்பட்டது."
+  },
+  "loadingFont": {
+    "message": "$1 எழுத்துரு ஏற்றப்படுகிறது…"
+  },
+  "loadingSubtitles": {
+    "message": "வசனங்கள் ஏற்றப்படுகின்றன…"
+  },
+  "localFontLabel": {
+    "message": "நிறுவப்பட்ட எழுத்துரு பெயர்"
+  },
+  "localFontPlaceholder": {
+    "message": "எ.கா. Arial, Latha, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "$1 நிறுவப்பட்ட எழுத்துருக்கள் கண்டறியப்பட்டன."
+  },
+  "lookingUp": {
+    "message": "தேடுகிறது…"
+  },
+  "modeCustomTab": {
+    "message": "தனிப்பயன், இத்தாவலில் முன்பிருந்து"
+  },
+  "modeCustomThisVideo": {
+    "message": "இந்த வீடியோவிற்குத் தனிப்பயன்"
+  },
+  "modeFollowingDefaults": {
+    "message": "இயல்புநிலைகளைப் பின்பற்றுகிறது"
+  },
+  "moreSettings": {
+    "message": "மேலும் அமைப்புகள்"
+  },
+  "myWords": {
+    "message": "என் சொற்கள்"
+  },
+  "nativeLanguage": {
+    "message": "தாய்மொழி"
+  },
+  "nativeLanguageLine2": {
+    "message": "தாய்மொழி · வரி 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix தேடலை ஏற்கவில்லை. பிளேயர் கட்டுப்பாடுகளைப் பயன்படுத்தவும்."
+  },
+  "noReadableSubtitles": {
+    "message": "இந்த வீடியோவில் படிக்கக்கூடிய வசனங்கள் இல்லை."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "இன்னும் இந்த வீடியோவிற்கு வசனங்கள் கிடைக்கவில்லை."
+  },
+  "noSubtitlesPlaying": {
+    "message": "வசனங்கள் எதுவும் இயங்கவில்லை"
+  },
+  "noSubtitlesShowing": {
+    "message": "வசனங்கள் எதுவும் காட்டப்படவில்லை."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "இன்னும் வசனங்கள் காட்டப்படவில்லை."
+  },
+  "noTracksFound": {
+    "message": "தடங்கள் எதுவும் இல்லை"
+  },
+  "none": {
+    "message": "ஏதுமில்லை"
+  },
+  "notNow": {
+    "message": "இப்போது வேண்டாம்"
+  },
+  "openScene": {
+    "message": "காட்சியைத் திற"
+  },
+  "openSettings": {
+    "message": "அமைப்புகளைத் திற"
+  },
+  "openSupportedSite": {
+    "message": "ஆதரிக்கப்படும் தளத்தைத் திறக்கவும்"
+  },
+  "openThisVideoToContinue": {
+    "message": "தொடர இந்த வீடியோவைத் திறக்கவும்."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "பிற பொருள்களும் உதாரணங்களும்"
+  },
+  "otherSites": {
+    "message": "பிற தளங்கள்"
+  },
+  "otherSitesNote": {
+    "message": "நீங்கள் இயக்கும் ஒவ்வொரு தளத்திலும் JIBO செயல்படும்."
+  },
+  "packDownload": {
+    "message": "பதிவிறக்கு"
+  },
+  "packDownloading": {
+    "message": "பதிவிறக்குகிறது"
+  },
+  "packReady": {
+    "message": "தயார்"
+  },
+  "packUnavailable": {
+    "message": "கிடைக்கவில்லை"
+  },
+  "pauseAfterEachLine": {
+    "message": "ஒவ்வொரு வரிக்கும் பிறகு இடைநிறுத்து"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "தொடர பிளேயரின் இயக்கு விசையை அழுத்தவும்."
+  },
+  "pickLearningHint": {
+    "message": "நீங்கள் கற்கும் மொழியைத் தேர்ந்தெடுக்கவும்."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · உலாவி மொழிபெயர்ப்பு"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · உலாவி மொழிபெயர்ப்பு நின்றது"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 வசனங்கள்"
+  },
+  "popupNoPlayer": {
+    "message": "Netflix, Prime Video, HBO Max, Disney+ அல்லது YouTube இல் ஒரு வீடியோவை இயக்கவும். நிறுவலின்போது தாவல் திறந்திருந்தால் முதலில் அதை மீண்டும் ஏற்றவும்."
+  },
+  "popupReloadTab": {
+    "message": "ஸ்ட்ரீமிங் தாவலை மீண்டும் ஏற்றி முயற்சிக்கவும்."
+  },
+  "popupYourLanguages": {
+    "message": "உங்கள் மொழிகள்"
+  },
+  "preparingAi": {
+    "message": "உலாவி AI தயாராகிறது…"
+  },
+  "preparingTranslation": {
+    "message": "உலாவி மொழிபெயர்ப்பு தயாராகிறது…"
+  },
+  "pressAKey": {
+    "message": "ஒரு விசையை அழுத்தவும்"
+  },
+  "pressKeyForAction": {
+    "message": "$1 என்பதற்கு ஒரு விசையை அழுத்தவும்."
+  },
+  "quickChromeTranslation": {
+    "message": "உலாவி மொழிபெயர்ப்பு · $1"
+  },
+  "removeFromMyWords": {
+    "message": "என் சொற்களிலிருந்து அகற்று"
+  },
+  "rescan": {
+    "message": "மீண்டும் தேடு"
+  },
+  "resetDefaults": {
+    "message": "இயல்புநிலையை மீட்டமை"
+  },
+  "resetShortcuts": {
+    "message": "குறுக்குவழிகளை மீட்டமை"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "மொழிகளை இயல்புநிலையாகச் சேமி"
+  },
+  "saveToMyWords": {
+    "message": "என் சொற்களில் சேமி"
+  },
+  "savedClickToRemove": {
+    "message": "சேமிக்கப்பட்டது. அகற்ற கிளிக் செய்யவும்."
+  },
+  "savedOnDate": {
+    "message": "$1 அன்று சேமிக்கப்பட்டது"
+  },
+  "setUpLingo": {
+    "message": "JIBO-ஐ அமை"
+  },
+  "shortcutAutoPause": {
+    "message": "ஒவ்வொரு வரிக்கும் பிறகு தானியங்கி இடைநிறுத்தம்"
+  },
+  "shortcutFirst": {
+    "message": "வரி 1-ஐ காட்டு, மங்கலாக்கு அல்லது மறை"
+  },
+  "shortcutInvalidKey": {
+    "message": "மாற்றி விசைகள் இன்றி எழுத்து, எண் அல்லது நிறுத்தற்குறி விசையைப் பயன்படுத்தவும்."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 என்பது $2 இலிருந்து மாற்றப்பட்டது; அது இப்போது முடக்கப்பட்டுள்ளது."
+  },
+  "shortcutNext": {
+    "message": "அடுத்த வரி"
+  },
+  "shortcutPrevious": {
+    "message": "முந்தைய வரி"
+  },
+  "shortcutRepeat": {
+    "message": "வரியை மீண்டும் இயக்கு"
+  },
+  "shortcutSecond": {
+    "message": "வரி 2-ஐ காட்டு, மங்கலாக்கு அல்லது மறை"
+  },
+  "shortcutToggle": {
+    "message": "JIBO-ஐ இயக்கு அல்லது முடக்கு"
+  },
+  "shortcutTranscript": {
+    "message": "உரைப்படியைக் காட்டு அல்லது மறை"
+  },
+  "shortcutsHint": {
+    "message": "ஒரு விசையைத் தேர்ந்தெடுத்து புதியதை அழுத்தவும். Backspace குறுக்குவழியை முடக்கும். குறுக்குவழிகள் பிளேயரின் விசைப் பயன்பாட்டை மாற்றும்."
+  },
+  "shortcutsResetDone": {
+    "message": "குறுக்குவழிகள் மீட்டமைக்கப்பட்டன."
+  },
+  "startVideoThenRescan": {
+    "message": "வீடியோவைத் தொடங்கி, வசனங்களை மீண்டும் தேடவும்."
+  },
+  "stateOffSite": {
+    "message": "முடக்கம் · $1"
+  },
+  "stateOnSite": {
+    "message": "இயக்கம் · $1"
+  },
+  "subtitlePreview": {
+    "message": "வசன முன்னோட்டம்"
+  },
+  "subtitleSettings": {
+    "message": "வசன அமைப்புகள்"
+  },
+  "swapLines": {
+    "message": "வரிகளை மாற்று"
+  },
+  "tabAppearance": {
+    "message": "தோற்றம்"
+  },
+  "tabGeneral": {
+    "message": "பொது"
+  },
+  "tabShortcuts": {
+    "message": "குறுக்குவழிகள்"
+  },
+  "tabThisVideo": {
+    "message": "இந்த வீடியோ"
+  },
+  "titleHasNoSubtitles": {
+    "message": "இந்த வீடியோவில் $1 வசனங்கள் இல்லை."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "இந்த வீடியோவில் $1 வசனங்கள் இல்லை. இந்தச் சாதனத்தில் உலாவி அதை மொழிபெயர்க்க முடியும்."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "இந்த வீடியோவில் $1 வசனங்கள் இல்லை, மேலும் ஆல் இங்கு அதில் மொழிபெயர்க்க முடியாது."
+  },
+  "toastChooseLanguages": {
+    "message": "JIBO காட்ட வேண்டிய மொழிகளைத் தேர்ந்தெடுக்கவும்."
+  },
+  "toastLineBlurred": {
+    "message": "வரி $1: மங்கலாக்கப்பட்டது"
+  },
+  "toastLineHidden": {
+    "message": "வரி $1: மறைக்கப்பட்டது"
+  },
+  "toastLineShown": {
+    "message": "வரி $1: காட்டப்பட்டது"
+  },
+  "transcript": {
+    "message": "உரைப்படி"
+  },
+  "transcriptEmpty": {
+    "message": "இந்த வீடியோவின் வரிகளைப் பார்க்க JIBO-ஐ இயக்கவும்."
+  },
+  "translateAction": {
+    "message": "மொழிபெயர்"
+  },
+  "translateFrom": {
+    "message": "இதிலிருந்து மொழிபெயர்"
+  },
+  "translateInto": {
+    "message": "இதற்கு மொழிபெயர்"
+  },
+  "translateTo": {
+    "message": "$1 ஆக மொழிபெயர்"
+  },
+  "translateToUnavailable": {
+    "message": "$1 ஆக மொழிபெயர் · கிடைக்கவில்லை"
+  },
+  "translateWithChrome": {
+    "message": "உலாவி மூலம் மொழிபெயர்…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "வசனத் தடம் மொழிபெயர்க்கப்படுகிறது…"
+  },
+  "translatorDownloadHint": {
+    "message": "ஒரு மொழி இணையை முதல்முறை பயன்படுத்தும்போது உலாவி மொழித் தொகுப்பைப் பதிவிறக்கலாம்."
+  },
+  "translatorNoTarget": {
+    "message": "இந்தச் சாதனத்தில் இந்த மூலத்திற்கு இடம் இலக்கு மொழி இல்லை."
+  },
+  "translatorUnavailable": {
+    "message": "இன் உள்ளமைந்த மொழிபெயர்ப்பி இங்கு கிடைக்கவில்லை. கணினியில் உலாவி அல்லது புதியதைப் பயன்படுத்தவும்."
+  },
+  "tryAgain": {
+    "message": "மீண்டும் முயற்சி"
+  },
+  "turnLingoOff": {
+    "message": "JIBO-ஐ முடக்கு"
+  },
+  "turnLingoOn": {
+    "message": "JIBO-ஐ இயக்கு"
+  },
+  "turnOn": {
+    "message": "இயக்கு"
+  },
+  "turnOnFor": {
+    "message": "இதற்கு இயக்கு"
+  },
+  "turnOnForSite": {
+    "message": "$1 க்கு இயக்கு"
+  },
+  "turnOnLingo": {
+    "message": "JIBO-ஐ இயக்கு"
+  },
+  "unspecifiedLanguage": {
+    "message": "குறிப்பிடப்படாத மொழி"
+  },
+  "useDefaults": {
+    "message": "இயல்புநிலையைப் பயன்படுத்து"
+  },
+  "useProviderTracks": {
+    "message": "வழங்குநர் தடங்களைப் பயன்படுத்து"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "மங்கலாக்கு"
+  },
+  "visHide": {
+    "message": "மறை"
+  },
+  "visShow": {
+    "message": "காட்டு"
+  },
+  "waitingForTracks": {
+    "message": "தடங்களுக்காகக் காத்திருக்கிறது…"
+  },
+  "weightBold": {
+    "message": "தடிமன்"
+  },
+  "weightRegular": {
+    "message": "சாதாரணம்"
+  },
+  "weightSemibold": {
+    "message": "அரைத் தடிமன்"
+  },
+  "welcomeBody": {
+    "message": "நீங்கள் கற்கும் மொழியையும் உங்கள் மொழியையும் தேர்ந்தெடுக்கவும். $1 மற்றும் ஆதரிக்கப்படும் பிற தளங்களில் JIBO இரு வரிகளையும் காட்டும்."
+  },
+  "welcomeHeading": {
+    "message": "ஒரே நேரத்தில் இரு வசனங்கள்"
+  },
+  "wordCard": {
+    "message": "சொல் அட்டை"
+  },
+  "wordCardAiNotice": {
+    "message": "இன் சாதன AI எழுதியது. தவறுகள் இருக்கலாம்."
+  },
+  "wordCardTextSize": {
+    "message": "உரை அளவு"
+  },
+  "wordCards": {
+    "message": "சொல் அட்டைகள்"
+  },
+  "wordCardsHint": {
+    "message": "இடைநிறுத்தி, வரி 1-இல் உள்ள சொல்லின் மீது சுட்டியை வைக்கவும்."
+  },
+  "wordCountMany": {
+    "message": "$1 சொற்கள்"
+  },
+  "wordCountOne": {
+    "message": "1 சொல்"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "முதல்முறை அட்டையைத் திறக்கும்போது தேவையானவற்றை உலாவி பதிவிறக்கும்."
+  },
+  "wordsEmpty": {
+    "message": "சேமித்த சொற்கள் இல்லை. வீடியோவை இடைநிறுத்தி, வரி 1-இல் உள்ள சொல்லின் மீது சுட்டியை வைத்து, அதன் அட்டையில் ☆ என்பதைத் தேர்ந்தெடுக்கவும்."
+  },
+  "wordsLanguageAria": {
+    "message": "மொழி"
+  },
+  "wordsNotAvailableFor": {
+    "message": "$1 க்குக் கிடைக்கவில்லை. $2"
+  },
+  "wordsPageTitle": {
+    "message": "என் சொற்கள் · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "சேமித்த சொற்களைத் தேடு"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "சொற்கள், பொருள்கள் மற்றும் வாக்கியங்களைத் தேடு"
+  },
+  "wordsSupportedHint": {
+    "message": "வரி 1 $1 ஆக இருக்கும்போது செயல்படும்."
+  },
+  "wordsUntranslatable": {
+    "message": "இந்தச் சாதனத்தில் அட்டைகளை $1 ஆக ஆல் மொழிபெயர்க்க முடியவில்லை."
+  },
+  "writingExamples": {
+    "message": "உதாரணங்கள் எழுதப்படுகின்றன…"
+  },
+  "yourNote": {
+    "message": "உங்கள் குறிப்பு"
+  }
+}

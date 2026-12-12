@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Minden nyelv"
+  },
+  "allSettings": {
+    "message": "Összes beállítás"
+  },
+  "alsoMeans": {
+    "message": "Más jelentése"
+  },
+  "appearanceBackdrop": {
+    "message": "Háttér átlátszatlansága"
+  },
+  "appearanceEdge": {
+    "message": "Szöveg szegélye"
+  },
+  "appearanceFirstColor": {
+    "message": "1. sor színe"
+  },
+  "appearanceFirstSize": {
+    "message": "1. sor mérete"
+  },
+  "appearanceFont": {
+    "message": "Betűtípus"
+  },
+  "appearanceGap": {
+    "message": "Sortávolság"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Első sor"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Elhelyezés és kontraszt"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Második sor"
+  },
+  "appearanceGroupTypography": {
+    "message": "Tipográfia"
+  },
+  "appearanceOffset": {
+    "message": "Távolság alulról"
+  },
+  "appearanceResetDone": {
+    "message": "Megjelenés visszaállítva."
+  },
+  "appearanceSecondColor": {
+    "message": "2. sor színe"
+  },
+  "appearanceSecondSize": {
+    "message": "2. sor mérete"
+  },
+  "appearanceWeight": {
+    "message": "Betűvastagság"
+  },
+  "applyFont": {
+    "message": "Alkalmaz"
+  },
+  "applyToThisVideo": {
+    "message": "Alkalmazás erre a videóra"
+  },
+  "autoPauseOff": {
+    "message": "Automatikus szünet ki"
+  },
+  "autoPauseOn": {
+    "message": "Automatikus szünet be"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Telepítettek tallózása"
+  },
+  "cardDownloadPrompt": {
+    "message": "A szókártyákat a a böngésző helyi AI-ja készíti ezen a gépen. Egyszeri letöltés szükséges."
+  },
+  "cardNoteMissing": {
+    "message": "A szókártyákhoz asztali a böngésző vagy újabb szükséges."
+  },
+  "cardNoteUnavailable": {
+    "message": "A a böngésző helyi AI-ja nem futtatható itt. Kb. 22 GB szabad tárhely és újabb videókártya vagy 16 GB RAM szükséges."
+  },
+  "cardNoteUnsupported": {
+    "message": "A szókártyák ehhez a nyelvhez nem érhetők el."
+  },
+  "cardUntranslatable": {
+    "message": "A a böngésző nem tudja lefordítani a kártyákat $1 nyelvre ezen az eszközön. Válassz másikat az Általános lapon."
+  },
+  "checkingLanguagePacks": {
+    "message": "Nyelvi csomagok ellenőrzése…"
+  },
+  "chooseLanguage": {
+    "message": "Válassz nyelvet"
+  },
+  "chooseLanguages": {
+    "message": "Nyelvek választása"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Válaszd ki a nyelveket a beállításokban."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Feliratok választása ehhez a videóhoz"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "A a böngésző ezen az eszközön fordítja a 2. sort, ha nincs hozzá feliratsáv."
+  },
+  "closeSettings": {
+    "message": "Beállítások bezárása"
+  },
+  "closeTranscript": {
+    "message": "Átirat bezárása"
+  },
+  "closeWordCard": {
+    "message": "Szókártya bezárása"
+  },
+  "colExamples": {
+    "message": "Példák"
+  },
+  "colForm": {
+    "message": "Alak"
+  },
+  "colLanguage": {
+    "message": "Nyelv"
+  },
+  "colLink": {
+    "message": "Hivatkozás"
+  },
+  "colMeaning": {
+    "message": "Jelentés"
+  },
+  "colMyNote": {
+    "message": "Jegyzetem"
+  },
+  "colOtherMeanings": {
+    "message": "További jelentések"
+  },
+  "colPartOfSpeech": {
+    "message": "Szófaj"
+  },
+  "colReading": {
+    "message": "Olvasat"
+  },
+  "colSaved": {
+    "message": "Mentve"
+  },
+  "colSentence": {
+    "message": "Mondat"
+  },
+  "colSentenceTranslation": {
+    "message": "Mondat fordítása"
+  },
+  "colSource": {
+    "message": "Forrás"
+  },
+  "colUsage": {
+    "message": "Használat"
+  },
+  "colWord": {
+    "message": "Szó"
+  },
+  "confirmDeleteAll": {
+    "message": "Törlöd mind a(z) $1 mentett szót? Ez nem vonható vissza."
+  },
+  "customSelectionNote": {
+    "message": "Ez a videó egyéni beállítást használ, és figyelmen kívül hagyja ezeket a nyelveket."
+  },
+  "defaultLanguages": {
+    "message": "Alapértelmezett nyelvek"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Alapértelmezett nyelvek mentve."
+  },
+  "deleteAll": {
+    "message": "Összes törlése"
+  },
+  "deleteWord": {
+    "message": "Törlés"
+  },
+  "deleteWordAria": {
+    "message": "$1 törlése"
+  },
+  "deletedWords": {
+    "message": "$1 szó törölve."
+  },
+  "dismiss": {
+    "message": "Bezárás"
+  },
+  "done": {
+    "message": "Kész"
+  },
+  "download": {
+    "message": "Letöltés"
+  },
+  "downloadingAiModel": {
+    "message": "a böngésző AI-modell letöltése · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Nyelvi csomag letöltése · $1%"
+  },
+  "edgeOutline": {
+    "message": "Körvonal"
+  },
+  "edgeShadow": {
+    "message": "Árnyék"
+  },
+  "errAppearanceStorage": {
+    "message": "A a böngésző nem tudta menteni vagy betölteni a felirat megjelenését."
+  },
+  "errDeleteAll": {
+    "message": "A a böngésző nem tudta törölni a szavakat."
+  },
+  "errDeleteWord": {
+    "message": "A a böngésző nem tudta törölni ezt a szót."
+  },
+  "errDownloadAiModel": {
+    "message": "A a böngésző nem tudta letölteni az AI-modellt. Ellenőrizd a kapcsolatot és a tárhelyet."
+  },
+  "errLoadGoogleFont": {
+    "message": "Nem sikerült betölteni a(z) „$1” Google Fontot. Ellenőrizd a helyesírást."
+  },
+  "errLoadSubtitles": {
+    "message": "Nem sikerült betölteni a feliratokat. Keress újra és próbáld megint."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "A böngésző itt nem tudta listázni a telepített betűtípusokat. Írd be felül a nevet."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "A a böngésző nem tudta menteni az alapértelmezett nyelveket."
+  },
+  "errSaveNote": {
+    "message": "A a böngésző nem tudta menteni ezt a jegyzetet."
+  },
+  "errSaveSetting": {
+    "message": "A a böngésző nem tudta menteni ezt a beállítást."
+  },
+  "errSaveShortcut": {
+    "message": "A a böngésző nem tudta menteni a billentyűparancsot."
+  },
+  "errSaveWord": {
+    "message": "A a böngésző nem tudta menteni ezt a szót."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "A feliratfájl túl nagy."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Ehhez a feliratszerverhez a lejátszón keresztül szükséges hozzáférni."
+  },
+  "errSubtitleServerStatus": {
+    "message": "A feliratszerver $1 választ adott."
+  },
+  "errWriteCard": {
+    "message": "A a böngésző nem tudta megírni ezt a kártyát."
+  },
+  "examples": {
+    "message": "Példák"
+  },
+  "exportAnki": {
+    "message": "Exportálás Ankihoz (TSV)"
+  },
+  "exportCsv": {
+    "message": "CSV exportálása"
+  },
+  "exportedMany": {
+    "message": "$1 szó exportálva."
+  },
+  "exportedOne": {
+    "message": "1 szó exportálva."
+  },
+  "extActionTitle": {
+    "message": "JIBO: kapcsold be és válassz nyelveket"
+  },
+  "extDescription": {
+    "message": "Tanulj nyelveket Netflixen, YouTube-on, Prime-on, Disney+-on és HBO Maxon kettős felirattal, kártyákkal, Ankival és saját fonttal."
+  },
+  "extName": {
+    "message": "JIBO · Kétnyelvű feliratok"
+  },
+  "fontDefault": {
+    "message": "Alapértelmezett"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Helyi betűtípus…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "Rendszer"
+  },
+  "googleFontLabel": {
+    "message": "Google Font neve"
+  },
+  "googleFontPlaceholder": {
+    "message": "pl. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Ki"
+  },
+  "keyboardShortcuts": {
+    "message": "Billentyűparancsok"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Kapcsold ki az összes parancsot a kiosztott billentyűk megtartásával."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Billentyűk lejátszás közben"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · fordított"
+  },
+  "learningLanguage": {
+    "message": "Tanult nyelv"
+  },
+  "learningLanguageLine1": {
+    "message": "Tanult nyelv · 1. sor"
+  },
+  "line1": {
+    "message": "1. sor"
+  },
+  "line2": {
+    "message": "2. sor"
+  },
+  "lineVisibility": {
+    "message": "Sorok láthatósága"
+  },
+  "lingoIsOffOn": {
+    "message": "A JIBO ki van kapcsolva itt: $1"
+  },
+  "lingoIsOn": {
+    "message": "A JIBO be van kapcsolva"
+  },
+  "lingoIsOnReason": {
+    "message": "A JIBO be van kapcsolva. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO ki"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO ki · nyomd meg a(z) $1 gombot a bekapcsoláshoz"
+  },
+  "lingoOn": {
+    "message": "JIBO be"
+  },
+  "lingoOnSite": {
+    "message": "JIBO itt: $1"
+  },
+  "lingoOptions": {
+    "message": "JIBO beállítások"
+  },
+  "lingoSettings": {
+    "message": "JIBO beállítások"
+  },
+  "loadedFont": {
+    "message": "Betöltve: $1."
+  },
+  "loadingFont": {
+    "message": "$1 betűtípus betöltése…"
+  },
+  "loadingSubtitles": {
+    "message": "Feliratok betöltése…"
+  },
+  "localFontLabel": {
+    "message": "Telepített betűtípus neve"
+  },
+  "localFontPlaceholder": {
+    "message": "pl. Arial, Segoe UI, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "$1 telepített betűtípus található."
+  },
+  "lookingUp": {
+    "message": "Keresés…"
+  },
+  "modeCustomTab": {
+    "message": "Egyéni, erről a lapról megőrizve"
+  },
+  "modeCustomThisVideo": {
+    "message": "Egyéni ehhez a videóhoz"
+  },
+  "modeFollowingDefaults": {
+    "message": "Alapértelmezés szerint"
+  },
+  "moreSettings": {
+    "message": "További beállítások"
+  },
+  "myWords": {
+    "message": "Szavaim"
+  },
+  "nativeLanguage": {
+    "message": "Anyanyelv"
+  },
+  "nativeLanguageLine2": {
+    "message": "Anyanyelv · 2. sor"
+  },
+  "netflixSeekRejected": {
+    "message": "A Netflix elutasította az ugrást. Használd a lejátszó vezérlőit."
+  },
+  "noReadableSubtitles": {
+    "message": "Ehhez a videóhoz nincs olvasható felirat."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Még nem található felirat ehhez a műsorhoz."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Nincs aktív felirat"
+  },
+  "noSubtitlesShowing": {
+    "message": "Nem jelenik meg felirat."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Még nem jelenik meg felirat."
+  },
+  "noTracksFound": {
+    "message": "Nem található sáv"
+  },
+  "none": {
+    "message": "Nincs"
+  },
+  "notNow": {
+    "message": "Most nem"
+  },
+  "openScene": {
+    "message": "Jelenet megnyitása"
+  },
+  "openSettings": {
+    "message": "Beállítások megnyitása"
+  },
+  "openSupportedSite": {
+    "message": "Támogatott oldal megnyitása"
+  },
+  "openThisVideoToContinue": {
+    "message": "Nyisd meg az Ez a videó lapot a folytatáshoz."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "További jelentések és példák"
+  },
+  "otherSites": {
+    "message": "Más oldalak"
+  },
+  "otherSitesNote": {
+    "message": "A JIBO minden bekapcsolt oldalon működik."
+  },
+  "packDownload": {
+    "message": "letöltés"
+  },
+  "packDownloading": {
+    "message": "letöltés alatt"
+  },
+  "packReady": {
+    "message": "kész"
+  },
+  "packUnavailable": {
+    "message": "nem elérhető"
+  },
+  "pauseAfterEachLine": {
+    "message": "Szünet minden sor után"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Nyomd meg a lejátszó indítógombját a folytatáshoz."
+  },
+  "pickLearningHint": {
+    "message": "Válaszd ki a tanult nyelvet."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · fordítás"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · fordítás leállt"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 felirat"
+  },
+  "popupNoPlayer": {
+    "message": "Indíts el egy műsort a Netflix, Prime Video, HBO Max, Disney+ vagy YouTube oldalán. Ha a lap nyitva volt a telepítéskor, előbb töltsd újra."
+  },
+  "popupReloadTab": {
+    "message": "Töltsd újra a streaming lapot, majd próbáld újra."
+  },
+  "popupYourLanguages": {
+    "message": "Nyelveid"
+  },
+  "preparingAi": {
+    "message": "a böngésző AI előkészítése…"
+  },
+  "preparingTranslation": {
+    "message": "fordítás előkészítése…"
+  },
+  "pressAKey": {
+    "message": "nyomj egy billentyűt"
+  },
+  "pressKeyForAction": {
+    "message": "Nyomj meg egy billentyűt ehhez: $1."
+  },
+  "quickChromeTranslation": {
+    "message": "fordítás · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Eltávolítás a Szavaimból"
+  },
+  "rescan": {
+    "message": "Újrakeresés"
+  },
+  "resetDefaults": {
+    "message": "Alaphelyzet"
+  },
+  "resetShortcuts": {
+    "message": "Parancsok alaphelyzetbe"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Nyelvek mentése alapértelmezettként"
+  },
+  "saveToMyWords": {
+    "message": "Mentés a Szavaimba"
+  },
+  "savedClickToRemove": {
+    "message": "Mentve. Kattints az eltávolításhoz."
+  },
+  "savedOnDate": {
+    "message": "Mentve: $1"
+  },
+  "setUpLingo": {
+    "message": "JIBO beállítása"
+  },
+  "shortcutAutoPause": {
+    "message": "Automatikus szünet minden sor után"
+  },
+  "shortcutFirst": {
+    "message": "1. sor megjelenítése, elmosása vagy elrejtése"
+  },
+  "shortcutInvalidKey": {
+    "message": "Használj betűt, számot vagy írásjelet módosítóbillentyű nélkül."
+  },
+  "shortcutMovedFrom": {
+    "message": "A(z) $1 áthelyezve innen: $2 (most ki van kapcsolva)."
+  },
+  "shortcutNext": {
+    "message": "Következő sor"
+  },
+  "shortcutPrevious": {
+    "message": "Előző sor"
+  },
+  "shortcutRepeat": {
+    "message": "Sor ismétlése"
+  },
+  "shortcutSecond": {
+    "message": "2. sor megjelenítése, elmosása vagy elrejtése"
+  },
+  "shortcutToggle": {
+    "message": "JIBO be- vagy kikapcsolása"
+  },
+  "shortcutTranscript": {
+    "message": "Átirat megjelenítése vagy elrejtése"
+  },
+  "shortcutsHint": {
+    "message": "Válassz egy gombot, majd nyomj újat. A Backspace kikapcsolja. A parancsok felülírják a lejátszó gombjait."
+  },
+  "shortcutsResetDone": {
+    "message": "Billentyűparancsok visszaállítva."
+  },
+  "startVideoThenRescan": {
+    "message": "Indítsd el a videót, majd keress újra feliratokat."
+  },
+  "stateOffSite": {
+    "message": "Ki · $1"
+  },
+  "stateOnSite": {
+    "message": "Be · $1"
+  },
+  "subtitlePreview": {
+    "message": "Felirat előnézete"
+  },
+  "subtitleSettings": {
+    "message": "Feliratbeállítások"
+  },
+  "swapLines": {
+    "message": "Sorok felcserélése"
+  },
+  "tabAppearance": {
+    "message": "Megjelenés"
+  },
+  "tabGeneral": {
+    "message": "Általános"
+  },
+  "tabShortcuts": {
+    "message": "Parancsok"
+  },
+  "tabThisVideo": {
+    "message": "Ez a videó"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Ehhez a műsorhoz nincs $1 felirat."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Ehhez a műsorhoz nincs $1 felirat. A a böngésző le tudja fordítani ezen az eszközön."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Ehhez a műsorhoz nincs $1 felirat, és a a böngésző nem tud erre fordítani itt."
+  },
+  "toastChooseLanguages": {
+    "message": "Válaszd ki a JIBO által megjelenítendő nyelveket."
+  },
+  "toastLineBlurred": {
+    "message": "$1. sor: elmosva"
+  },
+  "toastLineHidden": {
+    "message": "$1. sor: elrejtve"
+  },
+  "toastLineShown": {
+    "message": "$1. sor: látható"
+  },
+  "transcript": {
+    "message": "Átirat"
+  },
+  "transcriptEmpty": {
+    "message": "Kapcsold be a JIBO-t a műsor sorainak megtekintéséhez."
+  },
+  "translateAction": {
+    "message": "Fordítás"
+  },
+  "translateFrom": {
+    "message": "Fordítás erről:"
+  },
+  "translateInto": {
+    "message": "Fordítás erre:"
+  },
+  "translateTo": {
+    "message": "Fordítás erre: $1"
+  },
+  "translateToUnavailable": {
+    "message": "Fordítás erre: $1 · nem elérhető"
+  },
+  "translateWithChrome": {
+    "message": "Fordítás mal…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Feliratsáv fordítása…"
+  },
+  "translatorDownloadHint": {
+    "message": "A a böngésző az első használatkor letölthet egy nyelvi csomagot."
+  },
+  "translatorNoTarget": {
+    "message": "A nak nincs elérhető célnyelve ehhez a forráshoz ezen az eszközön."
+  },
+  "translatorUnavailable": {
+    "message": "A a böngésző beépített fordítója itt nem érhető el. Használj asztali a böngésző vagy újabb verziót."
+  },
+  "tryAgain": {
+    "message": "Próbáld újra"
+  },
+  "turnLingoOff": {
+    "message": "JIBO kikapcsolása"
+  },
+  "turnLingoOn": {
+    "message": "JIBO bekapcsolása"
+  },
+  "turnOn": {
+    "message": "Bekapcsolás"
+  },
+  "turnOnFor": {
+    "message": "Bekapcsolás:"
+  },
+  "turnOnForSite": {
+    "message": "Bekapcsolás itt: $1"
+  },
+  "turnOnLingo": {
+    "message": "JIBO bekapcsolása"
+  },
+  "unspecifiedLanguage": {
+    "message": "Meg nem határozott nyelv"
+  },
+  "useDefaults": {
+    "message": "Alapértelmezés"
+  },
+  "useProviderTracks": {
+    "message": "Szolgáltatói sávok"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Elmosás"
+  },
+  "visHide": {
+    "message": "Elrejtés"
+  },
+  "visShow": {
+    "message": "Mutatás"
+  },
+  "waitingForTracks": {
+    "message": "Várakozás a sávokra…"
+  },
+  "weightBold": {
+    "message": "Félkövér"
+  },
+  "weightRegular": {
+    "message": "Normál"
+  },
+  "weightSemibold": {
+    "message": "Közepes"
+  },
+  "welcomeBody": {
+    "message": "Válaszd ki a tanult és a saját nyelvedet. A JIBO mindkét sort megjeleníti a(z) $1 és más támogatott oldalakon."
+  },
+  "welcomeHeading": {
+    "message": "Két felirat egyszerre"
+  },
+  "wordCard": {
+    "message": "Szókártya"
+  },
+  "wordCardAiNotice": {
+    "message": "A a böngésző helyi AI-ja írta. Előfordulhatnak hibák."
+  },
+  "wordCardTextSize": {
+    "message": "Szövegméret"
+  },
+  "wordCards": {
+    "message": "Szókártyák"
+  },
+  "wordCardsHint": {
+    "message": "Szüneteltesd, majd vidd az egeret egy szóra az 1. sorban."
+  },
+  "wordCountMany": {
+    "message": "$1 szó"
+  },
+  "wordCountOne": {
+    "message": "1 szó"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "A a böngésző az első kártya megnyitásakor tölti le a szükséges adatokat."
+  },
+  "wordsEmpty": {
+    "message": "Még nincs mentett szó. Szüneteltess egy videót, mutass egy szóra az 1. sorban, majd válaszd a ☆ ikont."
+  },
+  "wordsLanguageAria": {
+    "message": "Nyelv"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Nem érhető el ehhez: $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Szavaim · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Keresés a mentett szavakban"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Szavak, jelentések és mondatok keresése"
+  },
+  "wordsSupportedHint": {
+    "message": "Akkor működik, ha az 1. sor $1."
+  },
+  "wordsUntranslatable": {
+    "message": "A a böngésző nem tudja lefordítani a kártyákat $1 nyelvre ezen az eszközön."
+  },
+  "writingExamples": {
+    "message": "Példák írása…"
+  },
+  "yourNote": {
+    "message": "Jegyzetem"
+  }
+}

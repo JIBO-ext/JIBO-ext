@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "すべての言語"
+  },
+  "allSettings": {
+    "message": "すべての設定"
+  },
+  "alsoMeans": {
+    "message": "その他の意味"
+  },
+  "appearanceBackdrop": {
+    "message": "背景の不透明度"
+  },
+  "appearanceEdge": {
+    "message": "文字の縁取り"
+  },
+  "appearanceFirstColor": {
+    "message": "1行目の色"
+  },
+  "appearanceFirstSize": {
+    "message": "1行目のサイズ"
+  },
+  "appearanceFont": {
+    "message": "フォント"
+  },
+  "appearanceGap": {
+    "message": "行間"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "1行目"
+  },
+  "appearanceGroupPlacement": {
+    "message": "配置とコントラスト"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "2行目"
+  },
+  "appearanceGroupTypography": {
+    "message": "タイポグラフィ"
+  },
+  "appearanceOffset": {
+    "message": "下端からの距離"
+  },
+  "appearanceResetDone": {
+    "message": "外観を初期設定に戻しました。"
+  },
+  "appearanceSecondColor": {
+    "message": "2行目の色"
+  },
+  "appearanceSecondSize": {
+    "message": "2行目のサイズ"
+  },
+  "appearanceWeight": {
+    "message": "フォントの太さ"
+  },
+  "applyFont": {
+    "message": "適用"
+  },
+  "applyToThisVideo": {
+    "message": "この動画に適用"
+  },
+  "autoPauseOff": {
+    "message": "自動一時停止オフ"
+  },
+  "autoPauseOn": {
+    "message": "自動一時停止オン"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "一覧を読み込む"
+  },
+  "cardDownloadPrompt": {
+    "message": "単語カードは端末内AIで作成されます。初回のみセットアップが必要です。"
+  },
+  "cardNoteMissing": {
+    "message": "単語カードには端末内AIに対応した環境が必要です。"
+  },
+  "cardNoteUnavailable": {
+    "message": "この端末では端末内AIを実行できません。システム要件とAI設定を確認してください。"
+  },
+  "cardNoteUnsupported": {
+    "message": "この言語では単語カードを利用できません。"
+  },
+  "cardUntranslatable": {
+    "message": "この端末ではカードを$1に翻訳できません。「一般」で別の言語を選んでください。"
+  },
+  "checkingLanguagePacks": {
+    "message": "端末の言語パックを確認中…"
+  },
+  "chooseLanguage": {
+    "message": "言語を選択"
+  },
+  "chooseLanguages": {
+    "message": "言語を選択"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "設定で言語を選択してください。"
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "この動画の字幕を選択"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "2行目の言語の字幕がない場合、端末内で翻訳されます。"
+  },
+  "closeSettings": {
+    "message": "設定を閉じる"
+  },
+  "closeTranscript": {
+    "message": "文字起こしを閉じる"
+  },
+  "closeWordCard": {
+    "message": "単語カードを閉じる"
+  },
+  "colExamples": {
+    "message": "例文"
+  },
+  "colForm": {
+    "message": "活用形"
+  },
+  "colLanguage": {
+    "message": "言語"
+  },
+  "colLink": {
+    "message": "リンク"
+  },
+  "colMeaning": {
+    "message": "意味"
+  },
+  "colMyNote": {
+    "message": "メモ"
+  },
+  "colOtherMeanings": {
+    "message": "その他の意味"
+  },
+  "colPartOfSpeech": {
+    "message": "品詞"
+  },
+  "colReading": {
+    "message": "読み"
+  },
+  "colSaved": {
+    "message": "保存日時"
+  },
+  "colSentence": {
+    "message": "例文"
+  },
+  "colSentenceTranslation": {
+    "message": "例文の訳"
+  },
+  "colSource": {
+    "message": "出典"
+  },
+  "colUsage": {
+    "message": "用法"
+  },
+  "colWord": {
+    "message": "単語"
+  },
+  "confirmDeleteAll": {
+    "message": "保存した$1語をすべて削除しますか？この操作は取り消せません。"
+  },
+  "customSelectionNote": {
+    "message": "この動画ではカスタム設定を使用しており、これらの言語は無視されます。"
+  },
+  "defaultLanguages": {
+    "message": "既定の言語"
+  },
+  "defaultLanguagesSaved": {
+    "message": "既定の言語を保存しました。"
+  },
+  "deleteAll": {
+    "message": "すべて削除"
+  },
+  "deleteWord": {
+    "message": "削除"
+  },
+  "deleteWordAria": {
+    "message": "$1を削除"
+  },
+  "deletedWords": {
+    "message": "$1語を削除しました。"
+  },
+  "dismiss": {
+    "message": "閉じる"
+  },
+  "done": {
+    "message": "完了"
+  },
+  "download": {
+    "message": "ダウンロード"
+  },
+  "downloadingAiModel": {
+    "message": "端末内AIモデルをダウンロード中 · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "言語パックをダウンロード中 · $1%"
+  },
+  "edgeOutline": {
+    "message": "輪郭"
+  },
+  "edgeShadow": {
+    "message": "影"
+  },
+  "errAppearanceStorage": {
+    "message": "字幕の外観設定を保存または読み込めませんでした。"
+  },
+  "errDeleteAll": {
+    "message": "単語を削除できませんでした。"
+  },
+  "errDeleteWord": {
+    "message": "この単語を削除できませんでした。"
+  },
+  "errDownloadAiModel": {
+    "message": "端末内AIモデルをダウンロードできませんでした。接続と空き容量を確認してください。"
+  },
+  "errLoadGoogleFont": {
+    "message": "Google フォント「$1」を読み込めませんでした。スペルを確認してください。"
+  },
+  "errLoadSubtitles": {
+    "message": "この字幕を読み込めませんでした。再スキャンしてやり直してください。"
+  },
+  "errLocalFontsUnavailable": {
+    "message": "ここではフォント一覧を取得できませんでした。上にフォント名を入力してください。"
+  },
+  "errSaveDefaultLanguages": {
+    "message": "既定の言語を保存できませんでした。"
+  },
+  "errSaveNote": {
+    "message": "このメモを保存できませんでした。"
+  },
+  "errSaveSetting": {
+    "message": "この設定を保存できませんでした。"
+  },
+  "errSaveShortcut": {
+    "message": "ショートカット設定を保存できませんでした。"
+  },
+  "errSaveWord": {
+    "message": "この単語を保存できませんでした。"
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "字幕ドキュメントが大きすぎます。"
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "この字幕サーバーにはプレーヤー経由でアクセスする必要があります。"
+  },
+  "errSubtitleServerStatus": {
+    "message": "字幕サーバーが $1 を返しました。"
+  },
+  "errWriteCard": {
+    "message": "このカードを作成できませんでした。"
+  },
+  "examples": {
+    "message": "例文"
+  },
+  "exportAnki": {
+    "message": "Anki用にエクスポート (TSV)"
+  },
+  "exportCsv": {
+    "message": "CSVをエクスポート"
+  },
+  "exportedMany": {
+    "message": "$1語をエクスポートしました。"
+  },
+  "exportedOne": {
+    "message": "1語をエクスポートしました。"
+  },
+  "extActionTitle": {
+    "message": "JIBO: オンにして言語を選択"
+  },
+  "extDescription": {
+    "message": "Netflix・YouTube・Prime・Disney+・HBO Max で2言語字幕・単語カード・Anki出力・自由なフォントで語学学習。"
+  },
+  "extName": {
+    "message": "JIBO · バイリンガル字幕"
+  },
+  "fontDefault": {
+    "message": "既定"
+  },
+  "fontGoogle": {
+    "message": "Google フォント…"
+  },
+  "fontLocal": {
+    "message": "ローカルフォント…"
+  },
+  "fontMono": {
+    "message": "等幅"
+  },
+  "fontSerif": {
+    "message": "明朝体"
+  },
+  "fontSystem": {
+    "message": "システム"
+  },
+  "googleFontLabel": {
+    "message": "Google フォント名"
+  },
+  "googleFontPlaceholder": {
+    "message": "例: Huninn, Noto Sans JP, Zen Maru Gothic"
+  },
+  "keyOff": {
+    "message": "オフ"
+  },
+  "keyboardShortcuts": {
+    "message": "キーボードショートカット"
+  },
+  "keyboardShortcutsHint": {
+    "message": "割り当てたキーを保持したまま、すべてのショートカットをオフにします。"
+  },
+  "keysWhileTitlePlays": {
+    "message": "再生中のキー操作"
+  },
+  "langTaigi": {
+    "message": "台湾語 (Taigi)"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · 翻訳"
+  },
+  "learningLanguage": {
+    "message": "学習言語"
+  },
+  "learningLanguageLine1": {
+    "message": "学習言語 · 1行目"
+  },
+  "line1": {
+    "message": "1行目"
+  },
+  "line2": {
+    "message": "2行目"
+  },
+  "lineVisibility": {
+    "message": "行の表示"
+  },
+  "lingoIsOffOn": {
+    "message": "$1でJIBOはオフです"
+  },
+  "lingoIsOn": {
+    "message": "JIBOはオンです"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBOはオンです。$1"
+  },
+  "lingoOff": {
+    "message": "JIBO オフ"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO オフ · $1で再度オン"
+  },
+  "lingoOn": {
+    "message": "JIBO オン"
+  },
+  "lingoOnSite": {
+    "message": "$1のJIBO"
+  },
+  "lingoOptions": {
+    "message": "JIBO オプション"
+  },
+  "lingoSettings": {
+    "message": "JIBO 設定"
+  },
+  "loadedFont": {
+    "message": "$1 を読み込みました。"
+  },
+  "loadingFont": {
+    "message": "フォント $1 を読み込み中…"
+  },
+  "loadingSubtitles": {
+    "message": "字幕を読み込み中…"
+  },
+  "localFontLabel": {
+    "message": "インストール済みフォント名"
+  },
+  "localFontPlaceholder": {
+    "message": "例: Hiragino Sans, Yu Gothic, Meiryo"
+  },
+  "localFontsLoaded": {
+    "message": "$1 件のフォントが見つかりました。"
+  },
+  "lookingUp": {
+    "message": "検索中…"
+  },
+  "modeCustomTab": {
+    "message": "カスタム（このタブで保持）"
+  },
+  "modeCustomThisVideo": {
+    "message": "この動画専用"
+  },
+  "modeFollowingDefaults": {
+    "message": "既定に従う"
+  },
+  "moreSettings": {
+    "message": "その他の設定"
+  },
+  "myWords": {
+    "message": "マイ単語帳"
+  },
+  "nativeLanguage": {
+    "message": "母語"
+  },
+  "nativeLanguageLine2": {
+    "message": "母語 · 2行目"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflixがシークを受け付けませんでした。プレーヤーの操作を使ってください。"
+  },
+  "noReadableSubtitles": {
+    "message": "この動画には読み取れる字幕がありません。"
+  },
+  "noSubtitlesFoundYet": {
+    "message": "この作品の字幕はまだ見つかりません。"
+  },
+  "noSubtitlesPlaying": {
+    "message": "再生中の字幕はありません"
+  },
+  "noSubtitlesShowing": {
+    "message": "字幕が表示されていません。"
+  },
+  "noSubtitlesShowingYet": {
+    "message": "まだ字幕が表示されていません。"
+  },
+  "noTracksFound": {
+    "message": "トラックが見つかりません"
+  },
+  "none": {
+    "message": "なし"
+  },
+  "notNow": {
+    "message": "今はしない"
+  },
+  "openScene": {
+    "message": "シーンを開く"
+  },
+  "openSettings": {
+    "message": "設定を開く"
+  },
+  "openSupportedSite": {
+    "message": "対応サイトを開く"
+  },
+  "openThisVideoToContinue": {
+    "message": "続行するには「この動画」を開いてください。"
+  },
+  "otherMeaningsAndExamples": {
+    "message": "その他の意味と例文"
+  },
+  "otherSites": {
+    "message": "その他のサイト"
+  },
+  "otherSitesNote": {
+    "message": "JIBOはオンにした各サイトで動作します。"
+  },
+  "packDownload": {
+    "message": "ダウンロード"
+  },
+  "packDownloading": {
+    "message": "ダウンロード中"
+  },
+  "packReady": {
+    "message": "準備完了"
+  },
+  "packUnavailable": {
+    "message": "利用不可"
+  },
+  "pauseAfterEachLine": {
+    "message": "1行ごとに一時停止"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "続けるにはプレーヤーの再生キーを押してください。"
+  },
+  "pickLearningHint": {
+    "message": "学習中の言語を選んでください。"
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · 端末内翻訳"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · 端末内翻訳が停止しました"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2の字幕"
+  },
+  "popupNoPlayer": {
+    "message": "Netflix、Prime Video、HBO Max、Disney+、またはYouTubeで作品を再生してください。インストール時にタブが開いていた場合は、先に再読み込みしてください。"
+  },
+  "popupReloadTab": {
+    "message": "配信タブを再読み込みしてから、もう一度お試しください。"
+  },
+  "popupYourLanguages": {
+    "message": "あなたの言語"
+  },
+  "preparingAi": {
+    "message": "端末内AIを準備中…"
+  },
+  "preparingTranslation": {
+    "message": "端末内翻訳を準備中…"
+  },
+  "pressAKey": {
+    "message": "キーを押す"
+  },
+  "pressKeyForAction": {
+    "message": "「$1」のキーを押してください。"
+  },
+  "quickChromeTranslation": {
+    "message": "端末内翻訳 · $1"
+  },
+  "removeFromMyWords": {
+    "message": "マイ単語帳から削除"
+  },
+  "rescan": {
+    "message": "再スキャン"
+  },
+  "resetDefaults": {
+    "message": "初期設定に戻す"
+  },
+  "resetShortcuts": {
+    "message": "ショートカットをリセット"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "言語を既定として保存"
+  },
+  "saveToMyWords": {
+    "message": "マイ単語帳に保存"
+  },
+  "savedClickToRemove": {
+    "message": "保存済み。クリックで削除。"
+  },
+  "savedOnDate": {
+    "message": "保存日: $1"
+  },
+  "setUpLingo": {
+    "message": "JIBOを設定"
+  },
+  "shortcutAutoPause": {
+    "message": "1行ごとに自動一時停止"
+  },
+  "shortcutFirst": {
+    "message": "1行目を表示・ぼかし・非表示"
+  },
+  "shortcutInvalidKey": {
+    "message": "修飾キーなしの英字、数字、または記号キーを使ってください。"
+  },
+  "shortcutMovedFrom": {
+    "message": "$1を$2から移動し、元の設定をオフにしました。"
+  },
+  "shortcutNext": {
+    "message": "次の行"
+  },
+  "shortcutPrevious": {
+    "message": "前の行"
+  },
+  "shortcutRepeat": {
+    "message": "行をリピート"
+  },
+  "shortcutSecond": {
+    "message": "2行目を表示・ぼかし・非表示"
+  },
+  "shortcutToggle": {
+    "message": "JIBOをオン／オフ"
+  },
+  "shortcutTranscript": {
+    "message": "文字起こしを表示／非表示"
+  },
+  "shortcutsHint": {
+    "message": "項目を選んで新しいキーを押してください。Backspaceでオフになります。ショートカットはプレーヤーのキー操作より優先されます。"
+  },
+  "shortcutsResetDone": {
+    "message": "ショートカットをリセットしました。"
+  },
+  "startVideoThenRescan": {
+    "message": "動画を再生してから、字幕を再スキャンしてください。"
+  },
+  "stateOffSite": {
+    "message": "オフ · $1"
+  },
+  "stateOnSite": {
+    "message": "オン · $1"
+  },
+  "subtitlePreview": {
+    "message": "字幕プレビュー"
+  },
+  "subtitleSettings": {
+    "message": "字幕設定"
+  },
+  "swapLines": {
+    "message": "行を入れ替え"
+  },
+  "tabAppearance": {
+    "message": "外観"
+  },
+  "tabGeneral": {
+    "message": "一般"
+  },
+  "tabShortcuts": {
+    "message": "ショートカット"
+  },
+  "tabThisVideo": {
+    "message": "この動画"
+  },
+  "titleHasNoSubtitles": {
+    "message": "この作品には$1の字幕がありません。"
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "この作品には$1の字幕がありません。この端末で翻訳できます。"
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "この作品には$1の字幕がなく、この端末では翻訳できません。"
+  },
+  "toastChooseLanguages": {
+    "message": "JIBOで表示する言語を選んでください。"
+  },
+  "toastLineBlurred": {
+    "message": "$1行目: ぼかし"
+  },
+  "toastLineHidden": {
+    "message": "$1行目: 非表示"
+  },
+  "toastLineShown": {
+    "message": "$1行目: 表示"
+  },
+  "transcript": {
+    "message": "文字起こし"
+  },
+  "transcriptEmpty": {
+    "message": "この作品のセリフを見るにはJIBOをオンにしてください。"
+  },
+  "translateAction": {
+    "message": "翻訳"
+  },
+  "translateFrom": {
+    "message": "翻訳元"
+  },
+  "translateInto": {
+    "message": "翻訳先"
+  },
+  "translateTo": {
+    "message": "$1に翻訳"
+  },
+  "translateToUnavailable": {
+    "message": "$1に翻訳 · 利用不可"
+  },
+  "translateWithChrome": {
+    "message": "端末内で翻訳…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "字幕トラックを翻訳中…"
+  },
+  "translatorDownloadHint": {
+    "message": "言語ペアを初めて使うときは言語パックのダウンロードが必要な場合があります。"
+  },
+  "translatorNoTarget": {
+    "message": "この端末ではこの元の言語に対する翻訳先がありません。"
+  },
+  "translatorUnavailable": {
+    "message": "ここでは組み込みの端末内翻訳を利用できません。"
+  },
+  "tryAgain": {
+    "message": "再試行"
+  },
+  "turnLingoOff": {
+    "message": "JIBOをオフにする"
+  },
+  "turnLingoOn": {
+    "message": "JIBOをオンにする"
+  },
+  "turnOn": {
+    "message": "オンにする"
+  },
+  "turnOnFor": {
+    "message": "対象サイト:"
+  },
+  "turnOnForSite": {
+    "message": "$1でオンにする"
+  },
+  "turnOnLingo": {
+    "message": "JIBOをオンにする"
+  },
+  "unspecifiedLanguage": {
+    "message": "未指定の言語"
+  },
+  "useDefaults": {
+    "message": "既定を使用"
+  },
+  "useProviderTracks": {
+    "message": "配信元の字幕を使う"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "ぼかす"
+  },
+  "visHide": {
+    "message": "隠す"
+  },
+  "visShow": {
+    "message": "表示"
+  },
+  "waitingForTracks": {
+    "message": "トラックを待機中…"
+  },
+  "weightBold": {
+    "message": "太字"
+  },
+  "weightRegular": {
+    "message": "標準"
+  },
+  "weightSemibold": {
+    "message": "中太"
+  },
+  "welcomeBody": {
+    "message": "学習中の言語と自分の言語を選んでください。JIBOは$1などの対応サイトで両方の行を表示します。"
+  },
+  "welcomeHeading": {
+    "message": "2つの字幕を同時に"
+  },
+  "wordCard": {
+    "message": "単語カード"
+  },
+  "wordCardAiNotice": {
+    "message": "端末内AIによって作成されました。誤りを含む場合があります。"
+  },
+  "wordCardTextSize": {
+    "message": "文字サイズ"
+  },
+  "wordCards": {
+    "message": "単語カード"
+  },
+  "wordCardsHint": {
+    "message": "一時停止して、1行目の単語にポインタを合わせてください。"
+  },
+  "wordCountMany": {
+    "message": "$1語"
+  },
+  "wordCountOne": {
+    "message": "1語"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "初めてカードを開くときに必要なデータがダウンロードされます。"
+  },
+  "wordsEmpty": {
+    "message": "保存された単語はまだありません。動画を一時停止し、1行目の単語にポインタを合わせてカードの☆を選択してください。"
+  },
+  "wordsLanguageAria": {
+    "message": "言語"
+  },
+  "wordsNotAvailableFor": {
+    "message": "$1では利用できません。$2"
+  },
+  "wordsPageTitle": {
+    "message": "マイ単語帳 · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "保存した単語を検索"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "単語、意味、例文を検索"
+  },
+  "wordsSupportedHint": {
+    "message": "1行目が$1のときに動作します。"
+  },
+  "wordsUntranslatable": {
+    "message": "この端末ではカードを$1に翻訳できません。"
+  },
+  "writingExamples": {
+    "message": "例文を作成中…"
+  },
+  "yourNote": {
+    "message": "メモ"
+  }
+}

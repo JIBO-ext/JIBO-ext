@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Tots els idiomes"
+  },
+  "allSettings": {
+    "message": "Tota la configuració"
+  },
+  "alsoMeans": {
+    "message": "També significa"
+  },
+  "appearanceBackdrop": {
+    "message": "Opacitat del fons"
+  },
+  "appearanceEdge": {
+    "message": "Contorn del text"
+  },
+  "appearanceFirstColor": {
+    "message": "Color de la 1a línia"
+  },
+  "appearanceFirstSize": {
+    "message": "Mida de la 1a línia"
+  },
+  "appearanceFont": {
+    "message": "Tipus de lletra"
+  },
+  "appearanceGap": {
+    "message": "Espai entre línies"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Primera línia"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Posició i contrast"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Segona línia"
+  },
+  "appearanceGroupTypography": {
+    "message": "Tipografia"
+  },
+  "appearanceOffset": {
+    "message": "Distància des de baix"
+  },
+  "appearanceResetDone": {
+    "message": "Aspecte restablert."
+  },
+  "appearanceSecondColor": {
+    "message": "Color de la 2a línia"
+  },
+  "appearanceSecondSize": {
+    "message": "Mida de la 2a línia"
+  },
+  "appearanceWeight": {
+    "message": "Gruix de la lletra"
+  },
+  "applyFont": {
+    "message": "Aplica"
+  },
+  "applyToThisVideo": {
+    "message": "Aplica a aquest vídeo"
+  },
+  "autoPauseOff": {
+    "message": "Pausa automàtica desactivada"
+  },
+  "autoPauseOn": {
+    "message": "Pausa automàtica activada"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Explora els instal·lats"
+  },
+  "cardDownloadPrompt": {
+    "message": "La IA de el navegador crea les targetes de paraules en aquest ordinador. Cal una baixada única."
+  },
+  "cardNoteMissing": {
+    "message": "Les targetes de paraules requereixen el navegador o posterior en un ordinador."
+  },
+  "cardNoteUnavailable": {
+    "message": "La IA local de el navegador no pot funcionar aquí. Calen uns 22 GB lliures i una targeta gràfica recent o 16 GB de memòria."
+  },
+  "cardNoteUnsupported": {
+    "message": "Les targetes de paraules no estan disponibles per a aquest idioma."
+  },
+  "cardUntranslatable": {
+    "message": "el navegador no pot traduir targetes a $1 en aquest dispositiu. Tria un altre idioma a General."
+  },
+  "checkingLanguagePacks": {
+    "message": "Comprovant paquets d’idioma…"
+  },
+  "chooseLanguage": {
+    "message": "Tria un idioma"
+  },
+  "chooseLanguages": {
+    "message": "Tria idiomes"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Tria els idiomes a la configuració."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Tria subtítols per a aquest vídeo"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "el navegador tradueix la línia 2 en aquest dispositiu quan el títol no en té pista."
+  },
+  "closeSettings": {
+    "message": "Tanca la configuració"
+  },
+  "closeTranscript": {
+    "message": "Tanca la transcripció"
+  },
+  "closeWordCard": {
+    "message": "Tanca la targeta"
+  },
+  "colExamples": {
+    "message": "Exemples"
+  },
+  "colForm": {
+    "message": "Forma"
+  },
+  "colLanguage": {
+    "message": "Idioma"
+  },
+  "colLink": {
+    "message": "Enllaç"
+  },
+  "colMeaning": {
+    "message": "Significat"
+  },
+  "colMyNote": {
+    "message": "La meva nota"
+  },
+  "colOtherMeanings": {
+    "message": "Altres significats"
+  },
+  "colPartOfSpeech": {
+    "message": "Categoria"
+  },
+  "colReading": {
+    "message": "Lectura"
+  },
+  "colSaved": {
+    "message": "Desat"
+  },
+  "colSentence": {
+    "message": "Frase"
+  },
+  "colSentenceTranslation": {
+    "message": "Traducció de la frase"
+  },
+  "colSource": {
+    "message": "Font"
+  },
+  "colUsage": {
+    "message": "Ús"
+  },
+  "colWord": {
+    "message": "Paraula"
+  },
+  "confirmDeleteAll": {
+    "message": "Vols suprimir totes les $1 paraules desades? No es pot desfer."
+  },
+  "customSelectionNote": {
+    "message": "Aquest vídeo fa servir una selecció personalitzada i ignora aquests idiomes."
+  },
+  "defaultLanguages": {
+    "message": "Idiomes per defecte"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Idiomes per defecte desats."
+  },
+  "deleteAll": {
+    "message": "Suprimeix-ho tot"
+  },
+  "deleteWord": {
+    "message": "Suprimeix"
+  },
+  "deleteWordAria": {
+    "message": "Suprimeix $1"
+  },
+  "deletedWords": {
+    "message": "$1 paraules suprimides."
+  },
+  "dismiss": {
+    "message": "Descarta"
+  },
+  "done": {
+    "message": "Fet"
+  },
+  "download": {
+    "message": "Baixa"
+  },
+  "downloadingAiModel": {
+    "message": "Baixant el model d’IA de el navegador · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Baixant paquet d’idioma · $1%"
+  },
+  "edgeOutline": {
+    "message": "Contorn"
+  },
+  "edgeShadow": {
+    "message": "Ombra"
+  },
+  "errAppearanceStorage": {
+    "message": "el navegador no ha pogut desar o carregar l’aspecte dels subtítols."
+  },
+  "errDeleteAll": {
+    "message": "el navegador no ha pogut suprimir les paraules."
+  },
+  "errDeleteWord": {
+    "message": "el navegador no ha pogut suprimir aquesta paraula."
+  },
+  "errDownloadAiModel": {
+    "message": "el navegador no ha pogut baixar el model d’IA. Comprova la connexió i l’espai lliure."
+  },
+  "errLoadGoogleFont": {
+    "message": "No s’ha pogut carregar el Google Font «$1». Comprova l’ortografia."
+  },
+  "errLoadSubtitles": {
+    "message": "No s’han pogut carregar aquests subtítols. Torna a cercar i prova-ho de nou."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "El navegador no ha pogut llistar els tipus de lletra aquí. Escriu qualsevol nom a dalt."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "el navegador no ha pogut desar els idiomes per defecte."
+  },
+  "errSaveNote": {
+    "message": "el navegador no ha pogut desar aquesta nota."
+  },
+  "errSaveSetting": {
+    "message": "el navegador no ha pogut desar aquesta opció."
+  },
+  "errSaveShortcut": {
+    "message": "el navegador no ha pogut desar la drecera."
+  },
+  "errSaveWord": {
+    "message": "el navegador no ha pogut desar aquesta paraula."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "El document de subtítols és massa gran."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Aquest servidor de subtítols requereix accés a través del reproductor."
+  },
+  "errSubtitleServerStatus": {
+    "message": "El servidor de subtítols ha retornat $1."
+  },
+  "errWriteCard": {
+    "message": "el navegador no ha pogut crear aquesta targeta."
+  },
+  "examples": {
+    "message": "Exemples"
+  },
+  "exportAnki": {
+    "message": "Exporta per a Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Exporta CSV"
+  },
+  "exportedMany": {
+    "message": "$1 paraules exportades."
+  },
+  "exportedOne": {
+    "message": "1 paraula exportada."
+  },
+  "extActionTitle": {
+    "message": "JIBO: activa i tria els idiomes"
+  },
+  "extDescription": {
+    "message": "Aprèn idiomes a Netflix, YouTube, Prime, Disney+ i HBO Max amb subtítols duals, fitxes, Anki i tipus de lletra personalitzats."
+  },
+  "extName": {
+    "message": "JIBO · Subtítols bilingües"
+  },
+  "fontDefault": {
+    "message": "Per defecte"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Tipus de lletra local…"
+  },
+  "fontMono": {
+    "message": "Monoespai"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "Sistema"
+  },
+  "googleFontLabel": {
+    "message": "Nom del Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "p. ex. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Desactivat"
+  },
+  "keyboardShortcuts": {
+    "message": "Dreceres de teclat"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Desactiva totes les dreceres i conserva les tecles assignades."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Tecles durant la reproducció"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · traduït"
+  },
+  "learningLanguage": {
+    "message": "Idioma que aprens"
+  },
+  "learningLanguageLine1": {
+    "message": "Idioma que aprens · línia 1"
+  },
+  "line1": {
+    "message": "Línia 1"
+  },
+  "line2": {
+    "message": "Línia 2"
+  },
+  "lineVisibility": {
+    "message": "Visibilitat de línies"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO desactivat a $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO activat"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO activat. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO desactivat"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO desactivat · prem $1 per activar-lo"
+  },
+  "lingoOn": {
+    "message": "JIBO activat"
+  },
+  "lingoOnSite": {
+    "message": "JIBO a $1"
+  },
+  "lingoOptions": {
+    "message": "Opcions de JIBO"
+  },
+  "lingoSettings": {
+    "message": "Configuració de JIBO"
+  },
+  "loadedFont": {
+    "message": "S’ha carregat $1."
+  },
+  "loadingFont": {
+    "message": "S’està carregant la lletra $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Carregant subtítols…"
+  },
+  "localFontLabel": {
+    "message": "Nom del tipus de lletra instal·lat"
+  },
+  "localFontPlaceholder": {
+    "message": "p. ex. PingFang TC, Hiragino Sans, Arial"
+  },
+  "localFontsLoaded": {
+    "message": "S’han trobat $1 tipus de lletra instal·lats."
+  },
+  "lookingUp": {
+    "message": "Cercant…"
+  },
+  "modeCustomTab": {
+    "message": "Personalitzat, desat d’abans en aquesta pestanya"
+  },
+  "modeCustomThisVideo": {
+    "message": "Personalitzat per a aquest vídeo"
+  },
+  "modeFollowingDefaults": {
+    "message": "Seguint els valors per defecte"
+  },
+  "moreSettings": {
+    "message": "Més configuració"
+  },
+  "myWords": {
+    "message": "Les meves paraules"
+  },
+  "nativeLanguage": {
+    "message": "Idioma natiu"
+  },
+  "nativeLanguageLine2": {
+    "message": "Idioma natiu · línia 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix no ha acceptat el salt. Fes servir els controls del reproductor."
+  },
+  "noReadableSubtitles": {
+    "message": "Aquest vídeo no té subtítols llegibles."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Encara no s’han trobat subtítols per a aquest títol."
+  },
+  "noSubtitlesPlaying": {
+    "message": "No hi ha subtítols actius"
+  },
+  "noSubtitlesShowing": {
+    "message": "No es mostra cap subtítol."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Encara no es mostra cap subtítol."
+  },
+  "noTracksFound": {
+    "message": "No s’han trobat pistes"
+  },
+  "none": {
+    "message": "Cap"
+  },
+  "notNow": {
+    "message": "Ara no"
+  },
+  "openScene": {
+    "message": "Obre l’escena"
+  },
+  "openSettings": {
+    "message": "Obre la configuració"
+  },
+  "openSupportedSite": {
+    "message": "Obre un lloc compatible"
+  },
+  "openThisVideoToContinue": {
+    "message": "Obre Aquest vídeo per continuar."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Altres significats i exemples"
+  },
+  "otherSites": {
+    "message": "Altres llocs"
+  },
+  "otherSitesNote": {
+    "message": "JIBO funciona a cada lloc on l’activis."
+  },
+  "packDownload": {
+    "message": "baixa"
+  },
+  "packDownloading": {
+    "message": "baixant"
+  },
+  "packReady": {
+    "message": "llest"
+  },
+  "packUnavailable": {
+    "message": "no disponible"
+  },
+  "pauseAfterEachLine": {
+    "message": "Pausa després de cada línia"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Prem la tecla de reproducció del reproductor per continuar."
+  },
+  "pickLearningHint": {
+    "message": "Tria l’idioma que estàs aprenent."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · traducció de el navegador"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · traducció de el navegador aturada"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · subtítols de $2"
+  },
+  "popupNoPlayer": {
+    "message": "Reprodueix un títol a Netflix, Prime Video, HBO Max, Disney+ o YouTube. Si la pestanya era oberta en instal·lar-lo, recarrega-la primer."
+  },
+  "popupReloadTab": {
+    "message": "Recarrega la pestanya i torna-ho a provar."
+  },
+  "popupYourLanguages": {
+    "message": "Els teus idiomes"
+  },
+  "preparingAi": {
+    "message": "Preparant la IA de el navegador…"
+  },
+  "preparingTranslation": {
+    "message": "Preparant la traducció de el navegador…"
+  },
+  "pressAKey": {
+    "message": "prem una tecla"
+  },
+  "pressKeyForAction": {
+    "message": "Prem una tecla per a «$1»."
+  },
+  "quickChromeTranslation": {
+    "message": "Traducció de el navegador · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Treu de Les meves paraules"
+  },
+  "rescan": {
+    "message": "Torna a cercar"
+  },
+  "resetDefaults": {
+    "message": "Restableix"
+  },
+  "resetShortcuts": {
+    "message": "Restableix dreceres"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Desa els idiomes per defecte"
+  },
+  "saveToMyWords": {
+    "message": "Desa a Les meves paraules"
+  },
+  "savedClickToRemove": {
+    "message": "Desada. Fes clic per treure-la."
+  },
+  "savedOnDate": {
+    "message": "Desada el $1"
+  },
+  "setUpLingo": {
+    "message": "Configura JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Pausa automàtica després de cada línia"
+  },
+  "shortcutFirst": {
+    "message": "Mostra, difumina o amaga la línia 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Fes servir una lletra, xifra o signe de puntuació sense modificadors."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 moguda de «$2», que ara és desactivada."
+  },
+  "shortcutNext": {
+    "message": "Línia següent"
+  },
+  "shortcutPrevious": {
+    "message": "Línia anterior"
+  },
+  "shortcutRepeat": {
+    "message": "Repeteix la línia"
+  },
+  "shortcutSecond": {
+    "message": "Mostra, difumina o amaga la línia 2"
+  },
+  "shortcutToggle": {
+    "message": "Activa o desactiva JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Mostra o amaga la transcripció"
+  },
+  "shortcutsHint": {
+    "message": "Tria una tecla i prem-ne una de nova. Backspace desactiva la drecera. Les dreceres substitueixen l’ús de la tecla al reproductor."
+  },
+  "shortcutsResetDone": {
+    "message": "Dreceres restablertes."
+  },
+  "startVideoThenRescan": {
+    "message": "Inicia el vídeo i torna a cercar subtítols."
+  },
+  "stateOffSite": {
+    "message": "Inactiu · $1"
+  },
+  "stateOnSite": {
+    "message": "Actiu · $1"
+  },
+  "subtitlePreview": {
+    "message": "Previsualització"
+  },
+  "subtitleSettings": {
+    "message": "Configuració dels subtítols"
+  },
+  "swapLines": {
+    "message": "Intercanvia les línies"
+  },
+  "tabAppearance": {
+    "message": "Aspecte"
+  },
+  "tabGeneral": {
+    "message": "General"
+  },
+  "tabShortcuts": {
+    "message": "Dreceres"
+  },
+  "tabThisVideo": {
+    "message": "Aquest vídeo"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Aquest títol no té subtítols en $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Aquest títol no té subtítols en $1. el navegador els pot traduir en aquest dispositiu."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Aquest títol no té subtítols en $1 i el navegador no hi pot traduir aquí."
+  },
+  "toastChooseLanguages": {
+    "message": "Tria els idiomes que mostrarà JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "Línia $1: difuminada"
+  },
+  "toastLineHidden": {
+    "message": "Línia $1: amagada"
+  },
+  "toastLineShown": {
+    "message": "Línia $1: visible"
+  },
+  "transcript": {
+    "message": "Transcripció"
+  },
+  "transcriptEmpty": {
+    "message": "Activa JIBO per veure les línies d’aquest títol."
+  },
+  "translateAction": {
+    "message": "Tradueix"
+  },
+  "translateFrom": {
+    "message": "Tradueix de"
+  },
+  "translateInto": {
+    "message": "Tradueix a"
+  },
+  "translateTo": {
+    "message": "Tradueix a $1"
+  },
+  "translateToUnavailable": {
+    "message": "Tradueix a $1 · no disponible"
+  },
+  "translateWithChrome": {
+    "message": "Tradueix amb el navegador…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Traduint la pista de subtítols…"
+  },
+  "translatorDownloadHint": {
+    "message": "el navegador pot baixar un paquet d’idioma el primer cop que facis servir un parell."
+  },
+  "translatorNoTarget": {
+    "message": "el navegador no té cap idioma de destinació disponible per a aquest origen en aquest dispositiu."
+  },
+  "translatorUnavailable": {
+    "message": "El traductor integrat de el navegador no és disponible aquí. Fes servir el navegador o posterior d’escriptori."
+  },
+  "tryAgain": {
+    "message": "Torna-ho a provar"
+  },
+  "turnLingoOff": {
+    "message": "Desactiva JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Activa JIBO"
+  },
+  "turnOn": {
+    "message": "Activa"
+  },
+  "turnOnFor": {
+    "message": "Activa per a"
+  },
+  "turnOnForSite": {
+    "message": "Activa per a $1"
+  },
+  "turnOnLingo": {
+    "message": "Activa JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Idioma no especificat"
+  },
+  "useDefaults": {
+    "message": "Valors per defecte"
+  },
+  "useProviderTracks": {
+    "message": "Fes servir pistes del servei"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Difumina"
+  },
+  "visHide": {
+    "message": "Amaga"
+  },
+  "visShow": {
+    "message": "Mostra"
+  },
+  "waitingForTracks": {
+    "message": "Esperant pistes…"
+  },
+  "weightBold": {
+    "message": "Negreta"
+  },
+  "weightRegular": {
+    "message": "Normal"
+  },
+  "weightSemibold": {
+    "message": "Seminegreta"
+  },
+  "welcomeBody": {
+    "message": "Tria l’idioma que aprens i el teu. JIBO mostra totes dues línies a $1 i als altres llocs compatibles."
+  },
+  "welcomeHeading": {
+    "message": "Dos subtítols alhora"
+  },
+  "wordCard": {
+    "message": "Targeta de paraula"
+  },
+  "wordCardAiNotice": {
+    "message": "Creat per la IA local de el navegador. Pot contenir errors."
+  },
+  "wordCardTextSize": {
+    "message": "Mida del text"
+  },
+  "wordCards": {
+    "message": "Targetes de paraules"
+  },
+  "wordCardsHint": {
+    "message": "Fes pausa i passa el punter per sobre d’una paraula de la línia 1."
+  },
+  "wordCountMany": {
+    "message": "$1 paraules"
+  },
+  "wordCountOne": {
+    "message": "1 paraula"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "el navegador baixa el que necessita el primer cop que obres una targeta."
+  },
+  "wordsEmpty": {
+    "message": "Encara no hi ha paraules desades. Pausa un vídeo, passa el punter per una paraula de la línia 1 i prem ☆ a la targeta."
+  },
+  "wordsLanguageAria": {
+    "message": "Idioma"
+  },
+  "wordsNotAvailableFor": {
+    "message": "No disponible per a $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Les meves paraules · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Cerca paraules desades"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Cerca paraules, significats i frases"
+  },
+  "wordsSupportedHint": {
+    "message": "Funciona quan la línia 1 és en $1."
+  },
+  "wordsUntranslatable": {
+    "message": "el navegador no pot traduir targetes a $1 en aquest dispositiu."
+  },
+  "writingExamples": {
+    "message": "Escrivint exemples…"
+  },
+  "yourNote": {
+    "message": "La teva nota"
+  }
+}

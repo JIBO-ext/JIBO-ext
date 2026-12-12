@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "All languages"
+  },
+  "allSettings": {
+    "message": "All settings"
+  },
+  "alsoMeans": {
+    "message": "Also means"
+  },
+  "appearanceBackdrop": {
+    "message": "Backdrop opacity"
+  },
+  "appearanceEdge": {
+    "message": "Text edge"
+  },
+  "appearanceFirstColor": {
+    "message": "First line color"
+  },
+  "appearanceFirstSize": {
+    "message": "First line size"
+  },
+  "appearanceFont": {
+    "message": "Font family"
+  },
+  "appearanceGap": {
+    "message": "Gap between lines"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "First line"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Placement and contrast"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Second line"
+  },
+  "appearanceGroupTypography": {
+    "message": "Typography"
+  },
+  "appearanceOffset": {
+    "message": "Distance from bottom"
+  },
+  "appearanceResetDone": {
+    "message": "Appearance reset to defaults."
+  },
+  "appearanceSecondColor": {
+    "message": "Second line color"
+  },
+  "appearanceSecondSize": {
+    "message": "Second line size"
+  },
+  "appearanceWeight": {
+    "message": "Font weight"
+  },
+  "applyFont": {
+    "message": "Apply"
+  },
+  "applyToThisVideo": {
+    "message": "Apply to this video"
+  },
+  "autoPauseOff": {
+    "message": "Auto-pause off"
+  },
+  "autoPauseOn": {
+    "message": "Auto-pause on"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Browse installed"
+  },
+  "cardDownloadPrompt": {
+    "message": "Word cards are written by on-device AI. It needs a one-time setup."
+  },
+  "cardNoteMissing": {
+    "message": "Word cards require on-device AI support on this device."
+  },
+  "cardNoteUnavailable": {
+    "message": "On-device AI can’t run here. Check your system requirements and AI settings."
+  },
+  "cardNoteUnsupported": {
+    "message": "Word cards are not available for this language."
+  },
+  "cardUntranslatable": {
+    "message": "On-device translation isn’t available for $1 here. Choose another language in General."
+  },
+  "checkingLanguagePacks": {
+    "message": "Checking language packs on this device…"
+  },
+  "chooseLanguage": {
+    "message": "Choose a language"
+  },
+  "chooseLanguages": {
+    "message": "Choose languages"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Choose your languages in settings."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Choose subtitles for this video"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "On-device translation handles line 2 when a title has no track for it."
+  },
+  "closeSettings": {
+    "message": "Close settings"
+  },
+  "closeTranscript": {
+    "message": "Close transcript"
+  },
+  "closeWordCard": {
+    "message": "Close word card"
+  },
+  "colExamples": {
+    "message": "Examples"
+  },
+  "colForm": {
+    "message": "Form"
+  },
+  "colLanguage": {
+    "message": "Language"
+  },
+  "colLink": {
+    "message": "Link"
+  },
+  "colMeaning": {
+    "message": "Meaning"
+  },
+  "colMyNote": {
+    "message": "My note"
+  },
+  "colOtherMeanings": {
+    "message": "Other meanings"
+  },
+  "colPartOfSpeech": {
+    "message": "Part of speech"
+  },
+  "colReading": {
+    "message": "Reading"
+  },
+  "colSaved": {
+    "message": "Saved"
+  },
+  "colSentence": {
+    "message": "Sentence"
+  },
+  "colSentenceTranslation": {
+    "message": "Sentence translation"
+  },
+  "colSource": {
+    "message": "Source"
+  },
+  "colUsage": {
+    "message": "Usage"
+  },
+  "colWord": {
+    "message": "Word"
+  },
+  "confirmDeleteAll": {
+    "message": "Delete all $1 saved words? This cannot be undone."
+  },
+  "customSelectionNote": {
+    "message": "This video uses a custom selection and ignores these languages."
+  },
+  "defaultLanguages": {
+    "message": "Default languages"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Default languages saved."
+  },
+  "deleteAll": {
+    "message": "Delete all"
+  },
+  "deleteWord": {
+    "message": "Delete"
+  },
+  "deleteWordAria": {
+    "message": "Delete $1"
+  },
+  "deletedWords": {
+    "message": "Deleted $1 words."
+  },
+  "dismiss": {
+    "message": "Dismiss"
+  },
+  "done": {
+    "message": "Done"
+  },
+  "download": {
+    "message": "Download"
+  },
+  "downloadingAiModel": {
+    "message": "Downloading on-device AI model · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Downloading language pack · $1%"
+  },
+  "edgeOutline": {
+    "message": "Outline"
+  },
+  "edgeShadow": {
+    "message": "Shadow"
+  },
+  "errAppearanceStorage": {
+    "message": "Could not save or load your subtitle appearance."
+  },
+  "errDeleteAll": {
+    "message": "Could not delete the words."
+  },
+  "errDeleteWord": {
+    "message": "Could not delete this word."
+  },
+  "errDownloadAiModel": {
+    "message": "Could not download the on-device AI model. Check your connection and free disk space."
+  },
+  "errLoadGoogleFont": {
+    "message": "Could not load Google Font “$1”. Check the spelling."
+  },
+  "errLoadSubtitles": {
+    "message": "Could not load these subtitles. Rescan and try again."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Browser could not list installed fonts here. Type any installed font name above."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "Could not save your default languages."
+  },
+  "errSaveNote": {
+    "message": "Could not save this note."
+  },
+  "errSaveSetting": {
+    "message": "Could not save this setting."
+  },
+  "errSaveShortcut": {
+    "message": "Could not save your shortcut setting."
+  },
+  "errSaveWord": {
+    "message": "Could not save this word."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Subtitle document is too large."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "This subtitle server requires access through the player."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Subtitle server returned $1."
+  },
+  "errWriteCard": {
+    "message": "Could not write this card."
+  },
+  "examples": {
+    "message": "Examples"
+  },
+  "exportAnki": {
+    "message": "Export for Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Export CSV"
+  },
+  "exportedMany": {
+    "message": "Exported $1 words."
+  },
+  "exportedOne": {
+    "message": "Exported 1 word."
+  },
+  "extActionTitle": {
+    "message": "JIBO: turn on and choose your languages"
+  },
+  "extDescription": {
+    "message": "Learn languages on Netflix, YouTube, Prime, Disney+ & HBO Max with dual subtitles, word cards, Anki export & custom fonts."
+  },
+  "extName": {
+    "message": "JIBO · Bilingual subtitles"
+  },
+  "fontDefault": {
+    "message": "Default"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Local font…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "System"
+  },
+  "googleFontLabel": {
+    "message": "Google Font name"
+  },
+  "googleFontPlaceholder": {
+    "message": "e.g. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Off"
+  },
+  "keyboardShortcuts": {
+    "message": "Keyboard shortcuts"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Turn off all shortcuts and keep your assigned keys."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Keys while a title plays"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · translated"
+  },
+  "learningLanguage": {
+    "message": "Learning language"
+  },
+  "learningLanguageLine1": {
+    "message": "Learning language · line 1"
+  },
+  "line1": {
+    "message": "Line 1"
+  },
+  "line2": {
+    "message": "Line 2"
+  },
+  "lineVisibility": {
+    "message": "Line visibility"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO is off on $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO is on"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO is on. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO off"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO off · press $1 to turn it back on"
+  },
+  "lingoOn": {
+    "message": "JIBO on"
+  },
+  "lingoOnSite": {
+    "message": "JIBO on $1"
+  },
+  "lingoOptions": {
+    "message": "JIBO options"
+  },
+  "lingoSettings": {
+    "message": "JIBO settings"
+  },
+  "loadedFont": {
+    "message": "Loaded $1."
+  },
+  "loadingFont": {
+    "message": "Loading font $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Loading subtitles…"
+  },
+  "localFontLabel": {
+    "message": "Installed font name"
+  },
+  "localFontPlaceholder": {
+    "message": "e.g. PingFang TC, Hiragino Sans, Arial"
+  },
+  "localFontsLoaded": {
+    "message": "Found $1 installed fonts."
+  },
+  "lookingUp": {
+    "message": "Looking up…"
+  },
+  "modeCustomTab": {
+    "message": "Custom, kept from earlier in this tab"
+  },
+  "modeCustomThisVideo": {
+    "message": "Custom for this video"
+  },
+  "modeFollowingDefaults": {
+    "message": "Following defaults"
+  },
+  "moreSettings": {
+    "message": "More settings"
+  },
+  "myWords": {
+    "message": "My words"
+  },
+  "nativeLanguage": {
+    "message": "Native language"
+  },
+  "nativeLanguageLine2": {
+    "message": "Native language · line 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix did not accept the seek. Use the player’s controls."
+  },
+  "noReadableSubtitles": {
+    "message": "This video has no readable subtitles."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "No subtitles found for this title yet."
+  },
+  "noSubtitlesPlaying": {
+    "message": "No subtitles playing"
+  },
+  "noSubtitlesShowing": {
+    "message": "No subtitles are showing."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "No subtitles are showing yet."
+  },
+  "noTracksFound": {
+    "message": "No tracks found"
+  },
+  "none": {
+    "message": "None"
+  },
+  "notNow": {
+    "message": "Not now"
+  },
+  "openScene": {
+    "message": "Open scene"
+  },
+  "openSettings": {
+    "message": "Open settings"
+  },
+  "openSupportedSite": {
+    "message": "Open a supported site"
+  },
+  "openThisVideoToContinue": {
+    "message": "Open This video to continue."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Other meanings and examples"
+  },
+  "otherSites": {
+    "message": "Other sites"
+  },
+  "otherSitesNote": {
+    "message": "JIBO works on each site you switch on."
+  },
+  "packDownload": {
+    "message": "download"
+  },
+  "packDownloading": {
+    "message": "downloading"
+  },
+  "packReady": {
+    "message": "ready"
+  },
+  "packUnavailable": {
+    "message": "unavailable"
+  },
+  "pauseAfterEachLine": {
+    "message": "Pause after each line"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Press the player’s play key to continue."
+  },
+  "pickLearningHint": {
+    "message": "Pick the language you’re learning."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · On-device translation"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · On-device translation stopped"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 subtitles"
+  },
+  "popupNoPlayer": {
+    "message": "Play a title on Netflix, Prime Video, HBO Max, Disney+, or YouTube. If the tab was open during installation, reload it first."
+  },
+  "popupReloadTab": {
+    "message": "Reload the streaming tab, then try again."
+  },
+  "popupYourLanguages": {
+    "message": "Your languages"
+  },
+  "preparingAi": {
+    "message": "Preparing on-device AI…"
+  },
+  "preparingTranslation": {
+    "message": "Preparing on-device translation…"
+  },
+  "pressAKey": {
+    "message": "press a key"
+  },
+  "pressKeyForAction": {
+    "message": "Press a key for $1."
+  },
+  "quickChromeTranslation": {
+    "message": "On-device translation · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Remove from My words"
+  },
+  "rescan": {
+    "message": "Rescan"
+  },
+  "resetDefaults": {
+    "message": "Reset defaults"
+  },
+  "resetShortcuts": {
+    "message": "Reset shortcuts"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Save languages as defaults"
+  },
+  "saveToMyWords": {
+    "message": "Save to My words"
+  },
+  "savedClickToRemove": {
+    "message": "Saved. Click to remove."
+  },
+  "savedOnDate": {
+    "message": "Saved $1"
+  },
+  "setUpLingo": {
+    "message": "Set up JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Auto-pause after each line"
+  },
+  "shortcutFirst": {
+    "message": "Show, blur or hide line 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Use a letter, digit or punctuation key without modifiers."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 moved from $2, which is now off."
+  },
+  "shortcutNext": {
+    "message": "Next line"
+  },
+  "shortcutPrevious": {
+    "message": "Previous line"
+  },
+  "shortcutRepeat": {
+    "message": "Repeat line"
+  },
+  "shortcutSecond": {
+    "message": "Show, blur or hide line 2"
+  },
+  "shortcutToggle": {
+    "message": "Turn JIBO on or off"
+  },
+  "shortcutTranscript": {
+    "message": "Show or hide the transcript"
+  },
+  "shortcutsHint": {
+    "message": "Choose a key, then press a new one. Backspace turns a shortcut off. Shortcuts replace the player’s own use of a key."
+  },
+  "shortcutsResetDone": {
+    "message": "Shortcuts reset."
+  },
+  "startVideoThenRescan": {
+    "message": "Start the video, then rescan for subtitles."
+  },
+  "stateOffSite": {
+    "message": "Off · $1"
+  },
+  "stateOnSite": {
+    "message": "On · $1"
+  },
+  "subtitlePreview": {
+    "message": "Subtitle preview"
+  },
+  "subtitleSettings": {
+    "message": "Subtitle settings"
+  },
+  "swapLines": {
+    "message": "Swap lines"
+  },
+  "tabAppearance": {
+    "message": "Appearance"
+  },
+  "tabGeneral": {
+    "message": "General"
+  },
+  "tabShortcuts": {
+    "message": "Shortcuts"
+  },
+  "tabThisVideo": {
+    "message": "This video"
+  },
+  "titleHasNoSubtitles": {
+    "message": "This title has no $1 subtitles."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "This title has no $1 subtitles. It can be translated on this device."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "This title has no $1 subtitles, and on-device translation isn’t available for it here."
+  },
+  "toastChooseLanguages": {
+    "message": "Choose the languages JIBO should show."
+  },
+  "toastLineBlurred": {
+    "message": "Line $1: blurred"
+  },
+  "toastLineHidden": {
+    "message": "Line $1: hidden"
+  },
+  "toastLineShown": {
+    "message": "Line $1: shown"
+  },
+  "transcript": {
+    "message": "Transcript"
+  },
+  "transcriptEmpty": {
+    "message": "Switch JIBO on to see the lines of this title."
+  },
+  "translateAction": {
+    "message": "Translate"
+  },
+  "translateFrom": {
+    "message": "Translate from"
+  },
+  "translateInto": {
+    "message": "Translate into"
+  },
+  "translateTo": {
+    "message": "Translate to $1"
+  },
+  "translateToUnavailable": {
+    "message": "Translate to $1 · unavailable"
+  },
+  "translateWithChrome": {
+    "message": "Translate on device…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Translating the subtitle track…"
+  },
+  "translatorDownloadHint": {
+    "message": "A language pack may need to download the first time you use a pair."
+  },
+  "translatorNoTarget": {
+    "message": "No available translation target for this source on this device."
+  },
+  "translatorUnavailable": {
+    "message": "Built-in on-device translation is unavailable here."
+  },
+  "tryAgain": {
+    "message": "Try again"
+  },
+  "turnLingoOff": {
+    "message": "Turn JIBO off"
+  },
+  "turnLingoOn": {
+    "message": "Turn JIBO on"
+  },
+  "turnOn": {
+    "message": "Turn on"
+  },
+  "turnOnFor": {
+    "message": "Turn on for"
+  },
+  "turnOnForSite": {
+    "message": "Turn on for $1"
+  },
+  "turnOnLingo": {
+    "message": "Turn on JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Unspecified language"
+  },
+  "useDefaults": {
+    "message": "Use defaults"
+  },
+  "useProviderTracks": {
+    "message": "Use provider tracks"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Blur"
+  },
+  "visHide": {
+    "message": "Hide"
+  },
+  "visShow": {
+    "message": "Show"
+  },
+  "waitingForTracks": {
+    "message": "Waiting for tracks…"
+  },
+  "weightBold": {
+    "message": "Bold"
+  },
+  "weightRegular": {
+    "message": "Regular"
+  },
+  "weightSemibold": {
+    "message": "Semibold"
+  },
+  "welcomeBody": {
+    "message": "Pick the language you’re learning and your own. JIBO shows both lines on $1 and the other sites it supports."
+  },
+  "welcomeHeading": {
+    "message": "Two subtitles at once"
+  },
+  "wordCard": {
+    "message": "Word card"
+  },
+  "wordCardAiNotice": {
+    "message": "Written by on-device AI. It can be wrong."
+  },
+  "wordCardTextSize": {
+    "message": "Text size"
+  },
+  "wordCards": {
+    "message": "Word cards"
+  },
+  "wordCardsHint": {
+    "message": "Pause, then rest the pointer on a word in line 1."
+  },
+  "wordCountMany": {
+    "message": "$1 words"
+  },
+  "wordCountOne": {
+    "message": "1 word"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "What’s needed downloads the first time you open a card."
+  },
+  "wordsEmpty": {
+    "message": "No saved words yet. Pause a video, rest the pointer on a word in line 1, then select ☆ on its card."
+  },
+  "wordsLanguageAria": {
+    "message": "Language"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Not available for $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "My words · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Search saved words"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Search words, meanings and sentences"
+  },
+  "wordsSupportedHint": {
+    "message": "Works when line 1 is $1."
+  },
+  "wordsUntranslatable": {
+    "message": "On-device translation isn’t available for $1 here."
+  },
+  "writingExamples": {
+    "message": "Writing examples…"
+  },
+  "yourNote": {
+    "message": "Your note"
+  }
+}

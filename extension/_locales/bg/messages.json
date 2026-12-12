@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Всички езици"
+  },
+  "allSettings": {
+    "message": "Всички настройки"
+  },
+  "alsoMeans": {
+    "message": "Също означава"
+  },
+  "appearanceBackdrop": {
+    "message": "Плътност на фона"
+  },
+  "appearanceEdge": {
+    "message": "Контур на текста"
+  },
+  "appearanceFirstColor": {
+    "message": "Цвят на 1-ви ред"
+  },
+  "appearanceFirstSize": {
+    "message": "Размер на 1-ви ред"
+  },
+  "appearanceFont": {
+    "message": "Шрифт"
+  },
+  "appearanceGap": {
+    "message": "Разстояние между редовете"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Първи ред"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Разположение и контраст"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Втори ред"
+  },
+  "appearanceGroupTypography": {
+    "message": "Типография"
+  },
+  "appearanceOffset": {
+    "message": "Разстояние отдолу"
+  },
+  "appearanceResetDone": {
+    "message": "Обликът е нулиран."
+  },
+  "appearanceSecondColor": {
+    "message": "Цвят на 2-ри ред"
+  },
+  "appearanceSecondSize": {
+    "message": "Размер на 2-ри ред"
+  },
+  "appearanceWeight": {
+    "message": "Дебелина на шрифта"
+  },
+  "applyFont": {
+    "message": "Приложи"
+  },
+  "applyToThisVideo": {
+    "message": "Приложи за това видео"
+  },
+  "autoPauseOff": {
+    "message": "Автопаузата е изкл."
+  },
+  "autoPauseOn": {
+    "message": "Автопаузата е вкл."
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Преглед на инсталираните"
+  },
+  "cardDownloadPrompt": {
+    "message": "Картите с думи се създават от ИИ на браузърът на това устройство. Необходимо е еднократно изтегляне."
+  },
+  "cardNoteMissing": {
+    "message": "Картите с думи изискват браузърът или по-нова версия на компютър."
+  },
+  "cardNoteUnavailable": {
+    "message": "Локалният ИИ на браузърът не може да работи тук. Нужни са около 22 GB свободно място и нова видеокарта или 16 GB памет."
+  },
+  "cardNoteUnsupported": {
+    "message": "Картите с думи не са налични за този език."
+  },
+  "cardUntranslatable": {
+    "message": "браузърът не може да превежда карти на $1 на това устройство. Изберете друг език в Общи."
+  },
+  "checkingLanguagePacks": {
+    "message": "Проверка на езиковите пакети…"
+  },
+  "chooseLanguage": {
+    "message": "Изберете език"
+  },
+  "chooseLanguages": {
+    "message": "Изберете езици"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Изберете езиците си в настройките."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Изберете субтитри за това видео"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "браузърът превежда ред 2 на устройството, когато видеото няма запис за него."
+  },
+  "closeSettings": {
+    "message": "Затвори настройките"
+  },
+  "closeTranscript": {
+    "message": "Затвори транскрипта"
+  },
+  "closeWordCard": {
+    "message": "Затвори картата"
+  },
+  "colExamples": {
+    "message": "Примери"
+  },
+  "colForm": {
+    "message": "Форма"
+  },
+  "colLanguage": {
+    "message": "Език"
+  },
+  "colLink": {
+    "message": "Връзка"
+  },
+  "colMeaning": {
+    "message": "Значение"
+  },
+  "colMyNote": {
+    "message": "Моята бележка"
+  },
+  "colOtherMeanings": {
+    "message": "Други значения"
+  },
+  "colPartOfSpeech": {
+    "message": "Част на речта"
+  },
+  "colReading": {
+    "message": "Четене"
+  },
+  "colSaved": {
+    "message": "Запазено"
+  },
+  "colSentence": {
+    "message": "Изречение"
+  },
+  "colSentenceTranslation": {
+    "message": "Превод на изречението"
+  },
+  "colSource": {
+    "message": "Източник"
+  },
+  "colUsage": {
+    "message": "Употреба"
+  },
+  "colWord": {
+    "message": "Дума"
+  },
+  "confirmDeleteAll": {
+    "message": "Да се изтрият ли всички $1 запазени думи? Действието е необратимо."
+  },
+  "customSelectionNote": {
+    "message": "Това видео ползва персонализиран избор и игнорира тези езици."
+  },
+  "defaultLanguages": {
+    "message": "Езици по подразбиране"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Езиците по подразбиране са запазени."
+  },
+  "deleteAll": {
+    "message": "Изтрий всички"
+  },
+  "deleteWord": {
+    "message": "Изтрий"
+  },
+  "deleteWordAria": {
+    "message": "Изтрий $1"
+  },
+  "deletedWords": {
+    "message": "Изтрити $1 думи."
+  },
+  "dismiss": {
+    "message": "Скрий"
+  },
+  "done": {
+    "message": "Готово"
+  },
+  "download": {
+    "message": "Изтегли"
+  },
+  "downloadingAiModel": {
+    "message": "Изтегляне на ИИ модела на браузърът · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Изтегляне на езиков пакет · $1%"
+  },
+  "edgeOutline": {
+    "message": "Контур"
+  },
+  "edgeShadow": {
+    "message": "Сянка"
+  },
+  "errAppearanceStorage": {
+    "message": "браузърът не успя да запази или зареди облика на субтитрите."
+  },
+  "errDeleteAll": {
+    "message": "браузърът не успя да изтрие думите."
+  },
+  "errDeleteWord": {
+    "message": "браузърът не успя да изтрие тази дума."
+  },
+  "errDownloadAiModel": {
+    "message": "браузърът не успя да изтегли ИИ модела. Проверете връзката и свободното място."
+  },
+  "errLoadGoogleFont": {
+    "message": "Неуспешно зареждане на Google Font „$1“. Проверете правописа."
+  },
+  "errLoadSubtitles": {
+    "message": "Субтитрите не можаха да се заредят. Сканирайте отново и опитайте пак."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Браузърът не успя да изброи инсталираните шрифтове. Въведете име на шрифт по-горе."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "браузърът не успя да запази езиците по подразбиране."
+  },
+  "errSaveNote": {
+    "message": "браузърът не успя да запази тази бележка."
+  },
+  "errSaveSetting": {
+    "message": "браузърът не успя да запази тази настройка."
+  },
+  "errSaveShortcut": {
+    "message": "браузърът не успя да запази клавишната комбинация."
+  },
+  "errSaveWord": {
+    "message": "браузърът не успя да запази тази дума."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Документът със субтитри е твърде голям."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Този сървър за субтитри изисква достъп чрез плейъра."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Сървърът за субтитри върна $1."
+  },
+  "errWriteCard": {
+    "message": "браузърът не успя да създаде тази карта."
+  },
+  "examples": {
+    "message": "Примери"
+  },
+  "exportAnki": {
+    "message": "Експорт за Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Експорт в CSV"
+  },
+  "exportedMany": {
+    "message": "Експортирани $1 думи."
+  },
+  "exportedOne": {
+    "message": "Експортирана 1 дума."
+  },
+  "extActionTitle": {
+    "message": "JIBO: включете и изберете езици"
+  },
+  "extDescription": {
+    "message": "Учете езици в Netflix, YouTube, Prime, Disney+ и HBO Max с двойни субтитри, карти с думи, Anki и избрани шрифтове."
+  },
+  "extName": {
+    "message": "JIBO · Двуезични субтитри"
+  },
+  "fontDefault": {
+    "message": "По подразбиране"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Локален шрифт…"
+  },
+  "fontMono": {
+    "message": "Равноширок"
+  },
+  "fontSerif": {
+    "message": "Серифен"
+  },
+  "fontSystem": {
+    "message": "Системен"
+  },
+  "googleFontLabel": {
+    "message": "Име на Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "напр. Huninn, Noto Sans, Inter"
+  },
+  "keyOff": {
+    "message": "Изкл."
+  },
+  "keyboardShortcuts": {
+    "message": "Клавишни комбинации"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Изключете всички комбинации, като запазите зададените клавиши."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Клавиши по време на видео"
+  },
+  "langTaigi": {
+    "message": "Тайвански (Taigi)"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · преведени"
+  },
+  "learningLanguage": {
+    "message": "Изучаван език"
+  },
+  "learningLanguageLine1": {
+    "message": "Изучаван език · ред 1"
+  },
+  "line1": {
+    "message": "Ред 1"
+  },
+  "line2": {
+    "message": "Ред 2"
+  },
+  "lineVisibility": {
+    "message": "Видимост на редовете"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO е изкл. в $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO е вкл."
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO е вкл. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO е изкл."
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO е изкл. · натиснете $1 за включване"
+  },
+  "lingoOn": {
+    "message": "JIBO е вкл."
+  },
+  "lingoOnSite": {
+    "message": "JIBO в $1"
+  },
+  "lingoOptions": {
+    "message": "Опции на JIBO"
+  },
+  "lingoSettings": {
+    "message": "Настройки на JIBO"
+  },
+  "loadedFont": {
+    "message": "Зареден $1."
+  },
+  "loadingFont": {
+    "message": "Зареждане на шрифт $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Зареждане на субтитри…"
+  },
+  "localFontLabel": {
+    "message": "Име на инсталиран шрифт"
+  },
+  "localFontPlaceholder": {
+    "message": "напр. Arial, Segoe UI, Helvetica"
+  },
+  "localFontsLoaded": {
+    "message": "Намерени са $1 инсталирани шрифта."
+  },
+  "lookingUp": {
+    "message": "Търсене…"
+  },
+  "modeCustomTab": {
+    "message": "Персонализирано, запазено по-рано в този раздел"
+  },
+  "modeCustomThisVideo": {
+    "message": "Персонализирано за това видео"
+  },
+  "modeFollowingDefaults": {
+    "message": "Според настройките по подразбиране"
+  },
+  "moreSettings": {
+    "message": "Още настройки"
+  },
+  "myWords": {
+    "message": "Моите думи"
+  },
+  "nativeLanguage": {
+    "message": "Роден език"
+  },
+  "nativeLanguageLine2": {
+    "message": "Роден език · ред 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix отхвърли превъртането. Използвайте контролите на плеъра."
+  },
+  "noReadableSubtitles": {
+    "message": "Това видео няма четими субтитри."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Все още не са открити субтитри за това заглавие."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Няма пуснати субтитри"
+  },
+  "noSubtitlesShowing": {
+    "message": "Не се показват субтитри."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Все още не се показват субтитри."
+  },
+  "noTracksFound": {
+    "message": "Няма открити записи"
+  },
+  "none": {
+    "message": "Няма"
+  },
+  "notNow": {
+    "message": "Не сега"
+  },
+  "openScene": {
+    "message": "Отвори сцената"
+  },
+  "openSettings": {
+    "message": "Отвори настройките"
+  },
+  "openSupportedSite": {
+    "message": "Отворете поддържан сайт"
+  },
+  "openThisVideoToContinue": {
+    "message": "Отворете „Това видео“, за да продължите."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Други значения и примери"
+  },
+  "otherSites": {
+    "message": "Други сайтове"
+  },
+  "otherSitesNote": {
+    "message": "JIBO работи на всеки сайт, за който го включите."
+  },
+  "packDownload": {
+    "message": "изтегляне"
+  },
+  "packDownloading": {
+    "message": "изтегля се"
+  },
+  "packReady": {
+    "message": "готов"
+  },
+  "packUnavailable": {
+    "message": "недостъпен"
+  },
+  "pauseAfterEachLine": {
+    "message": "Пауза след всеки ред"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Натиснете клавиша за пускане в плеъра, за да продължите."
+  },
+  "pickLearningHint": {
+    "message": "Изберете езика, който учите."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · превод от браузърът"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · преводът от браузърът спря"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · субтитри на $2"
+  },
+  "popupNoPlayer": {
+    "message": "Пуснете видео в Netflix, Prime Video, HBO Max, Disney+ или YouTube. Ако разделът е бил отворен при инсталирането, първо го презаредете."
+  },
+  "popupReloadTab": {
+    "message": "Презаредете раздела с видеото и опитайте отново."
+  },
+  "popupYourLanguages": {
+    "message": "Вашите езици"
+  },
+  "preparingAi": {
+    "message": "Подготовка на ИИ на браузърът…"
+  },
+  "preparingTranslation": {
+    "message": "Подготовка на превода от браузърът…"
+  },
+  "pressAKey": {
+    "message": "натиснете клавиш"
+  },
+  "pressKeyForAction": {
+    "message": "Натиснете клавиш за „$1“."
+  },
+  "quickChromeTranslation": {
+    "message": "Превод от браузърът · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Премахни от Моите думи"
+  },
+  "rescan": {
+    "message": "Сканирай пак"
+  },
+  "resetDefaults": {
+    "message": "По подразбиране"
+  },
+  "resetShortcuts": {
+    "message": "Нулирай комбинациите"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Запази като езици по подразбиране"
+  },
+  "saveToMyWords": {
+    "message": "Запази в Моите думи"
+  },
+  "savedClickToRemove": {
+    "message": "Запазено. Кликнете за премахване."
+  },
+  "savedOnDate": {
+    "message": "Запазено на $1"
+  },
+  "setUpLingo": {
+    "message": "Настрой JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Автопауза след всеки ред"
+  },
+  "shortcutFirst": {
+    "message": "Покажи, замъгли или скрий ред 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Използвайте буква, цифра или препинателен знак без модификатори."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 е преместен от „$2“, който вече е изкл."
+  },
+  "shortcutNext": {
+    "message": "Следващ ред"
+  },
+  "shortcutPrevious": {
+    "message": "Предишен ред"
+  },
+  "shortcutRepeat": {
+    "message": "Повтори реда"
+  },
+  "shortcutSecond": {
+    "message": "Покажи, замъгли или скрий ред 2"
+  },
+  "shortcutToggle": {
+    "message": "Включи или изключи JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Покажи или скрий транскрипта"
+  },
+  "shortcutsHint": {
+    "message": "Изберете клавиш и натиснете нов. Backspace изключва комбинацията. Комбинациите заменят действието на клавиша в плеъра."
+  },
+  "shortcutsResetDone": {
+    "message": "Комбинациите са нулирани."
+  },
+  "startVideoThenRescan": {
+    "message": "Пуснете видеото и сканирайте отново за субтитри."
+  },
+  "stateOffSite": {
+    "message": "Изкл. · $1"
+  },
+  "stateOnSite": {
+    "message": "Вкл. · $1"
+  },
+  "subtitlePreview": {
+    "message": "Преглед на субтитрите"
+  },
+  "subtitleSettings": {
+    "message": "Настройки на субтитрите"
+  },
+  "swapLines": {
+    "message": "Размени редовете"
+  },
+  "tabAppearance": {
+    "message": "Облик"
+  },
+  "tabGeneral": {
+    "message": "Общи"
+  },
+  "tabShortcuts": {
+    "message": "Комбинации"
+  },
+  "tabThisVideo": {
+    "message": "Това видео"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Това заглавие няма субтитри на $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Това заглавие няма субтитри на $1. браузърът може да ги преведе на устройството."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Това заглавие няма субтитри на $1 и браузърът не може да превежда на него тук."
+  },
+  "toastChooseLanguages": {
+    "message": "Изберете езиците, които JIBO да показва."
+  },
+  "toastLineBlurred": {
+    "message": "Ред $1: замъглен"
+  },
+  "toastLineHidden": {
+    "message": "Ред $1: скрит"
+  },
+  "toastLineShown": {
+    "message": "Ред $1: показан"
+  },
+  "transcript": {
+    "message": "Транскрипт"
+  },
+  "transcriptEmpty": {
+    "message": "Включете JIBO, за да видите репликите на това заглавие."
+  },
+  "translateAction": {
+    "message": "Преведи"
+  },
+  "translateFrom": {
+    "message": "Превод от"
+  },
+  "translateInto": {
+    "message": "Превод на"
+  },
+  "translateTo": {
+    "message": "Превод на $1"
+  },
+  "translateToUnavailable": {
+    "message": "Превод на $1 · недостъпен"
+  },
+  "translateWithChrome": {
+    "message": "Преведи с браузърът…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Превеждане на субтитрите…"
+  },
+  "translatorDownloadHint": {
+    "message": "браузърът може да изтегли езиков пакет при първа употреба на двойка езици."
+  },
+  "translatorNoTarget": {
+    "message": "браузърът няма наличен целеви език за този източник на устройството."
+  },
+  "translatorUnavailable": {
+    "message": "Вграденият преводач на браузърът не е достъпен тук. Използвайте браузърът+ за компютър."
+  },
+  "tryAgain": {
+    "message": "Опитайте пак"
+  },
+  "turnLingoOff": {
+    "message": "Изключи JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Включи JIBO"
+  },
+  "turnOn": {
+    "message": "Включи"
+  },
+  "turnOnFor": {
+    "message": "Включи за"
+  },
+  "turnOnForSite": {
+    "message": "Включи за $1"
+  },
+  "turnOnLingo": {
+    "message": "Включи JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Непосочен език"
+  },
+  "useDefaults": {
+    "message": "По подразбиране"
+  },
+  "useProviderTracks": {
+    "message": "Ползвай записите на сайта"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Замъгли"
+  },
+  "visHide": {
+    "message": "Скрий"
+  },
+  "visShow": {
+    "message": "Покажи"
+  },
+  "waitingForTracks": {
+    "message": "Изчакване на записи…"
+  },
+  "weightBold": {
+    "message": "Получер"
+  },
+  "weightRegular": {
+    "message": "Нормален"
+  },
+  "weightSemibold": {
+    "message": "Средно удебелен"
+  },
+  "welcomeBody": {
+    "message": "Изберете изучавания и родния си език. JIBO показва двата реда в $1 и другите поддържани сайтове."
+  },
+  "welcomeHeading": {
+    "message": "Два реда субтитри наведнъж"
+  },
+  "wordCard": {
+    "message": "Карта с дума"
+  },
+  "wordCardAiNotice": {
+    "message": "Създадено от ИИ на браузърът на устройството. Възможни са грешки."
+  },
+  "wordCardTextSize": {
+    "message": "Размер на текста"
+  },
+  "wordCards": {
+    "message": "Карти с думи"
+  },
+  "wordCardsHint": {
+    "message": "Поставете на пауза и задръжте показалеца върху дума от ред 1."
+  },
+  "wordCountMany": {
+    "message": "$1 думи"
+  },
+  "wordCountOne": {
+    "message": "1 дума"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "браузърът изтегля нужното при първото отваряне на карта."
+  },
+  "wordsEmpty": {
+    "message": "Все още няма запазени думи. Сложете видео на пауза, посочете дума от ред 1 и изберете ☆ на картата ѝ."
+  },
+  "wordsLanguageAria": {
+    "message": "Език"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Не е налично за $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Моите думи · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Търсене в запазените думи"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Търсете думи, значения и изречения"
+  },
+  "wordsSupportedHint": {
+    "message": "Работи, когато ред 1 е на $1."
+  },
+  "wordsUntranslatable": {
+    "message": "браузърът не може да превежда карти на $1 на това устройство."
+  },
+  "writingExamples": {
+    "message": "Съставяне на примери…"
+  },
+  "yourNote": {
+    "message": "Вашата бележка"
+  }
+}

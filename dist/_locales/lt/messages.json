@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Visos kalbos"
+  },
+  "allSettings": {
+    "message": "Visi nustatymai"
+  },
+  "alsoMeans": {
+    "message": "Taip pat reiškia"
+  },
+  "appearanceBackdrop": {
+    "message": "Fono nepermatomumas"
+  },
+  "appearanceEdge": {
+    "message": "Teksto kraštas"
+  },
+  "appearanceFirstColor": {
+    "message": "Pirmos eilutės spalva"
+  },
+  "appearanceFirstSize": {
+    "message": "Pirmos eilutės dydis"
+  },
+  "appearanceFont": {
+    "message": "Šriftas"
+  },
+  "appearanceGap": {
+    "message": "Tarpas tarp eilučių"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Pirma eilutė"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Išdėstymas ir kontrastas"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Antra eilutė"
+  },
+  "appearanceGroupTypography": {
+    "message": "Tipografija"
+  },
+  "appearanceOffset": {
+    "message": "Atstumas nuo apačios"
+  },
+  "appearanceResetDone": {
+    "message": "Išvaizda atkurta į numatytąją."
+  },
+  "appearanceSecondColor": {
+    "message": "Antros eilutės spalva"
+  },
+  "appearanceSecondSize": {
+    "message": "Antros eilutės dydis"
+  },
+  "appearanceWeight": {
+    "message": "Šrifto storis"
+  },
+  "applyFont": {
+    "message": "Taikyti"
+  },
+  "applyToThisVideo": {
+    "message": "Taikyti šiam vaizdo įrašui"
+  },
+  "autoPauseOff": {
+    "message": "Automatinė pauzė išjungta"
+  },
+  "autoPauseOn": {
+    "message": "Automatinė pauzė įjungta"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Naršyti įdiegtus"
+  },
+  "cardDownloadPrompt": {
+    "message": "Žodžių korteles kuria naršyklė DI šiame kompiuteryje. Reikalingas vienkartinis atsisiuntimas."
+  },
+  "cardNoteMissing": {
+    "message": "Žodžių kortelėms kompiuteryje reikia naršyklė ar naujesnės versijos."
+  },
+  "cardNoteUnavailable": {
+    "message": "naršyklė įrenginio DI čia negali veikti. Reikia apie 22 GB laisvos vietos diske ir naujesnės vaizdo plokštės arba 16 GB atminties."
+  },
+  "cardNoteUnsupported": {
+    "message": "Šiai kalbai žodžių kortelės nepasiekiamos."
+  },
+  "cardUntranslatable": {
+    "message": "naršyklė negali išversti kortelių į $1 šiame įrenginyje. Pasirinkite kitą kalbą skiltyje Bendrieji."
+  },
+  "checkingLanguagePacks": {
+    "message": "Tikrinami kalbų paketai šiame įrenginyje…"
+  },
+  "chooseLanguage": {
+    "message": "Pasirinkite kalbą"
+  },
+  "chooseLanguages": {
+    "message": "Pasirinkite kalbas"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Pasirinkite kalbas nustatymuose."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Pasirinkite šio vaizdo įrašo subtitrus"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "naršyklė verčia 2-ą eilutę šiame įrenginyje, kai įrašas neturi takelio."
+  },
+  "closeSettings": {
+    "message": "Uždaryti nustatymus"
+  },
+  "closeTranscript": {
+    "message": "Uždaryti transkripciją"
+  },
+  "closeWordCard": {
+    "message": "Uždaryti žodžio kortelę"
+  },
+  "colExamples": {
+    "message": "Pavyzdžiai"
+  },
+  "colForm": {
+    "message": "Forma"
+  },
+  "colLanguage": {
+    "message": "Kalba"
+  },
+  "colLink": {
+    "message": "Nuoroda"
+  },
+  "colMeaning": {
+    "message": "Reikšmė"
+  },
+  "colMyNote": {
+    "message": "Mano pastaba"
+  },
+  "colOtherMeanings": {
+    "message": "Kitos reikšmės"
+  },
+  "colPartOfSpeech": {
+    "message": "Kalbos dalis"
+  },
+  "colReading": {
+    "message": "Tarimas"
+  },
+  "colSaved": {
+    "message": "Išsaugota"
+  },
+  "colSentence": {
+    "message": "Sakinys"
+  },
+  "colSentenceTranslation": {
+    "message": "Sakinio vertimas"
+  },
+  "colSource": {
+    "message": "Šaltinis"
+  },
+  "colUsage": {
+    "message": "Vartosena"
+  },
+  "colWord": {
+    "message": "Žodis"
+  },
+  "confirmDeleteAll": {
+    "message": "Ištrinti visus $1 išsaugotus žodžius? Šio veiksmo atšaukti negalima."
+  },
+  "customSelectionNote": {
+    "message": "Šis vaizdo įrašas naudoja tinkintą pasirinkimą ir nepaiso šių kalbų."
+  },
+  "defaultLanguages": {
+    "message": "Numatytosios kalbos"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Numatytosios kalbos išsaugotos."
+  },
+  "deleteAll": {
+    "message": "Ištrinti visus"
+  },
+  "deleteWord": {
+    "message": "Ištrinti"
+  },
+  "deleteWordAria": {
+    "message": "Ištrinti $1"
+  },
+  "deletedWords": {
+    "message": "Ištrinta žodžių: $1."
+  },
+  "dismiss": {
+    "message": "Uždaryti"
+  },
+  "done": {
+    "message": "Atlikta"
+  },
+  "download": {
+    "message": "Atsisiųsti"
+  },
+  "downloadingAiModel": {
+    "message": "Atsisiunčiamas naršyklė DI modelis · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Atsisiunčiamas kalbos paketas · $1%"
+  },
+  "edgeOutline": {
+    "message": "Kontūras"
+  },
+  "edgeShadow": {
+    "message": "Šešėlis"
+  },
+  "errAppearanceStorage": {
+    "message": "naršyklė nepavyko išsaugoti arba įkelti subtitrų išvaizdos."
+  },
+  "errDeleteAll": {
+    "message": "naršyklė nepavyko ištrinti žodžių."
+  },
+  "errDeleteWord": {
+    "message": "naršyklė nepavyko ištrinti šio žodžio."
+  },
+  "errDownloadAiModel": {
+    "message": "naršyklė nepavyko atsisiųsti DI modelio. Patikrinkite ryšį ir laisvą vietą diske."
+  },
+  "errLoadGoogleFont": {
+    "message": "Nepavyko įkelti Google Font „$1“. Patikrinkite rašybą."
+  },
+  "errLoadSubtitles": {
+    "message": "Nepavyko įkelti šių subtitrų. Nuskaitykite iš naujo ir bandykite dar kartą."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Naršyklė negalėjo čia išvardyti įdiegtų šriftų. Įveskite šrifto pavadinimą aukščiau."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "naršyklė nepavyko išsaugoti numatytųjų kalbų."
+  },
+  "errSaveNote": {
+    "message": "naršyklė nepavyko išsaugoti šios pastabos."
+  },
+  "errSaveSetting": {
+    "message": "naršyklė nepavyko išsaugoti šio nustatymo."
+  },
+  "errSaveShortcut": {
+    "message": "naršyklė nepavyko išsaugoti sparčiojo klavišo nustatymo."
+  },
+  "errSaveWord": {
+    "message": "naršyklė nepavyko išsaugoti šio žodžio."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Subtitrų dokumentas yra per didelis."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Šis subtitrų serveris reikalauja prieigos per grotuvą."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Subtitrų serveris grąžino $1."
+  },
+  "errWriteCard": {
+    "message": "naršyklė nepavyko sukurti šios kortelės."
+  },
+  "examples": {
+    "message": "Pavyzdžiai"
+  },
+  "exportAnki": {
+    "message": "Eksportuoti į Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Eksportuoti CSV"
+  },
+  "exportedMany": {
+    "message": "Eksportuota žodžių: $1."
+  },
+  "exportedOne": {
+    "message": "Eksportuotas 1 žodis."
+  },
+  "extActionTitle": {
+    "message": "JIBO: įjunkite ir pasirinkite kalbas"
+  },
+  "extDescription": {
+    "message": "Mokykitės kalbų Netflix, YouTube, Prime, Disney+ ir HBO Max su dvigubais subtitrais, kortelėmis, Anki ir pasirinktais šriftais."
+  },
+  "extName": {
+    "message": "JIBO · Dvikalbiai subtitrai"
+  },
+  "fontDefault": {
+    "message": "Numatytasis"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Vietinis šriftas…"
+  },
+  "fontMono": {
+    "message": "Lygiaplotis"
+  },
+  "fontSerif": {
+    "message": "Su užraitais"
+  },
+  "fontSystem": {
+    "message": "Sistemos"
+  },
+  "googleFontLabel": {
+    "message": "Google Font pavadinimas"
+  },
+  "googleFontPlaceholder": {
+    "message": "pvz., Huninn, Noto Sans, Inter"
+  },
+  "keyOff": {
+    "message": "Išjungta"
+  },
+  "keyboardShortcuts": {
+    "message": "Spartieji klavišai"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Išjunkite visus sparčiuosius klavišus, bet išsaugokite priskirtus klavišus."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Klavišai atkūrimo metu"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · išversta"
+  },
+  "learningLanguage": {
+    "message": "Mokoma kalba"
+  },
+  "learningLanguageLine1": {
+    "message": "Mokoma kalba · 1 eilutė"
+  },
+  "line1": {
+    "message": "1 eilutė"
+  },
+  "line2": {
+    "message": "2 eilutė"
+  },
+  "lineVisibility": {
+    "message": "Eilučių matomumas"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO išjungta svetainėje $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO įjungta"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO įjungta. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO išjungta"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO išjungta · paspauskite $1, kad vėl įjungtumėte"
+  },
+  "lingoOn": {
+    "message": "JIBO įjungta"
+  },
+  "lingoOnSite": {
+    "message": "JIBO svetainėje $1"
+  },
+  "lingoOptions": {
+    "message": "JIBO parinktys"
+  },
+  "lingoSettings": {
+    "message": "JIBO nustatymai"
+  },
+  "loadedFont": {
+    "message": "Įkeltas $1."
+  },
+  "loadingFont": {
+    "message": "Įkeliamas šriftas $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Įkeliami subtitrai…"
+  },
+  "localFontLabel": {
+    "message": "Įdiegto šrifto pavadinimas"
+  },
+  "localFontPlaceholder": {
+    "message": "pvz., Arial, Segoe UI, Helvetica"
+  },
+  "localFontsLoaded": {
+    "message": "Rasta įdiegtų šriftų: $1."
+  },
+  "lookingUp": {
+    "message": "Ieškoma…"
+  },
+  "modeCustomTab": {
+    "message": "Tinkintas, išsaugotas iš anksčiau šiame skirtuke"
+  },
+  "modeCustomThisVideo": {
+    "message": "Tinkintas šiam vaizdo įrašui"
+  },
+  "modeFollowingDefaults": {
+    "message": "Naudojami numatytieji"
+  },
+  "moreSettings": {
+    "message": "Daugiau nustatymų"
+  },
+  "myWords": {
+    "message": "Mano žodžiai"
+  },
+  "nativeLanguage": {
+    "message": "Gimtoji kalba"
+  },
+  "nativeLanguageLine2": {
+    "message": "Gimtoji kalba · 2 eilutė"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix nepriėmė prasukimo. Naudokite grotuvo valdiklius."
+  },
+  "noReadableSubtitles": {
+    "message": "Šis vaizdo įrašas neturi skaitomų subtitrų."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Šiam įrašui subtitrų dar nerasta."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Subtitrai neatkuriami"
+  },
+  "noSubtitlesShowing": {
+    "message": "Subtitrai nerodomi."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Subtitrai dar nerodomi."
+  },
+  "noTracksFound": {
+    "message": "Takelių nerasta"
+  },
+  "none": {
+    "message": "Nėra"
+  },
+  "notNow": {
+    "message": "Ne dabar"
+  },
+  "openScene": {
+    "message": "Atidaryti sceną"
+  },
+  "openSettings": {
+    "message": "Atidaryti nustatymus"
+  },
+  "openSupportedSite": {
+    "message": "Atidaryti palaikomą svetainę"
+  },
+  "openThisVideoToContinue": {
+    "message": "Atidarykite „Šis vaizdo įrašas“, kad tęstumėte."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Kitos reikšmės ir pavyzdžiai"
+  },
+  "otherSites": {
+    "message": "Kitos svetainės"
+  },
+  "otherSitesNote": {
+    "message": "JIBO veikia kiekvienoje įjungtoje svetainėje."
+  },
+  "packDownload": {
+    "message": "atsisiųsti"
+  },
+  "packDownloading": {
+    "message": "atsisiunčiama"
+  },
+  "packReady": {
+    "message": "paruošta"
+  },
+  "packUnavailable": {
+    "message": "nepasiekiama"
+  },
+  "pauseAfterEachLine": {
+    "message": "Pauzė po kiekvienos eilutės"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Paspauskite grotuvo paleidimo klavišą, kad tęstumėte."
+  },
+  "pickLearningHint": {
+    "message": "Pasirinkite kalbą, kurios mokotės."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · naršyklė vertimas"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · naršyklė vertimas sustabdytas"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 subtitrai"
+  },
+  "popupNoPlayer": {
+    "message": "Paleiskite įrašą per Netflix, Prime Video, HBO Max, Disney+ arba YouTube. Jei skirtukas buvo atidarytas diegiant, pirmiausia jį įkelkite iš naujo."
+  },
+  "popupReloadTab": {
+    "message": "Įkelkite srautinio perdavimo skirtuką iš naujo ir bandykite dar kartą."
+  },
+  "popupYourLanguages": {
+    "message": "Jūsų kalbos"
+  },
+  "preparingAi": {
+    "message": "Ruošiamas naršyklė DI…"
+  },
+  "preparingTranslation": {
+    "message": "Ruošiamas naršyklė vertimas…"
+  },
+  "pressAKey": {
+    "message": "paspauskite klavišą"
+  },
+  "pressKeyForAction": {
+    "message": "Paspauskite klavišą veiksmui „$1“."
+  },
+  "quickChromeTranslation": {
+    "message": "naršyklė vertimas · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Pašalinti iš „Mano žodžiai“"
+  },
+  "rescan": {
+    "message": "Nuskaityti"
+  },
+  "resetDefaults": {
+    "message": "Atkurti numatytuosius"
+  },
+  "resetShortcuts": {
+    "message": "Atkurti klavišus"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Išsaugoti kalbas kaip numatytąsias"
+  },
+  "saveToMyWords": {
+    "message": "Išsaugoti į „Mano žodžiai“"
+  },
+  "savedClickToRemove": {
+    "message": "Išsaugota. Spustelėkite, kad pašalintumėte."
+  },
+  "savedOnDate": {
+    "message": "Išsaugota $1"
+  },
+  "setUpLingo": {
+    "message": "Nustatyti JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Automatinė pauzė po kiekvienos eilutės"
+  },
+  "shortcutFirst": {
+    "message": "Rodyti, sulieti arba slėpti 1 eilutę"
+  },
+  "shortcutInvalidKey": {
+    "message": "Naudokite raidės, skaitmens arba skyrybos ženklo klavišą be modifikatorių."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 perkeltas iš „$2“, kuris dabar išjungtas."
+  },
+  "shortcutNext": {
+    "message": "Kita eilutė"
+  },
+  "shortcutPrevious": {
+    "message": "Ankstesnė eilutė"
+  },
+  "shortcutRepeat": {
+    "message": "Pakartoti eilutę"
+  },
+  "shortcutSecond": {
+    "message": "Rodyti, sulieti arba slėpti 2 eilutę"
+  },
+  "shortcutToggle": {
+    "message": "Įjungti arba išjungti JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Rodyti arba slėpti transkripciją"
+  },
+  "shortcutsHint": {
+    "message": "Pasirinkite klavišą, tada paspauskite naują. Backspace išjungia spartųjį klavišą. Spartieji klavišai pakeičia grotuvo klavišų veikimą."
+  },
+  "shortcutsResetDone": {
+    "message": "Spartieji klavišai atkurti."
+  },
+  "startVideoThenRescan": {
+    "message": "Paleiskite vaizdo įrašą, tada nuskaitykite subtitrus."
+  },
+  "stateOffSite": {
+    "message": "Išjungta · $1"
+  },
+  "stateOnSite": {
+    "message": "Įjungta · $1"
+  },
+  "subtitlePreview": {
+    "message": "Subtitrų peržiūra"
+  },
+  "subtitleSettings": {
+    "message": "Subtitrų nustatymai"
+  },
+  "swapLines": {
+    "message": "Sukeisti eilutes"
+  },
+  "tabAppearance": {
+    "message": "Išvaizda"
+  },
+  "tabGeneral": {
+    "message": "Bendrieji"
+  },
+  "tabShortcuts": {
+    "message": "Klavišai"
+  },
+  "tabThisVideo": {
+    "message": "Šis vaizdo įrašas"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Šis įrašas neturi subtitrų kalba: $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Šis įrašas neturi subtitrų kalba: $1. naršyklė gali juos išversti šiame įrenginyje."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Šis įrašas neturi subtitrų kalba: $1, o naršyklė čia negali į ją versti."
+  },
+  "toastChooseLanguages": {
+    "message": "Pasirinkite kalbas, kurias turėtų rodyti JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "$1 eilutė: sulieta"
+  },
+  "toastLineHidden": {
+    "message": "$1 eilutė: paslėpta"
+  },
+  "toastLineShown": {
+    "message": "$1 eilutė: rodoma"
+  },
+  "transcript": {
+    "message": "Transkripcija"
+  },
+  "transcriptEmpty": {
+    "message": "Įjunkite JIBO, kad matytumėte šio įrašo eilutes."
+  },
+  "translateAction": {
+    "message": "Versti"
+  },
+  "translateFrom": {
+    "message": "Versti iš"
+  },
+  "translateInto": {
+    "message": "Versti į"
+  },
+  "translateTo": {
+    "message": "Versti į $1"
+  },
+  "translateToUnavailable": {
+    "message": "Versti į $1 · nepasiekiama"
+  },
+  "translateWithChrome": {
+    "message": "Versti su naršyklė…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Verčiamas subtitrų takelis…"
+  },
+  "translatorDownloadHint": {
+    "message": "Pirmą kartą naudojant kalbų porą naršyklė gali atsisiųsti kalbos paketą."
+  },
+  "translatorNoTarget": {
+    "message": "naršyklė šiame įrenginyje neturi galimos tikslinės kalbos šiam šaltiniui."
+  },
+  "translatorUnavailable": {
+    "message": "Integruotas naršyklė vertėjas čia nepasiekiamas. Naudokite kompiuterio naršyklė ar naujesnę versiją."
+  },
+  "tryAgain": {
+    "message": "Bandyti dar kartą"
+  },
+  "turnLingoOff": {
+    "message": "Išjungti JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Įjungti JIBO"
+  },
+  "turnOn": {
+    "message": "Įjungti"
+  },
+  "turnOnFor": {
+    "message": "Įjungti svetainei"
+  },
+  "turnOnForSite": {
+    "message": "Įjungti svetainėje $1"
+  },
+  "turnOnLingo": {
+    "message": "Įjungti JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Nenurodyta kalba"
+  },
+  "useDefaults": {
+    "message": "Naudoti numatytuosius"
+  },
+  "useProviderTracks": {
+    "message": "Naudoti tiekėjo takelius"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Sulieti"
+  },
+  "visHide": {
+    "message": "Slėpti"
+  },
+  "visShow": {
+    "message": "Rodyti"
+  },
+  "waitingForTracks": {
+    "message": "Laukiama takelių…"
+  },
+  "weightBold": {
+    "message": "Pusjuodis"
+  },
+  "weightRegular": {
+    "message": "Įprastas"
+  },
+  "weightSemibold": {
+    "message": "Vidutinis"
+  },
+  "welcomeBody": {
+    "message": "Pasirinkite kalbą, kurios mokotės, ir savo kalbą. JIBO rodo abi eilutes svetainėje $1 ir kitose palaikomose svetainėse."
+  },
+  "welcomeHeading": {
+    "message": "Dveji subtitrai vienu metu"
+  },
+  "wordCard": {
+    "message": "Žodžio kortelė"
+  },
+  "wordCardAiNotice": {
+    "message": "Sukūrė naršyklė įrenginio DI. Gali būti klaidų."
+  },
+  "wordCardTextSize": {
+    "message": "Teksto dydis"
+  },
+  "wordCards": {
+    "message": "Žodžių kortelės"
+  },
+  "wordCardsHint": {
+    "message": "Pristabdykite ir užveskite žymeklį ant žodžio 1 eilutėje."
+  },
+  "wordCountMany": {
+    "message": "Žodžių: $1"
+  },
+  "wordCountOne": {
+    "message": "1 žodis"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "Pirmą kartą atidarant kortelę naršyklė atsisiunčia reikalingus failus."
+  },
+  "wordsEmpty": {
+    "message": "Dar nėra išsaugotų žodžių. Pristabdykite vaizdo įrašą, užveskite žymeklį ant žodžio 1 eilutėje ir kortelėje pasirinkite ☆."
+  },
+  "wordsLanguageAria": {
+    "message": "Kalba"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Nepasiekiama kalbai: $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Mano žodžiai · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Ieškoti išsaugotų žodžių"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Ieškoti žodžių, reikšmių ir sakinių"
+  },
+  "wordsSupportedHint": {
+    "message": "Veikia, kai 1 eilutė yra $1."
+  },
+  "wordsUntranslatable": {
+    "message": "naršyklė negali išversti kortelių į $1 šiame įrenginyje."
+  },
+  "writingExamples": {
+    "message": "Rašomi pavyzdžiai…"
+  },
+  "yourNote": {
+    "message": "Jūsų pastaba"
+  }
+}

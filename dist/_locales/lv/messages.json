@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Visas valodas"
+  },
+  "allSettings": {
+    "message": "Visi iestatījumi"
+  },
+  "alsoMeans": {
+    "message": "Nozīmē arī"
+  },
+  "appearanceBackdrop": {
+    "message": "Fona necaurredzamība"
+  },
+  "appearanceEdge": {
+    "message": "Teksta mala"
+  },
+  "appearanceFirstColor": {
+    "message": "Pirmās rindas krāsa"
+  },
+  "appearanceFirstSize": {
+    "message": "Pirmās rindas izmērs"
+  },
+  "appearanceFont": {
+    "message": "Fonts"
+  },
+  "appearanceGap": {
+    "message": "Atstarpe starp rindām"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Pirmā rinda"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Novietojums un kontrasts"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Otrā rinda"
+  },
+  "appearanceGroupTypography": {
+    "message": "Tipogrāfija"
+  },
+  "appearanceOffset": {
+    "message": "Attālums no apakšas"
+  },
+  "appearanceResetDone": {
+    "message": "Izskats atiestatīts uz noklusējumu."
+  },
+  "appearanceSecondColor": {
+    "message": "Otrās rindas krāsa"
+  },
+  "appearanceSecondSize": {
+    "message": "Otrās rindas izmērs"
+  },
+  "appearanceWeight": {
+    "message": "Fonta biezums"
+  },
+  "applyFont": {
+    "message": "Lietot"
+  },
+  "applyToThisVideo": {
+    "message": "Lietot šim video"
+  },
+  "autoPauseOff": {
+    "message": "Automātiskā pauze izslēgta"
+  },
+  "autoPauseOn": {
+    "message": "Automātiskā pauze ieslēgta"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Pārlūkot instalētos"
+  },
+  "cardDownloadPrompt": {
+    "message": "Vārdu kartītes šajā datorā veido pārlūks MI. Nepieciešama vienreizēja lejupielāde."
+  },
+  "cardNoteMissing": {
+    "message": "Vārdu kartītēm datorā ir nepieciešams pārlūks vai jaunāks."
+  },
+  "cardNoteUnavailable": {
+    "message": "pārlūks ierīcē iebūvētais MI šeit nevar darboties. Nepieciešams aptuveni 22 GB brīvas vietas diskā un jaunāka videokarte vai 16 GB atmiņas."
+  },
+  "cardNoteUnsupported": {
+    "message": "Šai valodai vārdu kartītes nav pieejamas."
+  },
+  "cardUntranslatable": {
+    "message": "pārlūks šajā ierīcē nevar tulkot kartītes valodā $1. Izvēlieties citu valodu sadaļā Vispārīgi."
+  },
+  "checkingLanguagePacks": {
+    "message": "Pārbauda valodu pakotnes šajā ierīcē…"
+  },
+  "chooseLanguage": {
+    "message": "Izvēlieties valodu"
+  },
+  "chooseLanguages": {
+    "message": "Izvēlieties valodas"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Izvēlieties valodas iestatījumos."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Izvēlieties šī video subtitrus"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "pārlūks tulko 2. rindu šajā ierīcē, ja ierakstam nav celiņa."
+  },
+  "closeSettings": {
+    "message": "Aizvērt iestatījumus"
+  },
+  "closeTranscript": {
+    "message": "Aizvērt transkripciju"
+  },
+  "closeWordCard": {
+    "message": "Aizvērt vārda kartīti"
+  },
+  "colExamples": {
+    "message": "Piemēri"
+  },
+  "colForm": {
+    "message": "Forma"
+  },
+  "colLanguage": {
+    "message": "Valoda"
+  },
+  "colLink": {
+    "message": "Saite"
+  },
+  "colMeaning": {
+    "message": "Nozīme"
+  },
+  "colMyNote": {
+    "message": "Mana piezīme"
+  },
+  "colOtherMeanings": {
+    "message": "Citas nozīmes"
+  },
+  "colPartOfSpeech": {
+    "message": "Vārdšķira"
+  },
+  "colReading": {
+    "message": "Izruna"
+  },
+  "colSaved": {
+    "message": "Saglabāts"
+  },
+  "colSentence": {
+    "message": "Teikums"
+  },
+  "colSentenceTranslation": {
+    "message": "Teikuma tulkojums"
+  },
+  "colSource": {
+    "message": "Avots"
+  },
+  "colUsage": {
+    "message": "Lietojums"
+  },
+  "colWord": {
+    "message": "Vārds"
+  },
+  "confirmDeleteAll": {
+    "message": "Dzēst visus $1 saglabātos vārdus? To nevar atsaukt."
+  },
+  "customSelectionNote": {
+    "message": "Šis video izmanto pielāgotu izvēli un ignorē šīs valodas."
+  },
+  "defaultLanguages": {
+    "message": "Noklusējuma valodas"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Noklusējuma valodas saglabātas."
+  },
+  "deleteAll": {
+    "message": "Dzēst visus"
+  },
+  "deleteWord": {
+    "message": "Dzēst"
+  },
+  "deleteWordAria": {
+    "message": "Dzēst $1"
+  },
+  "deletedWords": {
+    "message": "Dzēsti $1 vārdi."
+  },
+  "dismiss": {
+    "message": "Aizvērt"
+  },
+  "done": {
+    "message": "Gatavs"
+  },
+  "download": {
+    "message": "Lejupielādēt"
+  },
+  "downloadingAiModel": {
+    "message": "Lejupielādē pārlūks MI modeli · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Lejupielādē valodas pakotni · $1%"
+  },
+  "edgeOutline": {
+    "message": "Kontūra"
+  },
+  "edgeShadow": {
+    "message": "Ēna"
+  },
+  "errAppearanceStorage": {
+    "message": "pārlūks nevarēja saglabāt vai ielādēt subtitru izskatu."
+  },
+  "errDeleteAll": {
+    "message": "pārlūks nevarēja dzēst vārdus."
+  },
+  "errDeleteWord": {
+    "message": "pārlūks nevarēja dzēst šo vārdu."
+  },
+  "errDownloadAiModel": {
+    "message": "pārlūks nevarēja lejupielādēt MI modeli. Pārbaudiet savienojumu un brīvo vietu diskā."
+  },
+  "errLoadGoogleFont": {
+    "message": "Nevarēja ielādēt Google Font “$1”. Pārbaudiet pareizrakstību."
+  },
+  "errLoadSubtitles": {
+    "message": "Nevarēja ielādēt šos subtitrus. Pārskenējiet un mēģiniet vēlreiz."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Pārlūks šeit nevarēja parādīt instalētos fontus. Ierakstiet fonta nosaukumu augstāk."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "pārlūks nevarēja saglabāt noklusējuma valodas."
+  },
+  "errSaveNote": {
+    "message": "pārlūks nevarēja saglabāt šo piezīmi."
+  },
+  "errSaveSetting": {
+    "message": "pārlūks nevarēja saglabāt šo iestatījumu."
+  },
+  "errSaveShortcut": {
+    "message": "pārlūks nevarēja saglabāt īsinājumtaustiņa iestatījumu."
+  },
+  "errSaveWord": {
+    "message": "pārlūks nevarēja saglabāt šo vārdu."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Subtitru dokuments ir pārāk liels."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Šim subtitru serverim nepieciešama piekļuve caur atskaņotāju."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Subtitru serveris atgrieza $1."
+  },
+  "errWriteCard": {
+    "message": "pārlūks nevarēja izveidot šo kartīti."
+  },
+  "examples": {
+    "message": "Piemēri"
+  },
+  "exportAnki": {
+    "message": "Eksportēt uz Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Eksportēt CSV"
+  },
+  "exportedMany": {
+    "message": "Eksportēti $1 vārdi."
+  },
+  "exportedOne": {
+    "message": "Eksportēts 1 vārds."
+  },
+  "extActionTitle": {
+    "message": "JIBO: ieslēdziet un izvēlieties valodas"
+  },
+  "extDescription": {
+    "message": "Mācieties valodas Netflix, YouTube, Prime, Disney+ un HBO Max ar dubultiem subtitriem, vārdu kartītēm, Anki un brīviem fontiem."
+  },
+  "extName": {
+    "message": "JIBO · Divvalodu subtitri"
+  },
+  "fontDefault": {
+    "message": "Noklusējums"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Lokālais fonts…"
+  },
+  "fontMono": {
+    "message": "Vienplatuma"
+  },
+  "fontSerif": {
+    "message": "Ar serifiem"
+  },
+  "fontSystem": {
+    "message": "Sistēmas"
+  },
+  "googleFontLabel": {
+    "message": "Google Font nosaukums"
+  },
+  "googleFontPlaceholder": {
+    "message": "piem., Huninn, Noto Sans, Inter"
+  },
+  "keyOff": {
+    "message": "Izsl."
+  },
+  "keyboardShortcuts": {
+    "message": "Īsinājumtaustiņi"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Izslēdziet visus īsinājumtaustiņus un saglabājiet piešķirtos taustiņus."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Taustiņi atskaņošanas laikā"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · tulkots"
+  },
+  "learningLanguage": {
+    "message": "Apgūstamā valoda"
+  },
+  "learningLanguageLine1": {
+    "message": "Apgūstamā valoda · 1. rinda"
+  },
+  "line1": {
+    "message": "1. rinda"
+  },
+  "line2": {
+    "message": "2. rinda"
+  },
+  "lineVisibility": {
+    "message": "Rindu redzamība"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO izslēgts vietnē $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO ieslēgts"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO ir ieslēgts. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO izslēgts"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO izslēgts · nospiediet $1, lai ieslēgtu"
+  },
+  "lingoOn": {
+    "message": "JIBO ieslēgts"
+  },
+  "lingoOnSite": {
+    "message": "JIBO vietnē $1"
+  },
+  "lingoOptions": {
+    "message": "JIBO opcijas"
+  },
+  "lingoSettings": {
+    "message": "JIBO iestatījumi"
+  },
+  "loadedFont": {
+    "message": "Ielādēts $1."
+  },
+  "loadingFont": {
+    "message": "Ielādē fontu $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Ielādē subtitrus…"
+  },
+  "localFontLabel": {
+    "message": "Instalētā fonta nosaukums"
+  },
+  "localFontPlaceholder": {
+    "message": "piem., Arial, Segoe UI, Helvetica"
+  },
+  "localFontsLoaded": {
+    "message": "Atrasti $1 instalēti fonti."
+  },
+  "lookingUp": {
+    "message": "Meklē…"
+  },
+  "modeCustomTab": {
+    "message": "Pielāgots, saglabāts no iepriekšējā šajā cilnē"
+  },
+  "modeCustomThisVideo": {
+    "message": "Pielāgots šim video"
+  },
+  "modeFollowingDefaults": {
+    "message": "Izmanto noklusējumu"
+  },
+  "moreSettings": {
+    "message": "Vairāk iestatījumu"
+  },
+  "myWords": {
+    "message": "Mani vārdi"
+  },
+  "nativeLanguage": {
+    "message": "Dzimtā valoda"
+  },
+  "nativeLanguageLine2": {
+    "message": "Dzimtā valoda · 2. rinda"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix nepieņēma pārtīšanu. Izmantojiet atskaņotāja vadīklas."
+  },
+  "noReadableSubtitles": {
+    "message": "Šim video nav lasāmu subtitru."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Šim ierakstam vēl nav atrasti subtitri."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Subtitri netiek atskaņoti"
+  },
+  "noSubtitlesShowing": {
+    "message": "Subtitri netiek rādīti."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Subtitri vēl netiek rādīti."
+  },
+  "noTracksFound": {
+    "message": "Celiņi nav atrasti"
+  },
+  "none": {
+    "message": "Nav"
+  },
+  "notNow": {
+    "message": "Ne tagad"
+  },
+  "openScene": {
+    "message": "Atvērt ainu"
+  },
+  "openSettings": {
+    "message": "Atvērt iestatījumus"
+  },
+  "openSupportedSite": {
+    "message": "Atvērt atbalstītu vietni"
+  },
+  "openThisVideoToContinue": {
+    "message": "Lai turpinātu, atveriet Šis video."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Citas nozīmes un piemēri"
+  },
+  "otherSites": {
+    "message": "Citas vietnes"
+  },
+  "otherSitesNote": {
+    "message": "JIBO darbojas katrā ieslēgtajā vietnē."
+  },
+  "packDownload": {
+    "message": "lejupielādēt"
+  },
+  "packDownloading": {
+    "message": "lejupielādē"
+  },
+  "packReady": {
+    "message": "gatavs"
+  },
+  "packUnavailable": {
+    "message": "nav pieejams"
+  },
+  "pauseAfterEachLine": {
+    "message": "Pauze pēc katras rindas"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Nospiediet atskaņotāja atskaņošanas taustiņu, lai turpinātu."
+  },
+  "pickLearningHint": {
+    "message": "Izvēlieties valodu, kuru mācāties."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · pārlūks tulkojums"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · pārlūks tulkojums apturēts"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 subtitri"
+  },
+  "popupNoPlayer": {
+    "message": "Atskaņojiet ierakstu pakalpojumā Netflix, Prime Video, HBO Max, Disney+ vai YouTube. Ja cilne bija atvērta instalēšanas laikā, vispirms to pārlādējiet."
+  },
+  "popupReloadTab": {
+    "message": "Pārlādējiet straumēšanas cilni un mēģiniet vēlreiz."
+  },
+  "popupYourLanguages": {
+    "message": "Jūsu valodas"
+  },
+  "preparingAi": {
+    "message": "Sagatavo pārlūks MI…"
+  },
+  "preparingTranslation": {
+    "message": "Sagatavo pārlūks tulkojumu…"
+  },
+  "pressAKey": {
+    "message": "nospiediet taustiņu"
+  },
+  "pressKeyForAction": {
+    "message": "Nospiediet taustiņu darbībai “$1”."
+  },
+  "quickChromeTranslation": {
+    "message": "pārlūks tulkojums · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Noņemt no Mani vārdi"
+  },
+  "rescan": {
+    "message": "Pārskenēt"
+  },
+  "resetDefaults": {
+    "message": "Atiestatīt noklusējumu"
+  },
+  "resetShortcuts": {
+    "message": "Atiestatīt taustiņus"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Saglabāt valodas kā noklusējumu"
+  },
+  "saveToMyWords": {
+    "message": "Saglabāt sadaļā Mani vārdi"
+  },
+  "savedClickToRemove": {
+    "message": "Saglabāts. Noklikšķiniet, lai noņemtu."
+  },
+  "savedOnDate": {
+    "message": "Saglabāts $1"
+  },
+  "setUpLingo": {
+    "message": "Iestatīt JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Automātiska pauze pēc katras rindas"
+  },
+  "shortcutFirst": {
+    "message": "Rādīt, aizmiglot vai paslēpt 1. rindu"
+  },
+  "shortcutInvalidKey": {
+    "message": "Izmantojiet burta, cipara vai pieturzīmes taustiņu bez modifikatoriem."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 pārvietots no “$2”, kas tagad ir izslēgts."
+  },
+  "shortcutNext": {
+    "message": "Nākamā rinda"
+  },
+  "shortcutPrevious": {
+    "message": "Iepriekšējā rinda"
+  },
+  "shortcutRepeat": {
+    "message": "Atkārtot rindu"
+  },
+  "shortcutSecond": {
+    "message": "Rādīt, aizmiglot vai paslēpt 2. rindu"
+  },
+  "shortcutToggle": {
+    "message": "Ieslēgt vai izslēgt JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Rādīt vai paslēpt transkripciju"
+  },
+  "shortcutsHint": {
+    "message": "Izvēlieties taustiņu un nospiediet jaunu. Backspace izslēdz īsinājumtaustiņu. Īsinājumtaustiņi aizstāj atskaņotāja taustiņu darbību."
+  },
+  "shortcutsResetDone": {
+    "message": "Īsinājumtaustiņi atiestatīti."
+  },
+  "startVideoThenRescan": {
+    "message": "Sāciet video un pēc tam pārskenējiet subtitrus."
+  },
+  "stateOffSite": {
+    "message": "Izsl. · $1"
+  },
+  "stateOnSite": {
+    "message": "Iesl. · $1"
+  },
+  "subtitlePreview": {
+    "message": "Subtitru priekšskatījums"
+  },
+  "subtitleSettings": {
+    "message": "Subtitru iestatījumi"
+  },
+  "swapLines": {
+    "message": "Apmainīt rindas"
+  },
+  "tabAppearance": {
+    "message": "Izskats"
+  },
+  "tabGeneral": {
+    "message": "Vispārīgi"
+  },
+  "tabShortcuts": {
+    "message": "Taustiņi"
+  },
+  "tabThisVideo": {
+    "message": "Šis video"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Šim ierakstam nav subtitru valodā: $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Šim ierakstam nav subtitru valodā: $1. pārlūks var tos iztulkot šajā ierīcē."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Šim ierakstam nav subtitru valodā: $1, un pārlūks šeit nevar tajā tulkot."
+  },
+  "toastChooseLanguages": {
+    "message": "Izvēlieties valodas, kuras rādīs JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "$1. rinda: aizmiglota"
+  },
+  "toastLineHidden": {
+    "message": "$1. rinda: paslēpta"
+  },
+  "toastLineShown": {
+    "message": "$1. rinda: redzama"
+  },
+  "transcript": {
+    "message": "Transkripcija"
+  },
+  "transcriptEmpty": {
+    "message": "Ieslēdziet JIBO, lai redzētu šī ieraksta rindas."
+  },
+  "translateAction": {
+    "message": "Tulkot"
+  },
+  "translateFrom": {
+    "message": "Tulkot no"
+  },
+  "translateInto": {
+    "message": "Tulkot uz"
+  },
+  "translateTo": {
+    "message": "Tulkot valodā: $1"
+  },
+  "translateToUnavailable": {
+    "message": "Tulkot valodā: $1 · nav pieejams"
+  },
+  "translateWithChrome": {
+    "message": "Tulkot ar pārlūks…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Tulko subtitru celiņu…"
+  },
+  "translatorDownloadHint": {
+    "message": "Pirmo reizi izmantojot valodu pāri, pārlūks var lejupielādēt valodas pakotni."
+  },
+  "translatorNoTarget": {
+    "message": "pārlūks šajā ierīcē nav pieejama mērķa valoda šim avotam."
+  },
+  "translatorUnavailable": {
+    "message": "pārlūks iebūvētais tulkotājs šeit nav pieejams. Izmantojiet datora pārlūks vai jaunāku versiju."
+  },
+  "tryAgain": {
+    "message": "Mēģināt vēlreiz"
+  },
+  "turnLingoOff": {
+    "message": "Izslēgt JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Ieslēgt JIBO"
+  },
+  "turnOn": {
+    "message": "Ieslēgt"
+  },
+  "turnOnFor": {
+    "message": "Ieslēgt vietnei"
+  },
+  "turnOnForSite": {
+    "message": "Ieslēgt vietnē $1"
+  },
+  "turnOnLingo": {
+    "message": "Ieslēgt JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Nenorādīta valoda"
+  },
+  "useDefaults": {
+    "message": "Izmantot noklusējumu"
+  },
+  "useProviderTracks": {
+    "message": "Izmantot nodrošinātāja celiņus"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Aizmiglot"
+  },
+  "visHide": {
+    "message": "Paslēpt"
+  },
+  "visShow": {
+    "message": "Rādīt"
+  },
+  "waitingForTracks": {
+    "message": "Gaida celiņus…"
+  },
+  "weightBold": {
+    "message": "Treknraksts"
+  },
+  "weightRegular": {
+    "message": "Parasts"
+  },
+  "weightSemibold": {
+    "message": "Pustrekns"
+  },
+  "welcomeBody": {
+    "message": "Izvēlieties apgūstamo un savu valodu. JIBO rāda abas rindas vietnē $1 un citās atbalstītajās vietnēs."
+  },
+  "welcomeHeading": {
+    "message": "Divi subtitri vienlaikus"
+  },
+  "wordCard": {
+    "message": "Vārda kartīte"
+  },
+  "wordCardAiNotice": {
+    "message": "Izveidojis pārlūks ierīces MI. Var būt kļūdas."
+  },
+  "wordCardTextSize": {
+    "message": "Teksta lielums"
+  },
+  "wordCards": {
+    "message": "Vārdu kartītes"
+  },
+  "wordCardsHint": {
+    "message": "Iepauzējiet un novietojiet kursoru uz vārda 1. rindā."
+  },
+  "wordCountMany": {
+    "message": "$1 vārdi"
+  },
+  "wordCountOne": {
+    "message": "1 vārds"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "Pirmo reizi atverot kartīti, pārlūks lejupielādē nepieciešamo."
+  },
+  "wordsEmpty": {
+    "message": "Vēl nav saglabātu vārdu. Apturiet video, novietojiet kursoru uz vārda 1. rindā un kartītē atlasiet ☆."
+  },
+  "wordsLanguageAria": {
+    "message": "Valoda"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Nav pieejams valodai: $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Mani vārdi · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Meklēt saglabātos vārdus"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Meklēt vārdus, nozīmes un teikumus"
+  },
+  "wordsSupportedHint": {
+    "message": "Darbojas, kad 1. rinda ir $1."
+  },
+  "wordsUntranslatable": {
+    "message": "pārlūks šajā ierīcē nevar tulkot kartītes valodā $1."
+  },
+  "writingExamples": {
+    "message": "Raksta piemērus…"
+  },
+  "yourNote": {
+    "message": "Jūsu piezīme"
+  }
+}

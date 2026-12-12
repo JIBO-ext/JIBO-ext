@@ -1,0 +1,6 @@
+node_modules/
+test-results/
+build/
+dist-safari/
+downloads/
+.DS_Store

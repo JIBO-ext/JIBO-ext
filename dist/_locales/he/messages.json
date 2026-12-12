@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "כל השפות"
+  },
+  "allSettings": {
+    "message": "כל ההגדרות"
+  },
+  "alsoMeans": {
+    "message": "פירוש נוסף"
+  },
+  "appearanceBackdrop": {
+    "message": "אטימות רקע"
+  },
+  "appearanceEdge": {
+    "message": "קצה טקסט"
+  },
+  "appearanceFirstColor": {
+    "message": "צבע שורה ראשונה"
+  },
+  "appearanceFirstSize": {
+    "message": "גודל שורה ראשונה"
+  },
+  "appearanceFont": {
+    "message": "גופן"
+  },
+  "appearanceGap": {
+    "message": "מרווח בין שורות"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "שורה ראשונה"
+  },
+  "appearanceGroupPlacement": {
+    "message": "מיקום וניגודיות"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "שורה שנייה"
+  },
+  "appearanceGroupTypography": {
+    "message": "טיפוגרפיה"
+  },
+  "appearanceOffset": {
+    "message": "מרחק מלמטה"
+  },
+  "appearanceResetDone": {
+    "message": "המראה אופס לברירת המחדל."
+  },
+  "appearanceSecondColor": {
+    "message": "צבע שורה שנייה"
+  },
+  "appearanceSecondSize": {
+    "message": "גודל שורה שנייה"
+  },
+  "appearanceWeight": {
+    "message": "עובי גופן"
+  },
+  "applyFont": {
+    "message": "החלה"
+  },
+  "applyToThisVideo": {
+    "message": "החל על סרטון זה"
+  },
+  "autoPauseOff": {
+    "message": "השהיה אוטומטית כבויה"
+  },
+  "autoPauseOn": {
+    "message": "השהיה אוטומטית פעילה"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "עיון במותקנים"
+  },
+  "cardDownloadPrompt": {
+    "message": "כרטיסיות מילים נכתבות על ידי ה-AI של הדפדפן במחשב זה. נדרשת הורדה חד-פעמית."
+  },
+  "cardNoteMissing": {
+    "message": "כרטיסיות מילים דורשות הדפדפן ומעלה במחשב."
+  },
+  "cardNoteUnavailable": {
+    "message": "ה-AI המקומי של הדפדפן לא יכול לפעול כאן. נדרשים כ-22 GB של שטח פנוי וכרטיס מסך עדכני או 16 GB זיכרון."
+  },
+  "cardNoteUnsupported": {
+    "message": "כרטיסיות מילים אינן זמינות לשפה זו."
+  },
+  "cardUntranslatable": {
+    "message": "הדפדפן לא יכול לתרגם כרטיסיות ל-$1 במכשיר זה. בחרו שפה אחרת בכללי."
+  },
+  "checkingLanguagePacks": {
+    "message": "בודק חבילות שפה במכשיר זה…"
+  },
+  "chooseLanguage": {
+    "message": "בחירת שפה"
+  },
+  "chooseLanguages": {
+    "message": "בחירת שפות"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "בחרו את השפות שלכם בהגדרות."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "בחירת כתוביות לסרטון זה"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "הדפדפן מתרגם את שורה 2 במכשיר זה כשאין רצועה מתאימה."
+  },
+  "closeSettings": {
+    "message": "סגירת הגדרות"
+  },
+  "closeTranscript": {
+    "message": "סגירת תמליל"
+  },
+  "closeWordCard": {
+    "message": "סגירת כרטיסיית מילה"
+  },
+  "colExamples": {
+    "message": "דוגמאות"
+  },
+  "colForm": {
+    "message": "צורה"
+  },
+  "colLanguage": {
+    "message": "שפה"
+  },
+  "colLink": {
+    "message": "קישור"
+  },
+  "colMeaning": {
+    "message": "משמעות"
+  },
+  "colMyNote": {
+    "message": "ההערה שלי"
+  },
+  "colOtherMeanings": {
+    "message": "משמעויות נוספות"
+  },
+  "colPartOfSpeech": {
+    "message": "חלק דיבר"
+  },
+  "colReading": {
+    "message": "הגייה"
+  },
+  "colSaved": {
+    "message": "נשמר"
+  },
+  "colSentence": {
+    "message": "משפט"
+  },
+  "colSentenceTranslation": {
+    "message": "תרגום המשפט"
+  },
+  "colSource": {
+    "message": "מקור"
+  },
+  "colUsage": {
+    "message": "שימוש"
+  },
+  "colWord": {
+    "message": "מילה"
+  },
+  "confirmDeleteAll": {
+    "message": "למחוק את כל $1 המילים השמורות? לא ניתן לבטל פעולה זו."
+  },
+  "customSelectionNote": {
+    "message": "סרטון זה משתמש בבחירה מותאמת אישית ומתעלם משפות אלה."
+  },
+  "defaultLanguages": {
+    "message": "שפות ברירת מחדל"
+  },
+  "defaultLanguagesSaved": {
+    "message": "שפות ברירת המחדל נשמרו."
+  },
+  "deleteAll": {
+    "message": "מחק הכול"
+  },
+  "deleteWord": {
+    "message": "מחק"
+  },
+  "deleteWordAria": {
+    "message": "מחק את $1"
+  },
+  "deletedWords": {
+    "message": "$1 מילים נמחקו."
+  },
+  "dismiss": {
+    "message": "סגור"
+  },
+  "done": {
+    "message": "סיום"
+  },
+  "download": {
+    "message": "הורדה"
+  },
+  "downloadingAiModel": {
+    "message": "מוריד את מודל ה-AI של הדפדפן · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "מוריד חבילת שפה · $1%"
+  },
+  "edgeOutline": {
+    "message": "קו מתאר"
+  },
+  "edgeShadow": {
+    "message": "צל"
+  },
+  "errAppearanceStorage": {
+    "message": "הדפדפן לא הצליח לשמור או לטעון את מראה הכתוביות."
+  },
+  "errDeleteAll": {
+    "message": "הדפדפן לא הצליח למחוק את המילים."
+  },
+  "errDeleteWord": {
+    "message": "הדפדפן לא הצליח למחוק מילה זו."
+  },
+  "errDownloadAiModel": {
+    "message": "הדפדפן לא הצליח להוריד את מודל ה-AI. בדקו את החיבור ואת השטח הפנוי."
+  },
+  "errLoadGoogleFont": {
+    "message": "לא ניתן לטעון את גופן Google “$1”. בדקו את האיות."
+  },
+  "errLoadSubtitles": {
+    "message": "לא ניתן לטעון כתוביות אלה. סרקו שוב ונסו מחדש."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "הדפדפן לא הצליח להציג את רשימת הגופנים כאן. הקלידו שם גופן מותקן למעלה."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "הדפדפן לא הצליח לשמור את שפות ברירת המחדל."
+  },
+  "errSaveNote": {
+    "message": "הדפדפן לא הצליח לשמור הערה זו."
+  },
+  "errSaveSetting": {
+    "message": "הדפדפן לא הצליח לשמור הגדרה זו."
+  },
+  "errSaveShortcut": {
+    "message": "הדפדפן לא הצליח לשמור את הגדרת הקיצור."
+  },
+  "errSaveWord": {
+    "message": "הדפדפן לא הצליח לשמור מילה זו."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "מסמך הכתוביות גדול מדי."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "שרת כתוביות זה דורש גישה דרך הנגן."
+  },
+  "errSubtitleServerStatus": {
+    "message": "שרת הכתוביות החזיר $1."
+  },
+  "errWriteCard": {
+    "message": "הדפדפן לא הצליח לכתוב כרטיסייה זו."
+  },
+  "examples": {
+    "message": "דוגמאות"
+  },
+  "exportAnki": {
+    "message": "ייצוא ל-Anki‏ (TSV)"
+  },
+  "exportCsv": {
+    "message": "ייצוא CSV"
+  },
+  "exportedMany": {
+    "message": "$1 מילים יוצאו."
+  },
+  "exportedOne": {
+    "message": "מילה אחת יוצאה."
+  },
+  "extActionTitle": {
+    "message": "JIBO: הפעלה ובחירת שפות"
+  },
+  "extDescription": {
+    "message": "למדו שפות ב-Netflix, YouTube, Prime, Disney+ ו-HBO Max עם כתוביות כפולות, כרטיסיות מילים, Anki וגופנים מותאמים."
+  },
+  "extName": {
+    "message": "JIBO · כתוביות דו-לשוניות"
+  },
+  "fontDefault": {
+    "message": "ברירת מחדל"
+  },
+  "fontGoogle": {
+    "message": "גופן Google…"
+  },
+  "fontLocal": {
+    "message": "גופן מקומי…"
+  },
+  "fontMono": {
+    "message": "רוחב קבוע"
+  },
+  "fontSerif": {
+    "message": "סריף"
+  },
+  "fontSystem": {
+    "message": "מערכת"
+  },
+  "googleFontLabel": {
+    "message": "שם גופן Google"
+  },
+  "googleFontPlaceholder": {
+    "message": "לדוגמה: Huninn, Noto Sans Hebrew, Inter"
+  },
+  "keyOff": {
+    "message": "כבוי"
+  },
+  "keyboardShortcuts": {
+    "message": "קיצורי מקשים"
+  },
+  "keyboardShortcutsHint": {
+    "message": "כיבוי כל הקיצורים תוך שמירת המקשים שהגדרתם."
+  },
+  "keysWhileTitlePlays": {
+    "message": "מקשים בזמן ניגון"
+  },
+  "langTaigi": {
+    "message": "טאיגי"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · מתורגם"
+  },
+  "learningLanguage": {
+    "message": "שפת למידה"
+  },
+  "learningLanguageLine1": {
+    "message": "שפת למידה · שורה 1"
+  },
+  "line1": {
+    "message": "שורה 1"
+  },
+  "line2": {
+    "message": "שורה 2"
+  },
+  "lineVisibility": {
+    "message": "נראות שורות"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO כבוי ב-$1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO פעיל"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO פעיל. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO כבוי"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO כבוי · לחצו על $1 להפעלה מחדש"
+  },
+  "lingoOn": {
+    "message": "JIBO פעיל"
+  },
+  "lingoOnSite": {
+    "message": "JIBO ב-$1"
+  },
+  "lingoOptions": {
+    "message": "אפשרויות JIBO"
+  },
+  "lingoSettings": {
+    "message": "הגדרות JIBO"
+  },
+  "loadedFont": {
+    "message": "$1 נטען."
+  },
+  "loadingFont": {
+    "message": "טוען גופן $1…"
+  },
+  "loadingSubtitles": {
+    "message": "טוען כתוביות…"
+  },
+  "localFontLabel": {
+    "message": "שם גופן מותקן"
+  },
+  "localFontPlaceholder": {
+    "message": "לדוגמה: Arial, Heebo, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "נמצאו $1 גופנים מותקנים."
+  },
+  "lookingUp": {
+    "message": "מחפש…"
+  },
+  "modeCustomTab": {
+    "message": "מותאם אישית, נשמר מוקדם יותר בלשונית זו"
+  },
+  "modeCustomThisVideo": {
+    "message": "מותאם אישית לסרטון זה"
+  },
+  "modeFollowingDefaults": {
+    "message": "לפי ברירת המחדל"
+  },
+  "moreSettings": {
+    "message": "הגדרות נוספות"
+  },
+  "myWords": {
+    "message": "המילים שלי"
+  },
+  "nativeLanguage": {
+    "message": "שפת אם"
+  },
+  "nativeLanguageLine2": {
+    "message": "שפת אם · שורה 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix דחה את הדילוג. השתמשו בפקדי הנגן."
+  },
+  "noReadableSubtitles": {
+    "message": "לסרטון זה אין כתוביות קריאות."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "עדיין לא נמצאו כתוביות לכותר זה."
+  },
+  "noSubtitlesPlaying": {
+    "message": "אין כתוביות מתנגנות"
+  },
+  "noSubtitlesShowing": {
+    "message": "לא מוצגות כתוביות."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "עדיין לא מוצגות כתוביות."
+  },
+  "noTracksFound": {
+    "message": "לא נמצאו רצועות"
+  },
+  "none": {
+    "message": "ללא"
+  },
+  "notNow": {
+    "message": "לא עכשיו"
+  },
+  "openScene": {
+    "message": "פתח סצנה"
+  },
+  "openSettings": {
+    "message": "פתח הגדרות"
+  },
+  "openSupportedSite": {
+    "message": "פתח אתר נתמך"
+  },
+  "openThisVideoToContinue": {
+    "message": "פתחו את סרטון זה כדי להמשיך."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "משמעויות ודוגמאות נוספות"
+  },
+  "otherSites": {
+    "message": "אתרים נוספים"
+  },
+  "otherSitesNote": {
+    "message": "JIBO פועל בכל אתר שתפעילו."
+  },
+  "packDownload": {
+    "message": "הורדה"
+  },
+  "packDownloading": {
+    "message": "מוריד"
+  },
+  "packReady": {
+    "message": "מוכן"
+  },
+  "packUnavailable": {
+    "message": "לא זמין"
+  },
+  "pauseAfterEachLine": {
+    "message": "השהה אחרי כל שורה"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "לחצו על מקש הניגון של הנגן כדי להמשיך."
+  },
+  "pickLearningHint": {
+    "message": "בחרו את השפה שאתם לומדים."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · תרגום הדפדפן"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · תרגום הדפדפן הופסק"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · כתוביות $2"
+  },
+  "popupNoPlayer": {
+    "message": "נגנו כותר ב-Netflix,‏ Prime Video,‏ HBO Max,‏ Disney+ או YouTube. אם הלשונית הייתה פתוחה בזמן ההתקנה, רעננו אותה תחילה."
+  },
+  "popupReloadTab": {
+    "message": "רעננו את לשונית הצפייה ונסו שוב."
+  },
+  "popupYourLanguages": {
+    "message": "השפות שלך"
+  },
+  "preparingAi": {
+    "message": "מכין את ה-AI של הדפדפן…"
+  },
+  "preparingTranslation": {
+    "message": "מכין תרגום הדפדפן…"
+  },
+  "pressAKey": {
+    "message": "לחצו על מקש"
+  },
+  "pressKeyForAction": {
+    "message": "לחצו על מקש עבור $1."
+  },
+  "quickChromeTranslation": {
+    "message": "תרגום הדפדפן · $1"
+  },
+  "removeFromMyWords": {
+    "message": "הסר מהמילים שלי"
+  },
+  "rescan": {
+    "message": "סרוק שוב"
+  },
+  "resetDefaults": {
+    "message": "אפס ברירות מחדל"
+  },
+  "resetShortcuts": {
+    "message": "אפס קיצורים"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "שמור שפות כברירת מחדל"
+  },
+  "saveToMyWords": {
+    "message": "שמור למילים שלי"
+  },
+  "savedClickToRemove": {
+    "message": "נשמר. לחצו להסרה."
+  },
+  "savedOnDate": {
+    "message": "נשמר ב-$1"
+  },
+  "setUpLingo": {
+    "message": "הגדר את JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "השהיה אוטומטית אחרי כל שורה"
+  },
+  "shortcutFirst": {
+    "message": "הצג, טשטש או הסתר שורה 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "השתמשו באות, ספרה או סימן פיסוק ללא מקשי צירוף."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 הועבר מ-$2, שכבוי כעת."
+  },
+  "shortcutNext": {
+    "message": "שורה הבאה"
+  },
+  "shortcutPrevious": {
+    "message": "שורה קודמת"
+  },
+  "shortcutRepeat": {
+    "message": "חזור על שורה"
+  },
+  "shortcutSecond": {
+    "message": "הצג, טשטש או הסתר שורה 2"
+  },
+  "shortcutToggle": {
+    "message": "הפעל או כבה את JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "הצג או הסתר את התמליל"
+  },
+  "shortcutsHint": {
+    "message": "בחרו מקש ולחצו על חדש. Backspace מכבה קיצור. הקיצורים מחליפים את השימוש של הנגן במקש."
+  },
+  "shortcutsResetDone": {
+    "message": "הקיצורים אופסו."
+  },
+  "startVideoThenRescan": {
+    "message": "הפעילו את הסרטון ולאחר מכן סרקו שוב לכתוביות."
+  },
+  "stateOffSite": {
+    "message": "כבוי · $1"
+  },
+  "stateOnSite": {
+    "message": "פעיל · $1"
+  },
+  "subtitlePreview": {
+    "message": "תצוגה מקדימה"
+  },
+  "subtitleSettings": {
+    "message": "הגדרות כתוביות"
+  },
+  "swapLines": {
+    "message": "החלף שורות"
+  },
+  "tabAppearance": {
+    "message": "מראה"
+  },
+  "tabGeneral": {
+    "message": "כללי"
+  },
+  "tabShortcuts": {
+    "message": "קיצורים"
+  },
+  "tabThisVideo": {
+    "message": "סרטון זה"
+  },
+  "titleHasNoSubtitles": {
+    "message": "לכותר זה אין כתוביות ב-$1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "לכותר זה אין כתוביות ב-$1. הדפדפן יכול לתרגם אותן במכשיר זה."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "לכותר זה אין כתוביות ב-$1, ו לא יכול לתרגם לשפה זו כאן."
+  },
+  "toastChooseLanguages": {
+    "message": "בחרו את השפות ש-JIBO יציג."
+  },
+  "toastLineBlurred": {
+    "message": "שורה $1: מטושטשת"
+  },
+  "toastLineHidden": {
+    "message": "שורה $1: מוסתרת"
+  },
+  "toastLineShown": {
+    "message": "שורה $1: מוצגת"
+  },
+  "transcript": {
+    "message": "תמליל"
+  },
+  "transcriptEmpty": {
+    "message": "הפעילו את JIBO כדי לראות את השורות של כותר זה."
+  },
+  "translateAction": {
+    "message": "תרגם"
+  },
+  "translateFrom": {
+    "message": "תרגם מ-"
+  },
+  "translateInto": {
+    "message": "תרגם ל-"
+  },
+  "translateTo": {
+    "message": "תרגם ל-$1"
+  },
+  "translateToUnavailable": {
+    "message": "תרגם ל-$1 · לא זמין"
+  },
+  "translateWithChrome": {
+    "message": "תרגם עם הדפדפן…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "מתרגם את רצועת הכתוביות…"
+  },
+  "translatorDownloadHint": {
+    "message": "הדפדפן עשוי להוריד חבילת שפה בשימוש הראשון בצמד שפות."
+  },
+  "translatorNoTarget": {
+    "message": "ל אין שפת יעד זמינה למקור זה במכשיר."
+  },
+  "translatorUnavailable": {
+    "message": "המתרגם המובנה של הדפדפן אינו זמין כאן. השתמשו ב-הדפדפן ומעלה במחשב."
+  },
+  "tryAgain": {
+    "message": "נסה שוב"
+  },
+  "turnLingoOff": {
+    "message": "כבה את JIBO"
+  },
+  "turnLingoOn": {
+    "message": "הפעל את JIBO"
+  },
+  "turnOn": {
+    "message": "הפעל"
+  },
+  "turnOnFor": {
+    "message": "הפעל עבור"
+  },
+  "turnOnForSite": {
+    "message": "הפעל עבור $1"
+  },
+  "turnOnLingo": {
+    "message": "הפעל את JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "שפה לא מוגדרת"
+  },
+  "useDefaults": {
+    "message": "השתמש בברירת מחדל"
+  },
+  "useProviderTracks": {
+    "message": "השתמש ברצועות האתר"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "טשטוש"
+  },
+  "visHide": {
+    "message": "הסתרה"
+  },
+  "visShow": {
+    "message": "הצגה"
+  },
+  "waitingForTracks": {
+    "message": "ממתין לרצועות…"
+  },
+  "weightBold": {
+    "message": "מודגש"
+  },
+  "weightRegular": {
+    "message": "רגיל"
+  },
+  "weightSemibold": {
+    "message": "חצי-מודגש"
+  },
+  "welcomeBody": {
+    "message": "בחרו את השפה שאתם לומדים ואת שפתכם. JIBO מציג את שתי השורות ב-$1 ובאתרים הנתמכים האחרים."
+  },
+  "welcomeHeading": {
+    "message": "שתי כתוביות בבת אחת"
+  },
+  "wordCard": {
+    "message": "כרטיסיית מילה"
+  },
+  "wordCardAiNotice": {
+    "message": "נכתב על ידי ה-AI המקומי של הדפדפן. עלול להכיל שגיאות."
+  },
+  "wordCardTextSize": {
+    "message": "גודל הטקסט"
+  },
+  "wordCards": {
+    "message": "כרטיסיות מילים"
+  },
+  "wordCardsHint": {
+    "message": "השהו, והניחו את הסמן על מילה בשורה 1."
+  },
+  "wordCountMany": {
+    "message": "$1 מילים"
+  },
+  "wordCountOne": {
+    "message": "מילה אחת"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "הדפדפן מוריד את הנדרש בפתיחה הראשונה של כרטיסייה."
+  },
+  "wordsEmpty": {
+    "message": "אין מילים שמורות עדיין. השהו סרטון, הניחו את הסמן על מילה בשורה 1 ובחרו ☆ בכרטיסייה."
+  },
+  "wordsLanguageAria": {
+    "message": "שפה"
+  },
+  "wordsNotAvailableFor": {
+    "message": "לא זמין עבור $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "המילים שלי · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "חיפוש מילים שמורות"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "חיפוש מילים, משמעויות ומשפטים"
+  },
+  "wordsSupportedHint": {
+    "message": "פועל כששורה 1 היא ב-$1."
+  },
+  "wordsUntranslatable": {
+    "message": "הדפדפן לא יכול לתרגם כרטיסיות ל-$1 במכשיר זה."
+  },
+  "writingExamples": {
+    "message": "כותב דוגמאות…"
+  },
+  "yourNote": {
+    "message": "ההערה שלך"
+  }
+}

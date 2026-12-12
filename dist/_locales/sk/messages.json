@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Všetky jazyky"
+  },
+  "allSettings": {
+    "message": "Všetky nastavenia"
+  },
+  "alsoMeans": {
+    "message": "Tiež znamená"
+  },
+  "appearanceBackdrop": {
+    "message": "Priehľadnosť pozadia"
+  },
+  "appearanceEdge": {
+    "message": "Okraj textu"
+  },
+  "appearanceFirstColor": {
+    "message": "Farba 1. riadka"
+  },
+  "appearanceFirstSize": {
+    "message": "Veľkosť 1. riadka"
+  },
+  "appearanceFont": {
+    "message": "Písmo"
+  },
+  "appearanceGap": {
+    "message": "Medzera medzi riadkami"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Prvý riadok"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Umiestnenie a kontrast"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Druhý riadok"
+  },
+  "appearanceGroupTypography": {
+    "message": "Typografia"
+  },
+  "appearanceOffset": {
+    "message": "Vzdialenosť odspodu"
+  },
+  "appearanceResetDone": {
+    "message": "Vzhľad bol obnovený."
+  },
+  "appearanceSecondColor": {
+    "message": "Farba 2. riadka"
+  },
+  "appearanceSecondSize": {
+    "message": "Veľkosť 2. riadka"
+  },
+  "appearanceWeight": {
+    "message": "Hrúbka písma"
+  },
+  "applyFont": {
+    "message": "Použiť"
+  },
+  "applyToThisVideo": {
+    "message": "Použiť pre toto video"
+  },
+  "autoPauseOff": {
+    "message": "Automatická pauza vyp."
+  },
+  "autoPauseOn": {
+    "message": "Automatická pauza zap."
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Prehliadať nainštalované"
+  },
+  "cardDownloadPrompt": {
+    "message": "Kartičky slov vytvára AI prehliadača prehliadač v tomto počítači. Vyžaduje jednorazové stiahnutie."
+  },
+  "cardNoteMissing": {
+    "message": "Kartičky slov vyžadujú prehliadač alebo novší v počítači."
+  },
+  "cardNoteUnavailable": {
+    "message": "Lokálna AI prehliadača prehliadač tu nemôže bežať. Vyžaduje asi 22 GB voľného miesta a novšiu grafickú kartu alebo 16 GB RAM."
+  },
+  "cardNoteUnsupported": {
+    "message": "Kartičky slov nie sú pre tento jazyk dostupné."
+  },
+  "cardUntranslatable": {
+    "message": "prehliadač v tomto zariadení nevie preložiť kartičky do jazyka $1. Vyberte iný jazyk v sekcii Všeobecné."
+  },
+  "checkingLanguagePacks": {
+    "message": "Kontrola jazykových balíkov v zariadení…"
+  },
+  "chooseLanguage": {
+    "message": "Vyberte jazyk"
+  },
+  "chooseLanguages": {
+    "message": "Vyberte jazyky"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Vyberte si jazyky v nastaveniach."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Vyberte titulky pre toto video"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "prehliadač preloží 2. riadok v zariadení, ak video nemá príslušnú stopu."
+  },
+  "closeSettings": {
+    "message": "Zavrieť nastavenia"
+  },
+  "closeTranscript": {
+    "message": "Zavrieť prepis"
+  },
+  "closeWordCard": {
+    "message": "Zavrieť kartičku slova"
+  },
+  "colExamples": {
+    "message": "Príklady"
+  },
+  "colForm": {
+    "message": "Tvar"
+  },
+  "colLanguage": {
+    "message": "Jazyk"
+  },
+  "colLink": {
+    "message": "Odkaz"
+  },
+  "colMeaning": {
+    "message": "Význam"
+  },
+  "colMyNote": {
+    "message": "Moja poznámka"
+  },
+  "colOtherMeanings": {
+    "message": "Iné významy"
+  },
+  "colPartOfSpeech": {
+    "message": "Slovný druh"
+  },
+  "colReading": {
+    "message": "Čítanie"
+  },
+  "colSaved": {
+    "message": "Uložené"
+  },
+  "colSentence": {
+    "message": "Veta"
+  },
+  "colSentenceTranslation": {
+    "message": "Preklad vety"
+  },
+  "colSource": {
+    "message": "Zdroj"
+  },
+  "colUsage": {
+    "message": "Použitie"
+  },
+  "colWord": {
+    "message": "Slovo"
+  },
+  "confirmDeleteAll": {
+    "message": "Odstrániť všetky uložené slová ($1)? Túto akciu nemožno vrátiť späť."
+  },
+  "customSelectionNote": {
+    "message": "Toto video používa vlastný výber a tieto jazyky ignoruje."
+  },
+  "defaultLanguages": {
+    "message": "Predvolené jazyky"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Predvolené jazyky uložené."
+  },
+  "deleteAll": {
+    "message": "Odstrániť všetko"
+  },
+  "deleteWord": {
+    "message": "Odstrániť"
+  },
+  "deleteWordAria": {
+    "message": "Odstrániť $1"
+  },
+  "deletedWords": {
+    "message": "Odstránených slov: $1."
+  },
+  "dismiss": {
+    "message": "Zavrieť"
+  },
+  "done": {
+    "message": "Hotovo"
+  },
+  "download": {
+    "message": "Stiahnuť"
+  },
+  "downloadingAiModel": {
+    "message": "Sťahovanie AI modelu prehliadač · $1 %"
+  },
+  "downloadingLanguagePack": {
+    "message": "Sťahovanie jazykového balíka · $1 %"
+  },
+  "edgeOutline": {
+    "message": "Obrys"
+  },
+  "edgeShadow": {
+    "message": "Tieň"
+  },
+  "errAppearanceStorage": {
+    "message": "Prehliadaču prehliadač sa nepodarilo uložiť alebo načítať vzhľad titulkov."
+  },
+  "errDeleteAll": {
+    "message": "Prehliadaču prehliadač sa nepodarilo odstrániť slová."
+  },
+  "errDeleteWord": {
+    "message": "Prehliadaču prehliadač sa nepodarilo odstrániť toto slovo."
+  },
+  "errDownloadAiModel": {
+    "message": "Prehliadaču prehliadač sa nepodarilo stiahnuť AI model. Skontrolujte pripojenie a voľné miesto."
+  },
+  "errLoadGoogleFont": {
+    "message": "Nepodarilo sa načítať Google Font „$1“. Skontrolujte pravopis."
+  },
+  "errLoadSubtitles": {
+    "message": "Tieto titulky sa nepodarilo načítať. Zopakujte vyhľadanie a skúste to znova."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Prehliadač tu nemohol zobraziť nainštalované písma. Zadajte názov písma vyššie."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "Prehliadaču prehliadač sa nepodarilo uložiť predvolené jazyky."
+  },
+  "errSaveNote": {
+    "message": "Prehliadaču prehliadač sa nepodarilo uložiť túto poznámku."
+  },
+  "errSaveSetting": {
+    "message": "Prehliadaču prehliadač sa nepodarilo uložiť toto nastavenie."
+  },
+  "errSaveShortcut": {
+    "message": "Prehliadaču prehliadač sa nepodarilo uložiť klávesovú skratku."
+  },
+  "errSaveWord": {
+    "message": "Prehliadaču prehliadač sa nepodarilo uložiť toto slovo."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Súbor titulkov je príliš veľký."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Tento server titulkov vyžaduje prístup cez prehrávač."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Server titulkov vrátil $1."
+  },
+  "errWriteCard": {
+    "message": "Prehliadaču prehliadač sa nepodarilo vytvoriť túto kartičku."
+  },
+  "examples": {
+    "message": "Príklady"
+  },
+  "exportAnki": {
+    "message": "Export pre Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Exportovať CSV"
+  },
+  "exportedMany": {
+    "message": "Exportovaných slov: $1."
+  },
+  "exportedOne": {
+    "message": "Exportované 1 slovo."
+  },
+  "extActionTitle": {
+    "message": "JIBO: zapnite a vyberte si jazyky"
+  },
+  "extDescription": {
+    "message": "Učte sa jazyky na Netflix, YouTube, Prime, Disney+ a HBO Max s duálnymi titulkami, kartami, Anki a vlastnými písmami."
+  },
+  "extName": {
+    "message": "JIBO · Dvojjazyčné titulky"
+  },
+  "fontDefault": {
+    "message": "Predvolené"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Miestne písmo…"
+  },
+  "fontMono": {
+    "message": "Neproporcionálne"
+  },
+  "fontSerif": {
+    "message": "Pätkové"
+  },
+  "fontSystem": {
+    "message": "Systémové"
+  },
+  "googleFontLabel": {
+    "message": "Názov Google Fontu"
+  },
+  "googleFontPlaceholder": {
+    "message": "napr. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Vyp."
+  },
+  "keyboardShortcuts": {
+    "message": "Klávesové skratky"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Vypnite všetky skratky a zachovajte svoje priradené klávesy."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Klávesy počas prehrávania"
+  },
+  "langTaigi": {
+    "message": "Tajwančina (Taigi)"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · preložené"
+  },
+  "learningLanguage": {
+    "message": "Učený jazyk"
+  },
+  "learningLanguageLine1": {
+    "message": "Učený jazyk · 1. riadok"
+  },
+  "line1": {
+    "message": "1. riadok"
+  },
+  "line2": {
+    "message": "2. riadok"
+  },
+  "lineVisibility": {
+    "message": "Viditeľnosť riadkov"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO je na $1 vypnuté"
+  },
+  "lingoIsOn": {
+    "message": "JIBO je zapnuté"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO je zapnuté. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO vyp."
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO vyp. · zapnete stlačením $1"
+  },
+  "lingoOn": {
+    "message": "JIBO zap."
+  },
+  "lingoOnSite": {
+    "message": "JIBO na $1"
+  },
+  "lingoOptions": {
+    "message": "Možnosti JIBO"
+  },
+  "lingoSettings": {
+    "message": "Nastavenia JIBO"
+  },
+  "loadedFont": {
+    "message": "Načítané: $1."
+  },
+  "loadingFont": {
+    "message": "Načítava sa písmo $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Načítavanie titulkov…"
+  },
+  "localFontLabel": {
+    "message": "Názov nainštalovaného písma"
+  },
+  "localFontPlaceholder": {
+    "message": "napr. Arial, Segoe UI, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "Našlo sa $1 nainštalovaných písiem."
+  },
+  "lookingUp": {
+    "message": "Vyhľadávanie…"
+  },
+  "modeCustomTab": {
+    "message": "Vlastné, zachované z tejto karty"
+  },
+  "modeCustomThisVideo": {
+    "message": "Vlastné pre toto video"
+  },
+  "modeFollowingDefaults": {
+    "message": "Podľa predvolených"
+  },
+  "moreSettings": {
+    "message": "Ďalšie nastavenia"
+  },
+  "myWords": {
+    "message": "Moje slová"
+  },
+  "nativeLanguage": {
+    "message": "Materinský jazyk"
+  },
+  "nativeLanguageLine2": {
+    "message": "Materinský jazyk · 2. riadok"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix odmietol posun. Použite ovládanie prehrávača."
+  },
+  "noReadableSubtitles": {
+    "message": "Toto video nemá čitateľné titulky."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Pre toto video sa zatiaľ nenašli žiadne titulky."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Neprehrávajú sa žiadne titulky"
+  },
+  "noSubtitlesShowing": {
+    "message": "Nezobrazujú sa žiadne titulky."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Zatiaľ sa nezobrazujú žiadne titulky."
+  },
+  "noTracksFound": {
+    "message": "Nenašli sa žiadne stopy"
+  },
+  "none": {
+    "message": "Žiadne"
+  },
+  "notNow": {
+    "message": "Teraz nie"
+  },
+  "openScene": {
+    "message": "Otvoriť scénu"
+  },
+  "openSettings": {
+    "message": "Otvoriť nastavenia"
+  },
+  "openSupportedSite": {
+    "message": "Otvorte podporovaný web"
+  },
+  "openThisVideoToContinue": {
+    "message": "Ak chcete pokračovať, otvorte kartu Toto video."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Iné významy a príklady"
+  },
+  "otherSites": {
+    "message": "Ďalšie weby"
+  },
+  "otherSitesNote": {
+    "message": "JIBO funguje na každom webe, ktorý zapnete."
+  },
+  "packDownload": {
+    "message": "stiahnuť"
+  },
+  "packDownloading": {
+    "message": "sťahuje sa"
+  },
+  "packReady": {
+    "message": "pripravené"
+  },
+  "packUnavailable": {
+    "message": "nedostupné"
+  },
+  "pauseAfterEachLine": {
+    "message": "Pozastaviť po každom riadku"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Pokračujte klávesom prehrávania v prehrávači."
+  },
+  "pickLearningHint": {
+    "message": "Vyberte jazyk, ktorý sa učíte."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · preklad prehliadač"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · preklad prehliadač zastavený"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · titulky $2"
+  },
+  "popupNoPlayer": {
+    "message": "Spustite video na Netflix, Prime Video, HBO Max, Disney+ alebo YouTube. Ak bola karta otvorená počas inštalácie, najprv ju obnovte."
+  },
+  "popupReloadTab": {
+    "message": "Obnovte kartu s videom a skúste to znova."
+  },
+  "popupYourLanguages": {
+    "message": "Vaše jazyky"
+  },
+  "preparingAi": {
+    "message": "Príprava AI prehliadač…"
+  },
+  "preparingTranslation": {
+    "message": "Príprava prekladu prehliadač…"
+  },
+  "pressAKey": {
+    "message": "stlačte kláves"
+  },
+  "pressKeyForAction": {
+    "message": "Stlačte kláves pre „$1“."
+  },
+  "quickChromeTranslation": {
+    "message": "Preklad prehliadač · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Odstrániť z Mojich slov"
+  },
+  "rescan": {
+    "message": "Znova vyhľadať"
+  },
+  "resetDefaults": {
+    "message": "Obnoviť predvolené"
+  },
+  "resetShortcuts": {
+    "message": "Obnoviť skratky"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Uložiť ako predvolené"
+  },
+  "saveToMyWords": {
+    "message": "Uložiť do Mojich slov"
+  },
+  "savedClickToRemove": {
+    "message": "Uložené. Kliknutím odstránite."
+  },
+  "savedOnDate": {
+    "message": "Uložené $1"
+  },
+  "setUpLingo": {
+    "message": "Nastaviť JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Automatická pauza po každom riadku"
+  },
+  "shortcutFirst": {
+    "message": "Zobraziť, rozmazať alebo skryť 1. riadok"
+  },
+  "shortcutInvalidKey": {
+    "message": "Použite písmeno, číslicu alebo interpunkciu bez modifikátorov."
+  },
+  "shortcutMovedFrom": {
+    "message": "Kláves $1 bol presunutý z „$2“, čo je teraz vypnuté."
+  },
+  "shortcutNext": {
+    "message": "Ďalší riadok"
+  },
+  "shortcutPrevious": {
+    "message": "Predchádzajúci riadok"
+  },
+  "shortcutRepeat": {
+    "message": "Zopakovať riadok"
+  },
+  "shortcutSecond": {
+    "message": "Zobraziť, rozmazať alebo skryť 2. riadok"
+  },
+  "shortcutToggle": {
+    "message": "Zapnúť alebo vypnúť JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Zobraziť alebo skryť prepis"
+  },
+  "shortcutsHint": {
+    "message": "Vyberte akciu a stlačte nový kláves. Backspace skratku vypne. Skratky nahrádzajú klávesy prehrávača."
+  },
+  "shortcutsResetDone": {
+    "message": "Skratky obnovené."
+  },
+  "startVideoThenRescan": {
+    "message": "Spustite video a potom znova vyhľadajte titulky."
+  },
+  "stateOffSite": {
+    "message": "Vyp. · $1"
+  },
+  "stateOnSite": {
+    "message": "Zap. · $1"
+  },
+  "subtitlePreview": {
+    "message": "Náhľad titulkov"
+  },
+  "subtitleSettings": {
+    "message": "Nastavenia titulkov"
+  },
+  "swapLines": {
+    "message": "Vymeniť riadky"
+  },
+  "tabAppearance": {
+    "message": "Vzhľad"
+  },
+  "tabGeneral": {
+    "message": "Všeobecné"
+  },
+  "tabShortcuts": {
+    "message": "Skratky"
+  },
+  "tabThisVideo": {
+    "message": "Toto video"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Toto video nemá titulky ($1)."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Toto video nemá titulky ($1). prehliadač ich vie preložiť v zariadení."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Toto video nemá titulky ($1) a prehliadač ich tu nevie preložiť."
+  },
+  "toastChooseLanguages": {
+    "message": "Vyberte jazyky, ktoré má JIBO zobrazovať."
+  },
+  "toastLineBlurred": {
+    "message": "$1. riadok: rozmazaný"
+  },
+  "toastLineHidden": {
+    "message": "$1. riadok: skrytý"
+  },
+  "toastLineShown": {
+    "message": "$1. riadok: zobrazený"
+  },
+  "transcript": {
+    "message": "Prepis"
+  },
+  "transcriptEmpty": {
+    "message": "Zapnite JIBO, aby ste videli riadky tohto videa."
+  },
+  "translateAction": {
+    "message": "Preložiť"
+  },
+  "translateFrom": {
+    "message": "Preložiť z"
+  },
+  "translateInto": {
+    "message": "Preložiť do"
+  },
+  "translateTo": {
+    "message": "Preložiť do jazyka $1"
+  },
+  "translateToUnavailable": {
+    "message": "Preklad do $1 · nedostupný"
+  },
+  "translateWithChrome": {
+    "message": "Preložiť cez prehliadač…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Prekladá sa stopa titulkov…"
+  },
+  "translatorDownloadHint": {
+    "message": "Pri prvom použití dvojice môže prehliadač stiahnuť jazykový balík."
+  },
+  "translatorNoTarget": {
+    "message": "prehliadač v tomto zariadení nemá dostupný cieľový jazyk pre tento zdroj."
+  },
+  "translatorUnavailable": {
+    "message": "Vstavaný prekladač prehliadač tu nie je dostupný. Použite počítačový prehliadač alebo novší."
+  },
+  "tryAgain": {
+    "message": "Skúsiť znova"
+  },
+  "turnLingoOff": {
+    "message": "Vypnúť JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Zapnúť JIBO"
+  },
+  "turnOn": {
+    "message": "Zapnúť"
+  },
+  "turnOnFor": {
+    "message": "Zapnúť pre"
+  },
+  "turnOnForSite": {
+    "message": "Zapnúť pre $1"
+  },
+  "turnOnLingo": {
+    "message": "Zapnúť JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Nešpecifikovaný jazyk"
+  },
+  "useDefaults": {
+    "message": "Použiť predvolené"
+  },
+  "useProviderTracks": {
+    "message": "Použiť stopy webu"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Rozmazať"
+  },
+  "visHide": {
+    "message": "Skryť"
+  },
+  "visShow": {
+    "message": "Zobraziť"
+  },
+  "waitingForTracks": {
+    "message": "Čaká sa na stopy…"
+  },
+  "weightBold": {
+    "message": "Tučné"
+  },
+  "weightRegular": {
+    "message": "Normálne"
+  },
+  "weightSemibold": {
+    "message": "Polotučné"
+  },
+  "welcomeBody": {
+    "message": "Vyberte jazyk, ktorý sa učíte, a svoj vlastný. JIBO zobrazí oba riadky na $1 a ďalších podporovaných weboch."
+  },
+  "welcomeHeading": {
+    "message": "Dva titulky naraz"
+  },
+  "wordCard": {
+    "message": "Kartička slova"
+  },
+  "wordCardAiNotice": {
+    "message": "Vytvorené lokálnou AI prehliadača prehliadač. Môže obsahovať chyby."
+  },
+  "wordCardTextSize": {
+    "message": "Veľkosť textu"
+  },
+  "wordCards": {
+    "message": "Kartičky slov"
+  },
+  "wordCardsHint": {
+    "message": "Pozastavte video a ukážte kurzorom na slovo v 1. riadku."
+  },
+  "wordCountMany": {
+    "message": "Slov: $1"
+  },
+  "wordCountOne": {
+    "message": "1 slovo"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "Pri prvom otvorení kartičky si prehliadač stiahne potrebné dáta."
+  },
+  "wordsEmpty": {
+    "message": "Zatiaľ žiadne uložené slová. Pozastavte video, ukážte na slovo v 1. riadku a kliknite na ☆ na jeho kartičke."
+  },
+  "wordsLanguageAria": {
+    "message": "Jazyk"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Nedostupné pre $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Moje slová · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Hľadať v uložených slovách"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Hľadať slová, významy a vety"
+  },
+  "wordsSupportedHint": {
+    "message": "Funguje, keď je 1. riadok v jazyku $1."
+  },
+  "wordsUntranslatable": {
+    "message": "prehliadač v tomto zariadení nevie preložiť kartičky do jazyka $1."
+  },
+  "writingExamples": {
+    "message": "Píšu sa príklady…"
+  },
+  "yourNote": {
+    "message": "Vaša poznámka"
+  }
+}

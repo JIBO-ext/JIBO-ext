@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "كل اللغات"
+  },
+  "allSettings": {
+    "message": "كل الإعدادات"
+  },
+  "alsoMeans": {
+    "message": "يعني أيضاً"
+  },
+  "appearanceBackdrop": {
+    "message": "عتامة الخلفية"
+  },
+  "appearanceEdge": {
+    "message": "حدود النص"
+  },
+  "appearanceFirstColor": {
+    "message": "لون السطر الأول"
+  },
+  "appearanceFirstSize": {
+    "message": "حجم السطر الأول"
+  },
+  "appearanceFont": {
+    "message": "نوع الخط"
+  },
+  "appearanceGap": {
+    "message": "المسافة بين السطرين"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "السطر الأول"
+  },
+  "appearanceGroupPlacement": {
+    "message": "الموضع والتباين"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "السطر الثاني"
+  },
+  "appearanceGroupTypography": {
+    "message": "الخط والتنسيق"
+  },
+  "appearanceOffset": {
+    "message": "المسافة من الأسفل"
+  },
+  "appearanceResetDone": {
+    "message": "تمت إعادة المظهر للافتراضي."
+  },
+  "appearanceSecondColor": {
+    "message": "لون السطر الثاني"
+  },
+  "appearanceSecondSize": {
+    "message": "حجم السطر الثاني"
+  },
+  "appearanceWeight": {
+    "message": "سُمك الخط"
+  },
+  "applyFont": {
+    "message": "تطبيق"
+  },
+  "applyToThisVideo": {
+    "message": "تطبيق على هذا الفيديو"
+  },
+  "autoPauseOff": {
+    "message": "الإيقاف التلقائي معطّل"
+  },
+  "autoPauseOn": {
+    "message": "الإيقاف التلقائي مفعّل"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "استعراض المثبّتة"
+  },
+  "cardDownloadPrompt": {
+    "message": "ينشئ ذكاء المتصفح على هذا الجهاز بطاقات الكلمات. يتطلب تنزيلاً لمرة واحدة."
+  },
+  "cardNoteMissing": {
+    "message": "تتطلب بطاقات الكلمات المتصفح أو أحدث على الكمبيوتر."
+  },
+  "cardNoteUnavailable": {
+    "message": "لا يمكن تشغيل ذكاء المتصفح المحلي هنا. يتطلب نحو 22 غيغابايت مساحة حرة وبطاقة رسوميات حديثة أو 16 غيغابايت ذاكرة."
+  },
+  "cardNoteUnsupported": {
+    "message": "بطاقات الكلمات غير متاحة لهذه اللغة."
+  },
+  "cardUntranslatable": {
+    "message": "يتعذر على المتصفح ترجمة البطاقات إلى $1 على هذا الجهاز. اختر لغة أخرى في الإعدادات العامة."
+  },
+  "checkingLanguagePacks": {
+    "message": "جارٍ فحص حزم اللغات على هذا الجهاز…"
+  },
+  "chooseLanguage": {
+    "message": "اختر لغة"
+  },
+  "chooseLanguages": {
+    "message": "اختر اللغات"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "اختر لغاتك من الإعدادات."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "اختر الترجمة لهذا الفيديو"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "يترجم المتصفح السطر 2 على هذا الجهاز عند عدم توفر مسار له."
+  },
+  "closeSettings": {
+    "message": "إغلاق الإعدادات"
+  },
+  "closeTranscript": {
+    "message": "إغلاق النص الكامل"
+  },
+  "closeWordCard": {
+    "message": "إغلاق بطاقة الكلمة"
+  },
+  "colExamples": {
+    "message": "أمثلة"
+  },
+  "colForm": {
+    "message": "الصيغة"
+  },
+  "colLanguage": {
+    "message": "اللغة"
+  },
+  "colLink": {
+    "message": "الرابط"
+  },
+  "colMeaning": {
+    "message": "المعنى"
+  },
+  "colMyNote": {
+    "message": "ملاحظتي"
+  },
+  "colOtherMeanings": {
+    "message": "معانٍ أخرى"
+  },
+  "colPartOfSpeech": {
+    "message": "نوع الكلمة"
+  },
+  "colReading": {
+    "message": "النطق"
+  },
+  "colSaved": {
+    "message": "تاريخ الحفظ"
+  },
+  "colSentence": {
+    "message": "الجملة"
+  },
+  "colSentenceTranslation": {
+    "message": "ترجمة الجملة"
+  },
+  "colSource": {
+    "message": "المصدر"
+  },
+  "colUsage": {
+    "message": "الاستخدام"
+  },
+  "colWord": {
+    "message": "الكلمة"
+  },
+  "confirmDeleteAll": {
+    "message": "حذف جميع الكلمات المحفوظة ($1)؟ لا يمكن التراجع عن ذلك."
+  },
+  "customSelectionNote": {
+    "message": "يستخدم هذا الفيديو اختياراً مخصصاً ويتجاهل هذه اللغات."
+  },
+  "defaultLanguages": {
+    "message": "اللغات الافتراضية"
+  },
+  "defaultLanguagesSaved": {
+    "message": "تم حفظ اللغات الافتراضية."
+  },
+  "deleteAll": {
+    "message": "حذف الكل"
+  },
+  "deleteWord": {
+    "message": "حذف"
+  },
+  "deleteWordAria": {
+    "message": "حذف $1"
+  },
+  "deletedWords": {
+    "message": "تم حذف $1 كلمة."
+  },
+  "dismiss": {
+    "message": "تجاهل"
+  },
+  "done": {
+    "message": "تم"
+  },
+  "download": {
+    "message": "تنزيل"
+  },
+  "downloadingAiModel": {
+    "message": "جارٍ تنزيل نموذج ذكاء المتصفح · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "جارٍ تنزيل حزمة اللغة · $1%"
+  },
+  "edgeOutline": {
+    "message": "إطار"
+  },
+  "edgeShadow": {
+    "message": "ظل"
+  },
+  "errAppearanceStorage": {
+    "message": "تعذر على المتصفح حفظ مظهر الترجمة أو تحميله."
+  },
+  "errDeleteAll": {
+    "message": "تعذر على المتصفح حذف الكلمات."
+  },
+  "errDeleteWord": {
+    "message": "تعذر على المتصفح حذف هذه الكلمة."
+  },
+  "errDownloadAiModel": {
+    "message": "تعذر على المتصفح تنزيل نموذج الذكاء. تحقق من الاتصال والمساحة الحرة."
+  },
+  "errLoadGoogleFont": {
+    "message": "تعذّر تحميل خط Google «$1». تحقّق من التهجئة."
+  },
+  "errLoadSubtitles": {
+    "message": "تعذر تحميل هذه الترجمة. أعد الفحص وحاول مجدداً."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "تعذّر عرض الخطوط المثبّتة هنا. اكتب اسم أي خط مثبّت أعلاه."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "تعذر على المتصفح حفظ لغاتك الافتراضية."
+  },
+  "errSaveNote": {
+    "message": "تعذر على المتصفح حفظ هذه الملاحظة."
+  },
+  "errSaveSetting": {
+    "message": "تعذر على المتصفح حفظ هذا الإعداد."
+  },
+  "errSaveShortcut": {
+    "message": "تعذر على المتصفح حفظ إعداد الاختصار."
+  },
+  "errSaveWord": {
+    "message": "تعذر على المتصفح حفظ هذه الكلمة."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "ملف الترجمة كبير جدًا."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "يتطلب خادم الترجمة هذا الوصول عبر المشغّل."
+  },
+  "errSubtitleServerStatus": {
+    "message": "أرجع خادم الترجمة الرمز $1."
+  },
+  "errWriteCard": {
+    "message": "تعذر على المتصفح كتابة هذه البطاقة."
+  },
+  "examples": {
+    "message": "أمثلة"
+  },
+  "exportAnki": {
+    "message": "تصدير لـ Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "تصدير CSV"
+  },
+  "exportedMany": {
+    "message": "تم تصدير $1 كلمة."
+  },
+  "exportedOne": {
+    "message": "تم تصدير كلمة واحدة."
+  },
+  "extActionTitle": {
+    "message": "JIBO: تشغيل واختيار اللغات"
+  },
+  "extDescription": {
+    "message": "تعلّم اللغات على Netflix وYouTube وPrime وDisney+ وHBO Max بترجمتين وبطاقات كلمات وتصدير Anki وخطوط مخصصة."
+  },
+  "extName": {
+    "message": "JIBO · ترجمة ثنائية اللغة"
+  },
+  "fontDefault": {
+    "message": "الافتراضي"
+  },
+  "fontGoogle": {
+    "message": "خط Google…"
+  },
+  "fontLocal": {
+    "message": "خط محلي…"
+  },
+  "fontMono": {
+    "message": "أحادي العرض"
+  },
+  "fontSerif": {
+    "message": "مذيّل"
+  },
+  "fontSystem": {
+    "message": "النظام"
+  },
+  "googleFontLabel": {
+    "message": "اسم خط Google"
+  },
+  "googleFontPlaceholder": {
+    "message": "مثل: Huninn, Noto Sans Arabic, Cairo"
+  },
+  "keyOff": {
+    "message": "معطّل"
+  },
+  "keyboardShortcuts": {
+    "message": "اختصارات لوحة المفاتيح"
+  },
+  "keyboardShortcutsHint": {
+    "message": "عطّل جميع الاختصارات مع الاحتفاظ بالمفاتيح المعيّنة."
+  },
+  "keysWhileTitlePlays": {
+    "message": "المفاتيح أثناء التشغيل"
+  },
+  "langTaigi": {
+    "message": "تايغي"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · مترجمة"
+  },
+  "learningLanguage": {
+    "message": "لغة التعلّم"
+  },
+  "learningLanguageLine1": {
+    "message": "لغة التعلّم · السطر 1"
+  },
+  "line1": {
+    "message": "السطر 1"
+  },
+  "line2": {
+    "message": "السطر 2"
+  },
+  "lineVisibility": {
+    "message": "ظهور السطرين"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO متوقف على $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO قيد التشغيل"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO قيد التشغيل. $1"
+  },
+  "lingoOff": {
+    "message": "إيقاف JIBO"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO متوقف · اضغط $1 لإعادة تشغيله"
+  },
+  "lingoOn": {
+    "message": "تشغيل JIBO"
+  },
+  "lingoOnSite": {
+    "message": "JIBO على $1"
+  },
+  "lingoOptions": {
+    "message": "خيارات JIBO"
+  },
+  "lingoSettings": {
+    "message": "إعدادات JIBO"
+  },
+  "loadedFont": {
+    "message": "تم تحميل $1."
+  },
+  "loadingFont": {
+    "message": "جارٍ تحميل الخط $1…"
+  },
+  "loadingSubtitles": {
+    "message": "جارٍ تحميل الترجمة…"
+  },
+  "localFontLabel": {
+    "message": "اسم الخط المثبّت"
+  },
+  "localFontPlaceholder": {
+    "message": "مثل: Arial, Geeza Pro, Tahoma"
+  },
+  "localFontsLoaded": {
+    "message": "تم العثور على $1 خطًا مثبّتًا."
+  },
+  "lookingUp": {
+    "message": "جارٍ البحث…"
+  },
+  "modeCustomTab": {
+    "message": "مخصص، محتفظ به من وقت سابق في هذا التبويب"
+  },
+  "modeCustomThisVideo": {
+    "message": "مخصص لهذا الفيديو"
+  },
+  "modeFollowingDefaults": {
+    "message": "وفق الإعدادات الافتراضية"
+  },
+  "moreSettings": {
+    "message": "المزيد من الإعدادات"
+  },
+  "myWords": {
+    "message": "كلماتي"
+  },
+  "nativeLanguage": {
+    "message": "اللغة الأم"
+  },
+  "nativeLanguageLine2": {
+    "message": "اللغة الأم · السطر 2"
+  },
+  "netflixSeekRejected": {
+    "message": "لم يقبل Netflix الانتقال. استخدم أزرار المشغّل."
+  },
+  "noReadableSubtitles": {
+    "message": "لا توجد ترجمة قابلة للقراءة في هذا الفيديو."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "لم يُعثر على ترجمة لهذا العرض بعد."
+  },
+  "noSubtitlesPlaying": {
+    "message": "لا توجد ترجمة قيد العرض"
+  },
+  "noSubtitlesShowing": {
+    "message": "لا تظهر أي ترجمة."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "لا تظهر أي ترجمة بعد."
+  },
+  "noTracksFound": {
+    "message": "لم يُعثر على مسارات"
+  },
+  "none": {
+    "message": "بلا"
+  },
+  "notNow": {
+    "message": "ليس الآن"
+  },
+  "openScene": {
+    "message": "فتح المشهد"
+  },
+  "openSettings": {
+    "message": "فتح الإعدادات"
+  },
+  "openSupportedSite": {
+    "message": "افتح موقعاً مدعوماً"
+  },
+  "openThisVideoToContinue": {
+    "message": "افتح تبويب «هذا الفيديو» للمتابعة."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "معانٍ وأمثلة أخرى"
+  },
+  "otherSites": {
+    "message": "مواقع أخرى"
+  },
+  "otherSitesNote": {
+    "message": "يعمل JIBO على كل موقع تفعّله عليه."
+  },
+  "packDownload": {
+    "message": "تنزيل"
+  },
+  "packDownloading": {
+    "message": "جارٍ التنزيل"
+  },
+  "packReady": {
+    "message": "جاهز"
+  },
+  "packUnavailable": {
+    "message": "غير متاح"
+  },
+  "pauseAfterEachLine": {
+    "message": "إيقاف مؤقت بعد كل سطر"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "اضغط مفتاح التشغيل في المشغّل للمتابعة."
+  },
+  "pickLearningHint": {
+    "message": "اختر اللغة التي تتعلّمها."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · ترجمة المتصفح"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · توقفت ترجمة المتصفح"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · ترجمة $2"
+  },
+  "popupNoPlayer": {
+    "message": "شغّل فيديو على Netflix أو Prime Video أو HBO Max أو Disney+ أو YouTube. إذا كان التبويب مفتوحاً أثناء التثبيت، فأعد تحميله أولاً."
+  },
+  "popupReloadTab": {
+    "message": "أعد تحميل تبويب البث، ثم حاول مجدداً."
+  },
+  "popupYourLanguages": {
+    "message": "لغاتك"
+  },
+  "preparingAi": {
+    "message": "جارٍ تحضير ذكاء المتصفح…"
+  },
+  "preparingTranslation": {
+    "message": "جارٍ تحضير ترجمة المتصفح…"
+  },
+  "pressAKey": {
+    "message": "اضغط مفتاحاً"
+  },
+  "pressKeyForAction": {
+    "message": "اضغط مفتاحاً لـ «$1»."
+  },
+  "quickChromeTranslation": {
+    "message": "ترجمة المتصفح · $1"
+  },
+  "removeFromMyWords": {
+    "message": "إزالة من كلماتي"
+  },
+  "rescan": {
+    "message": "إعادة الفحص"
+  },
+  "resetDefaults": {
+    "message": "إعادة للافتراضي"
+  },
+  "resetShortcuts": {
+    "message": "إعادة تعيين الاختصارات"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "حفظ اللغات كافتراضية"
+  },
+  "saveToMyWords": {
+    "message": "حفظ في كلماتي"
+  },
+  "savedClickToRemove": {
+    "message": "محفوظة. انقر للإزالة."
+  },
+  "savedOnDate": {
+    "message": "حُفظت في $1"
+  },
+  "setUpLingo": {
+    "message": "إعداد JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "إيقاف تلقائي بعد كل سطر"
+  },
+  "shortcutFirst": {
+    "message": "إظهار السطر 1 أو تمويهه أو إخفاؤه"
+  },
+  "shortcutInvalidKey": {
+    "message": "استخدم حرفاً أو رقماً أو علامة ترقيم بدون مفاتيح تعديل."
+  },
+  "shortcutMovedFrom": {
+    "message": "نُقل $1 من «$2»، الذي أصبح معطّلاً الآن."
+  },
+  "shortcutNext": {
+    "message": "السطر التالي"
+  },
+  "shortcutPrevious": {
+    "message": "السطر السابق"
+  },
+  "shortcutRepeat": {
+    "message": "تكرار السطر"
+  },
+  "shortcutSecond": {
+    "message": "إظهار السطر 2 أو تمويهه أو إخفاؤه"
+  },
+  "shortcutToggle": {
+    "message": "تشغيل JIBO أو إيقافه"
+  },
+  "shortcutTranscript": {
+    "message": "إظهار النص الكامل أو إخفاؤه"
+  },
+  "shortcutsHint": {
+    "message": "اختر مفتاحاً ثم اضغط مفتاحاً جديداً. مفتاح Backspace يعطّل الاختصار. تحل الاختصارات محل وظيفة المفتاح في المشغّل."
+  },
+  "shortcutsResetDone": {
+    "message": "تمت إعادة تعيين الاختصارات."
+  },
+  "startVideoThenRescan": {
+    "message": "شغّل الفيديو ثم أعد الفحص بحثاً عن الترجمة."
+  },
+  "stateOffSite": {
+    "message": "متوقف · $1"
+  },
+  "stateOnSite": {
+    "message": "مفعّل · $1"
+  },
+  "subtitlePreview": {
+    "message": "معاينة الترجمة"
+  },
+  "subtitleSettings": {
+    "message": "إعدادات الترجمة"
+  },
+  "swapLines": {
+    "message": "تبديل السطرين"
+  },
+  "tabAppearance": {
+    "message": "المظهر"
+  },
+  "tabGeneral": {
+    "message": "عام"
+  },
+  "tabShortcuts": {
+    "message": "الاختصارات"
+  },
+  "tabThisVideo": {
+    "message": "هذا الفيديو"
+  },
+  "titleHasNoSubtitles": {
+    "message": "لا تتوفر لهذا العرض ترجمة باللغة $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "لا تتوفر لهذا العرض ترجمة باللغة $1. يمكن لـ المتصفح ترجمتها على هذا الجهاز."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "لا تتوفر لهذا العرض ترجمة باللغة $1، ولا يمكن لـ المتصفح الترجمة إليها هنا."
+  },
+  "toastChooseLanguages": {
+    "message": "اختر اللغات التي يعرضها JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "السطر $1: مموّه"
+  },
+  "toastLineHidden": {
+    "message": "السطر $1: مخفي"
+  },
+  "toastLineShown": {
+    "message": "السطر $1: ظاهر"
+  },
+  "transcript": {
+    "message": "النص الكامل"
+  },
+  "transcriptEmpty": {
+    "message": "شغّل JIBO لعرض سطور هذا العرض."
+  },
+  "translateAction": {
+    "message": "ترجمة"
+  },
+  "translateFrom": {
+    "message": "الترجمة من"
+  },
+  "translateInto": {
+    "message": "الترجمة إلى"
+  },
+  "translateTo": {
+    "message": "الترجمة إلى $1"
+  },
+  "translateToUnavailable": {
+    "message": "الترجمة إلى $1 · غير متاحة"
+  },
+  "translateWithChrome": {
+    "message": "الترجمة عبر المتصفح…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "جارٍ ترجمة مسار الترجمة…"
+  },
+  "translatorDownloadHint": {
+    "message": "قد ينزّل المتصفح حزمة لغة عند استخدام زوج لغات لأول مرة."
+  },
+  "translatorNoTarget": {
+    "message": "لا يتوفر لدى المتصفح هدف متاح لهذا المصدر على هذا الجهاز."
+  },
+  "translatorUnavailable": {
+    "message": "مترجم المتصفح المدمج غير متاح هنا. استخدم المتصفح أو أحدث على الكمبيوتر."
+  },
+  "tryAgain": {
+    "message": "حاول مجدداً"
+  },
+  "turnLingoOff": {
+    "message": "إيقاف JIBO"
+  },
+  "turnLingoOn": {
+    "message": "تشغيل JIBO"
+  },
+  "turnOn": {
+    "message": "تشغيل"
+  },
+  "turnOnFor": {
+    "message": "تشغيل على"
+  },
+  "turnOnForSite": {
+    "message": "تشغيل على $1"
+  },
+  "turnOnLingo": {
+    "message": "تشغيل JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "لغة غير محددة"
+  },
+  "useDefaults": {
+    "message": "استخدام الافتراضيات"
+  },
+  "useProviderTracks": {
+    "message": "استخدام مسارات المنصة"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "تمويه"
+  },
+  "visHide": {
+    "message": "إخفاء"
+  },
+  "visShow": {
+    "message": "إظهار"
+  },
+  "waitingForTracks": {
+    "message": "بانتظار المسارات…"
+  },
+  "weightBold": {
+    "message": "عريض"
+  },
+  "weightRegular": {
+    "message": "عادي"
+  },
+  "weightSemibold": {
+    "message": "شبه عريض"
+  },
+  "welcomeBody": {
+    "message": "اختر اللغة التي تتعلّمها ولغتك الأم. يعرض JIBO كلا السطرين على $1 والمواقع المدعومة الأخرى."
+  },
+  "welcomeHeading": {
+    "message": "ترجمتان في وقت واحد"
+  },
+  "wordCard": {
+    "message": "بطاقة الكلمة"
+  },
+  "wordCardAiNotice": {
+    "message": "كتبها ذكاء المتصفح على الجهاز. قد تحتوي على أخطاء."
+  },
+  "wordCardTextSize": {
+    "message": "حجم النص"
+  },
+  "wordCards": {
+    "message": "بطاقات الكلمات"
+  },
+  "wordCardsHint": {
+    "message": "أوقف الفيديو مؤقتاً، ثم مرّر المؤشر على كلمة في السطر 1."
+  },
+  "wordCountMany": {
+    "message": "$1 كلمة"
+  },
+  "wordCountOne": {
+    "message": "كلمة واحدة"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "ينزّل المتصفح ما يحتاجه عند فتح البطاقة لأول مرة."
+  },
+  "wordsEmpty": {
+    "message": "لا توجد كلمات محفوظة بعد. أوقف فيديو مؤقتاً، مرّر المؤشر على كلمة في السطر 1، ثم اختر ☆ في بطاقتها."
+  },
+  "wordsLanguageAria": {
+    "message": "اللغة"
+  },
+  "wordsNotAvailableFor": {
+    "message": "غير متاح لـ $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "كلماتي · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "البحث في الكلمات المحفوظة"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "ابحث في الكلمات والمعاني والجمل"
+  },
+  "wordsSupportedHint": {
+    "message": "يعمل عندما يكون السطر 1 باللغة $1."
+  },
+  "wordsUntranslatable": {
+    "message": "يتعذر على المتصفح ترجمة البطاقات إلى $1 على هذا الجهاز."
+  },
+  "writingExamples": {
+    "message": "جارٍ كتابة الأمثلة…"
+  },
+  "yourNote": {
+    "message": "ملاحظتك"
+  }
+}

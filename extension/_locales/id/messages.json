@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Semua bahasa"
+  },
+  "allSettings": {
+    "message": "Semua setelan"
+  },
+  "alsoMeans": {
+    "message": "Juga berarti"
+  },
+  "appearanceBackdrop": {
+    "message": "Opasitas latar"
+  },
+  "appearanceEdge": {
+    "message": "Tepi teks"
+  },
+  "appearanceFirstColor": {
+    "message": "Warna baris pertama"
+  },
+  "appearanceFirstSize": {
+    "message": "Ukuran baris pertama"
+  },
+  "appearanceFont": {
+    "message": "Jenis huruf"
+  },
+  "appearanceGap": {
+    "message": "Jarak antarbaris"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Baris pertama"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Posisi dan kontras"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Baris kedua"
+  },
+  "appearanceGroupTypography": {
+    "message": "Tipografi"
+  },
+  "appearanceOffset": {
+    "message": "Jarak dari bawah"
+  },
+  "appearanceResetDone": {
+    "message": "Tampilan direset ke bawaan."
+  },
+  "appearanceSecondColor": {
+    "message": "Warna baris kedua"
+  },
+  "appearanceSecondSize": {
+    "message": "Ukuran baris kedua"
+  },
+  "appearanceWeight": {
+    "message": "Ketebalan huruf"
+  },
+  "applyFont": {
+    "message": "Terapkan"
+  },
+  "applyToThisVideo": {
+    "message": "Terapkan ke video ini"
+  },
+  "autoPauseOff": {
+    "message": "Jeda otomatis nonaktif"
+  },
+  "autoPauseOn": {
+    "message": "Jeda otomatis aktif"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Jelajahi terpasang"
+  },
+  "cardDownloadPrompt": {
+    "message": "Kartu kata ditulis oleh AI browser di komputer ini. Diperlukan satu kali unduhan."
+  },
+  "cardNoteMissing": {
+    "message": "Kartu kata memerlukan browser atau lebih baru di komputer."
+  },
+  "cardNoteUnavailable": {
+    "message": "AI di perangkat browser tidak dapat berjalan di sini. Dibutuhkan sekitar 22 GB ruang disk kosong dan kartu grafis terbaru atau memori 16 GB."
+  },
+  "cardNoteUnsupported": {
+    "message": "Kartu kata tidak tersedia untuk bahasa ini."
+  },
+  "cardUntranslatable": {
+    "message": "browser tidak dapat menerjemahkan kartu ke $1 di perangkat ini. Pilih bahasa lain di Umum."
+  },
+  "checkingLanguagePacks": {
+    "message": "Memeriksa paket bahasa di perangkat ini…"
+  },
+  "chooseLanguage": {
+    "message": "Pilih bahasa"
+  },
+  "chooseLanguages": {
+    "message": "Pilih bahasa"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Pilih bahasa Anda di setelan."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Pilih subtitle untuk video ini"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "browser menerjemahkan baris 2 di perangkat ini jika judul tidak memiliki treknya."
+  },
+  "closeSettings": {
+    "message": "Tutup setelan"
+  },
+  "closeTranscript": {
+    "message": "Tutup transkrip"
+  },
+  "closeWordCard": {
+    "message": "Tutup kartu kata"
+  },
+  "colExamples": {
+    "message": "Contoh"
+  },
+  "colForm": {
+    "message": "Bentuk"
+  },
+  "colLanguage": {
+    "message": "Bahasa"
+  },
+  "colLink": {
+    "message": "Tautan"
+  },
+  "colMeaning": {
+    "message": "Arti"
+  },
+  "colMyNote": {
+    "message": "Catatan saya"
+  },
+  "colOtherMeanings": {
+    "message": "Arti lainnya"
+  },
+  "colPartOfSpeech": {
+    "message": "Kelas kata"
+  },
+  "colReading": {
+    "message": "Bacaan"
+  },
+  "colSaved": {
+    "message": "Disimpan"
+  },
+  "colSentence": {
+    "message": "Kalimat"
+  },
+  "colSentenceTranslation": {
+    "message": "Terjemahan kalimat"
+  },
+  "colSource": {
+    "message": "Sumber"
+  },
+  "colUsage": {
+    "message": "Penggunaan"
+  },
+  "colWord": {
+    "message": "Kata"
+  },
+  "confirmDeleteAll": {
+    "message": "Hapus semua $1 kata tersimpan? Tindakan ini tidak dapat dibatalkan."
+  },
+  "customSelectionNote": {
+    "message": "Video ini memakai pilihan khusus dan mengabaikan bahasa ini."
+  },
+  "defaultLanguages": {
+    "message": "Bahasa bawaan"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Bahasa bawaan disimpan."
+  },
+  "deleteAll": {
+    "message": "Hapus semua"
+  },
+  "deleteWord": {
+    "message": "Hapus"
+  },
+  "deleteWordAria": {
+    "message": "Hapus $1"
+  },
+  "deletedWords": {
+    "message": "$1 kata dihapus."
+  },
+  "dismiss": {
+    "message": "Tutup"
+  },
+  "done": {
+    "message": "Selesai"
+  },
+  "download": {
+    "message": "Unduh"
+  },
+  "downloadingAiModel": {
+    "message": "Mengunduh model AI browser · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Mengunduh paket bahasa · $1%"
+  },
+  "edgeOutline": {
+    "message": "Garis tepi"
+  },
+  "edgeShadow": {
+    "message": "Bayangan"
+  },
+  "errAppearanceStorage": {
+    "message": "browser tidak dapat menyimpan atau memuat tampilan subtitle Anda."
+  },
+  "errDeleteAll": {
+    "message": "browser tidak dapat menghapus kata-kata."
+  },
+  "errDeleteWord": {
+    "message": "browser tidak dapat menghapus kata ini."
+  },
+  "errDownloadAiModel": {
+    "message": "browser tidak dapat mengunduh model AI-nya. Periksa koneksi dan ruang disk kosong."
+  },
+  "errLoadGoogleFont": {
+    "message": "Tidak dapat memuat Google Font “$1”. Periksa ejaannya."
+  },
+  "errLoadSubtitles": {
+    "message": "Tidak dapat memuat subtitle ini. Pindai ulang dan coba lagi."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Browser tidak dapat menampilkan daftar font terpasang di sini. Ketik nama font di atas."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "browser tidak dapat menyimpan bahasa bawaan Anda."
+  },
+  "errSaveNote": {
+    "message": "browser tidak dapat menyimpan catatan ini."
+  },
+  "errSaveSetting": {
+    "message": "browser tidak dapat menyimpan setelan ini."
+  },
+  "errSaveShortcut": {
+    "message": "browser tidak dapat menyimpan setelan pintasan Anda."
+  },
+  "errSaveWord": {
+    "message": "browser tidak dapat menyimpan kata ini."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Dokumen subtitle terlalu besar."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Server subtitle ini memerlukan akses melalui pemutar."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Server subtitle mengembalikan $1."
+  },
+  "errWriteCard": {
+    "message": "browser tidak dapat menulis kartu ini."
+  },
+  "examples": {
+    "message": "Contoh"
+  },
+  "exportAnki": {
+    "message": "Ekspor untuk Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Ekspor CSV"
+  },
+  "exportedMany": {
+    "message": "$1 kata diekspor."
+  },
+  "exportedOne": {
+    "message": "1 kata diekspor."
+  },
+  "extActionTitle": {
+    "message": "JIBO: aktifkan dan pilih bahasa Anda"
+  },
+  "extDescription": {
+    "message": "Belajar bahasa di Netflix, YouTube, Prime, Disney+ & HBO Max dengan subtitle ganda, kartu kata, Anki & font pilihan."
+  },
+  "extName": {
+    "message": "JIBO · Subtitle dwibahasa"
+  },
+  "fontDefault": {
+    "message": "Bawaan"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Font lokal…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "Sistem"
+  },
+  "googleFontLabel": {
+    "message": "Nama Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "mis. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Nonaktif"
+  },
+  "keyboardShortcuts": {
+    "message": "Pintasan keyboard"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Nonaktifkan semua pintasan dan simpan tombol yang telah ditetapkan."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Tombol saat tayangan diputar"
+  },
+  "langTaigi": {
+    "message": "Bahasa Taiwan (Taigi)"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · diterjemahkan"
+  },
+  "learningLanguage": {
+    "message": "Bahasa yang dipelajari"
+  },
+  "learningLanguageLine1": {
+    "message": "Bahasa yang dipelajari · baris 1"
+  },
+  "line1": {
+    "message": "Baris 1"
+  },
+  "line2": {
+    "message": "Baris 2"
+  },
+  "lineVisibility": {
+    "message": "Visibilitas baris"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO nonaktif di $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO aktif"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO aktif. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO nonaktif"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO nonaktif · tekan $1 untuk mengaktifkan"
+  },
+  "lingoOn": {
+    "message": "JIBO aktif"
+  },
+  "lingoOnSite": {
+    "message": "JIBO di $1"
+  },
+  "lingoOptions": {
+    "message": "Opsi JIBO"
+  },
+  "lingoSettings": {
+    "message": "Setelan JIBO"
+  },
+  "loadedFont": {
+    "message": "$1 dimuat."
+  },
+  "loadingFont": {
+    "message": "Memuat font $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Memuat subtitle…"
+  },
+  "localFontLabel": {
+    "message": "Nama font terpasang"
+  },
+  "localFontPlaceholder": {
+    "message": "mis. PingFang TC, Hiragino Sans, Arial"
+  },
+  "localFontsLoaded": {
+    "message": "Ditemukan $1 font terpasang."
+  },
+  "lookingUp": {
+    "message": "Mencari…"
+  },
+  "modeCustomTab": {
+    "message": "Khusus, disimpan dari tab ini sebelumnya"
+  },
+  "modeCustomThisVideo": {
+    "message": "Khusus untuk video ini"
+  },
+  "modeFollowingDefaults": {
+    "message": "Mengikuti bawaan"
+  },
+  "moreSettings": {
+    "message": "Setelan lainnya"
+  },
+  "myWords": {
+    "message": "Kata saya"
+  },
+  "nativeLanguage": {
+    "message": "Bahasa ibu"
+  },
+  "nativeLanguageLine2": {
+    "message": "Bahasa ibu · baris 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix tidak menerima pencarian. Gunakan kontrol pemutar."
+  },
+  "noReadableSubtitles": {
+    "message": "Video ini tidak memiliki subtitle yang dapat dibaca."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Belum ditemukan subtitle untuk tayangan ini."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Tidak ada subtitle yang diputar"
+  },
+  "noSubtitlesShowing": {
+    "message": "Tidak ada subtitle yang tampil."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Belum ada subtitle yang tampil."
+  },
+  "noTracksFound": {
+    "message": "Trek tidak ditemukan"
+  },
+  "none": {
+    "message": "Tidak ada"
+  },
+  "notNow": {
+    "message": "Nanti saja"
+  },
+  "openScene": {
+    "message": "Buka adegan"
+  },
+  "openSettings": {
+    "message": "Buka setelan"
+  },
+  "openSupportedSite": {
+    "message": "Buka situs yang didukung"
+  },
+  "openThisVideoToContinue": {
+    "message": "Buka Video ini untuk melanjutkan."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Arti lain dan contoh"
+  },
+  "otherSites": {
+    "message": "Situs lainnya"
+  },
+  "otherSitesNote": {
+    "message": "JIBO berfungsi di setiap situs yang Anda aktifkan."
+  },
+  "packDownload": {
+    "message": "unduh"
+  },
+  "packDownloading": {
+    "message": "mengunduh"
+  },
+  "packReady": {
+    "message": "siap"
+  },
+  "packUnavailable": {
+    "message": "tidak tersedia"
+  },
+  "pauseAfterEachLine": {
+    "message": "Jeda setelah tiap baris"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Tekan tombol putar pemutar untuk melanjutkan."
+  },
+  "pickLearningHint": {
+    "message": "Pilih bahasa yang sedang Anda pelajari."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · Terjemahan browser"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · Terjemahan browser berhenti"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · subtitle $2"
+  },
+  "popupNoPlayer": {
+    "message": "Putar tayangan di Netflix, Prime Video, HBO Max, Disney+, atau YouTube. Jika tab sudah terbuka saat pemasangan, muat ulang dulu."
+  },
+  "popupReloadTab": {
+    "message": "Muat ulang tab streaming, lalu coba lagi."
+  },
+  "popupYourLanguages": {
+    "message": "Bahasa Anda"
+  },
+  "preparingAi": {
+    "message": "Menyiapkan AI browser…"
+  },
+  "preparingTranslation": {
+    "message": "Menyiapkan terjemahan browser…"
+  },
+  "pressAKey": {
+    "message": "tekan tombol"
+  },
+  "pressKeyForAction": {
+    "message": "Tekan tombol untuk $1."
+  },
+  "quickChromeTranslation": {
+    "message": "Terjemahan browser · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Hapus dari Kata saya"
+  },
+  "rescan": {
+    "message": "Pindai ulang"
+  },
+  "resetDefaults": {
+    "message": "Reset ke bawaan"
+  },
+  "resetShortcuts": {
+    "message": "Reset pintasan"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Simpan bahasa sebagai bawaan"
+  },
+  "saveToMyWords": {
+    "message": "Simpan ke Kata saya"
+  },
+  "savedClickToRemove": {
+    "message": "Tersimpan. Klik untuk menghapus."
+  },
+  "savedOnDate": {
+    "message": "Disimpan $1"
+  },
+  "setUpLingo": {
+    "message": "Atur JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Jeda otomatis setelah tiap baris"
+  },
+  "shortcutFirst": {
+    "message": "Tampilkan, buramkan, atau sembunyikan baris 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Gunakan huruf, angka, atau tanda baca tanpa tombol pengubah."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 dipindah dari $2, yang kini nonaktif."
+  },
+  "shortcutNext": {
+    "message": "Baris berikutnya"
+  },
+  "shortcutPrevious": {
+    "message": "Baris sebelumnya"
+  },
+  "shortcutRepeat": {
+    "message": "Ulangi baris"
+  },
+  "shortcutSecond": {
+    "message": "Tampilkan, buramkan, atau sembunyikan baris 2"
+  },
+  "shortcutToggle": {
+    "message": "Aktifkan atau nonaktifkan JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Tampilkan atau sembunyikan transkrip"
+  },
+  "shortcutsHint": {
+    "message": "Pilih tombol, lalu tekan tombol baru. Backspace menonaktifkan pintasan. Pintasan menggantikan fungsi bawaan pemutar."
+  },
+  "shortcutsResetDone": {
+    "message": "Pintasan direset."
+  },
+  "startVideoThenRescan": {
+    "message": "Mulai video, lalu pindai ulang subtitle."
+  },
+  "stateOffSite": {
+    "message": "Nonaktif · $1"
+  },
+  "stateOnSite": {
+    "message": "Aktif · $1"
+  },
+  "subtitlePreview": {
+    "message": "Pratinjau subtitle"
+  },
+  "subtitleSettings": {
+    "message": "Setelan subtitle"
+  },
+  "swapLines": {
+    "message": "Tukar baris"
+  },
+  "tabAppearance": {
+    "message": "Tampilan"
+  },
+  "tabGeneral": {
+    "message": "Umum"
+  },
+  "tabShortcuts": {
+    "message": "Pintasan"
+  },
+  "tabThisVideo": {
+    "message": "Video ini"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Tayangan ini tidak memiliki subtitle $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Tayangan ini tidak memiliki subtitle $1. browser dapat menerjemahkannya di perangkat ini."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Tayangan ini tidak memiliki subtitle $1, dan browser tidak dapat menerjemahkannya di sini."
+  },
+  "toastChooseLanguages": {
+    "message": "Pilih bahasa yang harus ditampilkan JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "Baris $1: diburamkan"
+  },
+  "toastLineHidden": {
+    "message": "Baris $1: disembunyikan"
+  },
+  "toastLineShown": {
+    "message": "Baris $1: ditampilkan"
+  },
+  "transcript": {
+    "message": "Transkrip"
+  },
+  "transcriptEmpty": {
+    "message": "Aktifkan JIBO untuk melihat baris tayangan ini."
+  },
+  "translateAction": {
+    "message": "Terjemahkan"
+  },
+  "translateFrom": {
+    "message": "Terjemahkan dari"
+  },
+  "translateInto": {
+    "message": "Terjemahkan ke"
+  },
+  "translateTo": {
+    "message": "Terjemahkan ke $1"
+  },
+  "translateToUnavailable": {
+    "message": "Terjemahkan ke $1 · tidak tersedia"
+  },
+  "translateWithChrome": {
+    "message": "Terjemahkan dengan browser…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Menerjemahkan trek subtitle…"
+  },
+  "translatorDownloadHint": {
+    "message": "browser dapat mengunduh paket bahasa saat pertama kali Anda menggunakan pasangan bahasa."
+  },
+  "translatorNoTarget": {
+    "message": "browser tidak memiliki target yang tersedia untuk sumber ini di perangkat ini."
+  },
+  "translatorUnavailable": {
+    "message": "Penerjemah bawaan browser tidak tersedia di sini. Gunakan browser desktop 138 atau lebih baru."
+  },
+  "tryAgain": {
+    "message": "Coba lagi"
+  },
+  "turnLingoOff": {
+    "message": "Nonaktifkan JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Aktifkan JIBO"
+  },
+  "turnOn": {
+    "message": "Aktifkan"
+  },
+  "turnOnFor": {
+    "message": "Aktifkan untuk"
+  },
+  "turnOnForSite": {
+    "message": "Aktifkan untuk $1"
+  },
+  "turnOnLingo": {
+    "message": "Aktifkan JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Bahasa tidak ditentukan"
+  },
+  "useDefaults": {
+    "message": "Gunakan bawaan"
+  },
+  "useProviderTracks": {
+    "message": "Gunakan trek penyedia"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Buramkan"
+  },
+  "visHide": {
+    "message": "Sembunyikan"
+  },
+  "visShow": {
+    "message": "Tampilkan"
+  },
+  "waitingForTracks": {
+    "message": "Menunggu trek…"
+  },
+  "weightBold": {
+    "message": "Tebal"
+  },
+  "weightRegular": {
+    "message": "Reguler"
+  },
+  "weightSemibold": {
+    "message": "Agak tebal"
+  },
+  "welcomeBody": {
+    "message": "Pilih bahasa yang Anda pelajari dan bahasa Anda sendiri. JIBO menampilkan kedua baris di $1 dan situs lain yang didukung."
+  },
+  "welcomeHeading": {
+    "message": "Dua subtitle sekaligus"
+  },
+  "wordCard": {
+    "message": "Kartu kata"
+  },
+  "wordCardAiNotice": {
+    "message": "Ditulis oleh AI di perangkat browser. Bisa saja keliru."
+  },
+  "wordCardTextSize": {
+    "message": "Ukuran teks"
+  },
+  "wordCards": {
+    "message": "Kartu kata"
+  },
+  "wordCardsHint": {
+    "message": "Jeda, lalu arahkan kursor ke kata di baris 1."
+  },
+  "wordCountMany": {
+    "message": "$1 kata"
+  },
+  "wordCountOne": {
+    "message": "1 kata"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "browser mengunduh yang diperlukan saat pertama kali Anda membuka kartu."
+  },
+  "wordsEmpty": {
+    "message": "Belum ada kata tersimpan. Jeda video, arahkan kursor ke kata di baris 1, lalu pilih ☆ di kartunya."
+  },
+  "wordsLanguageAria": {
+    "message": "Bahasa"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Tidak tersedia untuk $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Kata saya · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Cari kata tersimpan"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Cari kata, arti, dan kalimat"
+  },
+  "wordsSupportedHint": {
+    "message": "Berfungsi saat baris 1 adalah $1."
+  },
+  "wordsUntranslatable": {
+    "message": "browser tidak dapat menerjemahkan kartu ke $1 di perangkat ini."
+  },
+  "writingExamples": {
+    "message": "Menulis contoh…"
+  },
+  "yourNote": {
+    "message": "Catatan Anda"
+  }
+}

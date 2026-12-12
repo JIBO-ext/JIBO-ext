@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Kaikki kielet"
+  },
+  "allSettings": {
+    "message": "Kaikki asetukset"
+  },
+  "alsoMeans": {
+    "message": "Tarkoittaa myös"
+  },
+  "appearanceBackdrop": {
+    "message": "Taustan peittävyys"
+  },
+  "appearanceEdge": {
+    "message": "Tekstin reuna"
+  },
+  "appearanceFirstColor": {
+    "message": "1. rivin väri"
+  },
+  "appearanceFirstSize": {
+    "message": "1. rivin koko"
+  },
+  "appearanceFont": {
+    "message": "Fonttiperhe"
+  },
+  "appearanceGap": {
+    "message": "Rivien väli"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Ensimmäinen rivi"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Sijainti ja kontrasti"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Toinen rivi"
+  },
+  "appearanceGroupTypography": {
+    "message": "Typografia"
+  },
+  "appearanceOffset": {
+    "message": "Etäisyys alareunasta"
+  },
+  "appearanceResetDone": {
+    "message": "Ulkoasu palautettu oletuksiin."
+  },
+  "appearanceSecondColor": {
+    "message": "2. rivin väri"
+  },
+  "appearanceSecondSize": {
+    "message": "2. rivin koko"
+  },
+  "appearanceWeight": {
+    "message": "Fontin paksuus"
+  },
+  "applyFont": {
+    "message": "Käytä"
+  },
+  "applyToThisVideo": {
+    "message": "Käytä tälle videolle"
+  },
+  "autoPauseOff": {
+    "message": "Automaattitauko pois"
+  },
+  "autoPauseOn": {
+    "message": "Automaattitauko päällä"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Selaa asennettuja"
+  },
+  "cardDownloadPrompt": {
+    "message": "selainn tekoäly luo sanakortit tällä tietokoneella. Se vaatii kertaluonteisen latauksen."
+  },
+  "cardNoteMissing": {
+    "message": "Sanakortit vaativat tietokoneella selain:n tai uudemman."
+  },
+  "cardNoteUnavailable": {
+    "message": "selainn laitteensisäinen tekoäly ei voi toimia tässä. Se vaatii noin 22 Gt vapaata levytilaa ja tuoreen näytönohjaimen tai 16 Gt muistia."
+  },
+  "cardNoteUnsupported": {
+    "message": "Sanakortit eivät ole saatavilla tälle kielelle."
+  },
+  "cardUntranslatable": {
+    "message": "selain ei voi kääntää kortteja kielelle $1 tällä laitteella. Valitse toinen kieli Yleiset-välilehdeltä."
+  },
+  "checkingLanguagePacks": {
+    "message": "Tarkistetaan kielipaketteja laitteesta…"
+  },
+  "chooseLanguage": {
+    "message": "Valitse kieli"
+  },
+  "chooseLanguages": {
+    "message": "Valitse kielet"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Valitse kielet asetuksista."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Valitse tekstitykset tälle videolle"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "selain kääntää 2. rivin tällä laitteella, kun nimikkeellä ei ole sille raitaa."
+  },
+  "closeSettings": {
+    "message": "Sulje asetukset"
+  },
+  "closeTranscript": {
+    "message": "Sulje transkriptio"
+  },
+  "closeWordCard": {
+    "message": "Sulje sanakortti"
+  },
+  "colExamples": {
+    "message": "Esimerkit"
+  },
+  "colForm": {
+    "message": "Muoto"
+  },
+  "colLanguage": {
+    "message": "Kieli"
+  },
+  "colLink": {
+    "message": "Linkki"
+  },
+  "colMeaning": {
+    "message": "Merkitys"
+  },
+  "colMyNote": {
+    "message": "Oma muistiinpano"
+  },
+  "colOtherMeanings": {
+    "message": "Muut merkitykset"
+  },
+  "colPartOfSpeech": {
+    "message": "Sanaluokka"
+  },
+  "colReading": {
+    "message": "Lukutapa"
+  },
+  "colSaved": {
+    "message": "Tallennettu"
+  },
+  "colSentence": {
+    "message": "Lause"
+  },
+  "colSentenceTranslation": {
+    "message": "Lauseen käännös"
+  },
+  "colSource": {
+    "message": "Lähde"
+  },
+  "colUsage": {
+    "message": "Käyttö"
+  },
+  "colWord": {
+    "message": "Sana"
+  },
+  "confirmDeleteAll": {
+    "message": "Poistetaanko kaikki $1 tallennettua sanaa? Tätä ei voi kumota."
+  },
+  "customSelectionNote": {
+    "message": "Tämä video käyttää mukautettua valintaa ja ohittaa nämä kielet."
+  },
+  "defaultLanguages": {
+    "message": "Oletuskielet"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Oletuskielet tallennettu."
+  },
+  "deleteAll": {
+    "message": "Poista kaikki"
+  },
+  "deleteWord": {
+    "message": "Poista"
+  },
+  "deleteWordAria": {
+    "message": "Poista $1"
+  },
+  "deletedWords": {
+    "message": "Poistettiin $1 sanaa."
+  },
+  "dismiss": {
+    "message": "Ohita"
+  },
+  "done": {
+    "message": "Valmis"
+  },
+  "download": {
+    "message": "Lataa"
+  },
+  "downloadingAiModel": {
+    "message": "Ladataan selainn tekoälymallia · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Ladataan kielipakettia · $1%"
+  },
+  "edgeOutline": {
+    "message": "Ääriviiva"
+  },
+  "edgeShadow": {
+    "message": "Varjo"
+  },
+  "errAppearanceStorage": {
+    "message": "selain ei voinut tallentaa tai ladata tekstitysten ulkoasua."
+  },
+  "errDeleteAll": {
+    "message": "selain ei voinut poistaa sanoja."
+  },
+  "errDeleteWord": {
+    "message": "selain ei voinut poistaa tätä sanaa."
+  },
+  "errDownloadAiModel": {
+    "message": "selain ei voinut ladata tekoälymalliaan. Tarkista yhteys ja vapaa levytila."
+  },
+  "errLoadGoogleFont": {
+    "message": "Google Fonttia “$1” ei voitu ladata. Tarkista kirjoitusasu."
+  },
+  "errLoadSubtitles": {
+    "message": "Näitä tekstityksiä ei voitu ladata. Hae uudelleen ja yritä vielä."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Selain ei voinut listata asennettuja fontteja täällä. Kirjoita fontin nimi ylle."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "selain ei voinut tallentaa oletuskieliäsi."
+  },
+  "errSaveNote": {
+    "message": "selain ei voinut tallentaa tätä muistiinpanoa."
+  },
+  "errSaveSetting": {
+    "message": "selain ei voinut tallentaa tätä asetusta."
+  },
+  "errSaveShortcut": {
+    "message": "selain ei voinut tallentaa pikanäppäinasetusta."
+  },
+  "errSaveWord": {
+    "message": "selain ei voinut tallentaa tätä sanaa."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Tekstitystiedosto on liian suuri."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Tämä tekstityspalvelin vaatii pääsyn soittimen kautta."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Tekstityspalvelin palautti koodin $1."
+  },
+  "errWriteCard": {
+    "message": "selain ei voinut kirjoittaa tätä korttia."
+  },
+  "examples": {
+    "message": "Esimerkit"
+  },
+  "exportAnki": {
+    "message": "Vie Ankiin (TSV)"
+  },
+  "exportCsv": {
+    "message": "Vie CSV"
+  },
+  "exportedMany": {
+    "message": "Viety $1 sanaa."
+  },
+  "exportedOne": {
+    "message": "Viety 1 sana."
+  },
+  "extActionTitle": {
+    "message": "JIBO: ota käyttöön ja valitse kielet"
+  },
+  "extDescription": {
+    "message": "Opi kieliä Netflixissä, YouTubessa, Primessa, Disney+:ssa ja HBO Maxissa kaksoistekstein, sanakortein, Ankiin ja omilla fonteilla."
+  },
+  "extName": {
+    "message": "JIBO · Kaksikieliset tekstitykset"
+  },
+  "fontDefault": {
+    "message": "Oletus"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Paikallinen fontti…"
+  },
+  "fontMono": {
+    "message": "Tasalevyinen"
+  },
+  "fontSerif": {
+    "message": "Päätefontti"
+  },
+  "fontSystem": {
+    "message": "Järjestelmä"
+  },
+  "googleFontLabel": {
+    "message": "Google Fontin nimi"
+  },
+  "googleFontPlaceholder": {
+    "message": "esim. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Pois"
+  },
+  "keyboardShortcuts": {
+    "message": "Pikanäppäimet"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Poista kaikki pikanäppäimet käytöstä ja säilytä määrittämäsi näppäimet."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Näppäimet toiston aikana"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · käännetty"
+  },
+  "learningLanguage": {
+    "message": "Opiskeltava kieli"
+  },
+  "learningLanguageLine1": {
+    "message": "Opiskeltava kieli · 1. rivi"
+  },
+  "line1": {
+    "message": "1. rivi"
+  },
+  "line2": {
+    "message": "2. rivi"
+  },
+  "lineVisibility": {
+    "message": "Rivien näkyvyys"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO on pois päältä sivustolla $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO on päällä"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO on päällä. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO pois"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO pois · ota käyttöön painamalla $1"
+  },
+  "lingoOn": {
+    "message": "JIBO päällä"
+  },
+  "lingoOnSite": {
+    "message": "JIBO sivustolla $1"
+  },
+  "lingoOptions": {
+    "message": "JIBO-asetukset"
+  },
+  "lingoSettings": {
+    "message": "JIBO-asetukset"
+  },
+  "loadedFont": {
+    "message": "Ladattu: $1."
+  },
+  "loadingFont": {
+    "message": "Ladataan fonttia $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Ladataan tekstityksiä…"
+  },
+  "localFontLabel": {
+    "message": "Asennetun fontin nimi"
+  },
+  "localFontPlaceholder": {
+    "message": "esim. Arial, Helvetica, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "Löytyi $1 asennettua fonttia."
+  },
+  "lookingUp": {
+    "message": "Haetaan…"
+  },
+  "modeCustomTab": {
+    "message": "Mukautettu, säilytetty tästä välilehdestä"
+  },
+  "modeCustomThisVideo": {
+    "message": "Mukautettu tälle videolle"
+  },
+  "modeFollowingDefaults": {
+    "message": "Noudattaa oletuksia"
+  },
+  "moreSettings": {
+    "message": "Lisää asetuksia"
+  },
+  "myWords": {
+    "message": "Omat sanat"
+  },
+  "nativeLanguage": {
+    "message": "Äidinkieli"
+  },
+  "nativeLanguageLine2": {
+    "message": "Äidinkieli · 2. rivi"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix ei hyväksynyt siirtymää. Käytä soittimen säätimiä."
+  },
+  "noReadableSubtitles": {
+    "message": "Tällä videolla ei ole luettavia tekstityksiä."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Tälle nimikkeelle ei löytynyt vielä tekstityksiä."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Ei tekstitystä käynnissä"
+  },
+  "noSubtitlesShowing": {
+    "message": "Tekstityksiä ei näytetä."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Tekstityksiä ei näytetä vielä."
+  },
+  "noTracksFound": {
+    "message": "Raitoja ei löytynyt"
+  },
+  "none": {
+    "message": "Ei mitään"
+  },
+  "notNow": {
+    "message": "Ei nyt"
+  },
+  "openScene": {
+    "message": "Avaa kohtaus"
+  },
+  "openSettings": {
+    "message": "Avaa asetukset"
+  },
+  "openSupportedSite": {
+    "message": "Avaa tuettu sivusto"
+  },
+  "openThisVideoToContinue": {
+    "message": "Jatka avaamalla Tämä video."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Muut merkitykset ja esimerkit"
+  },
+  "otherSites": {
+    "message": "Muut sivustot"
+  },
+  "otherSitesNote": {
+    "message": "JIBO toimii jokaisella käyttöön ottamallasi sivustolla."
+  },
+  "packDownload": {
+    "message": "lataa"
+  },
+  "packDownloading": {
+    "message": "ladataan"
+  },
+  "packReady": {
+    "message": "valmis"
+  },
+  "packUnavailable": {
+    "message": "ei saatavilla"
+  },
+  "pauseAfterEachLine": {
+    "message": "Keskeytä jokaisen rivin jälkeen"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Jatka painamalla soittimen toistonäppäintä."
+  },
+  "pickLearningHint": {
+    "message": "Valitse kieli, jota opiskelet."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · käännös"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · käännös pysäytetty"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2-tekstitykset"
+  },
+  "popupNoPlayer": {
+    "message": "Toista video Netflixissä, Prime Videossa, HBO Maxissa, Disney+:ssa tai YouTubessa. Jos välilehti oli auki asennuksen aikana, päivitä se ensin."
+  },
+  "popupReloadTab": {
+    "message": "Päivitä suoratoistovälilehti ja yritä uudelleen."
+  },
+  "popupYourLanguages": {
+    "message": "Kielesi"
+  },
+  "preparingAi": {
+    "message": "Valmistellaan selainn tekoälyä…"
+  },
+  "preparingTranslation": {
+    "message": "Valmistellaan käännöstä…"
+  },
+  "pressAKey": {
+    "message": "paina näppäintä"
+  },
+  "pressKeyForAction": {
+    "message": "Paina näppäintä toiminnolle $1."
+  },
+  "quickChromeTranslation": {
+    "message": "käännös · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Poista Omista sanoista"
+  },
+  "rescan": {
+    "message": "Hae uudelleen"
+  },
+  "resetDefaults": {
+    "message": "Palauta oletukset"
+  },
+  "resetShortcuts": {
+    "message": "Palauta pikanäppäimet"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Tallenna kielet oletuksiksi"
+  },
+  "saveToMyWords": {
+    "message": "Tallenna Omiin sanoihin"
+  },
+  "savedClickToRemove": {
+    "message": "Tallennettu. Poista napsauttamalla."
+  },
+  "savedOnDate": {
+    "message": "Tallennettu $1"
+  },
+  "setUpLingo": {
+    "message": "Määritä JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Automaattitauko jokaisen rivin jälkeen"
+  },
+  "shortcutFirst": {
+    "message": "Näytä, sumenna tai piilota 1. rivi"
+  },
+  "shortcutInvalidKey": {
+    "message": "Käytä kirjainta, numeroa tai välimerkkiä ilman muuntonäppäimiä."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 siirrettiin toiminnosta $2, joka on nyt pois päältä."
+  },
+  "shortcutNext": {
+    "message": "Seuraava rivi"
+  },
+  "shortcutPrevious": {
+    "message": "Edellinen rivi"
+  },
+  "shortcutRepeat": {
+    "message": "Toista rivi"
+  },
+  "shortcutSecond": {
+    "message": "Näytä, sumenna tai piilota 2. rivi"
+  },
+  "shortcutToggle": {
+    "message": "Laita JIBO päälle tai pois"
+  },
+  "shortcutTranscript": {
+    "message": "Näytä tai piilota transkriptio"
+  },
+  "shortcutsHint": {
+    "message": "Valitse näppäin ja paina uutta. Askelpalautin poistaa pikanäppäimen käytöstä. Pikanäppäimet korvaavat soittimen omat toiminnot."
+  },
+  "shortcutsResetDone": {
+    "message": "Pikanäppäimet palautettu."
+  },
+  "startVideoThenRescan": {
+    "message": "Käynnistä video ja hae sitten tekstitykset uudelleen."
+  },
+  "stateOffSite": {
+    "message": "Pois · $1"
+  },
+  "stateOnSite": {
+    "message": "Päällä · $1"
+  },
+  "subtitlePreview": {
+    "message": "Tekstityksen esikatselu"
+  },
+  "subtitleSettings": {
+    "message": "Tekstitysasetukset"
+  },
+  "swapLines": {
+    "message": "Vaihda rivit"
+  },
+  "tabAppearance": {
+    "message": "Ulkoasu"
+  },
+  "tabGeneral": {
+    "message": "Yleiset"
+  },
+  "tabShortcuts": {
+    "message": "Pikanäppäimet"
+  },
+  "tabThisVideo": {
+    "message": "Tämä video"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Tällä nimikkeellä ei ole $1-tekstityksiä."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Tällä nimikkeellä ei ole $1-tekstityksiä. selain voi kääntää ne tällä laitteella."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Tällä nimikkeellä ei ole $1-tekstityksiä, eikä selain voi kääntää sille tässä."
+  },
+  "toastChooseLanguages": {
+    "message": "Valitse kielet, jotka JIBO näyttää."
+  },
+  "toastLineBlurred": {
+    "message": "Rivi $1: sumennettu"
+  },
+  "toastLineHidden": {
+    "message": "Rivi $1: piilotettu"
+  },
+  "toastLineShown": {
+    "message": "Rivi $1: näytetty"
+  },
+  "transcript": {
+    "message": "Transkriptio"
+  },
+  "transcriptEmpty": {
+    "message": "Ota JIBO käyttöön nähdäksesi tämän nimikkeen rivit."
+  },
+  "translateAction": {
+    "message": "Käännä"
+  },
+  "translateFrom": {
+    "message": "Käännä kielestä"
+  },
+  "translateInto": {
+    "message": "Käännä kielelle"
+  },
+  "translateTo": {
+    "message": "Käännä kielelle $1"
+  },
+  "translateToUnavailable": {
+    "message": "Käännä kielelle $1 · ei saatavilla"
+  },
+  "translateWithChrome": {
+    "message": "Käännä selainlla…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Käännetään tekstitysraitaa…"
+  },
+  "translatorDownloadHint": {
+    "message": "selain saattaa ladata kielipaketin, kun käytät kieliparia ensimmäisen kerran."
+  },
+  "translatorNoTarget": {
+    "message": "selainlla ei ole saatavilla kohdekieltä tälle lähdekielelle tällä laitteella."
+  },
+  "translatorUnavailable": {
+    "message": "selainn sisäänrakennettu kääntäjä ei ole saatavilla tässä. Käytä tietokoneen selain:aa tai uudempaa."
+  },
+  "tryAgain": {
+    "message": "Yritä uudelleen"
+  },
+  "turnLingoOff": {
+    "message": "Poista JIBO käytöstä"
+  },
+  "turnLingoOn": {
+    "message": "Ota JIBO käyttöön"
+  },
+  "turnOn": {
+    "message": "Ota käyttöön"
+  },
+  "turnOnFor": {
+    "message": "Ota käyttöön sivustolle"
+  },
+  "turnOnForSite": {
+    "message": "Ota käyttöön sivustolla $1"
+  },
+  "turnOnLingo": {
+    "message": "Ota JIBO käyttöön"
+  },
+  "unspecifiedLanguage": {
+    "message": "Määrittelemätön kieli"
+  },
+  "useDefaults": {
+    "message": "Käytä oletuksia"
+  },
+  "useProviderTracks": {
+    "message": "Käytä palvelun raitoja"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Sumenna"
+  },
+  "visHide": {
+    "message": "Piilota"
+  },
+  "visShow": {
+    "message": "Näytä"
+  },
+  "waitingForTracks": {
+    "message": "Odotetaan raitoja…"
+  },
+  "weightBold": {
+    "message": "Lihavoitu"
+  },
+  "weightRegular": {
+    "message": "Normaali"
+  },
+  "weightSemibold": {
+    "message": "Puolilihava"
+  },
+  "welcomeBody": {
+    "message": "Valitse opiskelemasi kieli ja oma kielesi. JIBO näyttää molemmat rivit sivustolla $1 ja muilla tuetuilla sivustoilla."
+  },
+  "welcomeHeading": {
+    "message": "Kaksi tekstitystä kerralla"
+  },
+  "wordCard": {
+    "message": "Sanakortti"
+  },
+  "wordCardAiNotice": {
+    "message": "selainn laitteensisäisen tekoälyn kirjoittama. Siinä voi olla virheitä."
+  },
+  "wordCardTextSize": {
+    "message": "Tekstin koko"
+  },
+  "wordCards": {
+    "message": "Sanakortit"
+  },
+  "wordCardsHint": {
+    "message": "Keskeytä toisto ja pidä osoitin 1. rivin sanan päällä."
+  },
+  "wordCountMany": {
+    "message": "$1 sanaa"
+  },
+  "wordCountOne": {
+    "message": "1 sana"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "selain lataa tarvittavat tiedot ensimmäisellä kerralla, kun avaat kortin."
+  },
+  "wordsEmpty": {
+    "message": "Ei vielä tallennettuja sanoja. Keskeytä video, pidä osoitin 1. rivin sanan päällä ja valitse kortista ☆."
+  },
+  "wordsLanguageAria": {
+    "message": "Kieli"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Ei saatavilla kielelle $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Omat sanat · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Hae tallennettuja sanoja"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Hae sanoja, merkityksiä ja lauseita"
+  },
+  "wordsSupportedHint": {
+    "message": "Toimii, kun 1. rivi on kielellä $1."
+  },
+  "wordsUntranslatable": {
+    "message": "selain ei voi kääntää kortteja kielelle $1 tällä laitteella."
+  },
+  "writingExamples": {
+    "message": "Kirjoitetaan esimerkkejä…"
+  },
+  "yourNote": {
+    "message": "Oma muistiinpano"
+  }
+}

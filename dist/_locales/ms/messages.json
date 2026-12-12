@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Semua bahasa"
+  },
+  "allSettings": {
+    "message": "Semua tetapan"
+  },
+  "alsoMeans": {
+    "message": "Juga bermaksud"
+  },
+  "appearanceBackdrop": {
+    "message": "Kelegapan latar"
+  },
+  "appearanceEdge": {
+    "message": "Tepi teks"
+  },
+  "appearanceFirstColor": {
+    "message": "Warna baris pertama"
+  },
+  "appearanceFirstSize": {
+    "message": "Saiz baris pertama"
+  },
+  "appearanceFont": {
+    "message": "Jenis fon"
+  },
+  "appearanceGap": {
+    "message": "Jarak antara baris"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Baris pertama"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Kedudukan dan kontras"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Baris kedua"
+  },
+  "appearanceGroupTypography": {
+    "message": "Tipografi"
+  },
+  "appearanceOffset": {
+    "message": "Jarak dari bawah"
+  },
+  "appearanceResetDone": {
+    "message": "Penampilan ditetapkan semula kepada lalai."
+  },
+  "appearanceSecondColor": {
+    "message": "Warna baris kedua"
+  },
+  "appearanceSecondSize": {
+    "message": "Saiz baris kedua"
+  },
+  "appearanceWeight": {
+    "message": "Ketebalan fon"
+  },
+  "applyFont": {
+    "message": "Guna"
+  },
+  "applyToThisVideo": {
+    "message": "Gunakan pada video ini"
+  },
+  "autoPauseOff": {
+    "message": "Jeda automatik dimatikan"
+  },
+  "autoPauseOn": {
+    "message": "Jeda automatik dihidupkan"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Semak imbas dipasang"
+  },
+  "cardDownloadPrompt": {
+    "message": "Kad perkataan ditulis oleh AI pelayar pada komputer ini. Muat turun sekali diperlukan."
+  },
+  "cardNoteMissing": {
+    "message": "Kad perkataan memerlukan pelayar atau lebih baharu pada komputer."
+  },
+  "cardNoteUnavailable": {
+    "message": "AI pada peranti pelayar tidak dapat dijalankan di sini. Ia memerlukan kira-kira 22 GB ruang cakera kosong dan kad grafik terkini atau memori 16 GB."
+  },
+  "cardNoteUnsupported": {
+    "message": "Kad perkataan tidak tersedia untuk bahasa ini."
+  },
+  "cardUntranslatable": {
+    "message": "pelayar tidak dapat menterjemah kad ke $1 pada peranti ini. Pilih bahasa lain dalam Umum."
+  },
+  "checkingLanguagePacks": {
+    "message": "Menyemak pek bahasa pada peranti ini…"
+  },
+  "chooseLanguage": {
+    "message": "Pilih bahasa"
+  },
+  "chooseLanguages": {
+    "message": "Pilih bahasa"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Pilih bahasa anda dalam tetapan."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Pilih sarikata untuk video ini"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "pelayar menterjemah baris 2 pada peranti ini apabila tajuk tiada runutnya."
+  },
+  "closeSettings": {
+    "message": "Tutup tetapan"
+  },
+  "closeTranscript": {
+    "message": "Tutup transkrip"
+  },
+  "closeWordCard": {
+    "message": "Tutup kad perkataan"
+  },
+  "colExamples": {
+    "message": "Contoh"
+  },
+  "colForm": {
+    "message": "Bentuk"
+  },
+  "colLanguage": {
+    "message": "Bahasa"
+  },
+  "colLink": {
+    "message": "Pautan"
+  },
+  "colMeaning": {
+    "message": "Maksud"
+  },
+  "colMyNote": {
+    "message": "Nota saya"
+  },
+  "colOtherMeanings": {
+    "message": "Maksud lain"
+  },
+  "colPartOfSpeech": {
+    "message": "Golongan kata"
+  },
+  "colReading": {
+    "message": "Bacaan"
+  },
+  "colSaved": {
+    "message": "Disimpan"
+  },
+  "colSentence": {
+    "message": "Ayat"
+  },
+  "colSentenceTranslation": {
+    "message": "Terjemahan ayat"
+  },
+  "colSource": {
+    "message": "Sumber"
+  },
+  "colUsage": {
+    "message": "Penggunaan"
+  },
+  "colWord": {
+    "message": "Perkataan"
+  },
+  "confirmDeleteAll": {
+    "message": "Padam semua $1 perkataan yang disimpan? Tindakan ini tidak boleh dibuat asal."
+  },
+  "customSelectionNote": {
+    "message": "Video ini menggunakan pilihan tersuai dan mengabaikan bahasa ini."
+  },
+  "defaultLanguages": {
+    "message": "Bahasa lalai"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Bahasa lalai disimpan."
+  },
+  "deleteAll": {
+    "message": "Padam semua"
+  },
+  "deleteWord": {
+    "message": "Padam"
+  },
+  "deleteWordAria": {
+    "message": "Padam $1"
+  },
+  "deletedWords": {
+    "message": "$1 perkataan dipadam."
+  },
+  "dismiss": {
+    "message": "Tutup"
+  },
+  "done": {
+    "message": "Selesai"
+  },
+  "download": {
+    "message": "Muat turun"
+  },
+  "downloadingAiModel": {
+    "message": "Memuat turun model AI pelayar · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Memuat turun pek bahasa · $1%"
+  },
+  "edgeOutline": {
+    "message": "Garis luar"
+  },
+  "edgeShadow": {
+    "message": "Bayang"
+  },
+  "errAppearanceStorage": {
+    "message": "pelayar tidak dapat menyimpan atau memuatkan penampilan sarikata anda."
+  },
+  "errDeleteAll": {
+    "message": "pelayar tidak dapat memadamkan perkataan."
+  },
+  "errDeleteWord": {
+    "message": "pelayar tidak dapat memadamkan perkataan ini."
+  },
+  "errDownloadAiModel": {
+    "message": "pelayar tidak dapat memuat turun model AI-nya. Semak sambungan dan ruang cakera kosong."
+  },
+  "errLoadGoogleFont": {
+    "message": "Tidak dapat memuatkan Google Font “$1”. Semak ejaan."
+  },
+  "errLoadSubtitles": {
+    "message": "Tidak dapat memuatkan sarikata ini. Imbas semula dan cuba lagi."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Pelayar tidak dapat menyenaraikan fon dipasang di sini. Taip nama fon di atas."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "pelayar tidak dapat menyimpan bahasa lalai anda."
+  },
+  "errSaveNote": {
+    "message": "pelayar tidak dapat menyimpan nota ini."
+  },
+  "errSaveSetting": {
+    "message": "pelayar tidak dapat menyimpan tetapan ini."
+  },
+  "errSaveShortcut": {
+    "message": "pelayar tidak dapat menyimpan tetapan pintasan anda."
+  },
+  "errSaveWord": {
+    "message": "pelayar tidak dapat menyimpan perkataan ini."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Dokumen sari kata terlalu besar."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Pelayan sari kata ini memerlukan akses melalui pemain."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Pelayan sari kata mengembalikan $1."
+  },
+  "errWriteCard": {
+    "message": "pelayar tidak dapat menulis kad ini."
+  },
+  "examples": {
+    "message": "Contoh"
+  },
+  "exportAnki": {
+    "message": "Eksport untuk Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Eksport CSV"
+  },
+  "exportedMany": {
+    "message": "$1 perkataan dieksport."
+  },
+  "exportedOne": {
+    "message": "1 perkataan dieksport."
+  },
+  "extActionTitle": {
+    "message": "JIBO: hidupkan dan pilih bahasa anda"
+  },
+  "extDescription": {
+    "message": "Belajar bahasa di Netflix, YouTube, Prime, Disney+ & HBO Max dengan sari kata dwibahasa, kad perkataan, Anki & fon pilihan."
+  },
+  "extName": {
+    "message": "JIBO · Sarikata dwibahasa"
+  },
+  "fontDefault": {
+    "message": "Lalai"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Fon tempatan…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "Sistem"
+  },
+  "googleFontLabel": {
+    "message": "Nama Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "cth. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Mati"
+  },
+  "keyboardShortcuts": {
+    "message": "Pintasan papan kekunci"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Matikan semua pintasan dan kekalkan kekunci yang telah ditetapkan."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Kekunci semasa tayangan dimainkan"
+  },
+  "langTaigi": {
+    "message": "Bahasa Taiwan (Taigi)"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · diterjemah"
+  },
+  "learningLanguage": {
+    "message": "Bahasa dipelajari"
+  },
+  "learningLanguageLine1": {
+    "message": "Bahasa dipelajari · baris 1"
+  },
+  "line1": {
+    "message": "Baris 1"
+  },
+  "line2": {
+    "message": "Baris 2"
+  },
+  "lineVisibility": {
+    "message": "Keterlihatan baris"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO dimatikan di $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO dihidupkan"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO dihidupkan. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO mati"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO mati · tekan $1 untuk menghidupkan"
+  },
+  "lingoOn": {
+    "message": "JIBO hidup"
+  },
+  "lingoOnSite": {
+    "message": "JIBO di $1"
+  },
+  "lingoOptions": {
+    "message": "Pilihan JIBO"
+  },
+  "lingoSettings": {
+    "message": "Tetapan JIBO"
+  },
+  "loadedFont": {
+    "message": "$1 dimuatkan."
+  },
+  "loadingFont": {
+    "message": "Memuatkan fon $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Memuatkan sarikata…"
+  },
+  "localFontLabel": {
+    "message": "Nama fon dipasang"
+  },
+  "localFontPlaceholder": {
+    "message": "cth. PingFang TC, Hiragino Sans, Arial"
+  },
+  "localFontsLoaded": {
+    "message": "Menemui $1 fon dipasang."
+  },
+  "lookingUp": {
+    "message": "Mencari…"
+  },
+  "modeCustomTab": {
+    "message": "Tersuai, disimpan daripada tab ini sebelum ini"
+  },
+  "modeCustomThisVideo": {
+    "message": "Tersuai untuk video ini"
+  },
+  "modeFollowingDefaults": {
+    "message": "Mengikut lalai"
+  },
+  "moreSettings": {
+    "message": "Tetapan lanjut"
+  },
+  "myWords": {
+    "message": "Perkataan saya"
+  },
+  "nativeLanguage": {
+    "message": "Bahasa ibunda"
+  },
+  "nativeLanguageLine2": {
+    "message": "Bahasa ibunda · baris 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix tidak menerima carian masa. Gunakan kawalan pemain."
+  },
+  "noReadableSubtitles": {
+    "message": "Video ini tiada sarikata yang boleh dibaca."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Tiada sarikata ditemui untuk tajuk ini lagi."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Tiada sarikata dimainkan"
+  },
+  "noSubtitlesShowing": {
+    "message": "Tiada sarikata dipaparkan."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Tiada sarikata dipaparkan lagi."
+  },
+  "noTracksFound": {
+    "message": "Tiada runut ditemui"
+  },
+  "none": {
+    "message": "Tiada"
+  },
+  "notNow": {
+    "message": "Bukan sekarang"
+  },
+  "openScene": {
+    "message": "Buka babak"
+  },
+  "openSettings": {
+    "message": "Buka tetapan"
+  },
+  "openSupportedSite": {
+    "message": "Buka laman yang disokong"
+  },
+  "openThisVideoToContinue": {
+    "message": "Buka Video ini untuk meneruskan."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Maksud lain dan contoh"
+  },
+  "otherSites": {
+    "message": "Laman lain"
+  },
+  "otherSitesNote": {
+    "message": "JIBO berfungsi pada setiap laman yang anda hidupkan."
+  },
+  "packDownload": {
+    "message": "muat turun"
+  },
+  "packDownloading": {
+    "message": "memuat turun"
+  },
+  "packReady": {
+    "message": "sedia"
+  },
+  "packUnavailable": {
+    "message": "tidak tersedia"
+  },
+  "pauseAfterEachLine": {
+    "message": "Jeda selepas setiap baris"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Tekan kekunci main pemain untuk meneruskan."
+  },
+  "pickLearningHint": {
+    "message": "Pilih bahasa yang sedang anda pelajari."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · Terjemahan pelayar"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · Terjemahan pelayar dihentikan"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · sarikata $2"
+  },
+  "popupNoPlayer": {
+    "message": "Mainkan tajuk di Netflix, Prime Video, HBO Max, Disney+ atau YouTube. Jika tab dibuka semasa pemasangan, muat semula dahulu."
+  },
+  "popupReloadTab": {
+    "message": "Muat semula tab penstriman, kemudian cuba lagi."
+  },
+  "popupYourLanguages": {
+    "message": "Bahasa anda"
+  },
+  "preparingAi": {
+    "message": "Menyediakan AI pelayar…"
+  },
+  "preparingTranslation": {
+    "message": "Menyediakan terjemahan pelayar…"
+  },
+  "pressAKey": {
+    "message": "tekan kekunci"
+  },
+  "pressKeyForAction": {
+    "message": "Tekan kekunci untuk $1."
+  },
+  "quickChromeTranslation": {
+    "message": "Terjemahan pelayar · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Alih keluar daripada Perkataan saya"
+  },
+  "rescan": {
+    "message": "Imbas semula"
+  },
+  "resetDefaults": {
+    "message": "Tetapkan semula lalai"
+  },
+  "resetShortcuts": {
+    "message": "Tetapkan semula pintasan"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Simpan bahasa sebagai lalai"
+  },
+  "saveToMyWords": {
+    "message": "Simpan ke Perkataan saya"
+  },
+  "savedClickToRemove": {
+    "message": "Disimpan. Klik untuk alih keluar."
+  },
+  "savedOnDate": {
+    "message": "Disimpan $1"
+  },
+  "setUpLingo": {
+    "message": "Sediakan JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Jeda automatik selepas setiap baris"
+  },
+  "shortcutFirst": {
+    "message": "Tunjuk, kaburkan atau sembunyikan baris 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Gunakan huruf, angka atau tanda baca tanpa kekunci pengubah suai."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 dialihkan daripada $2, yang kini dimatikan."
+  },
+  "shortcutNext": {
+    "message": "Baris seterusnya"
+  },
+  "shortcutPrevious": {
+    "message": "Baris sebelumnya"
+  },
+  "shortcutRepeat": {
+    "message": "Ulang baris"
+  },
+  "shortcutSecond": {
+    "message": "Tunjuk, kaburkan atau sembunyikan baris 2"
+  },
+  "shortcutToggle": {
+    "message": "Hidupkan atau matikan JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Tunjuk atau sembunyikan transkrip"
+  },
+  "shortcutsHint": {
+    "message": "Pilih kekunci, kemudian tekan kekunci baharu. Backspace mematikan pintasan. Pintasan menggantikan fungsi kekunci pemain."
+  },
+  "shortcutsResetDone": {
+    "message": "Pintasan ditetapkan semula."
+  },
+  "startVideoThenRescan": {
+    "message": "Mulakan video, kemudian imbas semula sarikata."
+  },
+  "stateOffSite": {
+    "message": "Mati · $1"
+  },
+  "stateOnSite": {
+    "message": "Hidup · $1"
+  },
+  "subtitlePreview": {
+    "message": "Pratonton sarikata"
+  },
+  "subtitleSettings": {
+    "message": "Tetapan sarikata"
+  },
+  "swapLines": {
+    "message": "Tukar baris"
+  },
+  "tabAppearance": {
+    "message": "Penampilan"
+  },
+  "tabGeneral": {
+    "message": "Umum"
+  },
+  "tabShortcuts": {
+    "message": "Pintasan"
+  },
+  "tabThisVideo": {
+    "message": "Video ini"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Tajuk ini tiada sarikata $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Tajuk ini tiada sarikata $1. pelayar boleh menterjemahnya pada peranti ini."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Tajuk ini tiada sarikata $1, dan pelayar tidak dapat menterjemahnya di sini."
+  },
+  "toastChooseLanguages": {
+    "message": "Pilih bahasa yang perlu dipaparkan oleh JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "Baris $1: dikaburkan"
+  },
+  "toastLineHidden": {
+    "message": "Baris $1: disembunyikan"
+  },
+  "toastLineShown": {
+    "message": "Baris $1: dipaparkan"
+  },
+  "transcript": {
+    "message": "Transkrip"
+  },
+  "transcriptEmpty": {
+    "message": "Hidupkan JIBO untuk melihat baris tajuk ini."
+  },
+  "translateAction": {
+    "message": "Terjemah"
+  },
+  "translateFrom": {
+    "message": "Terjemah daripada"
+  },
+  "translateInto": {
+    "message": "Terjemah kepada"
+  },
+  "translateTo": {
+    "message": "Terjemah ke $1"
+  },
+  "translateToUnavailable": {
+    "message": "Terjemah ke $1 · tidak tersedia"
+  },
+  "translateWithChrome": {
+    "message": "Terjemah dengan pelayar…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Menterjemah runut sarikata…"
+  },
+  "translatorDownloadHint": {
+    "message": "pelayar mungkin memuat turun pek bahasa pada kali pertama anda menggunakan pasangan bahasa."
+  },
+  "translatorNoTarget": {
+    "message": "pelayar tiada sasaran tersedia untuk sumber ini pada peranti ini."
+  },
+  "translatorUnavailable": {
+    "message": "Penterjemah terbina dalam pelayar tidak tersedia di sini. Gunakan pelayar desktop 138 atau lebih baharu."
+  },
+  "tryAgain": {
+    "message": "Cuba lagi"
+  },
+  "turnLingoOff": {
+    "message": "Matikan JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Hidupkan JIBO"
+  },
+  "turnOn": {
+    "message": "Hidupkan"
+  },
+  "turnOnFor": {
+    "message": "Hidupkan untuk"
+  },
+  "turnOnForSite": {
+    "message": "Hidupkan untuk $1"
+  },
+  "turnOnLingo": {
+    "message": "Hidupkan JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Bahasa tidak dinyatakan"
+  },
+  "useDefaults": {
+    "message": "Guna lalai"
+  },
+  "useProviderTracks": {
+    "message": "Guna runut penyedia"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Kaburkan"
+  },
+  "visHide": {
+    "message": "Sembunyikan"
+  },
+  "visShow": {
+    "message": "Tunjukkan"
+  },
+  "waitingForTracks": {
+    "message": "Menunggu runut…"
+  },
+  "weightBold": {
+    "message": "Tebal"
+  },
+  "weightRegular": {
+    "message": "Biasa"
+  },
+  "weightSemibold": {
+    "message": "Separa tebal"
+  },
+  "welcomeBody": {
+    "message": "Pilih bahasa yang sedang anda pelajari dan bahasa anda sendiri. JIBO memaparkan kedua-dua baris di $1 dan laman lain yang disokong."
+  },
+  "welcomeHeading": {
+    "message": "Dua sarikata serentak"
+  },
+  "wordCard": {
+    "message": "Kad perkataan"
+  },
+  "wordCardAiNotice": {
+    "message": "Ditulis oleh AI pada peranti pelayar. Ia mungkin tersilap."
+  },
+  "wordCardTextSize": {
+    "message": "Saiz teks"
+  },
+  "wordCards": {
+    "message": "Kad perkataan"
+  },
+  "wordCardsHint": {
+    "message": "Jeda, kemudian halakan penuding ke perkataan di baris 1."
+  },
+  "wordCountMany": {
+    "message": "$1 perkataan"
+  },
+  "wordCountOne": {
+    "message": "1 perkataan"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "pelayar memuat turun keperluan pada kali pertama anda membuka kad."
+  },
+  "wordsEmpty": {
+    "message": "Tiada perkataan disimpan lagi. Jeda video, halakan penuding ke perkataan di baris 1, kemudian pilih ☆ pada kadnya."
+  },
+  "wordsLanguageAria": {
+    "message": "Bahasa"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Tidak tersedia untuk $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Perkataan saya · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Cari perkataan disimpan"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Cari perkataan, maksud dan ayat"
+  },
+  "wordsSupportedHint": {
+    "message": "Berfungsi apabila baris 1 ialah $1."
+  },
+  "wordsUntranslatable": {
+    "message": "pelayar tidak dapat menterjemah kad ke $1 pada peranti ini."
+  },
+  "writingExamples": {
+    "message": "Menulis contoh…"
+  },
+  "yourNote": {
+    "message": "Nota anda"
+  }
+}

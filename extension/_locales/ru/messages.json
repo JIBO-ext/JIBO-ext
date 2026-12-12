@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Все языки"
+  },
+  "allSettings": {
+    "message": "Все настройки"
+  },
+  "alsoMeans": {
+    "message": "Также означает"
+  },
+  "appearanceBackdrop": {
+    "message": "Непрозрачность фона"
+  },
+  "appearanceEdge": {
+    "message": "Контур текста"
+  },
+  "appearanceFirstColor": {
+    "message": "Цвет первой строки"
+  },
+  "appearanceFirstSize": {
+    "message": "Размер первой строки"
+  },
+  "appearanceFont": {
+    "message": "Шрифт"
+  },
+  "appearanceGap": {
+    "message": "Отступ между строками"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Первая строка"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Расположение и контраст"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Вторая строка"
+  },
+  "appearanceGroupTypography": {
+    "message": "Типографика"
+  },
+  "appearanceOffset": {
+    "message": "Отступ снизу"
+  },
+  "appearanceResetDone": {
+    "message": "Оформление сброшено."
+  },
+  "appearanceSecondColor": {
+    "message": "Цвет второй строки"
+  },
+  "appearanceSecondSize": {
+    "message": "Размер второй строки"
+  },
+  "appearanceWeight": {
+    "message": "Насыщенность шрифта"
+  },
+  "applyFont": {
+    "message": "Применить"
+  },
+  "applyToThisVideo": {
+    "message": "Применить к этому видео"
+  },
+  "autoPauseOff": {
+    "message": "Автопауза выкл."
+  },
+  "autoPauseOn": {
+    "message": "Автопауза вкл."
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Обзор установленных"
+  },
+  "cardDownloadPrompt": {
+    "message": "Карточки слов создаются ИИ браузер на этом компьютере. Нужна разовая загрузка."
+  },
+  "cardNoteMissing": {
+    "message": "Для карточек слов нужен браузер или новее на компьютере."
+  },
+  "cardNoteUnavailable": {
+    "message": "Локальный ИИ браузер не может работать здесь. Требуется около 22 ГБ свободного места и современная видеокарта или 16 ГБ ОЗУ."
+  },
+  "cardNoteUnsupported": {
+    "message": "Карточки слов недоступны для этого языка."
+  },
+  "cardUntranslatable": {
+    "message": "браузер не может переводить карточки на $1 на этом устройстве. Выберите другой язык в разделе «Общие»."
+  },
+  "checkingLanguagePacks": {
+    "message": "Проверка языковых пакетов на устройстве…"
+  },
+  "chooseLanguage": {
+    "message": "Выберите язык"
+  },
+  "chooseLanguages": {
+    "message": "Выберите языки"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Выберите языки в настройках."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Выберите субтитры для этого видео"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "браузер переводит строку 2 локально, если у видео нет нужной дорожки."
+  },
+  "closeSettings": {
+    "message": "Закрыть настройки"
+  },
+  "closeTranscript": {
+    "message": "Закрыть транскрипт"
+  },
+  "closeWordCard": {
+    "message": "Закрыть карточку слова"
+  },
+  "colExamples": {
+    "message": "Примеры"
+  },
+  "colForm": {
+    "message": "Форма"
+  },
+  "colLanguage": {
+    "message": "Язык"
+  },
+  "colLink": {
+    "message": "Ссылка"
+  },
+  "colMeaning": {
+    "message": "Значение"
+  },
+  "colMyNote": {
+    "message": "Моя заметка"
+  },
+  "colOtherMeanings": {
+    "message": "Другие значения"
+  },
+  "colPartOfSpeech": {
+    "message": "Часть речи"
+  },
+  "colReading": {
+    "message": "Чтение"
+  },
+  "colSaved": {
+    "message": "Сохранено"
+  },
+  "colSentence": {
+    "message": "Предложение"
+  },
+  "colSentenceTranslation": {
+    "message": "Перевод предложения"
+  },
+  "colSource": {
+    "message": "Источник"
+  },
+  "colUsage": {
+    "message": "Употребление"
+  },
+  "colWord": {
+    "message": "Слово"
+  },
+  "confirmDeleteAll": {
+    "message": "Удалить все сохранённые слова ($1)? Это действие нельзя отменить."
+  },
+  "customSelectionNote": {
+    "message": "Для этого видео выбраны свои субтитры, эти языки игнорируются."
+  },
+  "defaultLanguages": {
+    "message": "Языки по умолчанию"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Языки по умолчанию сохранены."
+  },
+  "deleteAll": {
+    "message": "Удалить все"
+  },
+  "deleteWord": {
+    "message": "Удалить"
+  },
+  "deleteWordAria": {
+    "message": "Удалить «$1»"
+  },
+  "deletedWords": {
+    "message": "Удалено слов: $1."
+  },
+  "dismiss": {
+    "message": "Скрыть"
+  },
+  "done": {
+    "message": "Готово"
+  },
+  "download": {
+    "message": "Скачать"
+  },
+  "downloadingAiModel": {
+    "message": "Загрузка ИИ-модели браузер · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Загрузка языкового пакета · $1%"
+  },
+  "edgeOutline": {
+    "message": "Контур"
+  },
+  "edgeShadow": {
+    "message": "Тень"
+  },
+  "errAppearanceStorage": {
+    "message": "браузер не удалось сохранить или загрузить оформление субтитров."
+  },
+  "errDeleteAll": {
+    "message": "браузер не удалось удалить слова."
+  },
+  "errDeleteWord": {
+    "message": "браузер не удалось удалить это слово."
+  },
+  "errDownloadAiModel": {
+    "message": "браузер не удалось скачать ИИ-модель. Проверьте соединение и свободное место."
+  },
+  "errLoadGoogleFont": {
+    "message": "Не удалось загрузить Google Font «$1». Проверьте написание."
+  },
+  "errLoadSubtitles": {
+    "message": "Не удалось загрузить эти субтитры. Повторите поиск и попробуйте снова."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Браузер не смог получить список установленных шрифтов. Введите название шрифта выше."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "браузер не удалось сохранить языки по умолчанию."
+  },
+  "errSaveNote": {
+    "message": "браузер не удалось сохранить эту заметку."
+  },
+  "errSaveSetting": {
+    "message": "браузер не удалось сохранить эту настройку."
+  },
+  "errSaveShortcut": {
+    "message": "браузер не удалось сохранить горячую клавишу."
+  },
+  "errSaveWord": {
+    "message": "браузер не удалось сохранить это слово."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Файл субтитров слишком большой."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Этот сервер субтитров требует доступа через плеер."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Сервер субтитров вернул $1."
+  },
+  "errWriteCard": {
+    "message": "браузер не удалось создать эту карточку."
+  },
+  "examples": {
+    "message": "Примеры"
+  },
+  "exportAnki": {
+    "message": "Экспорт для Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Экспорт CSV"
+  },
+  "exportedMany": {
+    "message": "Экспортировано слов: $1."
+  },
+  "exportedOne": {
+    "message": "Экспортировано 1 слово."
+  },
+  "extActionTitle": {
+    "message": "JIBO: включите и выберите языки"
+  },
+  "extDescription": {
+    "message": "Учите языки на Netflix, YouTube, Prime, Disney+ и HBO Max: двойные субтитры, карточки слов, Anki и любые шрифты."
+  },
+  "extName": {
+    "message": "JIBO · Двойные субтитры"
+  },
+  "fontDefault": {
+    "message": "По умолчанию"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Локальный шрифт…"
+  },
+  "fontMono": {
+    "message": "Моноширинный"
+  },
+  "fontSerif": {
+    "message": "С засечками"
+  },
+  "fontSystem": {
+    "message": "Системный"
+  },
+  "googleFontLabel": {
+    "message": "Название Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "напр. Huninn, Noto Sans, Inter"
+  },
+  "keyOff": {
+    "message": "Выкл."
+  },
+  "keyboardShortcuts": {
+    "message": "Горячие клавиши"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Отключите все сочетания клавиш, сохранив свои назначения."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Клавиши во время воспроизведения"
+  },
+  "langTaigi": {
+    "message": "Тайваньский (Taigi)"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · перевод"
+  },
+  "learningLanguage": {
+    "message": "Изучаемый язык"
+  },
+  "learningLanguageLine1": {
+    "message": "Изучаемый язык · строка 1"
+  },
+  "line1": {
+    "message": "Строка 1"
+  },
+  "line2": {
+    "message": "Строка 2"
+  },
+  "lineVisibility": {
+    "message": "Видимость строк"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO выкл. на $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO включён"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO включён. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO выкл."
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO выкл. · нажмите $1, чтобы включить"
+  },
+  "lingoOn": {
+    "message": "JIBO вкл."
+  },
+  "lingoOnSite": {
+    "message": "JIBO на $1"
+  },
+  "lingoOptions": {
+    "message": "Параметры JIBO"
+  },
+  "lingoSettings": {
+    "message": "Настройки JIBO"
+  },
+  "loadedFont": {
+    "message": "Загружен шрифт $1."
+  },
+  "loadingFont": {
+    "message": "Загрузка шрифта $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Загрузка субтитров…"
+  },
+  "localFontLabel": {
+    "message": "Название установленного шрифта"
+  },
+  "localFontPlaceholder": {
+    "message": "напр. Arial, Segoe UI, Helvetica"
+  },
+  "localFontsLoaded": {
+    "message": "Найдено установленных шрифтов: $1."
+  },
+  "lookingUp": {
+    "message": "Поиск…"
+  },
+  "modeCustomTab": {
+    "message": "Свой выбор (сохранён в этой вкладке)"
+  },
+  "modeCustomThisVideo": {
+    "message": "Свой выбор для этого видео"
+  },
+  "modeFollowingDefaults": {
+    "message": "По умолчанию"
+  },
+  "moreSettings": {
+    "message": "Ещё настройки"
+  },
+  "myWords": {
+    "message": "Мои слова"
+  },
+  "nativeLanguage": {
+    "message": "Родной язык"
+  },
+  "nativeLanguageLine2": {
+    "message": "Родной язык · строка 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix отклонил перемотку. Используйте панель плеера."
+  },
+  "noReadableSubtitles": {
+    "message": "У этого видео нет читаемых субтитров."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Для этого видео пока не найдены субтитры."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Субтитры не воспроизводятся"
+  },
+  "noSubtitlesShowing": {
+    "message": "Субтитры не отображаются."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Субтитры пока не отображаются."
+  },
+  "noTracksFound": {
+    "message": "Дорожки не найдены"
+  },
+  "none": {
+    "message": "Нет"
+  },
+  "notNow": {
+    "message": "Не сейчас"
+  },
+  "openScene": {
+    "message": "Открыть сцену"
+  },
+  "openSettings": {
+    "message": "Открыть настройки"
+  },
+  "openSupportedSite": {
+    "message": "Откройте поддерживаемый сайт"
+  },
+  "openThisVideoToContinue": {
+    "message": "Откройте вкладку «Это видео», чтобы продолжить."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Другие значения и примеры"
+  },
+  "otherSites": {
+    "message": "Другие сайты"
+  },
+  "otherSitesNote": {
+    "message": "JIBO работает на каждом включённом вами сайте."
+  },
+  "packDownload": {
+    "message": "скачать"
+  },
+  "packDownloading": {
+    "message": "загрузка"
+  },
+  "packReady": {
+    "message": "готово"
+  },
+  "packUnavailable": {
+    "message": "недоступно"
+  },
+  "pauseAfterEachLine": {
+    "message": "Пауза после каждой реплики"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Нажмите клавишу воспроизведения плеера, чтобы продолжить."
+  },
+  "pickLearningHint": {
+    "message": "Выберите язык, который изучаете."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · перевод браузер"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · перевод браузер остановлен"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · субтитры $2"
+  },
+  "popupNoPlayer": {
+    "message": "Запустите видео на Netflix, Prime Video, HBO Max, Disney+ или YouTube. Если вкладка была открыта до установки, обновите её."
+  },
+  "popupReloadTab": {
+    "message": "Обновите вкладку с видео и повторите попытку."
+  },
+  "popupYourLanguages": {
+    "message": "Ваши языки"
+  },
+  "preparingAi": {
+    "message": "Подготовка ИИ браузер…"
+  },
+  "preparingTranslation": {
+    "message": "Подготовка перевода браузер…"
+  },
+  "pressAKey": {
+    "message": "нажмите клавишу"
+  },
+  "pressKeyForAction": {
+    "message": "Нажмите клавишу для «$1»."
+  },
+  "quickChromeTranslation": {
+    "message": "Перевод браузер · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Удалить из «Моих слов»"
+  },
+  "rescan": {
+    "message": "Обновить поиск"
+  },
+  "resetDefaults": {
+    "message": "Сбросить"
+  },
+  "resetShortcuts": {
+    "message": "Сбросить клавиши"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Сохранить по умолчанию"
+  },
+  "saveToMyWords": {
+    "message": "Сохранить в «Мои слова»"
+  },
+  "savedClickToRemove": {
+    "message": "Сохранено. Нажмите, чтобы удалить."
+  },
+  "savedOnDate": {
+    "message": "Сохранено $1"
+  },
+  "setUpLingo": {
+    "message": "Настроить JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Автопауза после каждой реплики"
+  },
+  "shortcutFirst": {
+    "message": "Показать, размыть или скрыть строку 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Используйте букву, цифру или знак препинания без модификаторов."
+  },
+  "shortcutMovedFrom": {
+    "message": "Клавиша $1 перенесена с «$2», теперь это действие отключено."
+  },
+  "shortcutNext": {
+    "message": "Следующая реплика"
+  },
+  "shortcutPrevious": {
+    "message": "Предыдущая реплика"
+  },
+  "shortcutRepeat": {
+    "message": "Повторить реплику"
+  },
+  "shortcutSecond": {
+    "message": "Показать, размыть или скрыть строку 2"
+  },
+  "shortcutToggle": {
+    "message": "Включить или выключить JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Показать или скрыть транскрипт"
+  },
+  "shortcutsHint": {
+    "message": "Выберите действие и нажмите новую клавишу. Backspace отключает сочетание. Клавиши заменяют стандартные в плеере."
+  },
+  "shortcutsResetDone": {
+    "message": "Клавиши сброшены."
+  },
+  "startVideoThenRescan": {
+    "message": "Запустите видео и повторите поиск субтитров."
+  },
+  "stateOffSite": {
+    "message": "Выкл. · $1"
+  },
+  "stateOnSite": {
+    "message": "Вкл. · $1"
+  },
+  "subtitlePreview": {
+    "message": "Предпросмотр субтитров"
+  },
+  "subtitleSettings": {
+    "message": "Настройки субтитров"
+  },
+  "swapLines": {
+    "message": "Поменять строки местами"
+  },
+  "tabAppearance": {
+    "message": "Вид"
+  },
+  "tabGeneral": {
+    "message": "Общие"
+  },
+  "tabShortcuts": {
+    "message": "Клавиши"
+  },
+  "tabThisVideo": {
+    "message": "Это видео"
+  },
+  "titleHasNoSubtitles": {
+    "message": "У этого видео нет субтитров ($1)."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Нет субтитров ($1). браузер может перевести их локально."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Нет субтитров ($1), и браузер не может перевести на этот язык."
+  },
+  "toastChooseLanguages": {
+    "message": "Выберите языки для показа в JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "Строка $1: размыта"
+  },
+  "toastLineHidden": {
+    "message": "Строка $1: скрыта"
+  },
+  "toastLineShown": {
+    "message": "Строка $1: показана"
+  },
+  "transcript": {
+    "message": "Транскрипт"
+  },
+  "transcriptEmpty": {
+    "message": "Включите JIBO, чтобы видеть реплики этого видео."
+  },
+  "translateAction": {
+    "message": "Перевести"
+  },
+  "translateFrom": {
+    "message": "Язык оригинала"
+  },
+  "translateInto": {
+    "message": "Перевести на"
+  },
+  "translateTo": {
+    "message": "Перевести на $1"
+  },
+  "translateToUnavailable": {
+    "message": "Перевод на $1 · недоступно"
+  },
+  "translateWithChrome": {
+    "message": "Перевести через браузер…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Перевод дорожки субтитров…"
+  },
+  "translatorDownloadHint": {
+    "message": "При первом использовании пары языков браузер может скачать языковой пакет."
+  },
+  "translatorNoTarget": {
+    "message": "У браузер нет доступного перевода для этого языка на устройстве."
+  },
+  "translatorUnavailable": {
+    "message": "Встроенный переводчик браузер здесь недоступен. Нужен браузер или новее для ПК."
+  },
+  "tryAgain": {
+    "message": "Повторить"
+  },
+  "turnLingoOff": {
+    "message": "Выключить JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Включить JIBO"
+  },
+  "turnOn": {
+    "message": "Включить"
+  },
+  "turnOnFor": {
+    "message": "Включить для"
+  },
+  "turnOnForSite": {
+    "message": "Включить для $1"
+  },
+  "turnOnLingo": {
+    "message": "Включить JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Язык не указан"
+  },
+  "useDefaults": {
+    "message": "По умолчанию"
+  },
+  "useProviderTracks": {
+    "message": "Дорожки сайта"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Размыть"
+  },
+  "visHide": {
+    "message": "Скрыть"
+  },
+  "visShow": {
+    "message": "Показать"
+  },
+  "waitingForTracks": {
+    "message": "Ожидание дорожек…"
+  },
+  "weightBold": {
+    "message": "Жирный"
+  },
+  "weightRegular": {
+    "message": "Обычный"
+  },
+  "weightSemibold": {
+    "message": "Полужирный"
+  },
+  "welcomeBody": {
+    "message": "Выберите изучаемый и родной языки. JIBO покажет обе строки на $1 и других поддерживаемых сайтах."
+  },
+  "welcomeHeading": {
+    "message": "Два языка субтитров сразу"
+  },
+  "wordCard": {
+    "message": "Карточка слова"
+  },
+  "wordCardAiNotice": {
+    "message": "Создано локальным ИИ браузер. Возможны ошибки."
+  },
+  "wordCardTextSize": {
+    "message": "Размер текста"
+  },
+  "wordCards": {
+    "message": "Карточки слов"
+  },
+  "wordCardsHint": {
+    "message": "Поставьте на паузу и наведите курсор на слово в строке 1."
+  },
+  "wordCountMany": {
+    "message": "Слов: $1"
+  },
+  "wordCountOne": {
+    "message": "1 слово"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "При первом открытии карточки браузер загрузит нужные данные."
+  },
+  "wordsEmpty": {
+    "message": "Сохранённых слов пока нет. Поставьте видео на паузу, наведите на слово в строке 1 и нажмите ☆ на карточке."
+  },
+  "wordsLanguageAria": {
+    "message": "Язык"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Недоступно для $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Мои слова · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Поиск по сохранённым словам"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Поиск слов, значений и предложений"
+  },
+  "wordsSupportedHint": {
+    "message": "Работает, когда строка 1 — $1."
+  },
+  "wordsUntranslatable": {
+    "message": "браузер не может переводить карточки на $1 на этом устройстве."
+  },
+  "writingExamples": {
+    "message": "Подбор примеров…"
+  },
+  "yourNote": {
+    "message": "Ваша заметка"
+  }
+}

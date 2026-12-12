@@ -1,0 +1,360 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		100000010000000000000001 /* JIBOApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000001 /* JIBOApp.swift */; };
+		100000010000000000000002 /* LanguageNormalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000002 /* LanguageNormalizer.swift */; };
+		100000010000000000000003 /* DynamicSchemaBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000003 /* DynamicSchemaBuilder.swift */; };
+		100000010000000000000004 /* AIBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000004 /* AIBridge.swift */; };
+		100000010000000000000005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000005 /* Assets.xcassets */; };
+		100000010000000000000006 /* JIBOExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 300000010000000000000002 /* JIBOExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+
+		100000020000000000000001 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000006 /* SafariWebExtensionHandler.swift */; };
+		100000020000000000000002 /* LanguageNormalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000002 /* LanguageNormalizer.swift */; };
+		100000020000000000000003 /* DynamicSchemaBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000003 /* DynamicSchemaBuilder.swift */; };
+		100000020000000000000004 /* AIBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000004 /* AIBridge.swift */; };
+		100000020000000000000005 /* dist-safari in Resources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000007 /* dist-safari */; };
+
+		100000030000000000000001 /* JIBOApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000001 /* JIBOApp.swift */; };
+		100000030000000000000002 /* LanguageNormalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000002 /* LanguageNormalizer.swift */; };
+		100000030000000000000003 /* DynamicSchemaBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000003 /* DynamicSchemaBuilder.swift */; };
+		100000030000000000000004 /* AIBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000004 /* AIBridge.swift */; };
+		100000030000000000000005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000005 /* Assets.xcassets */; };
+		100000030000000000000006 /* JIBOExtension-iPadOS.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 300000010000000000000004 /* JIBOExtension-iPadOS.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+
+		100000040000000000000001 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000006 /* SafariWebExtensionHandler.swift */; };
+		100000040000000000000002 /* LanguageNormalizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000002 /* LanguageNormalizer.swift */; };
+		100000040000000000000003 /* DynamicSchemaBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000003 /* DynamicSchemaBuilder.swift */; };
+		100000040000000000000004 /* AIBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000004 /* AIBridge.swift */; };
+		100000040000000000000005 /* dist-safari in Resources */ = {isa = PBXBuildFile; fileRef = 200000010000000000000007 /* dist-safari */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		400000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 900000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 500000010000000000000002;
+			remoteInfo = "JIBOExtension (macOS)";
+		};
+		400000010000000000000002 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 900000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 500000010000000000000004;
+			remoteInfo = "JIBOExtension (iPadOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		600000010000000000000001 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				100000010000000000000006 /* JIBOExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		600000010000000000000002 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				100000030000000000000006 /* JIBOExtension-iPadOS.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		200000010000000000000001 /* JIBOApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/JIBOApp.swift; sourceTree = "<group>"; };
+		200000010000000000000002 /* LanguageNormalizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/LanguageNormalizer.swift; sourceTree = "<group>"; };
+		200000010000000000000003 /* DynamicSchemaBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/DynamicSchemaBuilder.swift; sourceTree = "<group>"; };
+		200000010000000000000004 /* AIBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/AIBridge.swift; sourceTree = "<group>"; };
+		200000010000000000000005 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Assets.xcassets; sourceTree = "<group>"; };
+		200000010000000000000006 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extension/SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		200000010000000000000007 /* dist-safari */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "dist-safari"; path = "../dist-safari"; sourceTree = "<group>"; };
+
+		300000010000000000000001 /* JIBO.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JIBO.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		300000010000000000000002 /* JIBOExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = JIBOExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		300000010000000000000003 /* JIBO-iPadOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "JIBO-iPadOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		300000010000000000000004 /* JIBOExtension-iPadOS.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "JIBOExtension-iPadOS.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		700000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				200000010000000000000001 /* JIBOApp.swift */,
+				200000010000000000000002 /* LanguageNormalizer.swift */,
+				200000010000000000000003 /* DynamicSchemaBuilder.swift */,
+				200000010000000000000004 /* AIBridge.swift */,
+				200000010000000000000005 /* Assets.xcassets */,
+				200000010000000000000006 /* SafariWebExtensionHandler.swift */,
+				200000010000000000000007 /* dist-safari */,
+				700000010000000000000002 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		700000010000000000000002 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				300000010000000000000001 /* JIBO.app */,
+				300000010000000000000002 /* JIBOExtension.appex */,
+				300000010000000000000003 /* JIBO-iPadOS.app */,
+				300000010000000000000004 /* JIBOExtension-iPadOS.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		500000010000000000000001 /* JIBO (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 800000010000000000000002;
+			buildPhases = (
+				710000010000000000000001 /* Sources */,
+				720000010000000000000001 /* Resources */,
+				600000010000000000000001 /* Embed Foundation Extensions */,
+			);
+			dependencies = (
+				730000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = "JIBO (macOS)";
+			productName = JIBO;
+			productReference = 300000010000000000000001 /* JIBO.app */;
+			productType = "com.apple.product-type.application";
+		};
+		500000010000000000000002 /* JIBOExtension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 800000010000000000000003;
+			buildPhases = (
+				710000010000000000000002 /* Sources */,
+				720000010000000000000002 /* Resources */,
+			);
+			name = "JIBOExtension (macOS)";
+			productName = JIBOExtension;
+			productReference = 300000010000000000000002 /* JIBOExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		500000010000000000000003 /* JIBO (iPadOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 800000010000000000000004;
+			buildPhases = (
+				710000010000000000000003 /* Sources */,
+				720000010000000000000003 /* Resources */,
+				600000010000000000000002 /* Embed Foundation Extensions */,
+			);
+			dependencies = (
+				730000010000000000000002 /* PBXTargetDependency */,
+			);
+			name = "JIBO (iPadOS)";
+			productName = JIBO;
+			productReference = 300000010000000000000003 /* JIBO-iPadOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		500000010000000000000004 /* JIBOExtension (iPadOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 800000010000000000000005;
+			buildPhases = (
+				710000010000000000000004 /* Sources */,
+				720000010000000000000004 /* Resources */,
+			);
+			name = "JIBOExtension (iPadOS)";
+			productName = JIBOExtension;
+			productReference = 300000010000000000000004 /* JIBOExtension-iPadOS.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		900000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+			};
+			buildConfigurationList = 800000010000000000000001;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = 700000010000000000000001;
+			productRefGroup = 700000010000000000000002 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				500000010000000000000001 /* JIBO (macOS) */,
+				500000010000000000000002 /* JIBOExtension (macOS) */,
+				500000010000000000000003 /* JIBO (iPadOS) */,
+				500000010000000000000004 /* JIBOExtension (iPadOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		720000010000000000000001 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (100000010000000000000005, ); runOnlyForDeploymentPostprocessing = 0; };
+		720000010000000000000002 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (100000020000000000000005, ); runOnlyForDeploymentPostprocessing = 0; };
+		720000010000000000000003 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (100000030000000000000005, ); runOnlyForDeploymentPostprocessing = 0; };
+		720000010000000000000004 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (100000040000000000000005, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		710000010000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (100000010000000000000001, 100000010000000000000002, 100000010000000000000003, 100000010000000000000004, ); runOnlyForDeploymentPostprocessing = 0; };
+		710000010000000000000002 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (100000020000000000000001, 100000020000000000000002, 100000020000000000000003, 100000020000000000000004, ); runOnlyForDeploymentPostprocessing = 0; };
+		710000010000000000000003 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (100000030000000000000001, 100000030000000000000002, 100000030000000000000003, 100000030000000000000004, ); runOnlyForDeploymentPostprocessing = 0; };
+		710000010000000000000004 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (100000040000000000000001, 100000040000000000000002, 100000040000000000000003, 100000040000000000000004, ); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		730000010000000000000001 = {isa = PBXTargetDependency; target = 500000010000000000000002; targetProxy = 400000010000000000000001; };
+		730000010000000000000002 = {isa = PBXTargetDependency; target = 500000010000000000000004; targetProxy = 400000010000000000000002; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		810000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		810000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				MARKETING_VERSION = 1.0.0;
+				CURRENT_PROJECT_VERSION = 1;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		810000020000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = App/JIBO.entitlements;
+				INFOPLIST_FILE = "App/Info-macOS.plist";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.jibo.safari;
+				PRODUCT_NAME = JIBO;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		810000020000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = App/JIBO.entitlements;
+				INFOPLIST_FILE = "App/Info-macOS.plist";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.jibo.safari;
+				PRODUCT_NAME = JIBO;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		810000030000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extension/JIBOExtension.entitlements;
+				INFOPLIST_FILE = "Extension/Info-macOS.plist";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.jibo.safari.extension;
+				PRODUCT_NAME = JIBOExtension;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		810000030000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extension/JIBOExtension.entitlements;
+				INFOPLIST_FILE = "Extension/Info-macOS.plist";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.jibo.safari.extension;
+				PRODUCT_NAME = JIBOExtension;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		810000040000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = App/JIBO.entitlements;
+				INFOPLIST_FILE = "App/Info-iOS.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.jibo.safari;
+				PRODUCT_NAME = JIBO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		810000040000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = App/JIBO.entitlements;
+				INFOPLIST_FILE = "App/Info-iOS.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.jibo.safari;
+				PRODUCT_NAME = JIBO;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		810000050000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extension/JIBOExtension.entitlements;
+				INFOPLIST_FILE = "Extension/Info-iOS.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.jibo.safari.extension;
+				PRODUCT_NAME = JIBOExtension;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		810000050000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Extension/JIBOExtension.entitlements;
+				INFOPLIST_FILE = "Extension/Info-iOS.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.jibo.safari.extension;
+				PRODUCT_NAME = JIBOExtension;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		800000010000000000000001 = {isa = XCConfigurationList; buildConfigurations = (810000010000000000000001, 810000010000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		800000010000000000000002 = {isa = XCConfigurationList; buildConfigurations = (810000020000000000000001, 810000020000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		800000010000000000000003 = {isa = XCConfigurationList; buildConfigurations = (810000030000000000000001, 810000030000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		800000010000000000000004 = {isa = XCConfigurationList; buildConfigurations = (810000040000000000000001, 810000040000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		800000010000000000000005 = {isa = XCConfigurationList; buildConfigurations = (810000050000000000000001, 810000050000000000000002); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 900000010000000000000001 /* Project object */;
+}

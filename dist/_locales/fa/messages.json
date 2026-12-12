@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "همه زبان‌ها"
+  },
+  "allSettings": {
+    "message": "همه تنظیمات"
+  },
+  "alsoMeans": {
+    "message": "هم‌چنین به معنی"
+  },
+  "appearanceBackdrop": {
+    "message": "تاری پس‌زمینه"
+  },
+  "appearanceEdge": {
+    "message": "حاشیه متن"
+  },
+  "appearanceFirstColor": {
+    "message": "رنگ خط اول"
+  },
+  "appearanceFirstSize": {
+    "message": "اندازه خط اول"
+  },
+  "appearanceFont": {
+    "message": "فونت"
+  },
+  "appearanceGap": {
+    "message": "فاصله بین خطوط"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "خط اول"
+  },
+  "appearanceGroupPlacement": {
+    "message": "جایگاه و کنتراست"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "خط دوم"
+  },
+  "appearanceGroupTypography": {
+    "message": "تایپوگرافی"
+  },
+  "appearanceOffset": {
+    "message": "فاصله از پایین"
+  },
+  "appearanceResetDone": {
+    "message": "ظاهر به پیش‌فرض بازگشت."
+  },
+  "appearanceSecondColor": {
+    "message": "رنگ خط دوم"
+  },
+  "appearanceSecondSize": {
+    "message": "اندازه خط دوم"
+  },
+  "appearanceWeight": {
+    "message": "ضخامت فونت"
+  },
+  "applyFont": {
+    "message": "اعمال"
+  },
+  "applyToThisVideo": {
+    "message": "اعمال روی این ویدیو"
+  },
+  "autoPauseOff": {
+    "message": "مکث خودکار خاموش"
+  },
+  "autoPauseOn": {
+    "message": "مکث خودکار روشن"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "مرور فونت‌های نصب‌شده"
+  },
+  "cardDownloadPrompt": {
+    "message": "کارت‌های واژه توسط هوش مصنوعی مرورگر روی این رایانه نوشته می‌شوند. به یک بار بارگیری نیاز دارد."
+  },
+  "cardNoteMissing": {
+    "message": "کارت‌های واژه به مرورگر یا جدیدتر روی رایانه نیاز دارند."
+  },
+  "cardNoteUnavailable": {
+    "message": "هوش مصنوعی داخلی مرورگر اینجا اجرا نمی‌شود. حدود ۲۲ گیگابایت فضای خالی و کارت گرافیک جدید یا ۱۶ گیگابایت حافظه نیاز دارد."
+  },
+  "cardNoteUnsupported": {
+    "message": "کارت‌های واژه برای این زبان در دسترس نیستند."
+  },
+  "cardUntranslatable": {
+    "message": "مرورگر نمی‌تواند کارت‌ها را در این دستگاه به $1 ترجمه کند. زبان دیگری در بخش عمومی برگزینید."
+  },
+  "checkingLanguagePacks": {
+    "message": "در حال بررسی بسته‌های زبان در این دستگاه…"
+  },
+  "chooseLanguage": {
+    "message": "یک زبان برگزینید"
+  },
+  "chooseLanguages": {
+    "message": "انتخاب زبان‌ها"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "زبان‌های خود را در تنظیمات برگزینید."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "انتخاب زیرنویس برای این ویدیو"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "وقتی عنوانی زیرنویس ندارد، مرورگر خط ۲ را روی این دستگاه ترجمه می‌کند."
+  },
+  "closeSettings": {
+    "message": "بستن تنظیمات"
+  },
+  "closeTranscript": {
+    "message": "بستن رونوشت"
+  },
+  "closeWordCard": {
+    "message": "بستن کارت واژه"
+  },
+  "colExamples": {
+    "message": "مثال‌ها"
+  },
+  "colForm": {
+    "message": "شکل"
+  },
+  "colLanguage": {
+    "message": "زبان"
+  },
+  "colLink": {
+    "message": "پیوند"
+  },
+  "colMeaning": {
+    "message": "معنی"
+  },
+  "colMyNote": {
+    "message": "یادداشت من"
+  },
+  "colOtherMeanings": {
+    "message": "سایر معانی"
+  },
+  "colPartOfSpeech": {
+    "message": "نقش دستوری"
+  },
+  "colReading": {
+    "message": "خوانش"
+  },
+  "colSaved": {
+    "message": "ذخیره‌شده"
+  },
+  "colSentence": {
+    "message": "جمله"
+  },
+  "colSentenceTranslation": {
+    "message": "ترجمه جمله"
+  },
+  "colSource": {
+    "message": "منبع"
+  },
+  "colUsage": {
+    "message": "کاربرد"
+  },
+  "colWord": {
+    "message": "واژه"
+  },
+  "confirmDeleteAll": {
+    "message": "همه $1 واژه ذخیره‌شده حذف شوند؟ این کار قابل بازگشت نیست."
+  },
+  "customSelectionNote": {
+    "message": "این ویدیو از انتخاب سفارشی استفاده می‌کند و این زبان‌ها را نادیده می‌گیرد."
+  },
+  "defaultLanguages": {
+    "message": "زبان‌های پیش‌فرض"
+  },
+  "defaultLanguagesSaved": {
+    "message": "زبان‌های پیش‌فرض ذخیره شدند."
+  },
+  "deleteAll": {
+    "message": "حذف همه"
+  },
+  "deleteWord": {
+    "message": "حذف"
+  },
+  "deleteWordAria": {
+    "message": "حذف $1"
+  },
+  "deletedWords": {
+    "message": "$1 واژه حذف شد."
+  },
+  "dismiss": {
+    "message": "بستن"
+  },
+  "done": {
+    "message": "انجام شد"
+  },
+  "download": {
+    "message": "بارگیری"
+  },
+  "downloadingAiModel": {
+    "message": "بارگیری مدل هوش مصنوعی مرورگر · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "بارگیری بسته زبان · $1%"
+  },
+  "edgeOutline": {
+    "message": "دورخط"
+  },
+  "edgeShadow": {
+    "message": "سایه"
+  },
+  "errAppearanceStorage": {
+    "message": "مرورگر نتوانست ظاهر زیرنویس را ذخیره یا بارگذاری کند."
+  },
+  "errDeleteAll": {
+    "message": "مرورگر نتوانست واژه‌ها را حذف کند."
+  },
+  "errDeleteWord": {
+    "message": "مرورگر نتوانست این واژه را حذف کند."
+  },
+  "errDownloadAiModel": {
+    "message": "مرورگر نتوانست مدل هوش مصنوعی را بارگیری کند. اتصال و فضای خالی را بررسی کنید."
+  },
+  "errLoadGoogleFont": {
+    "message": "بارگذاری فونت Google «$1» ممکن نشد. املای آن را بررسی کنید."
+  },
+  "errLoadSubtitles": {
+    "message": "بارگذاری این زیرنویس‌ها ناموفق بود. دوباره اسکن و تلاش کنید."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "مرورگر نتوانست فونت‌های نصب‌شده را فهرست کند. نام فونت را بالا وارد کنید."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "مرورگر نتوانست زبان‌های پیش‌فرض شما را ذخیره کند."
+  },
+  "errSaveNote": {
+    "message": "مرورگر نتوانست این یادداشت را ذخیره کند."
+  },
+  "errSaveSetting": {
+    "message": "مرورگر نتوانست این تنظیم را ذخیره کند."
+  },
+  "errSaveShortcut": {
+    "message": "مرورگر نتوانست میانبر را ذخیره کند."
+  },
+  "errSaveWord": {
+    "message": "مرورگر نتوانست این واژه را ذخیره کند."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "سند زیرنویس بیش از حد بزرگ است."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "این سرور زیرنویس به دسترسی از طریق پخش‌کننده نیاز دارد."
+  },
+  "errSubtitleServerStatus": {
+    "message": "سرور زیرنویس کد $1 را برگرداند."
+  },
+  "errWriteCard": {
+    "message": "مرورگر نتوانست این کارت را بنویسد."
+  },
+  "examples": {
+    "message": "مثال‌ها"
+  },
+  "exportAnki": {
+    "message": "خروجی برای Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "خروجی CSV"
+  },
+  "exportedMany": {
+    "message": "$1 واژه خروجی گرفته شد."
+  },
+  "exportedOne": {
+    "message": "۱ واژه خروجی گرفته شد."
+  },
+  "extActionTitle": {
+    "message": "JIBO: روشن کنید و زبان‌های خود را برگزینید"
+  },
+  "extDescription": {
+    "message": "یادگیری زبان در Netflix، YouTube، Prime، Disney+ و HBO Max با زیرنویس دوزبانه، کارت واژه، Anki و فونت دلخواه."
+  },
+  "extName": {
+    "message": "JIBO · زیرنویس دوزبانه"
+  },
+  "fontDefault": {
+    "message": "پیش‌فرض"
+  },
+  "fontGoogle": {
+    "message": "فونت Google…"
+  },
+  "fontLocal": {
+    "message": "فونت محلی…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "سیستم"
+  },
+  "googleFontLabel": {
+    "message": "نام فونت Google"
+  },
+  "googleFontPlaceholder": {
+    "message": "مثلاً Huninn, Vazirmatn, Inter"
+  },
+  "keyOff": {
+    "message": "خاموش"
+  },
+  "keyboardShortcuts": {
+    "message": "میانبرهای صفحه‌کلید"
+  },
+  "keyboardShortcutsHint": {
+    "message": "همه میانبرها را خاموش کنید و کلیدهای تعیین‌شده را نگه دارید."
+  },
+  "keysWhileTitlePlays": {
+    "message": "کلیدها هنگام پخش"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · ترجمه‌شده"
+  },
+  "learningLanguage": {
+    "message": "زبان در حال یادگیری"
+  },
+  "learningLanguageLine1": {
+    "message": "زبان یادگیری · خط ۱"
+  },
+  "line1": {
+    "message": "خط ۱"
+  },
+  "line2": {
+    "message": "خط ۲"
+  },
+  "lineVisibility": {
+    "message": "نمایش خطوط"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO در $1 خاموش است"
+  },
+  "lingoIsOn": {
+    "message": "JIBO روشن است"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO روشن است. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO خاموش"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO خاموش · برای روشن کردن $1 را بزنید"
+  },
+  "lingoOn": {
+    "message": "JIBO روشن"
+  },
+  "lingoOnSite": {
+    "message": "JIBO در $1"
+  },
+  "lingoOptions": {
+    "message": "گزینه‌های JIBO"
+  },
+  "lingoSettings": {
+    "message": "تنظیمات JIBO"
+  },
+  "loadedFont": {
+    "message": "$1 بارگذاری شد."
+  },
+  "loadingFont": {
+    "message": "در حال بارگذاری فونت $1…"
+  },
+  "loadingSubtitles": {
+    "message": "در حال بارگذاری زیرنویس‌ها…"
+  },
+  "localFontLabel": {
+    "message": "نام فونت نصب‌شده"
+  },
+  "localFontPlaceholder": {
+    "message": "مثلاً Arial, Tahoma, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "$1 فونت نصب‌شده پیدا شد."
+  },
+  "lookingUp": {
+    "message": "در حال جستجو…"
+  },
+  "modeCustomTab": {
+    "message": "سفارشی، حفظ‌شده از همین زبانه"
+  },
+  "modeCustomThisVideo": {
+    "message": "سفارشی برای این ویدیو"
+  },
+  "modeFollowingDefaults": {
+    "message": "مطابق پیش‌فرض"
+  },
+  "moreSettings": {
+    "message": "تنظیمات بیشتر"
+  },
+  "myWords": {
+    "message": "واژه‌های من"
+  },
+  "nativeLanguage": {
+    "message": "زبان مادری"
+  },
+  "nativeLanguageLine2": {
+    "message": "زبان مادری · خط ۲"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix جابه‌جایی را نپذیرفت. از کنترل‌های پخش‌کننده استفاده کنید."
+  },
+  "noReadableSubtitles": {
+    "message": "این ویدیو زیرنویس خوانا ندارد."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "هنوز زیرنویسی برای این عنوان پیدا نشده است."
+  },
+  "noSubtitlesPlaying": {
+    "message": "زیرنویسی در حال پخش نیست"
+  },
+  "noSubtitlesShowing": {
+    "message": "هیچ زیرنویسی نمایش داده نمی‌شود."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "هنوز زیرنویسی نمایش داده نمی‌شود."
+  },
+  "noTracksFound": {
+    "message": "مسیری پیدا نشد"
+  },
+  "none": {
+    "message": "هیچ‌کدام"
+  },
+  "notNow": {
+    "message": "فعلاً نه"
+  },
+  "openScene": {
+    "message": "باز کردن صحنه"
+  },
+  "openSettings": {
+    "message": "باز کردن تنظیمات"
+  },
+  "openSupportedSite": {
+    "message": "باز کردن سایت پشتیبانی‌شده"
+  },
+  "openThisVideoToContinue": {
+    "message": "برای ادامه، این ویدیو را باز کنید."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "سایر معانی و مثال‌ها"
+  },
+  "otherSites": {
+    "message": "سایر سایت‌ها"
+  },
+  "otherSitesNote": {
+    "message": "JIBO در هر سایتی که روشن کنید کار می‌کند."
+  },
+  "packDownload": {
+    "message": "بارگیری"
+  },
+  "packDownloading": {
+    "message": "در حال بارگیری"
+  },
+  "packReady": {
+    "message": "آماده"
+  },
+  "packUnavailable": {
+    "message": "در دسترس نیست"
+  },
+  "pauseAfterEachLine": {
+    "message": "مکث پس از هر خط"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "برای ادامه کلید پخش را بزنید."
+  },
+  "pickLearningHint": {
+    "message": "زبانی را که یاد می‌گیرید برگزینید."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · ترجمه مرورگر"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · ترجمه مرورگر متوقف شد"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · زیرنویس $2"
+  },
+  "popupNoPlayer": {
+    "message": "عنوانی را در Netflix، Prime Video، HBO Max، Disney+ یا YouTube پخش کنید. اگر زبانه هنگام نصب باز بود، ابتدا آن را بازخوانی کنید."
+  },
+  "popupReloadTab": {
+    "message": "زبانه پخش را بازخوانی کرده و دوباره تلاش کنید."
+  },
+  "popupYourLanguages": {
+    "message": "زبان‌های شما"
+  },
+  "preparingAi": {
+    "message": "در حال آماده‌سازی هوش مصنوعی مرورگر…"
+  },
+  "preparingTranslation": {
+    "message": "در حال آماده‌سازی ترجمه مرورگر…"
+  },
+  "pressAKey": {
+    "message": "یک کلید بزنید"
+  },
+  "pressKeyForAction": {
+    "message": "یک کلید برای $1 بزنید."
+  },
+  "quickChromeTranslation": {
+    "message": "ترجمه مرورگر · $1"
+  },
+  "removeFromMyWords": {
+    "message": "حذف از واژه‌های من"
+  },
+  "rescan": {
+    "message": "اسکن دوباره"
+  },
+  "resetDefaults": {
+    "message": "بازنشانی پیش‌فرض"
+  },
+  "resetShortcuts": {
+    "message": "بازنشانی میانبرها"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "ذخیره زبان‌ها به‌عنوان پیش‌فرض"
+  },
+  "saveToMyWords": {
+    "message": "ذخیره در واژه‌های من"
+  },
+  "savedClickToRemove": {
+    "message": "ذخیره شد. برای حذف کلیک کنید."
+  },
+  "savedOnDate": {
+    "message": "ذخیره در $1"
+  },
+  "setUpLingo": {
+    "message": "راه‌اندازی JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "مکث خودکار پس از هر خط"
+  },
+  "shortcutFirst": {
+    "message": "نمایش، مات یا پنهان کردن خط ۱"
+  },
+  "shortcutInvalidKey": {
+    "message": "از یک حرف، عدد یا علامت نگارشی بدون کلیدهای ترکیبی استفاده کنید."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 از $2 منتقل شد و اکنون خاموش است."
+  },
+  "shortcutNext": {
+    "message": "خط بعدی"
+  },
+  "shortcutPrevious": {
+    "message": "خط قبلی"
+  },
+  "shortcutRepeat": {
+    "message": "تکرار خط"
+  },
+  "shortcutSecond": {
+    "message": "نمایش، مات یا پنهان کردن خط ۲"
+  },
+  "shortcutToggle": {
+    "message": "روشن یا خاموش کردن JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "نمایش یا پنهان کردن رونوشت"
+  },
+  "shortcutsHint": {
+    "message": "کلیدی را برگزینید و کلید جدیدی بزنید. Backspace میانبر را خاموش می‌کند. میانبرها جایگزین کلیدهای پخش‌کننده می‌شوند."
+  },
+  "shortcutsResetDone": {
+    "message": "میانبرها بازنشانی شدند."
+  },
+  "startVideoThenRescan": {
+    "message": "ویدیو را شروع کنید و سپس دوباره برای زیرنویس اسکن کنید."
+  },
+  "stateOffSite": {
+    "message": "خاموش · $1"
+  },
+  "stateOnSite": {
+    "message": "روشن · $1"
+  },
+  "subtitlePreview": {
+    "message": "پیش‌نمایش زیرنویس"
+  },
+  "subtitleSettings": {
+    "message": "تنظیمات زیرنویس"
+  },
+  "swapLines": {
+    "message": "جابه‌جایی خطوط"
+  },
+  "tabAppearance": {
+    "message": "ظاهر"
+  },
+  "tabGeneral": {
+    "message": "عمومی"
+  },
+  "tabShortcuts": {
+    "message": "میانبرها"
+  },
+  "tabThisVideo": {
+    "message": "این ویدیو"
+  },
+  "titleHasNoSubtitles": {
+    "message": "این عنوان زیرنویس $1 ندارد."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "این عنوان زیرنویس $1 ندارد. مرورگر می‌تواند آن‌ها را روی این دستگاه ترجمه کند."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "این عنوان زیرنویس $1 ندارد و مرورگر نمی‌تواند اینجا به آن ترجمه کند."
+  },
+  "toastChooseLanguages": {
+    "message": "زبان‌هایی را که JIBO باید نشان دهد برگزینید."
+  },
+  "toastLineBlurred": {
+    "message": "خط $1: مات"
+  },
+  "toastLineHidden": {
+    "message": "خط $1: پنهان"
+  },
+  "toastLineShown": {
+    "message": "خط $1: نمایان"
+  },
+  "transcript": {
+    "message": "رونوشت"
+  },
+  "transcriptEmpty": {
+    "message": "برای دیدن خطوط این عنوان، JIBO را روشن کنید."
+  },
+  "translateAction": {
+    "message": "ترجمه"
+  },
+  "translateFrom": {
+    "message": "ترجمه از"
+  },
+  "translateInto": {
+    "message": "ترجمه به"
+  },
+  "translateTo": {
+    "message": "ترجمه به $1"
+  },
+  "translateToUnavailable": {
+    "message": "ترجمه به $1 · در دسترس نیست"
+  },
+  "translateWithChrome": {
+    "message": "ترجمه با مرورگر…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "در حال ترجمه زیرنویس…"
+  },
+  "translatorDownloadHint": {
+    "message": "مرورگر ممکن است در اولین استفاده از یک جفت زبان، بسته زبان را بارگیری کند."
+  },
+  "translatorNoTarget": {
+    "message": "مرورگر زبان مقصدی برای این مبدأ روی این دستگاه ندارد."
+  },
+  "translatorUnavailable": {
+    "message": "مترجم داخلی مرورگر اینجا در دسترس نیست. از مرورگر یا جدیدتر روی رایانه استفاده کنید."
+  },
+  "tryAgain": {
+    "message": "تلاش دوباره"
+  },
+  "turnLingoOff": {
+    "message": "خاموش کردن JIBO"
+  },
+  "turnLingoOn": {
+    "message": "روشن کردن JIBO"
+  },
+  "turnOn": {
+    "message": "روشن کردن"
+  },
+  "turnOnFor": {
+    "message": "روشن کردن برای"
+  },
+  "turnOnForSite": {
+    "message": "روشن کردن برای $1"
+  },
+  "turnOnLingo": {
+    "message": "روشن کردن JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "زبان نامشخص"
+  },
+  "useDefaults": {
+    "message": "استفاده از پیش‌فرض"
+  },
+  "useProviderTracks": {
+    "message": "استفاده از زیرنویس ارائه‌دهنده"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "مات"
+  },
+  "visHide": {
+    "message": "پنهان"
+  },
+  "visShow": {
+    "message": "نمایش"
+  },
+  "waitingForTracks": {
+    "message": "در انتظار زیرنویس…"
+  },
+  "weightBold": {
+    "message": "ضخیم"
+  },
+  "weightRegular": {
+    "message": "معمولی"
+  },
+  "weightSemibold": {
+    "message": "نیمه‌ضخیم"
+  },
+  "welcomeBody": {
+    "message": "زبان در حال یادگیری و زبان خودتان را برگزینید. JIBO هر دو خط را در $1 و سایر سایت‌های پشتیبانی‌شده نمایش می‌دهد."
+  },
+  "welcomeHeading": {
+    "message": "دو زیرنویس هم‌زمان"
+  },
+  "wordCard": {
+    "message": "کارت واژه"
+  },
+  "wordCardAiNotice": {
+    "message": "نوشته‌شده توسط هوش مصنوعی روی دستگاه مرورگر. ممکن است خطا داشته باشد."
+  },
+  "wordCardTextSize": {
+    "message": "اندازهٔ متن"
+  },
+  "wordCards": {
+    "message": "کارت‌های واژه"
+  },
+  "wordCardsHint": {
+    "message": "مکث کنید و نشانگر را روی واژه‌ای در خط ۱ نگه دارید."
+  },
+  "wordCountMany": {
+    "message": "$1 واژه"
+  },
+  "wordCountOne": {
+    "message": "۱ واژه"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "مرورگر در اولین باز کردن کارت، موارد لازم را بارگیری می‌کند."
+  },
+  "wordsEmpty": {
+    "message": "هنوز واژه‌ای ذخیره نشده است. ویدیو را متوقف کنید، نشانگر را روی واژه‌ای در خط ۱ نگه دارید و ☆ را برگزینید."
+  },
+  "wordsLanguageAria": {
+    "message": "زبان"
+  },
+  "wordsNotAvailableFor": {
+    "message": "برای $1 در دسترس نیست. $2"
+  },
+  "wordsPageTitle": {
+    "message": "واژه‌های من · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "جستجو در واژه‌های ذخیره‌شده"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "جستجوی واژه‌ها، معانی و جملات"
+  },
+  "wordsSupportedHint": {
+    "message": "وقتی خط ۱ $1 باشد کار می‌کند."
+  },
+  "wordsUntranslatable": {
+    "message": "مرورگر نمی‌تواند کارت‌ها را روی این دستگاه به $1 ترجمه کند."
+  },
+  "writingExamples": {
+    "message": "در حال نوشتن مثال‌ها…"
+  },
+  "yourNote": {
+    "message": "یادداشت شما"
+  }
+}

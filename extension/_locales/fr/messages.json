@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Toutes les langues"
+  },
+  "allSettings": {
+    "message": "Tous les paramètres"
+  },
+  "alsoMeans": {
+    "message": "Signifie aussi"
+  },
+  "appearanceBackdrop": {
+    "message": "Opacité du fond"
+  },
+  "appearanceEdge": {
+    "message": "Contour du texte"
+  },
+  "appearanceFirstColor": {
+    "message": "Couleur ligne 1"
+  },
+  "appearanceFirstSize": {
+    "message": "Taille ligne 1"
+  },
+  "appearanceFont": {
+    "message": "Police"
+  },
+  "appearanceGap": {
+    "message": "Écart entre les lignes"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Première ligne"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Position et contraste"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Deuxième ligne"
+  },
+  "appearanceGroupTypography": {
+    "message": "Typographie"
+  },
+  "appearanceOffset": {
+    "message": "Distance du bas"
+  },
+  "appearanceResetDone": {
+    "message": "Apparence réinitialisée."
+  },
+  "appearanceSecondColor": {
+    "message": "Couleur ligne 2"
+  },
+  "appearanceSecondSize": {
+    "message": "Taille ligne 2"
+  },
+  "appearanceWeight": {
+    "message": "Graisse"
+  },
+  "applyFont": {
+    "message": "Appliquer"
+  },
+  "applyToThisVideo": {
+    "message": "Appliquer à cette vidéo"
+  },
+  "autoPauseOff": {
+    "message": "Pause auto désactivée"
+  },
+  "autoPauseOn": {
+    "message": "Pause auto activée"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Parcourir les polices"
+  },
+  "cardDownloadPrompt": {
+    "message": "Les fiches sont rédigées par l’IA de le navigateur sur cet ordinateur. Un téléchargement unique est requis."
+  },
+  "cardNoteMissing": {
+    "message": "Les fiches de mots nécessitent le navigateur ou version ultérieure sur ordinateur."
+  },
+  "cardNoteUnavailable": {
+    "message": "L’IA locale de le navigateur ne peut pas fonctionner ici. Elle requiert environ 22 Go d’espace libre et un GPU récent ou 16 Go de RAM."
+  },
+  "cardNoteUnsupported": {
+    "message": "Les fiches de mots ne sont pas disponibles pour cette langue."
+  },
+  "cardUntranslatable": {
+    "message": "le navigateur ne peut pas traduire les fiches en $1 sur cet appareil. Choisissez une autre langue dans Général."
+  },
+  "checkingLanguagePacks": {
+    "message": "Vérification des packs de langue…"
+  },
+  "chooseLanguage": {
+    "message": "Choisir une langue"
+  },
+  "chooseLanguages": {
+    "message": "Choisir les langues"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Choisissez vos langues dans les paramètres."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Choisir les sous-titres de cette vidéo"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "le navigateur traduit la ligne 2 sur cet appareil s’il n’y a pas de piste disponible."
+  },
+  "closeSettings": {
+    "message": "Fermer les paramètres"
+  },
+  "closeTranscript": {
+    "message": "Fermer la transcription"
+  },
+  "closeWordCard": {
+    "message": "Fermer la fiche"
+  },
+  "colExamples": {
+    "message": "Exemples"
+  },
+  "colForm": {
+    "message": "Forme"
+  },
+  "colLanguage": {
+    "message": "Langue"
+  },
+  "colLink": {
+    "message": "Lien"
+  },
+  "colMeaning": {
+    "message": "Sens"
+  },
+  "colMyNote": {
+    "message": "Ma note"
+  },
+  "colOtherMeanings": {
+    "message": "Autres sens"
+  },
+  "colPartOfSpeech": {
+    "message": "Catégorie"
+  },
+  "colReading": {
+    "message": "Lecture"
+  },
+  "colSaved": {
+    "message": "Enregistré"
+  },
+  "colSentence": {
+    "message": "Phrase"
+  },
+  "colSentenceTranslation": {
+    "message": "Traduction de la phrase"
+  },
+  "colSource": {
+    "message": "Source"
+  },
+  "colUsage": {
+    "message": "Usage"
+  },
+  "colWord": {
+    "message": "Mot"
+  },
+  "confirmDeleteAll": {
+    "message": "Supprimer les $1 mots enregistrés ? Cette action est irréversible."
+  },
+  "customSelectionNote": {
+    "message": "Cette vidéo utilise une sélection personnalisée et ignore ces langues."
+  },
+  "defaultLanguages": {
+    "message": "Langues par défaut"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Langues par défaut enregistrées."
+  },
+  "deleteAll": {
+    "message": "Tout supprimer"
+  },
+  "deleteWord": {
+    "message": "Supprimer"
+  },
+  "deleteWordAria": {
+    "message": "Supprimer $1"
+  },
+  "deletedWords": {
+    "message": "$1 mots supprimés."
+  },
+  "dismiss": {
+    "message": "Ignorer"
+  },
+  "done": {
+    "message": "Terminé"
+  },
+  "download": {
+    "message": "Télécharger"
+  },
+  "downloadingAiModel": {
+    "message": "Téléchargement du modèle IA de le navigateur · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Téléchargement du pack de langue · $1%"
+  },
+  "edgeOutline": {
+    "message": "Contour"
+  },
+  "edgeShadow": {
+    "message": "Ombre"
+  },
+  "errAppearanceStorage": {
+    "message": "le navigateur n’a pas pu enregistrer ou charger l’apparence."
+  },
+  "errDeleteAll": {
+    "message": "le navigateur n’a pas pu supprimer les mots."
+  },
+  "errDeleteWord": {
+    "message": "le navigateur n’a pas pu supprimer ce mot."
+  },
+  "errDownloadAiModel": {
+    "message": "Échec du téléchargement du modèle IA. Vérifiez votre connexion et l’espace disque."
+  },
+  "errLoadGoogleFont": {
+    "message": "Impossible de charger la Google Font « $1 ». Vérifiez l’orthographe."
+  },
+  "errLoadSubtitles": {
+    "message": "Impossible de charger ces sous-titres. Relancez l’analyse."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Le navigateur n’a pas pu lister les polices installées ici. Saisissez un nom ci-dessus."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "le navigateur n’a pas pu enregistrer vos langues par défaut."
+  },
+  "errSaveNote": {
+    "message": "le navigateur n’a pas pu enregistrer cette note."
+  },
+  "errSaveSetting": {
+    "message": "le navigateur n’a pas pu enregistrer ce paramètre."
+  },
+  "errSaveShortcut": {
+    "message": "le navigateur n’a pas pu enregistrer ce raccourci."
+  },
+  "errSaveWord": {
+    "message": "le navigateur n’a pas pu enregistrer ce mot."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Le document de sous-titres est trop volumineux."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Ce serveur de sous-titres nécessite un accès via le lecteur."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Le serveur de sous-titres a renvoyé $1."
+  },
+  "errWriteCard": {
+    "message": "le navigateur n’a pas pu rédiger cette fiche."
+  },
+  "examples": {
+    "message": "Exemples"
+  },
+  "exportAnki": {
+    "message": "Exporter pour Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Exporter en CSV"
+  },
+  "exportedMany": {
+    "message": "$1 mots exportés."
+  },
+  "exportedOne": {
+    "message": "1 mot exporté."
+  },
+  "extActionTitle": {
+    "message": "JIBO : activer et choisir vos langues"
+  },
+  "extDescription": {
+    "message": "Apprenez sur Netflix, YouTube, Prime, Disney+ et HBO Max avec doubles sous-titres, fiches, export Anki et polices au choix."
+  },
+  "extName": {
+    "message": "JIBO · Sous-titres bilingues"
+  },
+  "fontDefault": {
+    "message": "Par défaut"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Police locale…"
+  },
+  "fontMono": {
+    "message": "Chasse fixe"
+  },
+  "fontSerif": {
+    "message": "Avec empattements"
+  },
+  "fontSystem": {
+    "message": "Système"
+  },
+  "googleFontLabel": {
+    "message": "Nom de la Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "ex. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Désactivé"
+  },
+  "keyboardShortcuts": {
+    "message": "Raccourcis clavier"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Désactive tous les raccourcis en conservant vos touches."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Touches pendant la lecture"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · traduit"
+  },
+  "learningLanguage": {
+    "message": "Langue apprise"
+  },
+  "learningLanguageLine1": {
+    "message": "Langue apprise · ligne 1"
+  },
+  "line1": {
+    "message": "Ligne 1"
+  },
+  "line2": {
+    "message": "Ligne 2"
+  },
+  "lineVisibility": {
+    "message": "Visibilité des lignes"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO est désactivé sur $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO est activé"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO est activé. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO désactivé"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO désactivé · appuyez sur $1 pour le réactiver"
+  },
+  "lingoOn": {
+    "message": "JIBO activé"
+  },
+  "lingoOnSite": {
+    "message": "JIBO sur $1"
+  },
+  "lingoOptions": {
+    "message": "Options de JIBO"
+  },
+  "lingoSettings": {
+    "message": "Paramètres de JIBO"
+  },
+  "loadedFont": {
+    "message": "$1 chargée."
+  },
+  "loadingFont": {
+    "message": "Chargement de la police $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Chargement des sous-titres…"
+  },
+  "localFontLabel": {
+    "message": "Nom de la police installée"
+  },
+  "localFontPlaceholder": {
+    "message": "ex. PingFang TC, Hiragino Sans, Arial"
+  },
+  "localFontsLoaded": {
+    "message": "$1 polices installées trouvées."
+  },
+  "lookingUp": {
+    "message": "Recherche…"
+  },
+  "modeCustomTab": {
+    "message": "Personnalisé, conservé pour cet onglet"
+  },
+  "modeCustomThisVideo": {
+    "message": "Personnalisé pour cette vidéo"
+  },
+  "modeFollowingDefaults": {
+    "message": "Selon les défauts"
+  },
+  "moreSettings": {
+    "message": "Plus de paramètres"
+  },
+  "myWords": {
+    "message": "Mes mots"
+  },
+  "nativeLanguage": {
+    "message": "Langue maternelle"
+  },
+  "nativeLanguageLine2": {
+    "message": "Langue maternelle · ligne 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix a refusé le saut. Utilisez les commandes du lecteur."
+  },
+  "noReadableSubtitles": {
+    "message": "Cette vidéo n’a aucun sous-titre lisible."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Aucun sous-titre trouvé pour ce titre."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Aucun sous-titre en lecture"
+  },
+  "noSubtitlesShowing": {
+    "message": "Aucun sous-titre affiché."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Aucun sous-titre affiché pour l’instant."
+  },
+  "noTracksFound": {
+    "message": "Aucune piste trouvée"
+  },
+  "none": {
+    "message": "Aucun"
+  },
+  "notNow": {
+    "message": "Pas maintenant"
+  },
+  "openScene": {
+    "message": "Ouvrir la scène"
+  },
+  "openSettings": {
+    "message": "Ouvrir les paramètres"
+  },
+  "openSupportedSite": {
+    "message": "Ouvrir un site compatible"
+  },
+  "openThisVideoToContinue": {
+    "message": "Ouvrez Cette vidéo pour continuer."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Autres sens et exemples"
+  },
+  "otherSites": {
+    "message": "Autres sites"
+  },
+  "otherSitesNote": {
+    "message": "JIBO fonctionne sur chaque site activé."
+  },
+  "packDownload": {
+    "message": "télécharger"
+  },
+  "packDownloading": {
+    "message": "téléchargement"
+  },
+  "packReady": {
+    "message": "prêt"
+  },
+  "packUnavailable": {
+    "message": "indisponible"
+  },
+  "pauseAfterEachLine": {
+    "message": "Pause après chaque ligne"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Appuyez sur lecture pour continuer."
+  },
+  "pickLearningHint": {
+    "message": "Choisissez la langue que vous apprenez."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · traduction locale"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · traduction locale arrêtée"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · sous-titres $2"
+  },
+  "popupNoPlayer": {
+    "message": "Lancez une vidéo sur Netflix, Prime Video, HBO Max, Disney+ ou YouTube. Si l’onglet était déjà ouvert, rechargez-le."
+  },
+  "popupReloadTab": {
+    "message": "Rechargez l’onglet vidéo, puis réessayez."
+  },
+  "popupYourLanguages": {
+    "message": "Vos langues"
+  },
+  "preparingAi": {
+    "message": "Préparation de l’IA de le navigateur…"
+  },
+  "preparingTranslation": {
+    "message": "Préparation de la traduction le navigateur…"
+  },
+  "pressAKey": {
+    "message": "appuyez sur une touche"
+  },
+  "pressKeyForAction": {
+    "message": "Appuyez sur une touche pour : $1."
+  },
+  "quickChromeTranslation": {
+    "message": "Traduction locale · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Retirer de Mes mots"
+  },
+  "rescan": {
+    "message": "Réanalyser"
+  },
+  "resetDefaults": {
+    "message": "Réinitialiser"
+  },
+  "resetShortcuts": {
+    "message": "Réinitialiser les raccourcis"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Enregistrer par défaut"
+  },
+  "saveToMyWords": {
+    "message": "Enregistrer dans Mes mots"
+  },
+  "savedClickToRemove": {
+    "message": "Enregistré. Cliquer pour retirer."
+  },
+  "savedOnDate": {
+    "message": "Enregistré le $1"
+  },
+  "setUpLingo": {
+    "message": "Configurer JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Pause auto après chaque ligne"
+  },
+  "shortcutFirst": {
+    "message": "Afficher, flouter ou masquer la ligne 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Utilisez une lettre, un chiffre ou une ponctuation sans modificateur."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 déplacé depuis $2, désormais désactivé."
+  },
+  "shortcutNext": {
+    "message": "Ligne suivante"
+  },
+  "shortcutPrevious": {
+    "message": "Ligne précédente"
+  },
+  "shortcutRepeat": {
+    "message": "Répéter la ligne"
+  },
+  "shortcutSecond": {
+    "message": "Afficher, flouter ou masquer la ligne 2"
+  },
+  "shortcutToggle": {
+    "message": "Activer ou désactiver JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Afficher ou masquer la transcription"
+  },
+  "shortcutsHint": {
+    "message": "Choisissez une touche, puis appuyez sur la nouvelle. Retour arrière désactive le raccourci. Les raccourcis remplacent ceux du lecteur."
+  },
+  "shortcutsResetDone": {
+    "message": "Raccourcis réinitialisés."
+  },
+  "startVideoThenRescan": {
+    "message": "Lancez la vidéo, puis réanalysez les sous-titres."
+  },
+  "stateOffSite": {
+    "message": "Inactif · $1"
+  },
+  "stateOnSite": {
+    "message": "Actif · $1"
+  },
+  "subtitlePreview": {
+    "message": "Aperçu des sous-titres"
+  },
+  "subtitleSettings": {
+    "message": "Paramètres des sous-titres"
+  },
+  "swapLines": {
+    "message": "Inverser les lignes"
+  },
+  "tabAppearance": {
+    "message": "Apparence"
+  },
+  "tabGeneral": {
+    "message": "Général"
+  },
+  "tabShortcuts": {
+    "message": "Raccourcis"
+  },
+  "tabThisVideo": {
+    "message": "Cette vidéo"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Ce titre n’a pas de sous-titres en $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Ce titre n’a pas de sous-titres en $1. le navigateur peut les traduire sur cet appareil."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Ce titre n’a pas de sous-titres en $1, et le navigateur ne peut pas traduire vers cette langue ici."
+  },
+  "toastChooseLanguages": {
+    "message": "Choisissez les langues à afficher dans JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "Ligne $1 : floutée"
+  },
+  "toastLineHidden": {
+    "message": "Ligne $1 : masquée"
+  },
+  "toastLineShown": {
+    "message": "Ligne $1 : affichée"
+  },
+  "transcript": {
+    "message": "Transcription"
+  },
+  "transcriptEmpty": {
+    "message": "Activez JIBO pour voir les répliques de ce titre."
+  },
+  "translateAction": {
+    "message": "Traduire"
+  },
+  "translateFrom": {
+    "message": "Traduire depuis"
+  },
+  "translateInto": {
+    "message": "Traduire vers"
+  },
+  "translateTo": {
+    "message": "Traduire en $1"
+  },
+  "translateToUnavailable": {
+    "message": "Traduire en $1 · indisponible"
+  },
+  "translateWithChrome": {
+    "message": "Traduire sur l’appareil…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Traduction de la piste de sous-titres…"
+  },
+  "translatorDownloadHint": {
+    "message": "le navigateur peut télécharger un pack de langue lors de la première utilisation."
+  },
+  "translatorNoTarget": {
+    "message": "le navigateur n’a aucune cible disponible pour cette source sur cet appareil."
+  },
+  "translatorUnavailable": {
+    "message": "La traduction intégrée sur l’appareil est indisponible ici."
+  },
+  "tryAgain": {
+    "message": "Réessayer"
+  },
+  "turnLingoOff": {
+    "message": "Désactiver JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Activer JIBO"
+  },
+  "turnOn": {
+    "message": "Activer"
+  },
+  "turnOnFor": {
+    "message": "Activer pour"
+  },
+  "turnOnForSite": {
+    "message": "Activer pour $1"
+  },
+  "turnOnLingo": {
+    "message": "Activer JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Langue non spécifiée"
+  },
+  "useDefaults": {
+    "message": "Utiliser les défauts"
+  },
+  "useProviderTracks": {
+    "message": "Utiliser les pistes du site"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Flouter"
+  },
+  "visHide": {
+    "message": "Masquer"
+  },
+  "visShow": {
+    "message": "Afficher"
+  },
+  "waitingForTracks": {
+    "message": "En attente des pistes…"
+  },
+  "weightBold": {
+    "message": "Gras"
+  },
+  "weightRegular": {
+    "message": "Normal"
+  },
+  "weightSemibold": {
+    "message": "Semi-gras"
+  },
+  "welcomeBody": {
+    "message": "Choisissez la langue que vous apprenez et la vôtre. JIBO affiche les deux lignes sur $1 et les autres sites compatibles."
+  },
+  "welcomeHeading": {
+    "message": "Deux sous-titres à la fois"
+  },
+  "wordCard": {
+    "message": "Fiche de mot"
+  },
+  "wordCardAiNotice": {
+    "message": "Rédigé par l’IA locale. Des erreurs sont possibles."
+  },
+  "wordCardTextSize": {
+    "message": "Taille du texte"
+  },
+  "wordCards": {
+    "message": "Fiches de mots"
+  },
+  "wordCardsHint": {
+    "message": "Mettez en pause, puis survolez un mot de la ligne 1."
+  },
+  "wordCountMany": {
+    "message": "$1 mots"
+  },
+  "wordCountOne": {
+    "message": "1 mot"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "le navigateur télécharge les ressources nécessaires à la première ouverture d’une fiche."
+  },
+  "wordsEmpty": {
+    "message": "Aucun mot enregistré. Mettez la vidéo en pause, survolez un mot de la ligne 1, puis cliquez sur ☆."
+  },
+  "wordsLanguageAria": {
+    "message": "Langue"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Indisponible pour $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Mes mots · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Rechercher dans les mots enregistrés"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Rechercher mots, sens et phrases"
+  },
+  "wordsSupportedHint": {
+    "message": "Fonctionne quand la ligne 1 est en $1."
+  },
+  "wordsUntranslatable": {
+    "message": "le navigateur ne peut pas traduire les fiches en $1 sur cet appareil."
+  },
+  "writingExamples": {
+    "message": "Rédaction des exemples…"
+  },
+  "yourNote": {
+    "message": "Votre note"
+  }
+}

@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Toate limbile"
+  },
+  "allSettings": {
+    "message": "Toate setările"
+  },
+  "alsoMeans": {
+    "message": "Mai înseamnă"
+  },
+  "appearanceBackdrop": {
+    "message": "Opacitate fundal"
+  },
+  "appearanceEdge": {
+    "message": "Contur text"
+  },
+  "appearanceFirstColor": {
+    "message": "Culoare prima linie"
+  },
+  "appearanceFirstSize": {
+    "message": "Mărime prima linie"
+  },
+  "appearanceFont": {
+    "message": "Font"
+  },
+  "appearanceGap": {
+    "message": "Spațiu între linii"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Prima linie"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Poziție și contrast"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "A doua linie"
+  },
+  "appearanceGroupTypography": {
+    "message": "Tipografie"
+  },
+  "appearanceOffset": {
+    "message": "Distanță de jos"
+  },
+  "appearanceResetDone": {
+    "message": "Aspectul a fost resetat la valorile implicite."
+  },
+  "appearanceSecondColor": {
+    "message": "Culoare a doua linie"
+  },
+  "appearanceSecondSize": {
+    "message": "Mărime a doua linie"
+  },
+  "appearanceWeight": {
+    "message": "Grosime font"
+  },
+  "applyFont": {
+    "message": "Aplică"
+  },
+  "applyToThisVideo": {
+    "message": "Aplică acestui video"
+  },
+  "autoPauseOff": {
+    "message": "Pauză automată oprită"
+  },
+  "autoPauseOn": {
+    "message": "Pauză automată pornită"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Răsfoiește instalate"
+  },
+  "cardDownloadPrompt": {
+    "message": "Fișele de cuvinte sunt generate de AI-ul browserul pe acest computer. Necesită o descărcare unică."
+  },
+  "cardNoteMissing": {
+    "message": "Fișele de cuvinte necesită browserul sau mai nou pe un computer."
+  },
+  "cardNoteUnavailable": {
+    "message": "AI-ul local browserul nu poate rula aici. Necesită aprox. 22 GB spațiu liber pe disc și o placă grafică recentă sau 16 GB memorie."
+  },
+  "cardNoteUnsupported": {
+    "message": "Fișele de cuvinte nu sunt disponibile pentru această limbă."
+  },
+  "cardUntranslatable": {
+    "message": "browserul nu poate traduce fișele în $1 pe acest dispozitiv. Alege altă limbă în General."
+  },
+  "checkingLanguagePacks": {
+    "message": "Se verifică pachetele de limbă pe acest dispozitiv…"
+  },
+  "chooseLanguage": {
+    "message": "Alege o limbă"
+  },
+  "chooseLanguages": {
+    "message": "Alege limbile"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Alege limbile în setări."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Alege subtitrări pentru acest video"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "browserul traduce linia 2 pe acest dispozitiv când titlul nu are pistă pentru ea."
+  },
+  "closeSettings": {
+    "message": "Închide setările"
+  },
+  "closeTranscript": {
+    "message": "Închide transcrierea"
+  },
+  "closeWordCard": {
+    "message": "Închide fișa cuvântului"
+  },
+  "colExamples": {
+    "message": "Exemple"
+  },
+  "colForm": {
+    "message": "Formă"
+  },
+  "colLanguage": {
+    "message": "Limbă"
+  },
+  "colLink": {
+    "message": "Link"
+  },
+  "colMeaning": {
+    "message": "Sens"
+  },
+  "colMyNote": {
+    "message": "Notița mea"
+  },
+  "colOtherMeanings": {
+    "message": "Alte sensuri"
+  },
+  "colPartOfSpeech": {
+    "message": "Parte de vorbire"
+  },
+  "colReading": {
+    "message": "Citire"
+  },
+  "colSaved": {
+    "message": "Salvat"
+  },
+  "colSentence": {
+    "message": "Propoziție"
+  },
+  "colSentenceTranslation": {
+    "message": "Traducerea propoziției"
+  },
+  "colSource": {
+    "message": "Sursă"
+  },
+  "colUsage": {
+    "message": "Utilizare"
+  },
+  "colWord": {
+    "message": "Cuvânt"
+  },
+  "confirmDeleteAll": {
+    "message": "Ștergi toate cele $1 cuvinte salvate? Această acțiune nu poate fi anulată."
+  },
+  "customSelectionNote": {
+    "message": "Acest video folosește o selecție personalizată și ignoră aceste limbi."
+  },
+  "defaultLanguages": {
+    "message": "Limbi implicite"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Limbile implicite au fost salvate."
+  },
+  "deleteAll": {
+    "message": "Șterge tot"
+  },
+  "deleteWord": {
+    "message": "Șterge"
+  },
+  "deleteWordAria": {
+    "message": "Șterge $1"
+  },
+  "deletedWords": {
+    "message": "S-au șters $1 cuvinte."
+  },
+  "dismiss": {
+    "message": "Închide"
+  },
+  "done": {
+    "message": "Gata"
+  },
+  "download": {
+    "message": "Descarcă"
+  },
+  "downloadingAiModel": {
+    "message": "Se descarcă modelul AI browserul · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Se descarcă pachetul de limbă · $1%"
+  },
+  "edgeOutline": {
+    "message": "Contur"
+  },
+  "edgeShadow": {
+    "message": "Umbră"
+  },
+  "errAppearanceStorage": {
+    "message": "browserul nu a putut salva sau încărca aspectul subtitrărilor."
+  },
+  "errDeleteAll": {
+    "message": "browserul nu a putut șterge cuvintele."
+  },
+  "errDeleteWord": {
+    "message": "browserul nu a putut șterge acest cuvânt."
+  },
+  "errDownloadAiModel": {
+    "message": "browserul nu a putut descărca modelul AI. Verifică conexiunea și spațiul liber pe disc."
+  },
+  "errLoadGoogleFont": {
+    "message": "Nu s-a putut încărca Google Font „$1”. Verificați ortografia."
+  },
+  "errLoadSubtitles": {
+    "message": "Nu s-au putut încărca aceste subtitrări. Rescanează și încearcă din nou."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Browserul nu a putut lista fonturile instalate aici. Introduceți numele fontului mai sus."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "browserul nu a putut salva limbile implicite."
+  },
+  "errSaveNote": {
+    "message": "browserul nu a putut salva această notiță."
+  },
+  "errSaveSetting": {
+    "message": "browserul nu a putut salva această setare."
+  },
+  "errSaveShortcut": {
+    "message": "browserul nu a putut salva setarea scurtăturii."
+  },
+  "errSaveWord": {
+    "message": "browserul nu a putut salva acest cuvânt."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Documentul de subtitrări este prea mare."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Acest server de subtitrări necesită acces prin player."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Serverul de subtitrări a returnat $1."
+  },
+  "errWriteCard": {
+    "message": "browserul nu a putut scrie această fișă."
+  },
+  "examples": {
+    "message": "Exemple"
+  },
+  "exportAnki": {
+    "message": "Exportă pentru Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Exportă CSV"
+  },
+  "exportedMany": {
+    "message": "S-au exportat $1 cuvinte."
+  },
+  "exportedOne": {
+    "message": "S-a exportat 1 cuvânt."
+  },
+  "extActionTitle": {
+    "message": "JIBO: pornește și alege limbile"
+  },
+  "extDescription": {
+    "message": "Învață limbi pe Netflix, YouTube, Prime, Disney+ și HBO Max cu subtitrări duble, fișe de cuvinte, Anki și fonturi la alegere."
+  },
+  "extName": {
+    "message": "JIBO · Subtitrări bilingve"
+  },
+  "fontDefault": {
+    "message": "Implicit"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Font local…"
+  },
+  "fontMono": {
+    "message": "Monospațiat"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "Sistem"
+  },
+  "googleFontLabel": {
+    "message": "Numele Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "de ex. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Oprit"
+  },
+  "keyboardShortcuts": {
+    "message": "Scurtături de tastatură"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Oprește toate scurtăturile și păstrează tastele atribuite."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Taste în timpul redării"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · tradus"
+  },
+  "learningLanguage": {
+    "message": "Limba învățată"
+  },
+  "learningLanguageLine1": {
+    "message": "Limba învățată · linia 1"
+  },
+  "line1": {
+    "message": "Linia 1"
+  },
+  "line2": {
+    "message": "Linia 2"
+  },
+  "lineVisibility": {
+    "message": "Vizibilitate linii"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO oprit pe $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO pornit"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO pornit. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO oprit"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO oprit · apasă $1 pentru a porni"
+  },
+  "lingoOn": {
+    "message": "JIBO pornit"
+  },
+  "lingoOnSite": {
+    "message": "JIBO pe $1"
+  },
+  "lingoOptions": {
+    "message": "Opțiuni JIBO"
+  },
+  "lingoSettings": {
+    "message": "Setări JIBO"
+  },
+  "loadedFont": {
+    "message": "S-a încărcat $1."
+  },
+  "loadingFont": {
+    "message": "Se încarcă fontul $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Se încarcă subtitrările…"
+  },
+  "localFontLabel": {
+    "message": "Numele fontului instalat"
+  },
+  "localFontPlaceholder": {
+    "message": "de ex. Arial, Segoe UI, Helvetica"
+  },
+  "localFontsLoaded": {
+    "message": "Au fost găsite $1 fonturi instalate."
+  },
+  "lookingUp": {
+    "message": "Se caută…"
+  },
+  "modeCustomTab": {
+    "message": "Personalizat, păstrat din această filă"
+  },
+  "modeCustomThisVideo": {
+    "message": "Personalizat pentru acest video"
+  },
+  "modeFollowingDefaults": {
+    "message": "Urmează setările implicite"
+  },
+  "moreSettings": {
+    "message": "Mai multe setări"
+  },
+  "myWords": {
+    "message": "Cuvintele mele"
+  },
+  "nativeLanguage": {
+    "message": "Limba maternă"
+  },
+  "nativeLanguageLine2": {
+    "message": "Limba maternă · linia 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix nu a acceptat derularea. Folosește controalele playerului."
+  },
+  "noReadableSubtitles": {
+    "message": "Acest video nu are subtitrări lizibile."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Nu s-au găsit încă subtitrări pentru acest titlu."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Nicio subtitrare nu rulează"
+  },
+  "noSubtitlesShowing": {
+    "message": "Nu se afișează subtitrări."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Nu se afișează încă subtitrări."
+  },
+  "noTracksFound": {
+    "message": "Nicio pistă găsită"
+  },
+  "none": {
+    "message": "Niciuna"
+  },
+  "notNow": {
+    "message": "Nu acum"
+  },
+  "openScene": {
+    "message": "Deschide scena"
+  },
+  "openSettings": {
+    "message": "Deschide setările"
+  },
+  "openSupportedSite": {
+    "message": "Deschide un site compatibil"
+  },
+  "openThisVideoToContinue": {
+    "message": "Deschide Acest video pentru a continua."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Alte sensuri și exemple"
+  },
+  "otherSites": {
+    "message": "Alte site-uri"
+  },
+  "otherSitesNote": {
+    "message": "JIBO funcționează pe fiecare site pe care îl pornești."
+  },
+  "packDownload": {
+    "message": "descarcă"
+  },
+  "packDownloading": {
+    "message": "se descarcă"
+  },
+  "packReady": {
+    "message": "gata"
+  },
+  "packUnavailable": {
+    "message": "indisponibil"
+  },
+  "pauseAfterEachLine": {
+    "message": "Pauză după fiecare linie"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Apasă tasta de redare a playerului pentru a continua."
+  },
+  "pickLearningHint": {
+    "message": "Alege limba pe care o înveți."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · traducere browserul"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · traducerea browserul oprită"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · subtitrări $2"
+  },
+  "popupNoPlayer": {
+    "message": "Redă un titlu pe Netflix, Prime Video, HBO Max, Disney+ sau YouTube. Dacă fila era deschisă la instalare, reîncarc-o mai întâi."
+  },
+  "popupReloadTab": {
+    "message": "Reîncarcă fila de streaming, apoi încearcă din nou."
+  },
+  "popupYourLanguages": {
+    "message": "Limbile tale"
+  },
+  "preparingAi": {
+    "message": "Se pregătește AI-ul browserul…"
+  },
+  "preparingTranslation": {
+    "message": "Se pregătește traducerea browserul…"
+  },
+  "pressAKey": {
+    "message": "apasă o tastă"
+  },
+  "pressKeyForAction": {
+    "message": "Apasă o tastă pentru $1."
+  },
+  "quickChromeTranslation": {
+    "message": "Traducere browserul · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Elimină din Cuvintele mele"
+  },
+  "rescan": {
+    "message": "Rescanează"
+  },
+  "resetDefaults": {
+    "message": "Resetează"
+  },
+  "resetShortcuts": {
+    "message": "Resetează scurtăturile"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Salvează limbile ca implicite"
+  },
+  "saveToMyWords": {
+    "message": "Salvează în Cuvintele mele"
+  },
+  "savedClickToRemove": {
+    "message": "Salvat. Clic pentru a elimina."
+  },
+  "savedOnDate": {
+    "message": "Salvat pe $1"
+  },
+  "setUpLingo": {
+    "message": "Configurează JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Pauză automată după fiecare linie"
+  },
+  "shortcutFirst": {
+    "message": "Arată, estompează sau ascunde linia 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Folosește o literă, cifră sau semn de punctuație fără modificatori."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 mutat de la $2, care acum este oprit."
+  },
+  "shortcutNext": {
+    "message": "Linia următoare"
+  },
+  "shortcutPrevious": {
+    "message": "Linia anterioară"
+  },
+  "shortcutRepeat": {
+    "message": "Repetă linia"
+  },
+  "shortcutSecond": {
+    "message": "Arată, estompează sau ascunde linia 2"
+  },
+  "shortcutToggle": {
+    "message": "Pornește sau oprește JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Arată sau ascunde transcrierea"
+  },
+  "shortcutsHint": {
+    "message": "Alege o tastă, apoi apasă una nouă. Backspace oprește o scurtătură. Scurtăturile înlocuiesc funcția tastei din player."
+  },
+  "shortcutsResetDone": {
+    "message": "Scurtăturile au fost resetate."
+  },
+  "startVideoThenRescan": {
+    "message": "Pornește videoclipul, apoi rescanează subtitrările."
+  },
+  "stateOffSite": {
+    "message": "Oprit · $1"
+  },
+  "stateOnSite": {
+    "message": "Pornit · $1"
+  },
+  "subtitlePreview": {
+    "message": "Previzualizare subtitrare"
+  },
+  "subtitleSettings": {
+    "message": "Setări subtitrare"
+  },
+  "swapLines": {
+    "message": "Schimbă liniile"
+  },
+  "tabAppearance": {
+    "message": "Aspect"
+  },
+  "tabGeneral": {
+    "message": "General"
+  },
+  "tabShortcuts": {
+    "message": "Scurtături"
+  },
+  "tabThisVideo": {
+    "message": "Acest video"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Acest titlu nu are subtitrări în $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Acest titlu nu are subtitrări în $1. browserul le poate traduce pe acest dispozitiv."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Acest titlu nu are subtitrări în $1, iar browserul nu poate traduce în această limbă aici."
+  },
+  "toastChooseLanguages": {
+    "message": "Alege limbile pe care să le afișeze JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "Linia $1: estompată"
+  },
+  "toastLineHidden": {
+    "message": "Linia $1: ascunsă"
+  },
+  "toastLineShown": {
+    "message": "Linia $1: afișată"
+  },
+  "transcript": {
+    "message": "Transcriere"
+  },
+  "transcriptEmpty": {
+    "message": "Pornește JIBO pentru a vedea replicile acestui titlu."
+  },
+  "translateAction": {
+    "message": "Tradu"
+  },
+  "translateFrom": {
+    "message": "Tradu din"
+  },
+  "translateInto": {
+    "message": "Tradu în"
+  },
+  "translateTo": {
+    "message": "Tradu în $1"
+  },
+  "translateToUnavailable": {
+    "message": "Tradu în $1 · indisponibil"
+  },
+  "translateWithChrome": {
+    "message": "Tradu cu browserul…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Se traduce pista de subtitrări…"
+  },
+  "translatorDownloadHint": {
+    "message": "browserul poate descărca un pachet de limbă prima dată când folosești o pereche."
+  },
+  "translatorNoTarget": {
+    "message": "browserul nu are o limbă țintă disponibilă pentru această sursă pe acest dispozitiv."
+  },
+  "translatorUnavailable": {
+    "message": "Traducătorul integrat browserul este indisponibil aici. Folosește browserul sau mai nou pe computer."
+  },
+  "tryAgain": {
+    "message": "Încearcă din nou"
+  },
+  "turnLingoOff": {
+    "message": "Oprește JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Pornește JIBO"
+  },
+  "turnOn": {
+    "message": "Pornește"
+  },
+  "turnOnFor": {
+    "message": "Pornește pentru"
+  },
+  "turnOnForSite": {
+    "message": "Pornește pentru $1"
+  },
+  "turnOnLingo": {
+    "message": "Pornește JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Limbă nespecificată"
+  },
+  "useDefaults": {
+    "message": "Folosește implicitele"
+  },
+  "useProviderTracks": {
+    "message": "Folosește pistele furnizorului"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Estompează"
+  },
+  "visHide": {
+    "message": "Ascunde"
+  },
+  "visShow": {
+    "message": "Arată"
+  },
+  "waitingForTracks": {
+    "message": "Se așteaptă pistele…"
+  },
+  "weightBold": {
+    "message": "Aldin"
+  },
+  "weightRegular": {
+    "message": "Normal"
+  },
+  "weightSemibold": {
+    "message": "Semialdin"
+  },
+  "welcomeBody": {
+    "message": "Alege limba pe care o înveți și pe a ta. JIBO afișează ambele linii pe $1 și pe celelalte site-uri compatibile."
+  },
+  "welcomeHeading": {
+    "message": "Două subtitrări simultan"
+  },
+  "wordCard": {
+    "message": "Fișă de cuvânt"
+  },
+  "wordCardAiNotice": {
+    "message": "Scris de AI-ul local browserul. Poate conține greșeli."
+  },
+  "wordCardTextSize": {
+    "message": "Dimensiunea textului"
+  },
+  "wordCards": {
+    "message": "Fișe de cuvinte"
+  },
+  "wordCardsHint": {
+    "message": "Pune pauză, apoi ține cursorul pe un cuvânt din linia 1."
+  },
+  "wordCountMany": {
+    "message": "$1 cuvinte"
+  },
+  "wordCountOne": {
+    "message": "1 cuvânt"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "browserul descarcă ce are nevoie prima dată când deschizi o fișă."
+  },
+  "wordsEmpty": {
+    "message": "Niciun cuvânt salvat încă. Pune pauză la un video, ține cursorul pe un cuvânt din linia 1, apoi selectează ☆ pe fișa lui."
+  },
+  "wordsLanguageAria": {
+    "message": "Limbă"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Indisponibil pentru $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Cuvintele mele · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Caută cuvinte salvate"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Caută cuvinte, sensuri și propoziții"
+  },
+  "wordsSupportedHint": {
+    "message": "Funcționează când linia 1 este $1."
+  },
+  "wordsUntranslatable": {
+    "message": "browserul nu poate traduce fișele în $1 pe acest dispozitiv."
+  },
+  "writingExamples": {
+    "message": "Se scriu exemple…"
+  },
+  "yourNote": {
+    "message": "Notița ta"
+  }
+}

@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "ทุกภาษา"
+  },
+  "allSettings": {
+    "message": "การตั้งค่าทั้งหมด"
+  },
+  "alsoMeans": {
+    "message": "ความหมายอื่น"
+  },
+  "appearanceBackdrop": {
+    "message": "ความทึบพื้นหลัง"
+  },
+  "appearanceEdge": {
+    "message": "ขอบตัวอักษร"
+  },
+  "appearanceFirstColor": {
+    "message": "สีบรรทัดที่ 1"
+  },
+  "appearanceFirstSize": {
+    "message": "ขนาดบรรทัดที่ 1"
+  },
+  "appearanceFont": {
+    "message": "แบบอักษร"
+  },
+  "appearanceGap": {
+    "message": "ระยะห่างระหว่างบรรทัด"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "บรรทัดแรก"
+  },
+  "appearanceGroupPlacement": {
+    "message": "ตำแหน่งและความคมชัด"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "บรรทัดที่สอง"
+  },
+  "appearanceGroupTypography": {
+    "message": "ตัวอักษร"
+  },
+  "appearanceOffset": {
+    "message": "ระยะจากด้านล่าง"
+  },
+  "appearanceResetDone": {
+    "message": "รีเซ็ตลักษณะเป็นค่าเริ่มต้นแล้ว"
+  },
+  "appearanceSecondColor": {
+    "message": "สีบรรทัดที่ 2"
+  },
+  "appearanceSecondSize": {
+    "message": "ขนาดบรรทัดที่ 2"
+  },
+  "appearanceWeight": {
+    "message": "ความหนาตัวอักษร"
+  },
+  "applyFont": {
+    "message": "ใช้"
+  },
+  "applyToThisVideo": {
+    "message": "ใช้กับวิดีโอนี้"
+  },
+  "autoPauseOff": {
+    "message": "ปิดหยุดอัตโนมัติ"
+  },
+  "autoPauseOn": {
+    "message": "เปิดหยุดอัตโนมัติ"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "เรียกดูฟอนต์ในเครื่อง"
+  },
+  "cardDownloadPrompt": {
+    "message": "การ์ดคำศัพท์สร้างโดย AI ของ เบราว์เซอร์ บนเครื่องนี้ ต้องดาวน์โหลดครั้งแรก"
+  },
+  "cardNoteMissing": {
+    "message": "การ์ดคำศัพท์ต้องใช้ เบราว์เซอร์ ขึ้นไปบนคอมพิวเตอร์"
+  },
+  "cardNoteUnavailable": {
+    "message": "AI บนอุปกรณ์ของ เบราว์เซอร์ ใช้งานที่นี่ไม่ได้ ต้องมีพื้นที่ว่างราว 22 GB และการ์ดจอรุ่นใหม่หรือหน่วยความจำ 16 GB"
+  },
+  "cardNoteUnsupported": {
+    "message": "ยังไม่มีการ์ดคำศัพท์สำหรับภาษานี้"
+  },
+  "cardUntranslatable": {
+    "message": "เบราว์เซอร์ ไม่สามารถแปลการ์ดเป็นภาษา $1 บนอุปกรณ์นี้ เลือกภาษาอื่นใน ทั่วไป"
+  },
+  "checkingLanguagePacks": {
+    "message": "กำลังตรวจสอบชุดภาษาบนอุปกรณ์นี้…"
+  },
+  "chooseLanguage": {
+    "message": "เลือกภาษา"
+  },
+  "chooseLanguages": {
+    "message": "เลือกภาษา"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "เลือกภาษาของคุณในการตั้งค่า"
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "เลือกซับไตเติลสำหรับวิดีโอนี้"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "เบราว์เซอร์ จะแปลบรรทัดที่ 2 บนอุปกรณ์นี้เมื่อเรื่องไม่มีแทร็กภาษา"
+  },
+  "closeSettings": {
+    "message": "ปิดการตั้งค่า"
+  },
+  "closeTranscript": {
+    "message": "ปิดบทถอดเสียง"
+  },
+  "closeWordCard": {
+    "message": "ปิดการ์ดคำศัพท์"
+  },
+  "colExamples": {
+    "message": "ตัวอย่าง"
+  },
+  "colForm": {
+    "message": "รูปคำ"
+  },
+  "colLanguage": {
+    "message": "ภาษา"
+  },
+  "colLink": {
+    "message": "ลิงก์"
+  },
+  "colMeaning": {
+    "message": "ความหมาย"
+  },
+  "colMyNote": {
+    "message": "บันทึกของฉัน"
+  },
+  "colOtherMeanings": {
+    "message": "ความหมายอื่น"
+  },
+  "colPartOfSpeech": {
+    "message": "ชนิดของคำ"
+  },
+  "colReading": {
+    "message": "คำอ่าน"
+  },
+  "colSaved": {
+    "message": "บันทึกแล้ว"
+  },
+  "colSentence": {
+    "message": "ประโยค"
+  },
+  "colSentenceTranslation": {
+    "message": "คำแปลประโยค"
+  },
+  "colSource": {
+    "message": "แหล่งที่มา"
+  },
+  "colUsage": {
+    "message": "การใช้งาน"
+  },
+  "colWord": {
+    "message": "คำศัพท์"
+  },
+  "confirmDeleteAll": {
+    "message": "ลบคำที่บันทึกไว้ทั้งหมด $1 คำ? การดำเนินการนี้ย้อนกลับไม่ได้"
+  },
+  "customSelectionNote": {
+    "message": "วิดีโอนี้ใช้การเลือกแบบกำหนดเองและไม่ใช้ภาษาเหล่านี้"
+  },
+  "defaultLanguages": {
+    "message": "ภาษาเริ่มต้น"
+  },
+  "defaultLanguagesSaved": {
+    "message": "บันทึกภาษาเริ่มต้นแล้ว"
+  },
+  "deleteAll": {
+    "message": "ลบทั้งหมด"
+  },
+  "deleteWord": {
+    "message": "ลบ"
+  },
+  "deleteWordAria": {
+    "message": "ลบ $1"
+  },
+  "deletedWords": {
+    "message": "ลบ $1 คำแล้ว"
+  },
+  "dismiss": {
+    "message": "ปิด"
+  },
+  "done": {
+    "message": "เสร็จสิ้น"
+  },
+  "download": {
+    "message": "ดาวน์โหลด"
+  },
+  "downloadingAiModel": {
+    "message": "กำลังดาวน์โหลดโมเดล AI ของ เบราว์เซอร์ · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "กำลังดาวน์โหลดชุดภาษา · $1%"
+  },
+  "edgeOutline": {
+    "message": "เส้นขอบ"
+  },
+  "edgeShadow": {
+    "message": "เงา"
+  },
+  "errAppearanceStorage": {
+    "message": "เบราว์เซอร์ ไม่สามารถบันทึกหรือโหลดลักษณะซับไตเติลของคุณได้"
+  },
+  "errDeleteAll": {
+    "message": "เบราว์เซอร์ ไม่สามารถลบคำศัพท์ได้"
+  },
+  "errDeleteWord": {
+    "message": "เบราว์เซอร์ ไม่สามารถลบคำนี้ได้"
+  },
+  "errDownloadAiModel": {
+    "message": "เบราว์เซอร์ ดาวน์โหลดโมเดล AI ไม่สำเร็จ โปรดตรวจสอบอินเทอร์เน็ตและพื้นที่ว่าง"
+  },
+  "errLoadGoogleFont": {
+    "message": "ไม่สามารถโหลด Google Font “$1” ได้ โปรดตรวจสอบตัวสะกด"
+  },
+  "errLoadSubtitles": {
+    "message": "โหลดซับไตเติลนี้ไม่ได้ โปรดสแกนใหม่แล้วลองอีกครั้ง"
+  },
+  "errLocalFontsUnavailable": {
+    "message": "เบราว์เซอร์ไม่สามารถแสดงรายการฟอนต์ในเครื่องได้ที่นี่ พิมพ์ชื่อฟอนต์ด้านบนได้เลย"
+  },
+  "errSaveDefaultLanguages": {
+    "message": "เบราว์เซอร์ บันทึกภาษาเริ่มต้นของคุณไม่ได้"
+  },
+  "errSaveNote": {
+    "message": "เบราว์เซอร์ บันทึกบันทึกนี้ไม่ได้"
+  },
+  "errSaveSetting": {
+    "message": "เบราว์เซอร์ บันทึกการตั้งค่านี้ไม่ได้"
+  },
+  "errSaveShortcut": {
+    "message": "เบราว์เซอร์ บันทึกการตั้งค่าทางลัดไม่ได้"
+  },
+  "errSaveWord": {
+    "message": "เบราว์เซอร์ บันทึกคำนี้ไม่ได้"
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "เอกสารคำบรรยายมีขนาดใหญ่เกินไป"
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "เซิร์ฟเวอร์คำบรรยายนี้ต้องเข้าถึงผ่านเครื่องเล่น"
+  },
+  "errSubtitleServerStatus": {
+    "message": "เซิร์ฟเวอร์คำบรรยายส่งคืนค่า $1"
+  },
+  "errWriteCard": {
+    "message": "เบราว์เซอร์ เขียนการ์ดนี้ไม่ได้"
+  },
+  "examples": {
+    "message": "ตัวอย่าง"
+  },
+  "exportAnki": {
+    "message": "ส่งออกสำหรับ Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "ส่งออก CSV"
+  },
+  "exportedMany": {
+    "message": "ส่งออกแล้ว $1 คำ"
+  },
+  "exportedOne": {
+    "message": "ส่งออกแล้ว 1 คำ"
+  },
+  "extActionTitle": {
+    "message": "JIBO: เปิดใช้งานและเลือกภาษาของคุณ"
+  },
+  "extDescription": {
+    "message": "เรียนภาษาบน Netflix, YouTube, Prime, Disney+ และ HBO Max ด้วยซับสองภาษา การ์ดคำศัพท์ ส่งออก Anki และฟอนต์ที่ชอบ"
+  },
+  "extName": {
+    "message": "JIBO · ซับไตเติลสองภาษา"
+  },
+  "fontDefault": {
+    "message": "ค่าเริ่มต้น"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "ฟอนต์ในเครื่อง…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "ระบบ"
+  },
+  "googleFontLabel": {
+    "message": "ชื่อ Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "เช่น Huninn, Noto Sans Thai, Inter"
+  },
+  "keyOff": {
+    "message": "ปิด"
+  },
+  "keyboardShortcuts": {
+    "message": "ปุ่มลัด"
+  },
+  "keyboardShortcutsHint": {
+    "message": "ปิดปุ่มลัดทั้งหมดโดยเก็บปุ่มที่ตั้งไว้"
+  },
+  "keysWhileTitlePlays": {
+    "message": "ปุ่มขณะเล่นวิดีโอ"
+  },
+  "langTaigi": {
+    "message": "ไทกิ"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · แปลแล้ว"
+  },
+  "learningLanguage": {
+    "message": "ภาษาที่เรียน"
+  },
+  "learningLanguageLine1": {
+    "message": "ภาษาที่เรียน · บรรทัด 1"
+  },
+  "line1": {
+    "message": "บรรทัด 1"
+  },
+  "line2": {
+    "message": "บรรทัด 2"
+  },
+  "lineVisibility": {
+    "message": "การแสดงบรรทัด"
+  },
+  "lingoIsOffOn": {
+    "message": "ปิด JIBO บน $1 แล้ว"
+  },
+  "lingoIsOn": {
+    "message": "JIBO เปิดอยู่"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO เปิดอยู่ $1"
+  },
+  "lingoOff": {
+    "message": "ปิด JIBO"
+  },
+  "lingoOffWithShortcut": {
+    "message": "ปิด JIBO · กด $1 เพื่อเปิดอีกครั้ง"
+  },
+  "lingoOn": {
+    "message": "เปิด JIBO"
+  },
+  "lingoOnSite": {
+    "message": "JIBO บน $1"
+  },
+  "lingoOptions": {
+    "message": "ตัวเลือก JIBO"
+  },
+  "lingoSettings": {
+    "message": "การตั้งค่า JIBO"
+  },
+  "loadedFont": {
+    "message": "โหลด $1 แล้ว"
+  },
+  "loadingFont": {
+    "message": "กำลังโหลดฟอนต์ $1…"
+  },
+  "loadingSubtitles": {
+    "message": "กำลังโหลดซับไตเติล…"
+  },
+  "localFontLabel": {
+    "message": "ชื่อฟอนต์ที่ติดตั้งในเครื่อง"
+  },
+  "localFontPlaceholder": {
+    "message": "เช่น Thonburi, Tahoma, Arial"
+  },
+  "localFontsLoaded": {
+    "message": "พบฟอนต์ที่ติดตั้งแล้ว $1 รายการ"
+  },
+  "lookingUp": {
+    "message": "กำลังค้นหา…"
+  },
+  "modeCustomTab": {
+    "message": "กำหนดเอง เก็บจากก่อนหน้าในแท็บนี้"
+  },
+  "modeCustomThisVideo": {
+    "message": "กำหนดเองสำหรับวิดีโอนี้"
+  },
+  "modeFollowingDefaults": {
+    "message": "ใช้ตามค่าเริ่มต้น"
+  },
+  "moreSettings": {
+    "message": "ตั้งค่าเพิ่มเติม"
+  },
+  "myWords": {
+    "message": "คำศัพท์ของฉัน"
+  },
+  "nativeLanguage": {
+    "message": "ภาษาแม่"
+  },
+  "nativeLanguageLine2": {
+    "message": "ภาษาแม่ · บรรทัด 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix ไม่ตอบรับการข้าม โปรดใช้ปุ่มควบคุมของตัวเล่น"
+  },
+  "noReadableSubtitles": {
+    "message": "วิดีโอนี้ไม่มีซับไตเติลที่อ่านได้"
+  },
+  "noSubtitlesFoundYet": {
+    "message": "ยังไม่พบซับไตเติลสำหรับเรื่องนี้"
+  },
+  "noSubtitlesPlaying": {
+    "message": "ไม่มีซับไตเติลที่กำลังเล่น"
+  },
+  "noSubtitlesShowing": {
+    "message": "ไม่มีซับไตเติลแสดงอยู่"
+  },
+  "noSubtitlesShowingYet": {
+    "message": "ยังไม่มีซับไตเติลแสดงอยู่"
+  },
+  "noTracksFound": {
+    "message": "ไม่พบแทร็ก"
+  },
+  "none": {
+    "message": "ไม่มี"
+  },
+  "notNow": {
+    "message": "ไว้ทีหลัง"
+  },
+  "openScene": {
+    "message": "เปิดฉาก"
+  },
+  "openSettings": {
+    "message": "เปิดการตั้งค่า"
+  },
+  "openSupportedSite": {
+    "message": "เปิดเว็บไซต์ที่รองรับ"
+  },
+  "openThisVideoToContinue": {
+    "message": "เปิด วิดีโอนี้ เพื่อดำเนินการต่อ"
+  },
+  "otherMeaningsAndExamples": {
+    "message": "ความหมายอื่นและตัวอย่าง"
+  },
+  "otherSites": {
+    "message": "เว็บไซต์อื่น"
+  },
+  "otherSitesNote": {
+    "message": "JIBO ทำงานบนแต่ละเว็บไซต์ที่คุณเปิดใช้งาน"
+  },
+  "packDownload": {
+    "message": "ดาวน์โหลด"
+  },
+  "packDownloading": {
+    "message": "กำลังดาวน์โหลด"
+  },
+  "packReady": {
+    "message": "พร้อมใช้"
+  },
+  "packUnavailable": {
+    "message": "ไม่พร้อมใช้งาน"
+  },
+  "pauseAfterEachLine": {
+    "message": "หยุดชั่วคราวหลังจบแต่ละบรรทัด"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "กดปุ่มเล่นของตัวเล่นเพื่อเล่นต่อ"
+  },
+  "pickLearningHint": {
+    "message": "เลือกภาษาที่คุณกำลังเรียน"
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · คำแปล เบราว์เซอร์"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · คำแปล เบราว์เซอร์ หยุดแล้ว"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · ซับไตเติล $2"
+  },
+  "popupNoPlayer": {
+    "message": "เล่นวิดีโอบน Netflix, Prime Video, HBO Max, Disney+ หรือ YouTube หากแท็บเปิดอยู่ขณะติดตั้ง ให้โหลดแท็บใหม่ก่อน"
+  },
+  "popupReloadTab": {
+    "message": "โหลดแท็บสตรีมมิงใหม่ แล้วลองอีกครั้ง"
+  },
+  "popupYourLanguages": {
+    "message": "ภาษาของคุณ"
+  },
+  "preparingAi": {
+    "message": "กำลังเตรียม AI ของ เบราว์เซอร์…"
+  },
+  "preparingTranslation": {
+    "message": "กำลังเตรียมการแปล เบราว์เซอร์…"
+  },
+  "pressAKey": {
+    "message": "กดปุ่ม"
+  },
+  "pressKeyForAction": {
+    "message": "กดปุ่มสำหรับ $1"
+  },
+  "quickChromeTranslation": {
+    "message": "คำแปล เบราว์เซอร์ · $1"
+  },
+  "removeFromMyWords": {
+    "message": "ลบออกจากคำศัพท์ของฉัน"
+  },
+  "rescan": {
+    "message": "สแกนใหม่"
+  },
+  "resetDefaults": {
+    "message": "รีเซ็ตค่าเริ่มต้น"
+  },
+  "resetShortcuts": {
+    "message": "รีเซ็ตทางลัด"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "บันทึกภาษาเป็นค่าเริ่มต้น"
+  },
+  "saveToMyWords": {
+    "message": "บันทึกไปยังคำศัพท์ของฉัน"
+  },
+  "savedClickToRemove": {
+    "message": "บันทึกแล้ว คลิกเพื่อลบ"
+  },
+  "savedOnDate": {
+    "message": "บันทึกเมื่อ $1"
+  },
+  "setUpLingo": {
+    "message": "ตั้งค่า JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "หยุดอัตโนมัติหลังแต่ละบรรทัด"
+  },
+  "shortcutFirst": {
+    "message": "แสดง เบลอ หรือซ่อนบรรทัด 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "ใช้ปุ่มตัวอักษร ตัวเลข หรือเครื่องหมายวรรคตอนโดยไม่กดปุ่มเสริม"
+  },
+  "shortcutMovedFrom": {
+    "message": "ย้าย $1 จาก $2 แล้ว ซึ่งตอนนี้ปิดอยู่"
+  },
+  "shortcutNext": {
+    "message": "บรรทัดถัดไป"
+  },
+  "shortcutPrevious": {
+    "message": "บรรทัดก่อนหน้า"
+  },
+  "shortcutRepeat": {
+    "message": "เล่นบรรทัดซ้ำ"
+  },
+  "shortcutSecond": {
+    "message": "แสดง เบลอ หรือซ่อนบรรทัด 2"
+  },
+  "shortcutToggle": {
+    "message": "เปิดหรือปิด JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "แสดงหรือซ่อนบทถอดเสียง"
+  },
+  "shortcutsHint": {
+    "message": "เลือกปุ่ม แล้วกดปุ่มใหม่ กด Backspace เพื่อปิดทางลัด ปุ่มลัดจะแทนที่ปุ่มของตัวเล่น"
+  },
+  "shortcutsResetDone": {
+    "message": "รีเซ็ตปุ่มลัดแล้ว"
+  },
+  "startVideoThenRescan": {
+    "message": "เริ่มเล่นวิดีโอ แล้วสแกนหาซับไตเติลใหม่"
+  },
+  "stateOffSite": {
+    "message": "ปิด · $1"
+  },
+  "stateOnSite": {
+    "message": "เปิด · $1"
+  },
+  "subtitlePreview": {
+    "message": "ตัวอย่างซับไตเติล"
+  },
+  "subtitleSettings": {
+    "message": "การตั้งค่าซับไตเติล"
+  },
+  "swapLines": {
+    "message": "สลับบรรทัด"
+  },
+  "tabAppearance": {
+    "message": "รูปแบบ"
+  },
+  "tabGeneral": {
+    "message": "ทั่วไป"
+  },
+  "tabShortcuts": {
+    "message": "ทางลัด"
+  },
+  "tabThisVideo": {
+    "message": "วิดีโอนี้"
+  },
+  "titleHasNoSubtitles": {
+    "message": "เรื่องนี้ไม่มีซับไตเติล $1"
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "เรื่องนี้ไม่มีซับไตเติล $1 เบราว์เซอร์ สามารถแปลบนอุปกรณ์นี้ได้"
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "เรื่องนี้ไม่มีซับไตเติล $1 และ เบราว์เซอร์ แปลเป็นภาษานี้ที่นี่ไม่ได้"
+  },
+  "toastChooseLanguages": {
+    "message": "เลือกภาษาที่ให้ JIBO แสดง"
+  },
+  "toastLineBlurred": {
+    "message": "บรรทัด $1: เบลอแล้ว"
+  },
+  "toastLineHidden": {
+    "message": "บรรทัด $1: ซ่อนแล้ว"
+  },
+  "toastLineShown": {
+    "message": "บรรทัด $1: แสดงแล้ว"
+  },
+  "transcript": {
+    "message": "บทถอดเสียง"
+  },
+  "transcriptEmpty": {
+    "message": "เปิด JIBO เพื่อดูบรรทัดของเรื่องนี้"
+  },
+  "translateAction": {
+    "message": "แปล"
+  },
+  "translateFrom": {
+    "message": "แปลจาก"
+  },
+  "translateInto": {
+    "message": "แปลเป็น"
+  },
+  "translateTo": {
+    "message": "แปลเป็น $1"
+  },
+  "translateToUnavailable": {
+    "message": "แปลเป็น $1 · ไม่พร้อมใช้งาน"
+  },
+  "translateWithChrome": {
+    "message": "แปลด้วย เบราว์เซอร์…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "กำลังแปลแทร็กซับไตเติล…"
+  },
+  "translatorDownloadHint": {
+    "message": "เบราว์เซอร์ อาจดาวน์โหลดชุดภาษาเมื่อคุณใช้คู่ภาษานั้นครั้งแรก"
+  },
+  "translatorNoTarget": {
+    "message": "เบราว์เซอร์ ไม่มีภาษาปลายทางสำหรับต้นทางนี้บนอุปกรณ์นี้"
+  },
+  "translatorUnavailable": {
+    "message": "ตัวแปลในตัวของ เบราว์เซอร์ ไม่พร้อมใช้งานที่นี่ ใช้ เบราว์เซอร์ เดสก์ท็อป 138 ขึ้นไป"
+  },
+  "tryAgain": {
+    "message": "ลองอีกครั้ง"
+  },
+  "turnLingoOff": {
+    "message": "ปิด JIBO"
+  },
+  "turnLingoOn": {
+    "message": "เปิด JIBO"
+  },
+  "turnOn": {
+    "message": "เปิด"
+  },
+  "turnOnFor": {
+    "message": "เปิดใช้สำหรับ"
+  },
+  "turnOnForSite": {
+    "message": "เปิดสำหรับ $1"
+  },
+  "turnOnLingo": {
+    "message": "เปิด JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "ไม่ได้ระบุภาษา"
+  },
+  "useDefaults": {
+    "message": "ใช้ค่าเริ่มต้น"
+  },
+  "useProviderTracks": {
+    "message": "ใช้แทร็กของผู้ให้บริการ"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "เบลอ"
+  },
+  "visHide": {
+    "message": "ซ่อน"
+  },
+  "visShow": {
+    "message": "แสดง"
+  },
+  "waitingForTracks": {
+    "message": "กำลังรอแทร็ก…"
+  },
+  "weightBold": {
+    "message": "หนา"
+  },
+  "weightRegular": {
+    "message": "ปกติ"
+  },
+  "weightSemibold": {
+    "message": "กึ่งหนา"
+  },
+  "welcomeBody": {
+    "message": "เลือกภาษาที่คุณเรียนและภาษาของคุณเอง JIBO จะแสดงทั้งสองบรรทัดบน $1 และเว็บไซต์อื่นที่รองรับ"
+  },
+  "welcomeHeading": {
+    "message": "ซับไตเติลสองภาษาพร้อมกัน"
+  },
+  "wordCard": {
+    "message": "การ์ดคำศัพท์"
+  },
+  "wordCardAiNotice": {
+    "message": "สร้างโดย AI บนอุปกรณ์ของ เบราว์เซอร์ อาจมีข้อผิดพลาด"
+  },
+  "wordCardTextSize": {
+    "message": "ขนาดข้อความ"
+  },
+  "wordCards": {
+    "message": "การ์ดคำศัพท์"
+  },
+  "wordCardsHint": {
+    "message": "หยุดชั่วคราว แล้ววางเคอร์เซอร์บนคำในบรรทัด 1"
+  },
+  "wordCountMany": {
+    "message": "$1 คำ"
+  },
+  "wordCountOne": {
+    "message": "1 คำ"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "เบราว์เซอร์ จะดาวน์โหลดสิ่งที่จำเป็นเมื่อคุณเปิดการ์ดครั้งแรก"
+  },
+  "wordsEmpty": {
+    "message": "ยังไม่มีคำที่บันทึก หยุดวิดีโอ วางเคอร์เซอร์บนคำในบรรทัด 1 แล้วเลือก ☆ บนการ์ด"
+  },
+  "wordsLanguageAria": {
+    "message": "ภาษา"
+  },
+  "wordsNotAvailableFor": {
+    "message": "ไม่พร้อมใช้งานสำหรับ $1 $2"
+  },
+  "wordsPageTitle": {
+    "message": "คำศัพท์ของฉัน · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "ค้นหาคำที่บันทึก"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "ค้นหาคำ ความหมาย และประโยค"
+  },
+  "wordsSupportedHint": {
+    "message": "ใช้งานได้เมื่อบรรทัด 1 เป็น $1"
+  },
+  "wordsUntranslatable": {
+    "message": "เบราว์เซอร์ ไม่สามารถแปลการ์ดเป็นภาษา $1 บนอุปกรณ์นี้"
+  },
+  "writingExamples": {
+    "message": "กำลังเขียนตัวอย่าง…"
+  },
+  "yourNote": {
+    "message": "บันทึกของคุณ"
+  }
+}

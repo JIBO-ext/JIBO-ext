@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Lahat ng wika"
+  },
+  "allSettings": {
+    "message": "Lahat ng setting"
+  },
+  "alsoMeans": {
+    "message": "Ibig sabihin din"
+  },
+  "appearanceBackdrop": {
+    "message": "Opacity ng backdrop"
+  },
+  "appearanceEdge": {
+    "message": "Gilid ng teksto"
+  },
+  "appearanceFirstColor": {
+    "message": "Kulay ng unang linya"
+  },
+  "appearanceFirstSize": {
+    "message": "Laki ng unang linya"
+  },
+  "appearanceFont": {
+    "message": "Uri ng font"
+  },
+  "appearanceGap": {
+    "message": "Agwat ng mga linya"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Unang linya"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Posisyon at contrast"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Ikalawang linya"
+  },
+  "appearanceGroupTypography": {
+    "message": "Tipograpiya"
+  },
+  "appearanceOffset": {
+    "message": "Layo mula sa ibaba"
+  },
+  "appearanceResetDone": {
+    "message": "Na-reset sa default ang hitsura."
+  },
+  "appearanceSecondColor": {
+    "message": "Kulay ng ikalawang linya"
+  },
+  "appearanceSecondSize": {
+    "message": "Laki ng ikalawang linya"
+  },
+  "appearanceWeight": {
+    "message": "Kapal ng font"
+  },
+  "applyFont": {
+    "message": "Ilapat"
+  },
+  "applyToThisVideo": {
+    "message": "Ilapat sa video na ito"
+  },
+  "autoPauseOff": {
+    "message": "Naka-off ang auto-pause"
+  },
+  "autoPauseOn": {
+    "message": "Naka-on ang auto-pause"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Tingnan ang naka-install"
+  },
+  "cardDownloadPrompt": {
+    "message": "Isinusulat ng AI ng ang browser sa computer na ito ang mga word card. Kailangan ng isang beses na download."
+  },
+  "cardNoteMissing": {
+    "message": "Kailangan ng mga word card ang ang browser o mas bago sa computer."
+  },
+  "cardNoteUnavailable": {
+    "message": "Hindi gagana rito ang on-device AI ng ang browser. Kailangan nito ng ~22 GB na bakanteng espasyo at bagong graphics card o 16 GB na memory."
+  },
+  "cardNoteUnsupported": {
+    "message": "Hindi available ang mga word card para sa wikang ito."
+  },
+  "cardUntranslatable": {
+    "message": "Hindi maisalin ng ang browser ang mga card sa $1 sa device na ito. Pumili ng ibang wika sa Pangkalahatan."
+  },
+  "checkingLanguagePacks": {
+    "message": "Sinusuri ang mga language pack sa device…"
+  },
+  "chooseLanguage": {
+    "message": "Pumili ng wika"
+  },
+  "chooseLanguages": {
+    "message": "Pumili ng mga wika"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Piliin ang iyong mga wika sa mga setting."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Piliin ang mga subtitle para sa video na ito"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "Isinasalin ng ang browser ang linya 2 sa device na ito kapag walang track ang pamagat."
+  },
+  "closeSettings": {
+    "message": "Isara ang mga setting"
+  },
+  "closeTranscript": {
+    "message": "Isara ang transcript"
+  },
+  "closeWordCard": {
+    "message": "Isara ang word card"
+  },
+  "colExamples": {
+    "message": "Mga halimbawa"
+  },
+  "colForm": {
+    "message": "Anyo"
+  },
+  "colLanguage": {
+    "message": "Wika"
+  },
+  "colLink": {
+    "message": "Link"
+  },
+  "colMeaning": {
+    "message": "Kahulugan"
+  },
+  "colMyNote": {
+    "message": "Aking tala"
+  },
+  "colOtherMeanings": {
+    "message": "Iba pang kahulugan"
+  },
+  "colPartOfSpeech": {
+    "message": "Bahagi ng pananalita"
+  },
+  "colReading": {
+    "message": "Pagbasa"
+  },
+  "colSaved": {
+    "message": "Na-save"
+  },
+  "colSentence": {
+    "message": "Pangungusap"
+  },
+  "colSentenceTranslation": {
+    "message": "Salin ng pangungusap"
+  },
+  "colSource": {
+    "message": "Pinagmulan"
+  },
+  "colUsage": {
+    "message": "Paggamit"
+  },
+  "colWord": {
+    "message": "Salita"
+  },
+  "confirmDeleteAll": {
+    "message": "Burahin lahat ng $1 na-save na salita? Hindi na ito mababawi."
+  },
+  "customSelectionNote": {
+    "message": "Gumagamit ang video na ito ng custom na pagpili at binabalewala ang mga wikang ito."
+  },
+  "defaultLanguages": {
+    "message": "Mga default na wika"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Na-save ang mga default na wika."
+  },
+  "deleteAll": {
+    "message": "Burahin lahat"
+  },
+  "deleteWord": {
+    "message": "Burahin"
+  },
+  "deleteWordAria": {
+    "message": "Burahin ang $1"
+  },
+  "deletedWords": {
+    "message": "Nabura ang $1 salita."
+  },
+  "dismiss": {
+    "message": "Isara"
+  },
+  "done": {
+    "message": "Tapos na"
+  },
+  "download": {
+    "message": "I-download"
+  },
+  "downloadingAiModel": {
+    "message": "Dina-download ang AI model ng ang browser · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Dina-download ang language pack · $1%"
+  },
+  "edgeOutline": {
+    "message": "Outline"
+  },
+  "edgeShadow": {
+    "message": "Anino"
+  },
+  "errAppearanceStorage": {
+    "message": "Hindi ma-save o ma-load ng ang browser ang hitsura ng subtitle."
+  },
+  "errDeleteAll": {
+    "message": "Hindi mabura ng ang browser ang mga salita."
+  },
+  "errDeleteWord": {
+    "message": "Hindi mabura ng ang browser ang salitang ito."
+  },
+  "errDownloadAiModel": {
+    "message": "Hindi ma-download ng ang browser ang AI model. Suriin ang koneksyon at espasyo sa disk."
+  },
+  "errLoadGoogleFont": {
+    "message": "Hindi ma-load ang Google Font na “$1”. Suriin ang baybay."
+  },
+  "errLoadSubtitles": {
+    "message": "Hindi ma-load ang mga subtitle. Mag-rescan at subukang muli."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Hindi mailista ng browser ang mga naka-install na font dito. I-type ang pangalan ng font sa itaas."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "Hindi ma-save ng ang browser ang iyong mga default na wika."
+  },
+  "errSaveNote": {
+    "message": "Hindi ma-save ng ang browser ang talang ito."
+  },
+  "errSaveSetting": {
+    "message": "Hindi ma-save ng ang browser ang setting na ito."
+  },
+  "errSaveShortcut": {
+    "message": "Hindi ma-save ng ang browser ang iyong shortcut setting."
+  },
+  "errSaveWord": {
+    "message": "Hindi ma-save ng ang browser ang salitang ito."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Masyadong malaki ang dokumento ng subtitle."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Nangangailangan ng access sa pamamagitan ng player ang subtitle server na ito."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Nagbalik ng $1 ang subtitle server."
+  },
+  "errWriteCard": {
+    "message": "Hindi maisulat ng ang browser ang card na ito."
+  },
+  "examples": {
+    "message": "Mga halimbawa"
+  },
+  "exportAnki": {
+    "message": "I-export para sa Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "I-export ang CSV"
+  },
+  "exportedMany": {
+    "message": "Na-export ang $1 salita."
+  },
+  "exportedOne": {
+    "message": "Na-export ang 1 salita."
+  },
+  "extActionTitle": {
+    "message": "JIBO: i-on at piliin ang iyong mga wika"
+  },
+  "extDescription": {
+    "message": "Mag-aral ng wika sa Netflix, YouTube, Prime, Disney+ & HBO Max gamit ang dual subtitles, word cards, Anki at custom fonts."
+  },
+  "extName": {
+    "message": "JIBO · Dalawahang subtitle"
+  },
+  "fontDefault": {
+    "message": "Default"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Lokal na font…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "System"
+  },
+  "googleFontLabel": {
+    "message": "Pangalan ng Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "hal. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Off"
+  },
+  "keyboardShortcuts": {
+    "message": "Mga keyboard shortcut"
+  },
+  "keyboardShortcutsHint": {
+    "message": "I-off lahat ng shortcut at panatilihin ang nakatalagang key."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Mga key habang nagpe-play"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · isinalin"
+  },
+  "learningLanguage": {
+    "message": "Wikang pinag-aaralan"
+  },
+  "learningLanguageLine1": {
+    "message": "Wikang pinag-aaralan · linya 1"
+  },
+  "line1": {
+    "message": "Linya 1"
+  },
+  "line2": {
+    "message": "Linya 2"
+  },
+  "lineVisibility": {
+    "message": "Pagpapakita ng linya"
+  },
+  "lingoIsOffOn": {
+    "message": "Naka-off ang JIBO sa $1"
+  },
+  "lingoIsOn": {
+    "message": "Naka-on ang JIBO"
+  },
+  "lingoIsOnReason": {
+    "message": "Naka-on ang JIBO. $1"
+  },
+  "lingoOff": {
+    "message": "Naka-off ang JIBO"
+  },
+  "lingoOffWithShortcut": {
+    "message": "Naka-off ang JIBO · pindutin ang $1 para i-on"
+  },
+  "lingoOn": {
+    "message": "Naka-on ang JIBO"
+  },
+  "lingoOnSite": {
+    "message": "JIBO sa $1"
+  },
+  "lingoOptions": {
+    "message": "Mga opsyon ng JIBO"
+  },
+  "lingoSettings": {
+    "message": "Mga setting ng JIBO"
+  },
+  "loadedFont": {
+    "message": "Na-load ang $1."
+  },
+  "loadingFont": {
+    "message": "Nilo-load ang font na $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Nilo-load ang mga subtitle…"
+  },
+  "localFontLabel": {
+    "message": "Pangalan ng naka-install na font"
+  },
+  "localFontPlaceholder": {
+    "message": "hal. PingFang TC, Hiragino Sans, Arial"
+  },
+  "localFontsLoaded": {
+    "message": "Nakahanap ng $1 naka-install na font."
+  },
+  "lookingUp": {
+    "message": "Hinahanap…"
+  },
+  "modeCustomTab": {
+    "message": "Custom, pinanatili mula sa tab na ito"
+  },
+  "modeCustomThisVideo": {
+    "message": "Custom para sa video na ito"
+  },
+  "modeFollowingDefaults": {
+    "message": "Sumusunod sa default"
+  },
+  "moreSettings": {
+    "message": "Higit pang setting"
+  },
+  "myWords": {
+    "message": "Mga salita ko"
+  },
+  "nativeLanguage": {
+    "message": "Katutubong wika"
+  },
+  "nativeLanguageLine2": {
+    "message": "Katutubong wika · linya 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Tinanggihan ng Netflix ang seek. Gamitin ang mga kontrol ng player."
+  },
+  "noReadableSubtitles": {
+    "message": "Walang nababasang subtitle ang video na ito."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Wala pang nakitang subtitle para sa pamagat na ito."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Walang nagpe-play na subtitle"
+  },
+  "noSubtitlesShowing": {
+    "message": "Walang ipinapakitang subtitle."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Wala pang ipinapakitang subtitle."
+  },
+  "noTracksFound": {
+    "message": "Walang nakitang track"
+  },
+  "none": {
+    "message": "Wala"
+  },
+  "notNow": {
+    "message": "Hindi ngayon"
+  },
+  "openScene": {
+    "message": "Buksan ang eksena"
+  },
+  "openSettings": {
+    "message": "Buksan ang mga setting"
+  },
+  "openSupportedSite": {
+    "message": "Magbukas ng suportadong site"
+  },
+  "openThisVideoToContinue": {
+    "message": "Buksan ang Video na ito para magpatuloy."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Iba pang kahulugan at halimbawa"
+  },
+  "otherSites": {
+    "message": "Iba pang site"
+  },
+  "otherSitesNote": {
+    "message": "Gumagana ang JIBO sa bawat site na i-on mo."
+  },
+  "packDownload": {
+    "message": "i-download"
+  },
+  "packDownloading": {
+    "message": "dina-download"
+  },
+  "packReady": {
+    "message": "handa na"
+  },
+  "packUnavailable": {
+    "message": "hindi available"
+  },
+  "pauseAfterEachLine": {
+    "message": "Mag-pause pagkatapos ng bawat linya"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Pindutin ang play key ng player para magpatuloy."
+  },
+  "pickLearningHint": {
+    "message": "Piliin ang wikang pinag-aaralan mo."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · Salin ng ang browser"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · Huminto ang salin ng ang browser"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · mga subtitle ng $2"
+  },
+  "popupNoPlayer": {
+    "message": "Mag-play ng pamagat sa Netflix, Prime Video, HBO Max, Disney+, o YouTube. Kung nakabukas ang tab habang nag-i-install, i-reload muna ito."
+  },
+  "popupReloadTab": {
+    "message": "I-reload ang streaming tab at subukang muli."
+  },
+  "popupYourLanguages": {
+    "message": "Mga wika mo"
+  },
+  "preparingAi": {
+    "message": "Inihahanda ang AI ng ang browser…"
+  },
+  "preparingTranslation": {
+    "message": "Inihahanda ang salin ng ang browser…"
+  },
+  "pressAKey": {
+    "message": "pumindot ng key"
+  },
+  "pressKeyForAction": {
+    "message": "Pumindot ng key para sa $1."
+  },
+  "quickChromeTranslation": {
+    "message": "Salin ng ang browser · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Alisin sa Mga salita ko"
+  },
+  "rescan": {
+    "message": "Mag-rescan"
+  },
+  "resetDefaults": {
+    "message": "I-reset sa default"
+  },
+  "resetShortcuts": {
+    "message": "I-reset ang mga shortcut"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "I-save ang mga wika bilang default"
+  },
+  "saveToMyWords": {
+    "message": "I-save sa Mga salita ko"
+  },
+  "savedClickToRemove": {
+    "message": "Na-save. I-click para alisin."
+  },
+  "savedOnDate": {
+    "message": "Na-save $1"
+  },
+  "setUpLingo": {
+    "message": "I-set up ang JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Auto-pause pagkatapos ng bawat linya"
+  },
+  "shortcutFirst": {
+    "message": "Ipakita, i-blur o itago ang linya 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Gumamit ng titik, numero o bantas na walang modifier."
+  },
+  "shortcutMovedFrom": {
+    "message": "Inilipat ang $1 mula sa $2, na naka-off na ngayon."
+  },
+  "shortcutNext": {
+    "message": "Susunod na linya"
+  },
+  "shortcutPrevious": {
+    "message": "Nakaraang linya"
+  },
+  "shortcutRepeat": {
+    "message": "Ulitin ang linya"
+  },
+  "shortcutSecond": {
+    "message": "Ipakita, i-blur o itago ang linya 2"
+  },
+  "shortcutToggle": {
+    "message": "I-on o i-off ang JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Ipakita o itago ang transcript"
+  },
+  "shortcutsHint": {
+    "message": "Pumili ng key, pagkatapos ay pumindot ng bago. Ino-off ng Backspace ang shortcut. Pinapalitan nito ang sariling key ng player."
+  },
+  "shortcutsResetDone": {
+    "message": "Na-reset ang mga shortcut."
+  },
+  "startVideoThenRescan": {
+    "message": "Simulan ang video, pagkatapos ay mag-rescan para sa mga subtitle."
+  },
+  "stateOffSite": {
+    "message": "Off · $1"
+  },
+  "stateOnSite": {
+    "message": "On · $1"
+  },
+  "subtitlePreview": {
+    "message": "Preview ng subtitle"
+  },
+  "subtitleSettings": {
+    "message": "Mga setting ng subtitle"
+  },
+  "swapLines": {
+    "message": "Pagpalitin ang mga linya"
+  },
+  "tabAppearance": {
+    "message": "Hitsura"
+  },
+  "tabGeneral": {
+    "message": "Pangkalahatan"
+  },
+  "tabShortcuts": {
+    "message": "Mga shortcut"
+  },
+  "tabThisVideo": {
+    "message": "Video na ito"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Walang subtitle na $1 ang pamagat na ito."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Walang subtitle na $1 ang pamagat na ito. Maisasalin ito ng ang browser sa device na ito."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Walang subtitle na $1 ang pamagat na ito, at hindi ito maisalin ng ang browser rito."
+  },
+  "toastChooseLanguages": {
+    "message": "Piliin ang mga wikang dapat ipakita ng JIBO."
+  },
+  "toastLineBlurred": {
+    "message": "Linya $1: naka-blur"
+  },
+  "toastLineHidden": {
+    "message": "Linya $1: nakatago"
+  },
+  "toastLineShown": {
+    "message": "Linya $1: nakikita"
+  },
+  "transcript": {
+    "message": "Transcript"
+  },
+  "transcriptEmpty": {
+    "message": "I-on ang JIBO para makita ang mga linya ng pamagat na ito."
+  },
+  "translateAction": {
+    "message": "Isalin"
+  },
+  "translateFrom": {
+    "message": "Isalin mula sa"
+  },
+  "translateInto": {
+    "message": "Isalin sa"
+  },
+  "translateTo": {
+    "message": "Isalin sa $1"
+  },
+  "translateToUnavailable": {
+    "message": "Isalin sa $1 · hindi available"
+  },
+  "translateWithChrome": {
+    "message": "Isalin gamit ang ang browser…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Isinasalin ang subtitle track…"
+  },
+  "translatorDownloadHint": {
+    "message": "Maaaring mag-download ang ang browser ng language pack sa unang paggamit ng pares."
+  },
+  "translatorNoTarget": {
+    "message": "Walang available na target ang ang browser para sa source na ito sa device."
+  },
+  "translatorUnavailable": {
+    "message": "Hindi available rito ang built-in na Translator ng ang browser. Gumamit ng desktop ang browser o mas bago."
+  },
+  "tryAgain": {
+    "message": "Subukang muli"
+  },
+  "turnLingoOff": {
+    "message": "I-off ang JIBO"
+  },
+  "turnLingoOn": {
+    "message": "I-on ang JIBO"
+  },
+  "turnOn": {
+    "message": "I-on"
+  },
+  "turnOnFor": {
+    "message": "I-on para sa"
+  },
+  "turnOnForSite": {
+    "message": "I-on para sa $1"
+  },
+  "turnOnLingo": {
+    "message": "I-on ang JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Hindi tinukoy na wika"
+  },
+  "useDefaults": {
+    "message": "Gamitin ang default"
+  },
+  "useProviderTracks": {
+    "message": "Gamitin ang track ng provider"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "I-blur"
+  },
+  "visHide": {
+    "message": "Itago"
+  },
+  "visShow": {
+    "message": "Ipakita"
+  },
+  "waitingForTracks": {
+    "message": "Naghihintay ng mga track…"
+  },
+  "weightBold": {
+    "message": "Bold"
+  },
+  "weightRegular": {
+    "message": "Regular"
+  },
+  "weightSemibold": {
+    "message": "Semibold"
+  },
+  "welcomeBody": {
+    "message": "Piliin ang wikang pinag-aaralan mo at ang sarili mong wika. Ipinapakita ng JIBO ang parehong linya sa $1 at iba pang suportadong site."
+  },
+  "welcomeHeading": {
+    "message": "Dalawang subtitle nang sabay"
+  },
+  "wordCard": {
+    "message": "Word card"
+  },
+  "wordCardAiNotice": {
+    "message": "Isinulat ng on-device AI ng ang browser. Maaaring magkamali ito."
+  },
+  "wordCardTextSize": {
+    "message": "Laki ng teksto"
+  },
+  "wordCards": {
+    "message": "Mga word card"
+  },
+  "wordCardsHint": {
+    "message": "Mag-pause, at itutok ang pointer sa isang salita sa linya 1."
+  },
+  "wordCountMany": {
+    "message": "$1 salita"
+  },
+  "wordCountOne": {
+    "message": "1 salita"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "Dina-download ng ang browser ang kailangan nito sa unang pagbukas ng card."
+  },
+  "wordsEmpty": {
+    "message": "Wala pang na-save na salita. I-pause ang video, itutok sa salita sa linya 1, at piliin ang ☆ sa card."
+  },
+  "wordsLanguageAria": {
+    "message": "Wika"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Hindi available para sa $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Mga salita ko · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Maghanap sa mga na-save na salita"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Maghanap ng salita, kahulugan at pangungusap"
+  },
+  "wordsSupportedHint": {
+    "message": "Gumagana kapag ang linya 1 ay $1."
+  },
+  "wordsUntranslatable": {
+    "message": "Hindi maisalin ng ang browser ang mga card sa $1 sa device na ito."
+  },
+  "writingExamples": {
+    "message": "Nagsusulat ng mga halimbawa…"
+  },
+  "yourNote": {
+    "message": "Iyong tala"
+  }
+}

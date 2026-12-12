@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "എല്ലാ ഭാഷകളും"
+  },
+  "allSettings": {
+    "message": "എല്ലാ ക്രമീകരണങ്ങളും"
+  },
+  "alsoMeans": {
+    "message": "മറ്റ് അർത്ഥങ്ങൾ"
+  },
+  "appearanceBackdrop": {
+    "message": "പശ്ചാത്തല അതാര്യത"
+  },
+  "appearanceEdge": {
+    "message": "ടെക്സ്റ്റ് അരിക്"
+  },
+  "appearanceFirstColor": {
+    "message": "ഒന്നാം വരിയുടെ നിറം"
+  },
+  "appearanceFirstSize": {
+    "message": "ഒന്നാം വരിയുടെ വലുപ്പം"
+  },
+  "appearanceFont": {
+    "message": "ഫോണ്ട്"
+  },
+  "appearanceGap": {
+    "message": "വരികൾ തമ്മിലുള്ള അകലം"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "ഒന്നാം വരി"
+  },
+  "appearanceGroupPlacement": {
+    "message": "സ്ഥാനവും ദൃശ്യതീവ്രതയും"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "രണ്ടാം വരി"
+  },
+  "appearanceGroupTypography": {
+    "message": "ടൈപ്പോഗ്രാഫി"
+  },
+  "appearanceOffset": {
+    "message": "താഴെ നിന്നുള്ള അകലം"
+  },
+  "appearanceResetDone": {
+    "message": "രൂപം ഡിഫോൾട്ടിലേക്ക് പുനഃസജ്ജമാക്കി."
+  },
+  "appearanceSecondColor": {
+    "message": "രണ്ടാം വരിയുടെ നിറം"
+  },
+  "appearanceSecondSize": {
+    "message": "രണ്ടാം വരിയുടെ വലുപ്പം"
+  },
+  "appearanceWeight": {
+    "message": "ഫോണ്ട് കനം"
+  },
+  "applyFont": {
+    "message": "പ്രയോഗിക്കുക"
+  },
+  "applyToThisVideo": {
+    "message": "ഈ വീഡിയോയ്ക്ക് ബാധകമാക്കുക"
+  },
+  "autoPauseOff": {
+    "message": "ഓട്ടോ-പോസ് ഓഫ്"
+  },
+  "autoPauseOn": {
+    "message": "ഓട്ടോ-പോസ് ഓൺ"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "ഇൻസ്റ്റാൾ ചെയ്തവ കാണുക"
+  },
+  "cardDownloadPrompt": {
+    "message": "ഈ കമ്പ്യൂട്ടറിലെ ബ്രൗസർ AI ആണ് വേഡ് കാർഡുകൾ തയ്യാറാക്കുന്നത്. ഒരിക്കൽ ഡൗൺലോഡ് ചെയ്യേണ്ടതുണ്ട്."
+  },
+  "cardNoteMissing": {
+    "message": "വേഡ് കാർഡുകൾക്ക് കമ്പ്യൂട്ടറിൽ ബ്രൗസർ അല്ലെങ്കിൽ പുതിയത് ആവശ്യമാണ്."
+  },
+  "cardNoteUnavailable": {
+    "message": "ന്റെ ഓൺ-ഡിവൈസ് AI ഇവിടെ പ്രവർത്തിക്കില്ല. ഏകദേശം 22 GB സൗജന്യ ഡിസ്ക് സ്ഥലവും പുതിയ ഗ്രാഫിക്സ് കാർഡോ 16 GB മെമ്മറിയോ ആവശ്യമാണ്."
+  },
+  "cardNoteUnsupported": {
+    "message": "ഈ ഭാഷയ്ക്ക് വേഡ് കാർഡുകൾ ലഭ്യമല്ല."
+  },
+  "cardUntranslatable": {
+    "message": "ഈ ഉപകരണത്തിൽ ന് കാർഡുകൾ $1 ഭാഷയിലേക്ക് വിവർത്തനം ചെയ്യാനാവില്ല. പൊതുവായവയിൽ മറ്റൊരു ഭാഷ തിരഞ്ഞെടുക്കുക."
+  },
+  "checkingLanguagePacks": {
+    "message": "ഈ ഉപകരണത്തിലെ ഭാഷാ പായ്ക്കുകൾ പരിശോധിക്കുന്നു…"
+  },
+  "chooseLanguage": {
+    "message": "ഒരു ഭാഷ തിരഞ്ഞെടുക്കുക"
+  },
+  "chooseLanguages": {
+    "message": "ഭാഷകൾ തിരഞ്ഞെടുക്കുക"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "ക്രമീകരണങ്ങളിൽ നിങ്ങളുടെ ഭാഷകൾ തിരഞ്ഞെടുക്കുക."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "ഈ വീഡിയോയ്ക്കുള്ള സബ്‌ടൈറ്റിലുകൾ തിരഞ്ഞെടുക്കുക"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "ട്രാക്ക് ഇല്ലാത്തപ്പോൾ ബ്രൗസർ ഈ ഉപകരണത്തിൽ വരി 2 വിവർത്തനം ചെയ്യുന്നു."
+  },
+  "closeSettings": {
+    "message": "ക്രമീകരണങ്ങൾ അടയ്ക്കുക"
+  },
+  "closeTranscript": {
+    "message": "ട്രാൻസ്ക്രിപ്റ്റ് അടയ്ക്കുക"
+  },
+  "closeWordCard": {
+    "message": "വേഡ് കാർഡ് അടയ്ക്കുക"
+  },
+  "colExamples": {
+    "message": "ഉദാഹരണങ്ങൾ"
+  },
+  "colForm": {
+    "message": "രൂപം"
+  },
+  "colLanguage": {
+    "message": "ഭാഷ"
+  },
+  "colLink": {
+    "message": "ലിങ്ക്"
+  },
+  "colMeaning": {
+    "message": "അർത്ഥം"
+  },
+  "colMyNote": {
+    "message": "എന്റെ കുറിപ്പ്"
+  },
+  "colOtherMeanings": {
+    "message": "മറ്റ് അർത്ഥങ്ങൾ"
+  },
+  "colPartOfSpeech": {
+    "message": "പദവിഭാഗം"
+  },
+  "colReading": {
+    "message": "ഉച്ചാരണം"
+  },
+  "colSaved": {
+    "message": "സംരക്ഷിച്ചത്"
+  },
+  "colSentence": {
+    "message": "വാക്യം"
+  },
+  "colSentenceTranslation": {
+    "message": "വാക്യ വിവർത്തനം"
+  },
+  "colSource": {
+    "message": "ഉറവിടം"
+  },
+  "colUsage": {
+    "message": "ഉപയോഗം"
+  },
+  "colWord": {
+    "message": "വാക്ക്"
+  },
+  "confirmDeleteAll": {
+    "message": "സംരക്ഷിച്ച എല്ലാ $1 വാക്കുകളും ഇല്ലാതാക്കണോ? ഇത് പഴയപടിയാക്കാനാവില്ല."
+  },
+  "customSelectionNote": {
+    "message": "ഈ വീഡിയോ ഇഷ്‌ടാനുസൃത തിരഞ്ഞെടുപ്പ് ഉപയോഗിക്കുന്നതിനാൽ ഈ ഭാഷകൾ അവഗണിക്കുന്നു."
+  },
+  "defaultLanguages": {
+    "message": "ഡിഫോൾട്ട് ഭാഷകൾ"
+  },
+  "defaultLanguagesSaved": {
+    "message": "ഡിഫോൾട്ട് ഭാഷകൾ സംരക്ഷിച്ചു."
+  },
+  "deleteAll": {
+    "message": "എല്ലാം ഇല്ലാതാക്കുക"
+  },
+  "deleteWord": {
+    "message": "ഇല്ലാതാക്കുക"
+  },
+  "deleteWordAria": {
+    "message": "$1 ഇല്ലാതാക്കുക"
+  },
+  "deletedWords": {
+    "message": "$1 വാക്കുകൾ ഇല്ലാതാക്കി."
+  },
+  "dismiss": {
+    "message": "തള്ളുക"
+  },
+  "done": {
+    "message": "പൂർത്തിയായി"
+  },
+  "download": {
+    "message": "ഡൗൺലോഡ്"
+  },
+  "downloadingAiModel": {
+    "message": "ബ്രൗസർ AI മോഡൽ ഡൗൺലോഡ് ചെയ്യുന്നു · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "ഭാഷാ പായ്ക്ക് ഡൗൺലോഡ് ചെയ്യുന്നു · $1%"
+  },
+  "edgeOutline": {
+    "message": "ഔട്ട്‌ലൈൻ"
+  },
+  "edgeShadow": {
+    "message": "നിഴൽ"
+  },
+  "errAppearanceStorage": {
+    "message": "നിങ്ങളുടെ സബ്‌ടൈറ്റിൽ രൂപം സംരക്ഷിക്കാനോ ലോഡ് ചെയ്യാനോ ന് കഴിഞ്ഞില്ല."
+  },
+  "errDeleteAll": {
+    "message": "വാക്കുകൾ ഇല്ലാതാക്കാൻ ന് കഴിഞ്ഞില്ല."
+  },
+  "errDeleteWord": {
+    "message": "ഈ വാക്ക് ഇല്ലാതാക്കാൻ ന് കഴിഞ്ഞില്ല."
+  },
+  "errDownloadAiModel": {
+    "message": "ന് AI മോഡൽ ഡൗൺലോഡ് ചെയ്യാനായില്ല. കണക്ഷനും ഡിസ്ക് സ്ഥലവും പരിശോധിക്കുക."
+  },
+  "errLoadGoogleFont": {
+    "message": "Google ഫോണ്ട് “$1” ലോഡ് ചെയ്യാനായില്ല. അക്ഷരത്തെറ്റ് പരിശോധിക്കുക."
+  },
+  "errLoadSubtitles": {
+    "message": "ഈ സബ്‌ടൈറ്റിലുകൾ ലോഡ് ചെയ്യാനായില്ല. വീണ്ടും സ്കാൻ ചെയ്ത് ശ്രമിക്കുക."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "ഇൻസ്റ്റാൾ ചെയ്ത ഫോണ്ടുകൾ ഇവിടെ ലിസ്റ്റ് ചെയ്യാനായില്ല. മുകളിൽ ഫോണ്ടിന്റെ പേര് ടൈപ്പ് ചെയ്യുക."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "നിങ്ങളുടെ ഡിഫോൾട്ട് ഭാഷകൾ സംരക്ഷിക്കാൻ ന് കഴിഞ്ഞില്ല."
+  },
+  "errSaveNote": {
+    "message": "ഈ കുറിപ്പ് സംരക്ഷിക്കാൻ ന് കഴിഞ്ഞില്ല."
+  },
+  "errSaveSetting": {
+    "message": "ഈ ക്രമീകരണം സംരക്ഷിക്കാൻ ന് കഴിഞ്ഞില്ല."
+  },
+  "errSaveShortcut": {
+    "message": "നിങ്ങളുടെ കുറുക്കുവഴി ക്രമീകരണം സംരക്ഷിക്കാൻ ന് കഴിഞ്ഞില്ല."
+  },
+  "errSaveWord": {
+    "message": "ഈ വാക്ക് സംരക്ഷിക്കാൻ ന് കഴിഞ്ഞില്ല."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "സബ്‌ടൈറ്റിൽ ഡോക്യുമെന്റ് വളരെ വലുതാണ്."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "ഈ സബ്‌ടൈറ്റിൽ സെർവറിന് പ്ലെയർ വഴി ആക്‌സസ് ആവശ്യമാണ്."
+  },
+  "errSubtitleServerStatus": {
+    "message": "സബ്‌ടൈറ്റിൽ സെർവർ $1 തിരികെ നൽകി."
+  },
+  "errWriteCard": {
+    "message": "ഈ കാർഡ് തയ്യാറാക്കാൻ ന് കഴിഞ്ഞില്ല."
+  },
+  "examples": {
+    "message": "ഉദാഹരണങ്ങൾ"
+  },
+  "exportAnki": {
+    "message": "Anki-യിലേക്ക് എക്സ്പോർട്ട് (TSV)"
+  },
+  "exportCsv": {
+    "message": "CSV എക്സ്പോർട്ട്"
+  },
+  "exportedMany": {
+    "message": "$1 വാക്കുകൾ എക്സ്പോർട്ട് ചെയ്തു."
+  },
+  "exportedOne": {
+    "message": "1 വാക്ക് എക്സ്പോർട്ട് ചെയ്തു."
+  },
+  "extActionTitle": {
+    "message": "JIBO: ഓണാക്കി ഭാഷകൾ തിരഞ്ഞെടുക്കുക"
+  },
+  "extDescription": {
+    "message": "Netflix, YouTube, Prime, Disney+, HBO Max എന്നിവയിൽ ഡ്യുവൽ സബ്‌ടൈറ്റിൽ, വേഡ് കാർഡ്, Anki, ഇഷ്ട ഫോണ്ട് എന്നിവയാൽ ഭാഷ പഠിക്കൂ."
+  },
+  "extName": {
+    "message": "JIBO · ദ്വിഭാഷാ സബ്‌ടൈറ്റിലുകൾ"
+  },
+  "fontDefault": {
+    "message": "ഡിഫോൾട്ട്"
+  },
+  "fontGoogle": {
+    "message": "Google ഫോണ്ട്…"
+  },
+  "fontLocal": {
+    "message": "ലോക്കൽ ഫോണ്ട്…"
+  },
+  "fontMono": {
+    "message": "മോണോസ്പേസ്"
+  },
+  "fontSerif": {
+    "message": "സെരിഫ്"
+  },
+  "fontSystem": {
+    "message": "സിസ്റ്റം"
+  },
+  "googleFontLabel": {
+    "message": "Google ഫോണ്ടിന്റെ പേര്"
+  },
+  "googleFontPlaceholder": {
+    "message": "ഉദാ. Huninn, Noto Sans Malayalam, Inter"
+  },
+  "keyOff": {
+    "message": "ഓഫ്"
+  },
+  "keyboardShortcuts": {
+    "message": "കീബോർഡ് കുറുക്കുവഴികൾ"
+  },
+  "keyboardShortcutsHint": {
+    "message": "നിങ്ങൾ നൽകിയ കീകൾ നിലനിർത്തിക്കൊണ്ട് എല്ലാ കുറുക്കുവഴികളും ഓഫ് ചെയ്യുക."
+  },
+  "keysWhileTitlePlays": {
+    "message": "പ്ലേ ചെയ്യുമ്പോൾ കീകൾ"
+  },
+  "langTaigi": {
+    "message": "തൈഗി"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · വിവർത്തനം ചെയ്തത്"
+  },
+  "learningLanguage": {
+    "message": "പഠിക്കുന്ന ഭാഷ"
+  },
+  "learningLanguageLine1": {
+    "message": "പഠിക്കുന്ന ഭാഷ · വരി 1"
+  },
+  "line1": {
+    "message": "വരി 1"
+  },
+  "line2": {
+    "message": "വരി 2"
+  },
+  "lineVisibility": {
+    "message": "വരിയുടെ ദൃശ്യത"
+  },
+  "lingoIsOffOn": {
+    "message": "$1-ൽ JIBO ഓഫ് ആണ്"
+  },
+  "lingoIsOn": {
+    "message": "JIBO ഓൺ ആണ്"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO ഓൺ ആണ്. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO ഓഫ്"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO ഓഫ് · വീണ്ടും ഓണാക്കാൻ $1 അമർത്തുക"
+  },
+  "lingoOn": {
+    "message": "JIBO ഓൺ"
+  },
+  "lingoOnSite": {
+    "message": "$1-ൽ JIBO"
+  },
+  "lingoOptions": {
+    "message": "JIBO ഓപ്ഷനുകൾ"
+  },
+  "lingoSettings": {
+    "message": "JIBO ക്രമീകരണങ്ങൾ"
+  },
+  "loadedFont": {
+    "message": "$1 ലോഡ് ചെയ്തു."
+  },
+  "loadingFont": {
+    "message": "$1 ഫോണ്ട് ലോഡ് ചെയ്യുന്നു…"
+  },
+  "loadingSubtitles": {
+    "message": "സബ്‌ടൈറ്റിലുകൾ ലോഡ് ചെയ്യുന്നു…"
+  },
+  "localFontLabel": {
+    "message": "ഇൻസ്റ്റാൾ ചെയ്ത ഫോണ്ടിന്റെ പേര്"
+  },
+  "localFontPlaceholder": {
+    "message": "ഉദാ. Arial, Kartika, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "$1 ഇൻസ്റ്റാൾ ചെയ്ത ഫോണ്ടുകൾ കണ്ടെത്തി."
+  },
+  "lookingUp": {
+    "message": "തിരയുന്നു…"
+  },
+  "modeCustomTab": {
+    "message": "ഇഷ്‌ടാനുസൃതം, ഈ ടാബിൽ നേരത്തേ ഉള്ളത്"
+  },
+  "modeCustomThisVideo": {
+    "message": "ഈ വീഡിയോയ്ക്ക് ഇഷ്‌ടാനുസൃതം"
+  },
+  "modeFollowingDefaults": {
+    "message": "ഡിഫോൾട്ടുകൾ പിന്തുടരുന്നു"
+  },
+  "moreSettings": {
+    "message": "കൂടുതൽ ക്രമീകരണങ്ങൾ"
+  },
+  "myWords": {
+    "message": "എന്റെ വാക്കുകൾ"
+  },
+  "nativeLanguage": {
+    "message": "മാതൃഭാഷ"
+  },
+  "nativeLanguageLine2": {
+    "message": "മാതൃഭാഷ · വരി 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix സീക്ക് സ്വീകരിച്ചില്ല. പ്ലെയറിന്റെ നിയന്ത്രണങ്ങൾ ഉപയോഗിക്കുക."
+  },
+  "noReadableSubtitles": {
+    "message": "ഈ വീഡിയോയിൽ വായിക്കാവുന്ന സബ്‌ടൈറ്റിലുകളില്ല."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "ഈ ശീർഷകത്തിനായി ഇതുവരെ സബ്‌ടൈറ്റിലുകൾ കണ്ടെത്തിയില്ല."
+  },
+  "noSubtitlesPlaying": {
+    "message": "സബ്‌ടൈറ്റിലുകളൊന്നും പ്ലേ ചെയ്യുന്നില്ല"
+  },
+  "noSubtitlesShowing": {
+    "message": "സബ്‌ടൈറ്റിലുകളൊന്നും കാണിക്കുന്നില്ല."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "ഇതുവരെ സബ്‌ടൈറ്റിലുകളൊന്നും കാണിക്കുന്നില്ല."
+  },
+  "noTracksFound": {
+    "message": "ട്രാക്കുകളൊന്നും കണ്ടെത്തിയില്ല"
+  },
+  "none": {
+    "message": "ഒന്നുമില്ല"
+  },
+  "notNow": {
+    "message": "ഇപ്പോൾ വേണ്ട"
+  },
+  "openScene": {
+    "message": "രംഗം തുറക്കുക"
+  },
+  "openSettings": {
+    "message": "ക്രമീകരണങ്ങൾ തുറക്കുക"
+  },
+  "openSupportedSite": {
+    "message": "പിന്തുണയ്ക്കുന്ന സൈറ്റ് തുറക്കുക"
+  },
+  "openThisVideoToContinue": {
+    "message": "തുടരാൻ ഈ വീഡിയോ തുറക്കുക."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "മറ്റ് അർത്ഥങ്ങളും ഉദാഹരണങ്ങളും"
+  },
+  "otherSites": {
+    "message": "മറ്റ് സൈറ്റുകൾ"
+  },
+  "otherSitesNote": {
+    "message": "നിങ്ങൾ ഓൺ ചെയ്യുന്ന ഓരോ സൈറ്റിലും JIBO പ്രവർത്തിക്കും."
+  },
+  "packDownload": {
+    "message": "ഡൗൺലോഡ്"
+  },
+  "packDownloading": {
+    "message": "ഡൗൺലോഡ് ചെയ്യുന്നു"
+  },
+  "packReady": {
+    "message": "തയ്യാർ"
+  },
+  "packUnavailable": {
+    "message": "ലഭ്യമല്ല"
+  },
+  "pauseAfterEachLine": {
+    "message": "ഓരോ വരിക്ക് ശേഷവും താൽക്കാലികമായി നിർത്തുക"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "തുടരാൻ പ്ലെയറിന്റെ പ്ലേ കീ അമർത്തുക."
+  },
+  "pickLearningHint": {
+    "message": "നിങ്ങൾ പഠിക്കുന്ന ഭാഷ തിരഞ്ഞെടുക്കുക."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · ബ്രൗസർ വിവർത്തനം"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · ബ്രൗസർ വിവർത്തനം നിർത്തി"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 സബ്‌ടൈറ്റിലുകൾ"
+  },
+  "popupNoPlayer": {
+    "message": "Netflix, Prime Video, HBO Max, Disney+, അല്ലെങ്കിൽ YouTube-ൽ ഒരു വീഡിയോ പ്ലേ ചെയ്യുക. ഇൻസ്റ്റാൾ ചെയ്യുമ്പോൾ ടാബ് തുറന്നിരുന്നെങ്കിൽ ആദ്യം റീലോഡ് ചെയ്യുക."
+  },
+  "popupReloadTab": {
+    "message": "സ്ട്രീമിംഗ് ടാബ് റീലോഡ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക."
+  },
+  "popupYourLanguages": {
+    "message": "നിങ്ങളുടെ ഭാഷകൾ"
+  },
+  "preparingAi": {
+    "message": "ബ്രൗസർ AI തയ്യാറാക്കുന്നു…"
+  },
+  "preparingTranslation": {
+    "message": "ബ്രൗസർ വിവർത്തനം തയ്യാറാക്കുന്നു…"
+  },
+  "pressAKey": {
+    "message": "ഒരു കീ അമർത്തുക"
+  },
+  "pressKeyForAction": {
+    "message": "$1 എന്നതിനായി ഒരു കീ അമർത്തുക."
+  },
+  "quickChromeTranslation": {
+    "message": "ബ്രൗസർ വിവർത്തനം · $1"
+  },
+  "removeFromMyWords": {
+    "message": "എന്റെ വാക്കുകളിൽ നിന്ന് നീക്കം ചെയ്യുക"
+  },
+  "rescan": {
+    "message": "വീണ്ടും സ്കാൻ"
+  },
+  "resetDefaults": {
+    "message": "ഡിഫോൾട്ടാക്കുക"
+  },
+  "resetShortcuts": {
+    "message": "കുറുക്കുവഴികൾ പുനഃസജ്ജമാക്കുക"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "ഭാഷകൾ ഡിഫോൾട്ടായി സംരക്ഷിക്കുക"
+  },
+  "saveToMyWords": {
+    "message": "എന്റെ വാക്കുകളിലേക്ക് സംരക്ഷിക്കുക"
+  },
+  "savedClickToRemove": {
+    "message": "സംരക്ഷിച്ചു. നീക്കം ചെയ്യാൻ ക്ലിക്ക് ചെയ്യുക."
+  },
+  "savedOnDate": {
+    "message": "$1-ന് സംരക്ഷിച്ചു"
+  },
+  "setUpLingo": {
+    "message": "JIBO സജ്ജീകരിക്കുക"
+  },
+  "shortcutAutoPause": {
+    "message": "ഓരോ വരിക്ക് ശേഷവും ഓട്ടോ-പോസ്"
+  },
+  "shortcutFirst": {
+    "message": "വരി 1 കാണിക്കുക, മങ്ങിക്കുക അല്ലെങ്കിൽ മറയ്ക്കുക"
+  },
+  "shortcutInvalidKey": {
+    "message": "മോഡിഫയർ കീകളില്ലാതെ അക്ഷരമോ അക്കമോ ചിഹ്നമോ ഉപയോഗിക്കുക."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 എന്നത് $2-ൽ നിന്ന് മാറ്റി, അത് ഇപ്പോൾ ഓഫ് ആണ്."
+  },
+  "shortcutNext": {
+    "message": "അടുത്ത വരി"
+  },
+  "shortcutPrevious": {
+    "message": "മുമ്പത്തെ വരി"
+  },
+  "shortcutRepeat": {
+    "message": "വരി ആവർത്തിക്കുക"
+  },
+  "shortcutSecond": {
+    "message": "വരി 2 കാണിക്കുക, മങ്ങിക്കുക അല്ലെങ്കിൽ മറയ്ക്കുക"
+  },
+  "shortcutToggle": {
+    "message": "JIBO ഓൺ അല്ലെങ്കിൽ ഓഫ് ചെയ്യുക"
+  },
+  "shortcutTranscript": {
+    "message": "ട്രാൻസ്ക്രിപ്റ്റ് കാണിക്കുക അല്ലെങ്കിൽ മറയ്ക്കുക"
+  },
+  "shortcutsHint": {
+    "message": "ഒരു കീ തിരഞ്ഞെടുത്ത് പുതിയത് അമർത്തുക. Backspace കുറുക്കുവഴി ഓഫ് ചെയ്യുന്നു. കുറുക്കുവഴികൾ പ്ലെയറിന്റെ കീ ഉപയോഗം മാറ്റുന്നു."
+  },
+  "shortcutsResetDone": {
+    "message": "കുറുക്കുവഴികൾ പുനഃസജ്ജമാക്കി."
+  },
+  "startVideoThenRescan": {
+    "message": "വീഡിയോ ആരംഭിച്ച ശേഷം സബ്‌ടൈറ്റിലുകൾക്കായി വീണ്ടും സ്കാൻ ചെയ്യുക."
+  },
+  "stateOffSite": {
+    "message": "ഓഫ് · $1"
+  },
+  "stateOnSite": {
+    "message": "ഓൺ · $1"
+  },
+  "subtitlePreview": {
+    "message": "സബ്‌ടൈറ്റിൽ പ്രിവ്യൂ"
+  },
+  "subtitleSettings": {
+    "message": "സബ്‌ടൈറ്റിൽ ക്രമീകരണങ്ങൾ"
+  },
+  "swapLines": {
+    "message": "വരികൾ മാറ്റുക"
+  },
+  "tabAppearance": {
+    "message": "രൂപം"
+  },
+  "tabGeneral": {
+    "message": "പൊതുവായവ"
+  },
+  "tabShortcuts": {
+    "message": "കുറുക്കുവഴികൾ"
+  },
+  "tabThisVideo": {
+    "message": "ഈ വീഡിയോ"
+  },
+  "titleHasNoSubtitles": {
+    "message": "ഈ ശീർഷകത്തിന് $1 സബ്‌ടൈറ്റിലുകളില്ല."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "ഈ ശീർഷകത്തിന് $1 സബ്‌ടൈറ്റിലുകളില്ല. ന് അവ ഈ ഉപകരണത്തിൽ വിവർത്തനം ചെയ്യാനാകും."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "ഈ ശീർഷകത്തിന് $1 സബ്‌ടൈറ്റിലുകളില്ല, ന് ഇവിടെ അതിലേക്ക് വിവർത്തനം ചെയ്യാനാകില്ല."
+  },
+  "toastChooseLanguages": {
+    "message": "JIBO കാണിക്കേണ്ട ഭാഷകൾ തിരഞ്ഞെടുക്കുക."
+  },
+  "toastLineBlurred": {
+    "message": "വരി $1: മങ്ങിച്ചു"
+  },
+  "toastLineHidden": {
+    "message": "വരി $1: മറച്ചു"
+  },
+  "toastLineShown": {
+    "message": "വരി $1: കാണിച്ചു"
+  },
+  "transcript": {
+    "message": "ട്രാൻസ്ക്രിപ്റ്റ്"
+  },
+  "transcriptEmpty": {
+    "message": "ഈ ശീർഷകത്തിലെ വരികൾ കാണാൻ JIBO ഓണാക്കുക."
+  },
+  "translateAction": {
+    "message": "വിവർത്തനം"
+  },
+  "translateFrom": {
+    "message": "ഉറവിട ഭാഷ"
+  },
+  "translateInto": {
+    "message": "ലക്ഷ്യ ഭാഷ"
+  },
+  "translateTo": {
+    "message": "$1-ലേക്ക് വിവർത്തനം ചെയ്യുക"
+  },
+  "translateToUnavailable": {
+    "message": "$1-ലേക്ക് വിവർത്തനം · ലഭ്യമല്ല"
+  },
+  "translateWithChrome": {
+    "message": "ബ്രൗസർ ഉപയോഗിച്ച് വിവർത്തനം ചെയ്യുക…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "സബ്‌ടൈറ്റിൽ ട്രാക്ക് വിവർത്തനം ചെയ്യുന്നു…"
+  },
+  "translatorDownloadHint": {
+    "message": "ഒരു ജോഡി ആദ്യമായി ഉപയോഗിക്കുമ്പോൾ ബ്രൗസർ ഭാഷാ പായ്ക്ക് ഡൗൺലോഡ് ചെയ്തേക്കാം."
+  },
+  "translatorNoTarget": {
+    "message": "ഈ ഉപകരണത്തിൽ ഈ ഉറവിടത്തിന് ലഭ്യമായ ലക്ഷ്യ ഭാഷകളൊന്നും ൽ ഇല്ല."
+  },
+  "translatorUnavailable": {
+    "message": "ന്റെ ബിൽറ്റ്-ഇൻ വിവർത്തകൻ ഇവിടെ ലഭ്യമല്ല. ഡെസ്ക്ടോപ്പ് ബ്രൗസർ അല്ലെങ്കിൽ പുതിയത് ഉപയോഗിക്കുക."
+  },
+  "tryAgain": {
+    "message": "വീണ്ടും ശ്രമിക്കുക"
+  },
+  "turnLingoOff": {
+    "message": "JIBO ഓഫ് ചെയ്യുക"
+  },
+  "turnLingoOn": {
+    "message": "JIBO ഓൺ ചെയ്യുക"
+  },
+  "turnOn": {
+    "message": "ഓണാക്കുക"
+  },
+  "turnOnFor": {
+    "message": "ഓണാക്കേണ്ട സൈറ്റ്"
+  },
+  "turnOnForSite": {
+    "message": "$1-ൽ ഓണാക്കുക"
+  },
+  "turnOnLingo": {
+    "message": "JIBO ഓണാക്കുക"
+  },
+  "unspecifiedLanguage": {
+    "message": "വ്യക്തമാക്കാത്ത ഭാഷ"
+  },
+  "useDefaults": {
+    "message": "ഡിഫോൾട്ടുകൾ ഉപയോഗിക്കുക"
+  },
+  "useProviderTracks": {
+    "message": "ദാതാവിന്റെ ട്രാക്കുകൾ ഉപയോഗിക്കുക"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "മങ്ങിക്കുക"
+  },
+  "visHide": {
+    "message": "മറയ്ക്കുക"
+  },
+  "visShow": {
+    "message": "കാണിക്കുക"
+  },
+  "waitingForTracks": {
+    "message": "ട്രാക്കുകൾക്കായി കാത്തിരിക്കുന്നു…"
+  },
+  "weightBold": {
+    "message": "ബോൾഡ്"
+  },
+  "weightRegular": {
+    "message": "സാധാരണ"
+  },
+  "weightSemibold": {
+    "message": "സെമിബോൾഡ്"
+  },
+  "welcomeBody": {
+    "message": "നിങ്ങൾ പഠിക്കുന്ന ഭാഷയും നിങ്ങളുടെ ഭാഷയും തിരഞ്ഞെടുക്കുക. JIBO $1-ലും പിന്തുണയ്ക്കുന്ന മറ്റ് സൈറ്റുകളിലും രണ്ട് വരികളും കാണിക്കുന്നു."
+  },
+  "welcomeHeading": {
+    "message": "ഒരേസമയം രണ്ട് സബ്‌ടൈറ്റിലുകൾ"
+  },
+  "wordCard": {
+    "message": "വേഡ് കാർഡ്"
+  },
+  "wordCardAiNotice": {
+    "message": "ന്റെ ഓൺ-ഡിവൈസ് AI എഴുതിയത്. തെറ്റുകൾ ഉണ്ടാകാം."
+  },
+  "wordCardTextSize": {
+    "message": "ടെക്സ്റ്റിന്റെ വലുപ്പം"
+  },
+  "wordCards": {
+    "message": "വേഡ് കാർഡുകൾ"
+  },
+  "wordCardsHint": {
+    "message": "താൽക്കാലികമായി നിർത്തി, വരി 1-ലെ ഒരു വാക്കിൽ പോയിന്റർ വയ്ക്കുക."
+  },
+  "wordCountMany": {
+    "message": "$1 വാക്കുകൾ"
+  },
+  "wordCountOne": {
+    "message": "1 വാക്ക്"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "നിങ്ങൾ ആദ്യമായി ഒരു കാർഡ് തുറക്കുമ്പോൾ ബ്രൗസർ ആവശ്യമായവ ഡൗൺലോഡ് ചെയ്യുന്നു."
+  },
+  "wordsEmpty": {
+    "message": "ഇതുവരെ സംരക്ഷിച്ച വാക്കുകളില്ല. വീഡിയോ താൽക്കാലികമായി നിർത്തി, വരി 1-ലെ വാക്കിൽ പോയിന്റർ വച്ച് കാർഡിൽ ☆ തിരഞ്ഞെടുക്കുക."
+  },
+  "wordsLanguageAria": {
+    "message": "ഭാഷ"
+  },
+  "wordsNotAvailableFor": {
+    "message": "$1-ന് ലഭ്യമല്ല. $2"
+  },
+  "wordsPageTitle": {
+    "message": "എന്റെ വാക്കുകൾ · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "സംരക്ഷിച്ച വാക്കുകൾ തിരയുക"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "വാക്കുകളും അർത്ഥങ്ങളും വാക്യങ്ങളും തിരയുക"
+  },
+  "wordsSupportedHint": {
+    "message": "വരി 1 $1 ആകുമ്പോൾ പ്രവർത്തിക്കും."
+  },
+  "wordsUntranslatable": {
+    "message": "ഈ ഉപകരണത്തിൽ ന് കാർഡുകൾ $1 ഭാഷയിലേക്ക് വിവർത്തനം ചെയ്യാനാവില്ല."
+  },
+  "writingExamples": {
+    "message": "ഉദാഹരണങ്ങൾ എഴുതുന്നു…"
+  },
+  "yourNote": {
+    "message": "നിങ്ങളുടെ കുറിപ്പ്"
+  }
+}

@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "सभी भाषाएँ"
+  },
+  "allSettings": {
+    "message": "सभी सेटिंग्स"
+  },
+  "alsoMeans": {
+    "message": "अन्य अर्थ"
+  },
+  "appearanceBackdrop": {
+    "message": "पृष्ठभूमि अपारदर्शिता"
+  },
+  "appearanceEdge": {
+    "message": "टेक्स्ट किनारा"
+  },
+  "appearanceFirstColor": {
+    "message": "पहली पंक्ति का रंग"
+  },
+  "appearanceFirstSize": {
+    "message": "पहली पंक्ति का आकार"
+  },
+  "appearanceFont": {
+    "message": "फ़ॉन्ट शैली"
+  },
+  "appearanceGap": {
+    "message": "पंक्तियों के बीच दूरी"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "पहली पंक्ति"
+  },
+  "appearanceGroupPlacement": {
+    "message": "स्थान और कंट्रास्ट"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "दूसरी पंक्ति"
+  },
+  "appearanceGroupTypography": {
+    "message": "टाइपोग्राफ़ी"
+  },
+  "appearanceOffset": {
+    "message": "नीचे से दूरी"
+  },
+  "appearanceResetDone": {
+    "message": "दिखावट डिफ़ॉल्ट पर रीसेट हो गई।"
+  },
+  "appearanceSecondColor": {
+    "message": "दूसरी पंक्ति का रंग"
+  },
+  "appearanceSecondSize": {
+    "message": "दूसरी पंक्ति का आकार"
+  },
+  "appearanceWeight": {
+    "message": "फ़ॉन्ट मोटाई"
+  },
+  "applyFont": {
+    "message": "लागू करें"
+  },
+  "applyToThisVideo": {
+    "message": "इस वीडियो पर लागू करें"
+  },
+  "autoPauseOff": {
+    "message": "ऑटो-पॉज़ बंद"
+  },
+  "autoPauseOn": {
+    "message": "ऑटो-पॉज़ चालू"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "इंस्टॉल किए गए देखें"
+  },
+  "cardDownloadPrompt": {
+    "message": "शब्द कार्ड इस कंप्यूटर पर ब्राउज़र का AI लिखता है। इसके लिए एक बार डाउनलोड ज़रूरी है।"
+  },
+  "cardNoteMissing": {
+    "message": "शब्द कार्ड के लिए कंप्यूटर पर ब्राउज़र या नया संस्करण चाहिए।"
+  },
+  "cardNoteUnavailable": {
+    "message": "ब्राउज़र का ऑन-डिवाइस AI यहाँ नहीं चल सकता। लगभग 22 GB खाली स्थान और नया ग्राफ़िक्स कार्ड या 16 GB मेमोरी चाहिए।"
+  },
+  "cardNoteUnsupported": {
+    "message": "इस भाषा के लिए शब्द कार्ड उपलब्ध नहीं हैं।"
+  },
+  "cardUntranslatable": {
+    "message": "ब्राउज़र इस डिवाइस पर कार्ड का $1 में अनुवाद नहीं कर सकता। सामान्य में दूसरी भाषा चुनें।"
+  },
+  "checkingLanguagePacks": {
+    "message": "इस डिवाइस पर भाषा पैक जाँचे जा रहे हैं…"
+  },
+  "chooseLanguage": {
+    "message": "भाषा चुनें"
+  },
+  "chooseLanguages": {
+    "message": "भाषाएँ चुनें"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "सेटिंग्स में अपनी भाषाएँ चुनें।"
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "इस वीडियो के लिए उपशीर्षक चुनें"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "ट्रैक न होने पर ब्राउज़र इस डिवाइस पर पंक्ति 2 का अनुवाद करता है।"
+  },
+  "closeSettings": {
+    "message": "सेटिंग्स बंद करें"
+  },
+  "closeTranscript": {
+    "message": "प्रतिलिपि बंद करें"
+  },
+  "closeWordCard": {
+    "message": "शब्द कार्ड बंद करें"
+  },
+  "colExamples": {
+    "message": "उदाहरण"
+  },
+  "colForm": {
+    "message": "रूप"
+  },
+  "colLanguage": {
+    "message": "भाषा"
+  },
+  "colLink": {
+    "message": "लिंक"
+  },
+  "colMeaning": {
+    "message": "अर्थ"
+  },
+  "colMyNote": {
+    "message": "मेरा नोट"
+  },
+  "colOtherMeanings": {
+    "message": "अन्य अर्थ"
+  },
+  "colPartOfSpeech": {
+    "message": "शब्द-भेद"
+  },
+  "colReading": {
+    "message": "उच्चारण"
+  },
+  "colSaved": {
+    "message": "सहेजा गया"
+  },
+  "colSentence": {
+    "message": "वाक्य"
+  },
+  "colSentenceTranslation": {
+    "message": "वाक्य अनुवाद"
+  },
+  "colSource": {
+    "message": "स्रोत"
+  },
+  "colUsage": {
+    "message": "प्रयोग"
+  },
+  "colWord": {
+    "message": "शब्द"
+  },
+  "confirmDeleteAll": {
+    "message": "सहेजे गए सभी $1 शब्द हटाएँ? इसे वापस नहीं लिया जा सकता।"
+  },
+  "customSelectionNote": {
+    "message": "यह वीडियो कस्टम चयन का उपयोग करता है और इन भाषाओं को अनदेखा करता है।"
+  },
+  "defaultLanguages": {
+    "message": "डिफ़ॉल्ट भाषाएँ"
+  },
+  "defaultLanguagesSaved": {
+    "message": "डिफ़ॉल्ट भाषाएँ सहेजी गईं।"
+  },
+  "deleteAll": {
+    "message": "सभी हटाएँ"
+  },
+  "deleteWord": {
+    "message": "हटाएँ"
+  },
+  "deleteWordAria": {
+    "message": "$1 हटाएँ"
+  },
+  "deletedWords": {
+    "message": "$1 शब्द हटाए गए।"
+  },
+  "dismiss": {
+    "message": "बंद करें"
+  },
+  "done": {
+    "message": "पूर्ण"
+  },
+  "download": {
+    "message": "डाउनलोड"
+  },
+  "downloadingAiModel": {
+    "message": "ब्राउज़र का AI मॉडल डाउनलोड हो रहा है · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "भाषा पैक डाउनलोड हो रहा है · $1%"
+  },
+  "edgeOutline": {
+    "message": "आउटलाइन"
+  },
+  "edgeShadow": {
+    "message": "छाया"
+  },
+  "errAppearanceStorage": {
+    "message": "ब्राउज़र उपशीर्षक की दिखावट सहेज या लोड नहीं कर सका।"
+  },
+  "errDeleteAll": {
+    "message": "ब्राउज़र शब्द नहीं हटा सका।"
+  },
+  "errDeleteWord": {
+    "message": "ब्राउज़र यह शब्द नहीं हटा सका।"
+  },
+  "errDownloadAiModel": {
+    "message": "ब्राउज़र अपना AI मॉडल डाउनलोड नहीं कर सका। कनेक्शन और खाली स्थान जाँचें।"
+  },
+  "errLoadGoogleFont": {
+    "message": "Google फ़ॉन्ट “$1” लोड नहीं हो सका। वर्तनी जांचें।"
+  },
+  "errLoadSubtitles": {
+    "message": "ये उपशीर्षक लोड नहीं हो सके। फिर से स्कैन करें और प्रयास करें।"
+  },
+  "errLocalFontsUnavailable": {
+    "message": "ब्राउज़र यहाँ इंस्टॉल किए गए फ़ॉन्ट की सूची नहीं दिखा सका। ऊपर कोई भी फ़ॉन्ट नाम लिखें।"
+  },
+  "errSaveDefaultLanguages": {
+    "message": "ब्राउज़र आपकी डिफ़ॉल्ट भाषाएँ नहीं सहेज सका।"
+  },
+  "errSaveNote": {
+    "message": "ब्राउज़र यह नोट नहीं सहेज सका।"
+  },
+  "errSaveSetting": {
+    "message": "ब्राउज़र यह सेटिंग नहीं सहेज सका।"
+  },
+  "errSaveShortcut": {
+    "message": "ब्राउज़र शॉर्टकट सेटिंग नहीं सहेज सका।"
+  },
+  "errSaveWord": {
+    "message": "ब्राउज़र यह शब्द नहीं सहेज सका।"
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "सबटाइटल दस्तावेज़ बहुत बड़ा है।"
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "इस सबटाइटल सर्वर के लिए प्लेयर के माध्यम से एक्सेस आवश्यक है।"
+  },
+  "errSubtitleServerStatus": {
+    "message": "सबटाइटल सर्वर ने $1 लौटाया।"
+  },
+  "errWriteCard": {
+    "message": "ब्राउज़र यह कार्ड नहीं लिख सका।"
+  },
+  "examples": {
+    "message": "उदाहरण"
+  },
+  "exportAnki": {
+    "message": "Anki के लिए निर्यात (TSV)"
+  },
+  "exportCsv": {
+    "message": "CSV निर्यात करें"
+  },
+  "exportedMany": {
+    "message": "$1 शब्द निर्यात किए गए।"
+  },
+  "exportedOne": {
+    "message": "1 शब्द निर्यात किया गया।"
+  },
+  "extActionTitle": {
+    "message": "JIBO: चालू करें और अपनी भाषाएँ चुनें"
+  },
+  "extDescription": {
+    "message": "Netflix, YouTube, Prime, Disney+ और HBO Max पर डुअल सबटाइटल, वर्ड कार्ड, Anki और मनचाहे फ़ॉन्ट से भाषा सीखें।"
+  },
+  "extName": {
+    "message": "JIBO · द्विभाषी उपशीर्षक"
+  },
+  "fontDefault": {
+    "message": "डिफ़ॉल्ट"
+  },
+  "fontGoogle": {
+    "message": "Google फ़ॉन्ट…"
+  },
+  "fontLocal": {
+    "message": "स्थानीय फ़ॉन्ट…"
+  },
+  "fontMono": {
+    "message": "मोनोस्पेस"
+  },
+  "fontSerif": {
+    "message": "सेरिफ़"
+  },
+  "fontSystem": {
+    "message": "सिस्टम"
+  },
+  "googleFontLabel": {
+    "message": "Google फ़ॉन्ट का नाम"
+  },
+  "googleFontPlaceholder": {
+    "message": "जैसे: Huninn, Noto Sans Devanagari, Inter"
+  },
+  "keyOff": {
+    "message": "बंद"
+  },
+  "keyboardShortcuts": {
+    "message": "कीबोर्ड शॉर्टकट"
+  },
+  "keyboardShortcutsHint": {
+    "message": "अपनी निर्धारित कुंजियाँ रखते हुए सभी शॉर्टकट बंद करें।"
+  },
+  "keysWhileTitlePlays": {
+    "message": "वीडियो चलते समय कुंजियाँ"
+  },
+  "langTaigi": {
+    "message": "ताइगी"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · अनूदित"
+  },
+  "learningLanguage": {
+    "message": "सीखने की भाषा"
+  },
+  "learningLanguageLine1": {
+    "message": "सीखने की भाषा · पंक्ति 1"
+  },
+  "line1": {
+    "message": "पंक्ति 1"
+  },
+  "line2": {
+    "message": "पंक्ति 2"
+  },
+  "lineVisibility": {
+    "message": "पंक्ति दृश्यता"
+  },
+  "lingoIsOffOn": {
+    "message": "$1 पर JIBO बंद है"
+  },
+  "lingoIsOn": {
+    "message": "JIBO चालू है"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO चालू है। $1"
+  },
+  "lingoOff": {
+    "message": "JIBO बंद"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO बंद · फिर चालू करने के लिए $1 दबाएँ"
+  },
+  "lingoOn": {
+    "message": "JIBO चालू"
+  },
+  "lingoOnSite": {
+    "message": "$1 पर JIBO"
+  },
+  "lingoOptions": {
+    "message": "JIBO विकल्प"
+  },
+  "lingoSettings": {
+    "message": "JIBO सेटिंग्स"
+  },
+  "loadedFont": {
+    "message": "$1 लोड हो गया।"
+  },
+  "loadingFont": {
+    "message": "$1 फ़ॉन्ट लोड हो रहा है…"
+  },
+  "loadingSubtitles": {
+    "message": "उपशीर्षक लोड हो रहे हैं…"
+  },
+  "localFontLabel": {
+    "message": "इंस्टॉल किए गए फ़ॉन्ट का नाम"
+  },
+  "localFontPlaceholder": {
+    "message": "जैसे: Arial, Mangal, PingFang TC"
+  },
+  "localFontsLoaded": {
+    "message": "$1 इंस्टॉल किए गए फ़ॉन्ट मिले।"
+  },
+  "lookingUp": {
+    "message": "खोजा जा रहा है…"
+  },
+  "modeCustomTab": {
+    "message": "कस्टम, इस टैब से पहले से सहेजा गया"
+  },
+  "modeCustomThisVideo": {
+    "message": "इस वीडियो के लिए कस्टम"
+  },
+  "modeFollowingDefaults": {
+    "message": "डिफ़ॉल्ट के अनुसार"
+  },
+  "moreSettings": {
+    "message": "अधिक सेटिंग्स"
+  },
+  "myWords": {
+    "message": "मेरे शब्द"
+  },
+  "nativeLanguage": {
+    "message": "मातृभाषा"
+  },
+  "nativeLanguageLine2": {
+    "message": "मातृभाषा · पंक्ति 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix ने सीक अस्वीकार किया। प्लेयर के नियंत्रण उपयोग करें।"
+  },
+  "noReadableSubtitles": {
+    "message": "इस वीडियो में पढ़ने योग्य उपशीर्षक नहीं हैं।"
+  },
+  "noSubtitlesFoundYet": {
+    "message": "इस शीर्षक के लिए अभी तक उपशीर्षक नहीं मिले।"
+  },
+  "noSubtitlesPlaying": {
+    "message": "कोई उपशीर्षक नहीं चल रहा"
+  },
+  "noSubtitlesShowing": {
+    "message": "कोई उपशीर्षक नहीं दिख रहा है।"
+  },
+  "noSubtitlesShowingYet": {
+    "message": "अभी तक कोई उपशीर्षक नहीं दिख रहा है।"
+  },
+  "noTracksFound": {
+    "message": "कोई ट्रैक नहीं मिला"
+  },
+  "none": {
+    "message": "कोई नहीं"
+  },
+  "notNow": {
+    "message": "अभी नहीं"
+  },
+  "openScene": {
+    "message": "दृश्य खोलें"
+  },
+  "openSettings": {
+    "message": "सेटिंग्स खोलें"
+  },
+  "openSupportedSite": {
+    "message": "समर्थित साइट खोलें"
+  },
+  "openThisVideoToContinue": {
+    "message": "जारी रखने के लिए यह वीडियो खोलें।"
+  },
+  "otherMeaningsAndExamples": {
+    "message": "अन्य अर्थ और उदाहरण"
+  },
+  "otherSites": {
+    "message": "अन्य साइटें"
+  },
+  "otherSitesNote": {
+    "message": "JIBO आपके द्वारा चालू की गई हर साइट पर काम करता है।"
+  },
+  "packDownload": {
+    "message": "डाउनलोड"
+  },
+  "packDownloading": {
+    "message": "डाउनलोड हो रहा है"
+  },
+  "packReady": {
+    "message": "तैयार"
+  },
+  "packUnavailable": {
+    "message": "अनुपलब्ध"
+  },
+  "pauseAfterEachLine": {
+    "message": "हर पंक्ति के बाद पॉज़"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "जारी रखने के लिए प्लेयर की प्ले कुंजी दबाएँ।"
+  },
+  "pickLearningHint": {
+    "message": "वह भाषा चुनें जिसे आप सीख रहे हैं।"
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · ब्राउज़र अनुवाद"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · ब्राउज़र अनुवाद रुका"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 उपशीर्षक"
+  },
+  "popupNoPlayer": {
+    "message": "Netflix, Prime Video, HBO Max, Disney+ या YouTube पर वीडियो चलाएँ। यदि इंस्टॉल के समय टैब खुला था, तो पहले उसे रीलोड करें।"
+  },
+  "popupReloadTab": {
+    "message": "स्ट्रीमिंग टैब रीलोड करें और फिर प्रयास करें।"
+  },
+  "popupYourLanguages": {
+    "message": "आपकी भाषाएँ"
+  },
+  "preparingAi": {
+    "message": "ब्राउज़र का AI तैयार हो रहा है…"
+  },
+  "preparingTranslation": {
+    "message": "ब्राउज़र अनुवाद तैयार हो रहा है…"
+  },
+  "pressAKey": {
+    "message": "कुंजी दबाएँ"
+  },
+  "pressKeyForAction": {
+    "message": "$1 के लिए कुंजी दबाएँ।"
+  },
+  "quickChromeTranslation": {
+    "message": "ब्राउज़र अनुवाद · $1"
+  },
+  "removeFromMyWords": {
+    "message": "मेरे शब्दों से हटाएँ"
+  },
+  "rescan": {
+    "message": "फिर स्कैन करें"
+  },
+  "resetDefaults": {
+    "message": "डिफ़ॉल्ट रीसेट"
+  },
+  "resetShortcuts": {
+    "message": "शॉर्टकट रीसेट"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "भाषाएँ डिफ़ॉल्ट सहेजें"
+  },
+  "saveToMyWords": {
+    "message": "मेरे शब्दों में सहेजें"
+  },
+  "savedClickToRemove": {
+    "message": "सहेजा गया। हटाने के लिए क्लिक करें।"
+  },
+  "savedOnDate": {
+    "message": "$1 को सहेजा गया"
+  },
+  "setUpLingo": {
+    "message": "JIBO सेटअप करें"
+  },
+  "shortcutAutoPause": {
+    "message": "हर पंक्ति के बाद ऑटो-पॉज़"
+  },
+  "shortcutFirst": {
+    "message": "पंक्ति 1 दिखाएँ, धुँधला करें या छिपाएँ"
+  },
+  "shortcutInvalidKey": {
+    "message": "मॉडिफ़ायर के बिना अक्षर, अंक या विराम चिह्न चुनें।"
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 को $2 से हटाया गया, जो अब बंद है।"
+  },
+  "shortcutNext": {
+    "message": "अगली पंक्ति"
+  },
+  "shortcutPrevious": {
+    "message": "पिछली पंक्ति"
+  },
+  "shortcutRepeat": {
+    "message": "पंक्ति दोहराएँ"
+  },
+  "shortcutSecond": {
+    "message": "पंक्ति 2 दिखाएँ, धुँधला करें या छिपाएँ"
+  },
+  "shortcutToggle": {
+    "message": "JIBO चालू या बंद करें"
+  },
+  "shortcutTranscript": {
+    "message": "प्रतिलिपि दिखाएँ या छिपाएँ"
+  },
+  "shortcutsHint": {
+    "message": "एक कुंजी चुनें, फिर नई दबाएँ। Backspace से शॉर्टकट बंद होता है। शॉर्टकट प्लेयर की मूल कुंजी की जगह लेते हैं।"
+  },
+  "shortcutsResetDone": {
+    "message": "शॉर्टकट रीसेट हो गए।"
+  },
+  "startVideoThenRescan": {
+    "message": "वीडियो शुरू करें, फिर उपशीर्षक के लिए दोबारा स्कैन करें।"
+  },
+  "stateOffSite": {
+    "message": "बंद · $1"
+  },
+  "stateOnSite": {
+    "message": "चालू · $1"
+  },
+  "subtitlePreview": {
+    "message": "उपशीर्षक पूर्वावलोकन"
+  },
+  "subtitleSettings": {
+    "message": "उपशीर्षक सेटिंग्स"
+  },
+  "swapLines": {
+    "message": "पंक्तियाँ बदलें"
+  },
+  "tabAppearance": {
+    "message": "दिखावट"
+  },
+  "tabGeneral": {
+    "message": "सामान्य"
+  },
+  "tabShortcuts": {
+    "message": "शॉर्टकट"
+  },
+  "tabThisVideo": {
+    "message": "यह वीडियो"
+  },
+  "titleHasNoSubtitles": {
+    "message": "इस शीर्षक में $1 उपशीर्षक नहीं हैं।"
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "इस शीर्षक में $1 उपशीर्षक नहीं हैं। ब्राउज़र इस डिवाइस पर उनका अनुवाद कर सकता है।"
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "इस शीर्षक में $1 उपशीर्षक नहीं हैं, और ब्राउज़र यहाँ इसका अनुवाद नहीं कर सकता।"
+  },
+  "toastChooseLanguages": {
+    "message": "JIBO को दिखाने के लिए भाषाएँ चुनें।"
+  },
+  "toastLineBlurred": {
+    "message": "पंक्ति $1: धुँधली"
+  },
+  "toastLineHidden": {
+    "message": "पंक्ति $1: छिपी"
+  },
+  "toastLineShown": {
+    "message": "पंक्ति $1: दिख रही"
+  },
+  "transcript": {
+    "message": "प्रतिलिपि"
+  },
+  "transcriptEmpty": {
+    "message": "इस शीर्षक की पंक्तियाँ देखने के लिए JIBO चालू करें।"
+  },
+  "translateAction": {
+    "message": "अनुवाद करें"
+  },
+  "translateFrom": {
+    "message": "से अनुवाद करें"
+  },
+  "translateInto": {
+    "message": "में अनुवाद करें"
+  },
+  "translateTo": {
+    "message": "$1 में अनुवाद करें"
+  },
+  "translateToUnavailable": {
+    "message": "$1 में अनुवाद · अनुपलब्ध"
+  },
+  "translateWithChrome": {
+    "message": "ब्राउज़र से अनुवाद करें…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "उपशीर्षक ट्रैक का अनुवाद हो रहा है…"
+  },
+  "translatorDownloadHint": {
+    "message": "पहली बार जोड़ी उपयोग करने पर ब्राउज़र भाषा पैक डाउनलोड कर सकता है।"
+  },
+  "translatorNoTarget": {
+    "message": "इस डिवाइस पर इस स्रोत के लिए ब्राउज़र के पास कोई लक्ष्य उपलब्ध नहीं है।"
+  },
+  "translatorUnavailable": {
+    "message": "ब्राउज़र का अंतर्निहित अनुवादक यहाँ उपलब्ध नहीं है। डेस्कटॉप ब्राउज़र या नया उपयोग करें।"
+  },
+  "tryAgain": {
+    "message": "पुनः प्रयास करें"
+  },
+  "turnLingoOff": {
+    "message": "JIBO बंद करें"
+  },
+  "turnLingoOn": {
+    "message": "JIBO चालू करें"
+  },
+  "turnOn": {
+    "message": "चालू करें"
+  },
+  "turnOnFor": {
+    "message": "के लिए चालू करें"
+  },
+  "turnOnForSite": {
+    "message": "$1 के लिए चालू करें"
+  },
+  "turnOnLingo": {
+    "message": "JIBO चालू करें"
+  },
+  "unspecifiedLanguage": {
+    "message": "अनिर्दिष्ट भाषा"
+  },
+  "useDefaults": {
+    "message": "डिफ़ॉल्ट उपयोग करें"
+  },
+  "useProviderTracks": {
+    "message": "प्रदाता ट्रैक उपयोग करें"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "धुँधला"
+  },
+  "visHide": {
+    "message": "छिपाएँ"
+  },
+  "visShow": {
+    "message": "दिखाएँ"
+  },
+  "waitingForTracks": {
+    "message": "ट्रैक की प्रतीक्षा…"
+  },
+  "weightBold": {
+    "message": "बोल्ड"
+  },
+  "weightRegular": {
+    "message": "सामान्य"
+  },
+  "weightSemibold": {
+    "message": "सेमीबोल्ड"
+  },
+  "welcomeBody": {
+    "message": "वह भाषा चुनें जो आप सीख रहे हैं और अपनी भाषा। JIBO $1 और अन्य समर्थित साइटों पर दोनों पंक्तियाँ दिखाता है।"
+  },
+  "welcomeHeading": {
+    "message": "एक साथ दो उपशीर्षक"
+  },
+  "wordCard": {
+    "message": "शब्द कार्ड"
+  },
+  "wordCardAiNotice": {
+    "message": "ब्राउज़र के ऑन-डिवाइस AI द्वारा लिखित। इसमें त्रुटि हो सकती है।"
+  },
+  "wordCardTextSize": {
+    "message": "टेक्स्ट का आकार"
+  },
+  "wordCards": {
+    "message": "शब्द कार्ड"
+  },
+  "wordCardsHint": {
+    "message": "पॉज़ करें, फिर पंक्ति 1 के किसी शब्द पर पॉइंटर रखें।"
+  },
+  "wordCountMany": {
+    "message": "$1 शब्द"
+  },
+  "wordCountOne": {
+    "message": "1 शब्द"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "पहली बार कार्ड खोलने पर ब्राउज़र आवश्यक फ़ाइलें डाउनलोड करता है।"
+  },
+  "wordsEmpty": {
+    "message": "अभी कोई शब्द सहेजा नहीं गया। वीडियो पॉज़ करें, पंक्ति 1 के शब्द पर पॉइंटर रखें, फिर कार्ड पर ☆ चुनें।"
+  },
+  "wordsLanguageAria": {
+    "message": "भाषा"
+  },
+  "wordsNotAvailableFor": {
+    "message": "$1 के लिए उपलब्ध नहीं। $2"
+  },
+  "wordsPageTitle": {
+    "message": "मेरे शब्द · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "सहेजे गए शब्द खोजें"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "शब्द, अर्थ और वाक्य खोजें"
+  },
+  "wordsSupportedHint": {
+    "message": "पंक्ति 1 $1 होने पर काम करता है।"
+  },
+  "wordsUntranslatable": {
+    "message": "ब्राउज़र इस डिवाइस पर कार्ड का $1 में अनुवाद नहीं कर सकता।"
+  },
+  "writingExamples": {
+    "message": "उदाहरण लिखे जा रहे हैं…"
+  },
+  "yourNote": {
+    "message": "आपका नोट"
+  }
+}

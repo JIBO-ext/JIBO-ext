@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Vsi jeziki"
+  },
+  "allSettings": {
+    "message": "Vse nastavitve"
+  },
+  "alsoMeans": {
+    "message": "Pomeni tudi"
+  },
+  "appearanceBackdrop": {
+    "message": "Motnost ozadja"
+  },
+  "appearanceEdge": {
+    "message": "Rob besedila"
+  },
+  "appearanceFirstColor": {
+    "message": "Barva 1. vrstice"
+  },
+  "appearanceFirstSize": {
+    "message": "Velikost 1. vrstice"
+  },
+  "appearanceFont": {
+    "message": "Pisava"
+  },
+  "appearanceGap": {
+    "message": "Razmik med vrsticama"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Prva vrstica"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Postavitev in kontrast"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Druga vrstica"
+  },
+  "appearanceGroupTypography": {
+    "message": "Tipografija"
+  },
+  "appearanceOffset": {
+    "message": "Odmik od dna"
+  },
+  "appearanceResetDone": {
+    "message": "Videz ponastavljen na privzeto."
+  },
+  "appearanceSecondColor": {
+    "message": "Barva 2. vrstice"
+  },
+  "appearanceSecondSize": {
+    "message": "Velikost 2. vrstice"
+  },
+  "appearanceWeight": {
+    "message": "Debelina pisave"
+  },
+  "applyFont": {
+    "message": "Uporabi"
+  },
+  "applyToThisVideo": {
+    "message": "Uporabi za ta video"
+  },
+  "autoPauseOff": {
+    "message": "Samodejni premor izkl."
+  },
+  "autoPauseOn": {
+    "message": "Samodejni premor vkl."
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Prebrskaj nameščene"
+  },
+  "cardDownloadPrompt": {
+    "message": "Besedne kartice ustvarja AI brskalnika brskalnik v tem računalniku. Potreben je enkraten prenos."
+  },
+  "cardNoteMissing": {
+    "message": "Besedne kartice zahtevajo brskalnik ali novejši v računalniku."
+  },
+  "cardNoteUnavailable": {
+    "message": "Lokalni AI brskalnika brskalnik tukaj ne deluje. Potrebuje približno 22 GB prostega prostora in novejšo grafično kartico ali 16 GB RAM."
+  },
+  "cardNoteUnsupported": {
+    "message": "Besedne kartice za ta jezik niso na voljo."
+  },
+  "cardUntranslatable": {
+    "message": "brskalnik v tej napravi ne more prevesti kartic v $1. Izberite drug jezik v razdelku Splošno."
+  },
+  "checkingLanguagePacks": {
+    "message": "Preverjanje jezikovnih paketov v napravi…"
+  },
+  "chooseLanguage": {
+    "message": "Izberite jezik"
+  },
+  "chooseLanguages": {
+    "message": "Izberite jezike"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Izberite jezike v nastavitvah."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Izberite podnapise za ta video"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "brskalnik prevede 2. vrstico v napravi, kadar video nima ustrezne sledi."
+  },
+  "closeSettings": {
+    "message": "Zapri nastavitve"
+  },
+  "closeTranscript": {
+    "message": "Zapri prepis"
+  },
+  "closeWordCard": {
+    "message": "Zapri besedno kartico"
+  },
+  "colExamples": {
+    "message": "Primeri"
+  },
+  "colForm": {
+    "message": "Oblika"
+  },
+  "colLanguage": {
+    "message": "Jezik"
+  },
+  "colLink": {
+    "message": "Povezava"
+  },
+  "colMeaning": {
+    "message": "Pomen"
+  },
+  "colMyNote": {
+    "message": "Moja opomba"
+  },
+  "colOtherMeanings": {
+    "message": "Drugi pomeni"
+  },
+  "colPartOfSpeech": {
+    "message": "Besedna vrsta"
+  },
+  "colReading": {
+    "message": "Branje"
+  },
+  "colSaved": {
+    "message": "Shranjeno"
+  },
+  "colSentence": {
+    "message": "Stavek"
+  },
+  "colSentenceTranslation": {
+    "message": "Prevod stavka"
+  },
+  "colSource": {
+    "message": "Vir"
+  },
+  "colUsage": {
+    "message": "Raba"
+  },
+  "colWord": {
+    "message": "Beseda"
+  },
+  "confirmDeleteAll": {
+    "message": "Izbrisati vseh $1 shranjenih besed? Tega ni mogoče razveljaviti."
+  },
+  "customSelectionNote": {
+    "message": "Ta video uporablja izbiro po meri in prezre te jezike."
+  },
+  "defaultLanguages": {
+    "message": "Privzeti jeziki"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Privzeti jeziki shranjeni."
+  },
+  "deleteAll": {
+    "message": "Izbriši vse"
+  },
+  "deleteWord": {
+    "message": "Izbriši"
+  },
+  "deleteWordAria": {
+    "message": "Izbriši $1"
+  },
+  "deletedWords": {
+    "message": "Izbrisanih besed: $1."
+  },
+  "dismiss": {
+    "message": "Opusti"
+  },
+  "done": {
+    "message": "Končano"
+  },
+  "download": {
+    "message": "Prenesi"
+  },
+  "downloadingAiModel": {
+    "message": "Prenašanje modela AI brskalnik · $1 %"
+  },
+  "downloadingLanguagePack": {
+    "message": "Prenašanje jezikovnega paketa · $1 %"
+  },
+  "edgeOutline": {
+    "message": "Obroba"
+  },
+  "edgeShadow": {
+    "message": "Senca"
+  },
+  "errAppearanceStorage": {
+    "message": "brskalnik ni mogel shraniti ali naložiti videza podnapisov."
+  },
+  "errDeleteAll": {
+    "message": "brskalnik ni mogel izbrisati besed."
+  },
+  "errDeleteWord": {
+    "message": "brskalnik ni mogel izbrisati te besede."
+  },
+  "errDownloadAiModel": {
+    "message": "brskalnik ni mogel prenesti modela AI. Preverite povezavo in prosti prostor."
+  },
+  "errLoadGoogleFont": {
+    "message": "Google Fonta »$1« ni bilo mogoče naložiti. Preverite črkovanje."
+  },
+  "errLoadSubtitles": {
+    "message": "Teh podnapisov ni bilo mogoče naložiti. Ponovite iskanje in poskusite znova."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Brskalnik tukaj ni mogel navesti nameščenih pisav. Vnesite ime pisave zgoraj."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "brskalnik ni mogel shraniti privzetih jezikov."
+  },
+  "errSaveNote": {
+    "message": "brskalnik ni mogel shraniti te opombe."
+  },
+  "errSaveSetting": {
+    "message": "brskalnik ni mogel shraniti te nastavitve."
+  },
+  "errSaveShortcut": {
+    "message": "brskalnik ni mogel shraniti nastavitve bližnjice."
+  },
+  "errSaveWord": {
+    "message": "brskalnik ni mogel shraniti te besede."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Dokument s podnapisi je prevelik."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Ta strežnik za podnapise zahteva dostop prek predvajalnika."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Strežnik za podnapise je vrnil $1."
+  },
+  "errWriteCard": {
+    "message": "brskalnik ni mogel ustvariti te kartice."
+  },
+  "examples": {
+    "message": "Primeri"
+  },
+  "exportAnki": {
+    "message": "Izvozi za Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Izvozi CSV"
+  },
+  "exportedMany": {
+    "message": "Izvoženih besed: $1."
+  },
+  "exportedOne": {
+    "message": "Izvožena 1 beseda."
+  },
+  "extActionTitle": {
+    "message": "JIBO: vklopite in izberite jezike"
+  },
+  "extDescription": {
+    "message": "Učite se jezikov na Netflix, YouTube, Prime, Disney+ in HBO Max z dvojnimi podnapisi, karticami besed, Anki in pisavami po izbiri."
+  },
+  "extName": {
+    "message": "JIBO · Dvojezični podnapisi"
+  },
+  "fontDefault": {
+    "message": "Privzeto"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Lokalna pisava…"
+  },
+  "fontMono": {
+    "message": "Enakomerna širina"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "Sistemska"
+  },
+  "googleFontLabel": {
+    "message": "Ime Google Fonta"
+  },
+  "googleFontPlaceholder": {
+    "message": "npr. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Izkl."
+  },
+  "keyboardShortcuts": {
+    "message": "Bližnjice na tipkovnici"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Izklopite vse bližnjice in ohranite dodeljene tipke."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Tipke med predvajanjem"
+  },
+  "langTaigi": {
+    "message": "Tajvanščina (Taigi)"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · prevedeno"
+  },
+  "learningLanguage": {
+    "message": "Jezik učenja"
+  },
+  "learningLanguageLine1": {
+    "message": "Jezik učenja · 1. vrstica"
+  },
+  "line1": {
+    "message": "1. vrstica"
+  },
+  "line2": {
+    "message": "2. vrstica"
+  },
+  "lineVisibility": {
+    "message": "Vidnost vrstic"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO je izklopljen na $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO je vklopljen"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO je vklopljen. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO izkl."
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO izkl. · pritisnite $1 za vklop"
+  },
+  "lingoOn": {
+    "message": "JIBO vkl."
+  },
+  "lingoOnSite": {
+    "message": "JIBO na $1"
+  },
+  "lingoOptions": {
+    "message": "Možnosti JIBO"
+  },
+  "lingoSettings": {
+    "message": "Nastavitve JIBO"
+  },
+  "loadedFont": {
+    "message": "Naloženo: $1."
+  },
+  "loadingFont": {
+    "message": "Nalaganje pisave $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Nalaganje podnapisov…"
+  },
+  "localFontLabel": {
+    "message": "Ime nameščene pisave"
+  },
+  "localFontPlaceholder": {
+    "message": "npr. Arial, Segoe UI, Helvetica"
+  },
+  "localFontsLoaded": {
+    "message": "Najdenih nameščenih pisav: $1."
+  },
+  "lookingUp": {
+    "message": "Iskanje…"
+  },
+  "modeCustomTab": {
+    "message": "Po meri, ohranjeno iz tega zavihka"
+  },
+  "modeCustomThisVideo": {
+    "message": "Po meri za ta video"
+  },
+  "modeFollowingDefaults": {
+    "message": "Po privzetih nastavitvah"
+  },
+  "moreSettings": {
+    "message": "Več nastavitev"
+  },
+  "myWords": {
+    "message": "Moje besede"
+  },
+  "nativeLanguage": {
+    "message": "Materni jezik"
+  },
+  "nativeLanguageLine2": {
+    "message": "Materni jezik · 2. vrstica"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix je zavrnil skok. Uporabite gumbe predvajalnika."
+  },
+  "noReadableSubtitles": {
+    "message": "Ta video nima berljivih podnapisov."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Za ta video še ni najdenih podnapisov."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Podnapisi se ne predvajajo"
+  },
+  "noSubtitlesShowing": {
+    "message": "Podnapisi niso prikazani."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Podnapisi še niso prikazani."
+  },
+  "noTracksFound": {
+    "message": "Sledi niso najdene"
+  },
+  "none": {
+    "message": "Brez"
+  },
+  "notNow": {
+    "message": "Ne zdaj"
+  },
+  "openScene": {
+    "message": "Odpri prizor"
+  },
+  "openSettings": {
+    "message": "Odpri nastavitve"
+  },
+  "openSupportedSite": {
+    "message": "Odprite podprto spletno mesto"
+  },
+  "openThisVideoToContinue": {
+    "message": "Za nadaljevanje odprite Ta video."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Drugi pomeni in primeri"
+  },
+  "otherSites": {
+    "message": "Druga spletna mesta"
+  },
+  "otherSitesNote": {
+    "message": "JIBO deluje na vsakem mestu, ki ga vklopite."
+  },
+  "packDownload": {
+    "message": "prenesi"
+  },
+  "packDownloading": {
+    "message": "prenašanje"
+  },
+  "packReady": {
+    "message": "pripravljeno"
+  },
+  "packUnavailable": {
+    "message": "ni na voljo"
+  },
+  "pauseAfterEachLine": {
+    "message": "Premor po vsaki vrstici"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Za nadaljevanje pritisnite tipko za predvajanje."
+  },
+  "pickLearningHint": {
+    "message": "Izberite jezik, ki se ga učite."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · prevod brskalnik"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · prevod brskalnik ustavljen"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · podnapisi $2"
+  },
+  "popupNoPlayer": {
+    "message": "Predvajajte video na Netflix, Prime Video, HBO Max, Disney+ ali YouTube. Če je bil zavihek odprt med namestitvijo, ga najprej osvežite."
+  },
+  "popupReloadTab": {
+    "message": "Osvežite zavihek z videom in poskusite znova."
+  },
+  "popupYourLanguages": {
+    "message": "Vaši jeziki"
+  },
+  "preparingAi": {
+    "message": "Priprava AI brskalnik…"
+  },
+  "preparingTranslation": {
+    "message": "Priprava prevoda brskalnik…"
+  },
+  "pressAKey": {
+    "message": "pritisnite tipko"
+  },
+  "pressKeyForAction": {
+    "message": "Pritisnite tipko za »$1«."
+  },
+  "quickChromeTranslation": {
+    "message": "Prevod brskalnik · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Odstrani iz Mojih besed"
+  },
+  "rescan": {
+    "message": "Ponovno poišči"
+  },
+  "resetDefaults": {
+    "message": "Ponastavi privzeto"
+  },
+  "resetShortcuts": {
+    "message": "Ponastavi bližnjice"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Shrani kot privzeto"
+  },
+  "saveToMyWords": {
+    "message": "Shrani v Moje besede"
+  },
+  "savedClickToRemove": {
+    "message": "Shranjeno. Kliknite za odstranitev."
+  },
+  "savedOnDate": {
+    "message": "Shranjeno $1"
+  },
+  "setUpLingo": {
+    "message": "Nastavi JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Samodejni premor po vsaki vrstici"
+  },
+  "shortcutFirst": {
+    "message": "Prikaži, zamegli ali skrij 1. vrstico"
+  },
+  "shortcutInvalidKey": {
+    "message": "Uporabite črko, številko ali ločilo brez modifikatorjev."
+  },
+  "shortcutMovedFrom": {
+    "message": "Tipka $1 je premaknjena iz »$2«, ki je zdaj izklopljeno."
+  },
+  "shortcutNext": {
+    "message": "Naslednja vrstica"
+  },
+  "shortcutPrevious": {
+    "message": "Prejšnja vrstica"
+  },
+  "shortcutRepeat": {
+    "message": "Ponovi vrstico"
+  },
+  "shortcutSecond": {
+    "message": "Prikaži, zamegli ali skrij 2. vrstico"
+  },
+  "shortcutToggle": {
+    "message": "Vklop ali izklop JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Prikaži ali skrij prepis"
+  },
+  "shortcutsHint": {
+    "message": "Izberite dejanje in pritisnite novo tipko. Backspace izklopi bližnjico. Bližnjice nadomestijo tipke predvajalnika."
+  },
+  "shortcutsResetDone": {
+    "message": "Bližnjice ponastavljene."
+  },
+  "startVideoThenRescan": {
+    "message": "Zaženite video in nato znova poiščite podnapise."
+  },
+  "stateOffSite": {
+    "message": "Izkl. · $1"
+  },
+  "stateOnSite": {
+    "message": "Vkl. · $1"
+  },
+  "subtitlePreview": {
+    "message": "Predogled podnapisov"
+  },
+  "subtitleSettings": {
+    "message": "Nastavitve podnapisov"
+  },
+  "swapLines": {
+    "message": "Zamenjaj vrstici"
+  },
+  "tabAppearance": {
+    "message": "Videz"
+  },
+  "tabGeneral": {
+    "message": "Splošno"
+  },
+  "tabShortcuts": {
+    "message": "Bližnjice"
+  },
+  "tabThisVideo": {
+    "message": "Ta video"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Ta video nima podnapisov ($1)."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Ta video nima podnapisov ($1). brskalnik jih lahko prevede v napravi."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Ta video nima podnapisov ($1) in brskalnik jih tukaj ne more prevesti."
+  },
+  "toastChooseLanguages": {
+    "message": "Izberite jezike, ki naj jih JIBO prikazuje."
+  },
+  "toastLineBlurred": {
+    "message": "$1. vrstica: zamegljena"
+  },
+  "toastLineHidden": {
+    "message": "$1. vrstica: skrita"
+  },
+  "toastLineShown": {
+    "message": "$1. vrstica: prikazana"
+  },
+  "transcript": {
+    "message": "Prepis"
+  },
+  "transcriptEmpty": {
+    "message": "Vklopite JIBO za prikaz vrstic tega videa."
+  },
+  "translateAction": {
+    "message": "Prevedi"
+  },
+  "translateFrom": {
+    "message": "Prevedi iz"
+  },
+  "translateInto": {
+    "message": "Prevedi v"
+  },
+  "translateTo": {
+    "message": "Prevedi v $1"
+  },
+  "translateToUnavailable": {
+    "message": "Prevod v $1 · ni na voljo"
+  },
+  "translateWithChrome": {
+    "message": "Prevedi s brskalnik…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Prevajanje sledi podnapisov…"
+  },
+  "translatorDownloadHint": {
+    "message": "Ob prvi uporabi para lahko brskalnik prenese jezikovni paket."
+  },
+  "translatorNoTarget": {
+    "message": "brskalnik v tej napravi nima razpoložljivega ciljnega jezika za ta vir."
+  },
+  "translatorUnavailable": {
+    "message": "Vgrajeni prevajalnik brskalnik tukaj ni na voljo. Uporabite namizni brskalnik ali novejši."
+  },
+  "tryAgain": {
+    "message": "Poskusi znova"
+  },
+  "turnLingoOff": {
+    "message": "Izklopi JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Vklopi JIBO"
+  },
+  "turnOn": {
+    "message": "Vklopi"
+  },
+  "turnOnFor": {
+    "message": "Vklopi za"
+  },
+  "turnOnForSite": {
+    "message": "Vklopi za $1"
+  },
+  "turnOnLingo": {
+    "message": "Vklopi JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Nedoločen jezik"
+  },
+  "useDefaults": {
+    "message": "Uporabi privzeto"
+  },
+  "useProviderTracks": {
+    "message": "Uporabi sledi mesta"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Zamegli"
+  },
+  "visHide": {
+    "message": "Skrij"
+  },
+  "visShow": {
+    "message": "Prikaži"
+  },
+  "waitingForTracks": {
+    "message": "Čakanje na sledi…"
+  },
+  "weightBold": {
+    "message": "Krepko"
+  },
+  "weightRegular": {
+    "message": "Navadno"
+  },
+  "weightSemibold": {
+    "message": "Polkrepko"
+  },
+  "welcomeBody": {
+    "message": "Izberite jezik, ki se ga učite, in svojega. JIBO prikaže obe vrstici na $1 in drugih podprtih mestih."
+  },
+  "welcomeHeading": {
+    "message": "Dva podnapisa hkrati"
+  },
+  "wordCard": {
+    "message": "Besedna kartica"
+  },
+  "wordCardAiNotice": {
+    "message": "Ustvaril lokalni AI brskalnik. Lahko vsebuje napake."
+  },
+  "wordCardTextSize": {
+    "message": "Velikost besedila"
+  },
+  "wordCards": {
+    "message": "Besedne kartice"
+  },
+  "wordCardsHint": {
+    "message": "Ustavite predvajanje in premaknite kazalec na besedo v 1. vrstici."
+  },
+  "wordCountMany": {
+    "message": "Besed: $1"
+  },
+  "wordCountOne": {
+    "message": "1 beseda"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "Ob prvem odprtju kartice bo brskalnik prenesel potrebne podatke."
+  },
+  "wordsEmpty": {
+    "message": "Še ni shranjenih besed. Ustavite video, pokažite na besedo v 1. vrstici in izberite ☆ na njeni kartici."
+  },
+  "wordsLanguageAria": {
+    "message": "Jezik"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Ni na voljo za $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Moje besede · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Iskanje po shranjenih besedah"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Išči besede, pomene in stavke"
+  },
+  "wordsSupportedHint": {
+    "message": "Deluje, ko je 1. vrstica v jeziku $1."
+  },
+  "wordsUntranslatable": {
+    "message": "brskalnik v tej napravi ne more prevesti kartic v $1."
+  },
+  "writingExamples": {
+    "message": "Pisanje primerov…"
+  },
+  "yourNote": {
+    "message": "Vaša opomba"
+  }
+}

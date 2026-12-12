@@ -1,0 +1,15 @@
+{
+  "name": "jibo-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:safari": "node scripts/build-safari.mjs",
+    "package": "VERSION=$(node -e \"console.log(require('./extension/manifest.json').version)\") && node scripts/build.mjs && mkdir -p downloads && cd dist && rm -f ../downloads/JIBO-Chrome-$VERSION.zip && zip -qr -X ../downloads/JIBO-Chrome-$VERSION.zip . && cd .. && node scripts/build-safari.mjs",
+    "test": "node --test tests/playback.test.js tests/i18n.test.js tests/safari.test.js",
+    "test:safari-ai": "node scripts/test-safari-ai.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}

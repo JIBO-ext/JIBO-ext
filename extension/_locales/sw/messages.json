@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Lugha zote"
+  },
+  "allSettings": {
+    "message": "Mipangilio yote"
+  },
+  "alsoMeans": {
+    "message": "Pia inamaanisha"
+  },
+  "appearanceBackdrop": {
+    "message": "Uwazi wa mandharinyuma"
+  },
+  "appearanceEdge": {
+    "message": "Ukingo wa maandishi"
+  },
+  "appearanceFirstColor": {
+    "message": "Rangi ya mstari wa 1"
+  },
+  "appearanceFirstSize": {
+    "message": "Ukubwa wa mstari wa 1"
+  },
+  "appearanceFont": {
+    "message": "Aina ya fonti"
+  },
+  "appearanceGap": {
+    "message": "Nafasi kati ya mistari"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Mstari wa kwanza"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Mkao na utofautishaji"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Mstari wa pili"
+  },
+  "appearanceGroupTypography": {
+    "message": "Muundo wa maandishi"
+  },
+  "appearanceOffset": {
+    "message": "Umbali kutoka chini"
+  },
+  "appearanceResetDone": {
+    "message": "Mwonekano umerejeshwa kwa chaguomsingi."
+  },
+  "appearanceSecondColor": {
+    "message": "Rangi ya mstari wa 2"
+  },
+  "appearanceSecondSize": {
+    "message": "Ukubwa wa mstari wa 2"
+  },
+  "appearanceWeight": {
+    "message": "Uzito wa fonti"
+  },
+  "applyFont": {
+    "message": "Tumia"
+  },
+  "applyToThisVideo": {
+    "message": "Tumia kwa video hii"
+  },
+  "autoPauseOff": {
+    "message": "Kusitisha kiotomatiki kumezimwa"
+  },
+  "autoPauseOn": {
+    "message": "Kusitisha kiotomatiki kumewashwa"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Vinjari zilizosakinishwa"
+  },
+  "cardDownloadPrompt": {
+    "message": "Kadi za maneno huandikwa na AI ya kivinjari kwenye kompyuta hii. Zinahitaji upakuaji wa mara moja."
+  },
+  "cardNoteMissing": {
+    "message": "Kadi za maneno zinahitaji kivinjari au mpya zaidi kwenye kompyuta."
+  },
+  "cardNoteUnavailable": {
+    "message": "AI ya kivinjari kwenye kifaa haiwezi kufanya kazi hapa. Inahitaji takriban GB 22 za nafasi huru na kadi ya michoro ya hivi karibuni au GB 16 za kumbukumbu."
+  },
+  "cardNoteUnsupported": {
+    "message": "Kadi za maneno hazipatikani kwa lugha hii."
+  },
+  "cardUntranslatable": {
+    "message": "kivinjari haiwezi kutafsiri kadi kwa $1 kwenye kifaa hiki. Chagua lugha nyingine katika Jumla."
+  },
+  "checkingLanguagePacks": {
+    "message": "Inakagua vifurushi vya lugha kwenye kifaa hiki…"
+  },
+  "chooseLanguage": {
+    "message": "Chagua lugha"
+  },
+  "chooseLanguages": {
+    "message": "Chagua lugha"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Chagua lugha zako katika mipangilio."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Chagua manukuu ya video hii"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "kivinjari hutafsiri mstari wa 2 kwenye kifaa hiki wakati video haina wimbo wake."
+  },
+  "closeSettings": {
+    "message": "Funga mipangilio"
+  },
+  "closeTranscript": {
+    "message": "Funga nakala"
+  },
+  "closeWordCard": {
+    "message": "Funga kadi ya neno"
+  },
+  "colExamples": {
+    "message": "Mifano"
+  },
+  "colForm": {
+    "message": "Muundo"
+  },
+  "colLanguage": {
+    "message": "Lugha"
+  },
+  "colLink": {
+    "message": "Kiungo"
+  },
+  "colMeaning": {
+    "message": "Maana"
+  },
+  "colMyNote": {
+    "message": "Dokezo langu"
+  },
+  "colOtherMeanings": {
+    "message": "Maana nyingine"
+  },
+  "colPartOfSpeech": {
+    "message": "Aina ya neno"
+  },
+  "colReading": {
+    "message": "Matamshi"
+  },
+  "colSaved": {
+    "message": "Imehifadhiwa"
+  },
+  "colSentence": {
+    "message": "Sentensi"
+  },
+  "colSentenceTranslation": {
+    "message": "Tafsiri ya sentensi"
+  },
+  "colSource": {
+    "message": "Chanzo"
+  },
+  "colUsage": {
+    "message": "Matumizi"
+  },
+  "colWord": {
+    "message": "Neno"
+  },
+  "confirmDeleteAll": {
+    "message": "Futa maneno yote $1 yaliyohifadhiwa? Hatua hii haiwezi kutenduliwa."
+  },
+  "customSelectionNote": {
+    "message": "Video hii inatumia uteuzi maalum na inapuuza lugha hizi."
+  },
+  "defaultLanguages": {
+    "message": "Lugha chaguomsingi"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Lugha chaguomsingi zimehifadhiwa."
+  },
+  "deleteAll": {
+    "message": "Futa yote"
+  },
+  "deleteWord": {
+    "message": "Futa"
+  },
+  "deleteWordAria": {
+    "message": "Futa $1"
+  },
+  "deletedWords": {
+    "message": "Maneno $1 yamefutwa."
+  },
+  "dismiss": {
+    "message": "Ondoa"
+  },
+  "done": {
+    "message": "Imekamilika"
+  },
+  "download": {
+    "message": "Pakua"
+  },
+  "downloadingAiModel": {
+    "message": "Inapakua muundo wa AI wa kivinjari · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Inapakua kifurushi cha lugha · $1%"
+  },
+  "edgeOutline": {
+    "message": "Mpaka"
+  },
+  "edgeShadow": {
+    "message": "Kivuli"
+  },
+  "errAppearanceStorage": {
+    "message": "kivinjari haikuweza kuhifadhi au kupakia mwonekano wa manukuu yako."
+  },
+  "errDeleteAll": {
+    "message": "kivinjari haikuweza kufuta maneno hayo."
+  },
+  "errDeleteWord": {
+    "message": "kivinjari haikuweza kufuta neno hili."
+  },
+  "errDownloadAiModel": {
+    "message": "kivinjari haikuweza kupakua muundo wake wa AI. Kagua muunganisho wako na nafasi huru."
+  },
+  "errLoadGoogleFont": {
+    "message": "Imeshindwa kupakia Google Font “$1”. Kagua tahajia."
+  },
+  "errLoadSubtitles": {
+    "message": "Haikuweza kupakia manukuu haya. Changanua tena na ujaribu."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Kivinjari hakikuweza kuorodhesha fonti hapa. Andika jina la fonti hapo juu."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "kivinjari haikuweza kuhifadhi lugha zako chaguomsingi."
+  },
+  "errSaveNote": {
+    "message": "kivinjari haikuweza kuhifadhi dokezo hili."
+  },
+  "errSaveSetting": {
+    "message": "kivinjari haikuweza kuhifadhi mpangilio huu."
+  },
+  "errSaveShortcut": {
+    "message": "kivinjari haikuweza kuhifadhi mpangilio wako wa mkato."
+  },
+  "errSaveWord": {
+    "message": "kivinjari haikuweza kuhifadhi neno hili."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Hati ya manukuu ni kubwa mno."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Seva hii ya manukuu inahitaji ufikiaji kupitia kichezaji."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Seva ya manukuu ilirudisha $1."
+  },
+  "errWriteCard": {
+    "message": "kivinjari haikuweza kuandika kadi hii."
+  },
+  "examples": {
+    "message": "Mifano"
+  },
+  "exportAnki": {
+    "message": "Hamisha kwa Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Hamisha CSV"
+  },
+  "exportedMany": {
+    "message": "Maneno $1 yamehamishwa."
+  },
+  "exportedOne": {
+    "message": "Neno 1 limehamishwa."
+  },
+  "extActionTitle": {
+    "message": "JIBO: washa na uchague lugha zako"
+  },
+  "extDescription": {
+    "message": "Jifunze lugha kwenye Netflix, YouTube, Prime, Disney+ & HBO Max kwa manukuu mawili, kadi za maneno, Anki na fonti upendazo."
+  },
+  "extName": {
+    "message": "JIBO · Manukuu ya lugha mbili"
+  },
+  "fontDefault": {
+    "message": "Chaguomsingi"
+  },
+  "fontGoogle": {
+    "message": "Fonti ya Google…"
+  },
+  "fontLocal": {
+    "message": "Fonti ya kifaa…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "Mfumo"
+  },
+  "googleFontLabel": {
+    "message": "Jina la Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "k.m. Huninn, Noto Sans, Inter"
+  },
+  "keyOff": {
+    "message": "Zima"
+  },
+  "keyboardShortcuts": {
+    "message": "Mikato ya kibodi"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Zima mikato yote na uhifadhi vitufe ulivyoweka."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Vitufe video inapocheza"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · imetafsiriwa"
+  },
+  "learningLanguage": {
+    "message": "Lugha unayojifunza"
+  },
+  "learningLanguageLine1": {
+    "message": "Lugha unayojifunza · mstari wa 1"
+  },
+  "line1": {
+    "message": "Mstari wa 1"
+  },
+  "line2": {
+    "message": "Mstari wa 2"
+  },
+  "lineVisibility": {
+    "message": "Mwonekano wa mstari"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO imezimwa kwenye $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO imewashwa"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO imewashwa. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO imezimwa"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO imezimwa · bonyeza $1 kuwasha tena"
+  },
+  "lingoOn": {
+    "message": "JIBO imewashwa"
+  },
+  "lingoOnSite": {
+    "message": "JIBO kwenye $1"
+  },
+  "lingoOptions": {
+    "message": "Chaguo za JIBO"
+  },
+  "lingoSettings": {
+    "message": "Mipangilio ya JIBO"
+  },
+  "loadedFont": {
+    "message": "$1 imepakiwa."
+  },
+  "loadingFont": {
+    "message": "Inapakia fonti $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Inapakia manukuu…"
+  },
+  "localFontLabel": {
+    "message": "Jina la fonti iliyosakinishwa"
+  },
+  "localFontPlaceholder": {
+    "message": "k.m. Arial, Helvetica, Segoe UI"
+  },
+  "localFontsLoaded": {
+    "message": "Zimepatikana fonti $1 zilizosakinishwa."
+  },
+  "lookingUp": {
+    "message": "Inatafuta…"
+  },
+  "modeCustomTab": {
+    "message": "Maalum, kutoka awali kwenye kichupo hiki"
+  },
+  "modeCustomThisVideo": {
+    "message": "Maalum kwa video hii"
+  },
+  "modeFollowingDefaults": {
+    "message": "Inafuata chaguomsingi"
+  },
+  "moreSettings": {
+    "message": "Mipangilio zaidi"
+  },
+  "myWords": {
+    "message": "Maneno yangu"
+  },
+  "nativeLanguage": {
+    "message": "Lugha mama"
+  },
+  "nativeLanguageLine2": {
+    "message": "Lugha mama · mstari wa 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix haikukubali kuruka. Tumia vidhibiti vya kichezaji."
+  },
+  "noReadableSubtitles": {
+    "message": "Video hii haina manukuu yanayosomeka."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Hakuna manukuu yaliyopatikana bado."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Hakuna manukuu yanayocheza"
+  },
+  "noSubtitlesShowing": {
+    "message": "Hakuna manukuu yanayoonyeshwa."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Hakuna manukuu yanayoonyeshwa bado."
+  },
+  "noTracksFound": {
+    "message": "Hakuna nyimbo zilizopatikana"
+  },
+  "none": {
+    "message": "Hakuna"
+  },
+  "notNow": {
+    "message": "Si sasa"
+  },
+  "openScene": {
+    "message": "Fungua tukio"
+  },
+  "openSettings": {
+    "message": "Fungua mipangilio"
+  },
+  "openSupportedSite": {
+    "message": "Fungua tovuti inayotumika"
+  },
+  "openThisVideoToContinue": {
+    "message": "Fungua Video hii ili kuendelea."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Maana nyingine na mifano"
+  },
+  "otherSites": {
+    "message": "Tovuti nyingine"
+  },
+  "otherSitesNote": {
+    "message": "JIBO hufanya kazi kwenye kila tovuti unayowasha."
+  },
+  "packDownload": {
+    "message": "pakua"
+  },
+  "packDownloading": {
+    "message": "inapakua"
+  },
+  "packReady": {
+    "message": "tayari"
+  },
+  "packUnavailable": {
+    "message": "haipatikani"
+  },
+  "pauseAfterEachLine": {
+    "message": "Sitisha baada ya kila mstari"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Bonyeza kitufe cha kucheza ili kuendelea."
+  },
+  "pickLearningHint": {
+    "message": "Chagua lugha unayojifunza."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · Tafsiri ya kivinjari"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · Tafsiri ya kivinjari imesimama"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · Manukuu ya $2"
+  },
+  "popupNoPlayer": {
+    "message": "Cheza video kwenye Netflix, Prime Video, HBO Max, Disney+, au YouTube. Ikiwa kichupo kilikuwa wazi wakati wa usakinishaji, kipakie upya kwanza."
+  },
+  "popupReloadTab": {
+    "message": "Pakia upya kichupo cha kutiririsha, kisha ujaribu tena."
+  },
+  "popupYourLanguages": {
+    "message": "Lugha zako"
+  },
+  "preparingAi": {
+    "message": "Inaandaa AI ya kivinjari…"
+  },
+  "preparingTranslation": {
+    "message": "Inaandaa tafsiri ya kivinjari…"
+  },
+  "pressAKey": {
+    "message": "bonyeza kitufe"
+  },
+  "pressKeyForAction": {
+    "message": "Bonyeza kitufe kwa $1."
+  },
+  "quickChromeTranslation": {
+    "message": "Tafsiri ya kivinjari · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Ondoa kutoka Maneno yangu"
+  },
+  "rescan": {
+    "message": "Changanua tena"
+  },
+  "resetDefaults": {
+    "message": "Rejesha chaguomsingi"
+  },
+  "resetShortcuts": {
+    "message": "Rejesha mikato"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Hifadhi lugha kama chaguomsingi"
+  },
+  "saveToMyWords": {
+    "message": "Hifadhi kwa Maneno yangu"
+  },
+  "savedClickToRemove": {
+    "message": "Imehifadhiwa. Bofya kuondoa."
+  },
+  "savedOnDate": {
+    "message": "Imehifadhiwa $1"
+  },
+  "setUpLingo": {
+    "message": "Sanidi JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Sitisha kiotomatiki baada ya mstari"
+  },
+  "shortcutFirst": {
+    "message": "Onyesha, tia ukungu au ficha mstari wa 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Tumia herufi, nambari au alama bila vibadilishaji."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 imehamishwa kutoka $2, ambayo sasa imezimwa."
+  },
+  "shortcutNext": {
+    "message": "Mstari unaofuata"
+  },
+  "shortcutPrevious": {
+    "message": "Mstari uliopita"
+  },
+  "shortcutRepeat": {
+    "message": "Rudia mstari"
+  },
+  "shortcutSecond": {
+    "message": "Onyesha, tia ukungu au ficha mstari wa 2"
+  },
+  "shortcutToggle": {
+    "message": "Washa au zima JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Onyesha au ficha nakala"
+  },
+  "shortcutsHint": {
+    "message": "Chagua kitufe, kisha bonyeza kipya. Backspace huzima mkato. Mikato huchukua nafasi ya vitufe vya kichezaji."
+  },
+  "shortcutsResetDone": {
+    "message": "Mikato imerejeshwa."
+  },
+  "startVideoThenRescan": {
+    "message": "Anza video, kisha changanua manukuu tena."
+  },
+  "stateOffSite": {
+    "message": "Imezimwa · $1"
+  },
+  "stateOnSite": {
+    "message": "Imewashwa · $1"
+  },
+  "subtitlePreview": {
+    "message": "Onyesho la manukuu"
+  },
+  "subtitleSettings": {
+    "message": "Mipangilio ya manukuu"
+  },
+  "swapLines": {
+    "message": "Badilisha mistari"
+  },
+  "tabAppearance": {
+    "message": "Mwonekano"
+  },
+  "tabGeneral": {
+    "message": "Jumla"
+  },
+  "tabShortcuts": {
+    "message": "Mikato"
+  },
+  "tabThisVideo": {
+    "message": "Video hii"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Video hii haina manukuu ya $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Video hii haina manukuu ya $1. kivinjari inaweza kuyatafsiri kwenye kifaa hiki."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Video hii haina manukuu ya $1, na kivinjari haiwezi kutafsiri kwenda lugha hiyo hapa."
+  },
+  "toastChooseLanguages": {
+    "message": "Chagua lugha ambazo JIBO itaonyesha."
+  },
+  "toastLineBlurred": {
+    "message": "Mstari wa $1: umetiwa ukungu"
+  },
+  "toastLineHidden": {
+    "message": "Mstari wa $1: umefichwa"
+  },
+  "toastLineShown": {
+    "message": "Mstari wa $1: unaonyeshwa"
+  },
+  "transcript": {
+    "message": "Nakala"
+  },
+  "transcriptEmpty": {
+    "message": "Washa JIBO ili kuona mistari ya video hii."
+  },
+  "translateAction": {
+    "message": "Tafsiri"
+  },
+  "translateFrom": {
+    "message": "Tafsiri kutoka"
+  },
+  "translateInto": {
+    "message": "Tafsiri kwenda"
+  },
+  "translateTo": {
+    "message": "Tafsiri kwenda $1"
+  },
+  "translateToUnavailable": {
+    "message": "Tafsiri kwenda $1 · haipatikani"
+  },
+  "translateWithChrome": {
+    "message": "Tafsiri kwa kivinjari…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Inatafsiri wimbo wa manukuu…"
+  },
+  "translatorDownloadHint": {
+    "message": "kivinjari inaweza kupakua kifurushi cha lugha mara ya kwanza unapotumia jozi."
+  },
+  "translatorNoTarget": {
+    "message": "kivinjari haina lugha lengwa inayopatikana kwa chanzo hiki kwenye kifaa hiki."
+  },
+  "translatorUnavailable": {
+    "message": "Mtafsiri wa ndani wa kivinjari hapatikani hapa. Tumia kivinjari au mpya zaidi ya kompyuta."
+  },
+  "tryAgain": {
+    "message": "Jaribu tena"
+  },
+  "turnLingoOff": {
+    "message": "Zima JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Washa JIBO"
+  },
+  "turnOn": {
+    "message": "Washa"
+  },
+  "turnOnFor": {
+    "message": "Washa kwa"
+  },
+  "turnOnForSite": {
+    "message": "Washa kwa $1"
+  },
+  "turnOnLingo": {
+    "message": "Washa JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Lugha isiyobainishwa"
+  },
+  "useDefaults": {
+    "message": "Tumia chaguomsingi"
+  },
+  "useProviderTracks": {
+    "message": "Tumia nyimbo za mtoa huduma"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Ukungu"
+  },
+  "visHide": {
+    "message": "Ficha"
+  },
+  "visShow": {
+    "message": "Onyesha"
+  },
+  "waitingForTracks": {
+    "message": "Inasubiri nyimbo…"
+  },
+  "weightBold": {
+    "message": "Nene"
+  },
+  "weightRegular": {
+    "message": "Kawaida"
+  },
+  "weightSemibold": {
+    "message": "Nene kiasi"
+  },
+  "welcomeBody": {
+    "message": "Chagua lugha unayojifunza na yako mwenyewe. JIBO huonyesha mistari yote miwili kwenye $1 na tovuti nyingine zinazotumika."
+  },
+  "welcomeHeading": {
+    "message": "Manukuu mawili kwa wakati mmoja"
+  },
+  "wordCard": {
+    "message": "Kadi ya neno"
+  },
+  "wordCardAiNotice": {
+    "message": "Imeandikwa na AI ya kivinjari kwenye kifaa. Inaweza kukosea."
+  },
+  "wordCardTextSize": {
+    "message": "Ukubwa wa maandishi"
+  },
+  "wordCards": {
+    "message": "Kadi za maneno"
+  },
+  "wordCardsHint": {
+    "message": "Sitisha, kisha weka kielekezi juu ya neno katika mstari wa 1."
+  },
+  "wordCountMany": {
+    "message": "Maneno $1"
+  },
+  "wordCountOne": {
+    "message": "Neno 1"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "kivinjari hupakua inachohitaji mara ya kwanza unapofungua kadi."
+  },
+  "wordsEmpty": {
+    "message": "Hakuna maneno yaliyohifadhiwa bado. Sitisha video, weka kielekezi juu ya neno katika mstari wa 1, kisha chagua ☆ kwenye kadi yake."
+  },
+  "wordsLanguageAria": {
+    "message": "Lugha"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Haipatikani kwa $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Maneno yangu · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Tafuta maneno yaliyohifadhiwa"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Tafuta maneno, maana na sentensi"
+  },
+  "wordsSupportedHint": {
+    "message": "Hufanya kazi mstari wa 1 ukiwa $1."
+  },
+  "wordsUntranslatable": {
+    "message": "kivinjari haiwezi kutafsiri kadi kwa $1 kwenye kifaa hiki."
+  },
+  "writingExamples": {
+    "message": "Inaandika mifano…"
+  },
+  "yourNote": {
+    "message": "Dokezo lako"
+  }
+}

@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Alle talen"
+  },
+  "allSettings": {
+    "message": "Alle instellingen"
+  },
+  "alsoMeans": {
+    "message": "Betekent ook"
+  },
+  "appearanceBackdrop": {
+    "message": "Achtergronddekking"
+  },
+  "appearanceEdge": {
+    "message": "Tekstrand"
+  },
+  "appearanceFirstColor": {
+    "message": "Kleur eerste regel"
+  },
+  "appearanceFirstSize": {
+    "message": "Grootte eerste regel"
+  },
+  "appearanceFont": {
+    "message": "Lettertype"
+  },
+  "appearanceGap": {
+    "message": "Regelafstand"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Eerste regel"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Plaatsing en contrast"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Tweede regel"
+  },
+  "appearanceGroupTypography": {
+    "message": "Typografie"
+  },
+  "appearanceOffset": {
+    "message": "Afstand vanaf onderkant"
+  },
+  "appearanceResetDone": {
+    "message": "Weergave hersteld naar standaard."
+  },
+  "appearanceSecondColor": {
+    "message": "Kleur tweede regel"
+  },
+  "appearanceSecondSize": {
+    "message": "Grootte tweede regel"
+  },
+  "appearanceWeight": {
+    "message": "Letterdikte"
+  },
+  "applyFont": {
+    "message": "Toepassen"
+  },
+  "applyToThisVideo": {
+    "message": "Toepassen op deze video"
+  },
+  "autoPauseOff": {
+    "message": "Automatisch pauzeren uit"
+  },
+  "autoPauseOn": {
+    "message": "Automatisch pauzeren aan"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Geïnstalleerde bekijken"
+  },
+  "cardDownloadPrompt": {
+    "message": "Woordkaarten worden geschreven door de browser AI op deze computer. Er is een eenmalige download nodig."
+  },
+  "cardNoteMissing": {
+    "message": "Woordkaarten vereisen de browser of nieuwer op een computer."
+  },
+  "cardNoteUnavailable": {
+    "message": "de browser AI op het apparaat kan hier niet draaien. Er is ongeveer 22 GB vrije schijfruimte en een recente grafische kaart of 16 GB geheugen nodig."
+  },
+  "cardNoteUnsupported": {
+    "message": "Woordkaarten zijn niet beschikbaar voor deze taal."
+  },
+  "cardUntranslatable": {
+    "message": "de browser kan kaarten niet naar $1 vertalen op dit apparaat. Kies een andere taal bij Algemeen."
+  },
+  "checkingLanguagePacks": {
+    "message": "Taalpakketten op dit apparaat controleren…"
+  },
+  "chooseLanguage": {
+    "message": "Kies een taal"
+  },
+  "chooseLanguages": {
+    "message": "Kies talen"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Kies je talen in de instellingen."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Kies ondertitels voor deze video"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "de browser vertaalt regel 2 op dit apparaat als een titel geen spoor daarvoor heeft."
+  },
+  "closeSettings": {
+    "message": "Instellingen sluiten"
+  },
+  "closeTranscript": {
+    "message": "Transcript sluiten"
+  },
+  "closeWordCard": {
+    "message": "Woordkaart sluiten"
+  },
+  "colExamples": {
+    "message": "Voorbeelden"
+  },
+  "colForm": {
+    "message": "Vorm"
+  },
+  "colLanguage": {
+    "message": "Taal"
+  },
+  "colLink": {
+    "message": "Link"
+  },
+  "colMeaning": {
+    "message": "Betekenis"
+  },
+  "colMyNote": {
+    "message": "Mijn notitie"
+  },
+  "colOtherMeanings": {
+    "message": "Andere betekenissen"
+  },
+  "colPartOfSpeech": {
+    "message": "Woordsoort"
+  },
+  "colReading": {
+    "message": "Uitspraak"
+  },
+  "colSaved": {
+    "message": "Opgeslagen"
+  },
+  "colSentence": {
+    "message": "Zin"
+  },
+  "colSentenceTranslation": {
+    "message": "Zinsvertaling"
+  },
+  "colSource": {
+    "message": "Bron"
+  },
+  "colUsage": {
+    "message": "Gebruik"
+  },
+  "colWord": {
+    "message": "Woord"
+  },
+  "confirmDeleteAll": {
+    "message": "Alle $1 opgeslagen woorden verwijderen? Dit kan niet ongedaan worden gemaakt."
+  },
+  "customSelectionNote": {
+    "message": "Deze video gebruikt een eigen selectie en negeert deze talen."
+  },
+  "defaultLanguages": {
+    "message": "Standaardtalen"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Standaardtalen opgeslagen."
+  },
+  "deleteAll": {
+    "message": "Alles verwijderen"
+  },
+  "deleteWord": {
+    "message": "Verwijderen"
+  },
+  "deleteWordAria": {
+    "message": "$1 verwijderen"
+  },
+  "deletedWords": {
+    "message": "$1 woorden verwijderd."
+  },
+  "dismiss": {
+    "message": "Sluiten"
+  },
+  "done": {
+    "message": "Gereed"
+  },
+  "download": {
+    "message": "Downloaden"
+  },
+  "downloadingAiModel": {
+    "message": "de browser AI-model downloaden · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Taalpakket downloaden · $1%"
+  },
+  "edgeOutline": {
+    "message": "Omlijning"
+  },
+  "edgeShadow": {
+    "message": "Schaduw"
+  },
+  "errAppearanceStorage": {
+    "message": "de browser kon je ondertitelweergave niet opslaan of laden."
+  },
+  "errDeleteAll": {
+    "message": "de browser kon de woorden niet verwijderen."
+  },
+  "errDeleteWord": {
+    "message": "de browser kon dit woord niet verwijderen."
+  },
+  "errDownloadAiModel": {
+    "message": "de browser kon het AI-model niet downloaden. Controleer je verbinding en vrije schijfruimte."
+  },
+  "errLoadGoogleFont": {
+    "message": "Kan Google Font “$1” niet laden. Controleer de spelling."
+  },
+  "errLoadSubtitles": {
+    "message": "Kan deze ondertitels niet laden. Scan opnieuw en probeer het nog eens."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "De browser kon geïnstalleerde lettertypen hier niet weergeven. Typ hierboven een naam."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "de browser kon je standaardtalen niet opslaan."
+  },
+  "errSaveNote": {
+    "message": "de browser kon deze notitie niet opslaan."
+  },
+  "errSaveSetting": {
+    "message": "de browser kon deze instelling niet opslaan."
+  },
+  "errSaveShortcut": {
+    "message": "de browser kon je sneltoetsinstelling niet opslaan."
+  },
+  "errSaveWord": {
+    "message": "de browser kon dit woord niet opslaan."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Het ondertiteldocument is te groot."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Deze ondertitelserver vereist toegang via de speler."
+  },
+  "errSubtitleServerStatus": {
+    "message": "De ondertitelserver gaf $1 terug."
+  },
+  "errWriteCard": {
+    "message": "de browser kon deze kaart niet schrijven."
+  },
+  "examples": {
+    "message": "Voorbeelden"
+  },
+  "exportAnki": {
+    "message": "Exporteren voor Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "CSV exporteren"
+  },
+  "exportedMany": {
+    "message": "$1 woorden geëxporteerd."
+  },
+  "exportedOne": {
+    "message": "1 woord geëxporteerd."
+  },
+  "extActionTitle": {
+    "message": "JIBO: schakel in en kies je talen"
+  },
+  "extDescription": {
+    "message": "Leer talen op Netflix, YouTube, Prime, Disney+ & HBO Max met dubbele ondertitels, woordkaarten, Anki & eigen lettertypen."
+  },
+  "extName": {
+    "message": "JIBO · Tweetalige ondertitels"
+  },
+  "fontDefault": {
+    "message": "Standaard"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Lokaal lettertype…"
+  },
+  "fontMono": {
+    "message": "Monospace"
+  },
+  "fontSerif": {
+    "message": "Serif"
+  },
+  "fontSystem": {
+    "message": "Systeem"
+  },
+  "googleFontLabel": {
+    "message": "Naam van Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "bijv. Huninn, Noto Sans TC, Inter"
+  },
+  "keyOff": {
+    "message": "Uit"
+  },
+  "keyboardShortcuts": {
+    "message": "Sneltoetsen"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Schakel alle sneltoetsen uit en behoud je toegewezen toetsen."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Toetsen tijdens het afspelen"
+  },
+  "langTaigi": {
+    "message": "Taigi"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · vertaald"
+  },
+  "learningLanguage": {
+    "message": "Leertaal"
+  },
+  "learningLanguageLine1": {
+    "message": "Leertaal · regel 1"
+  },
+  "line1": {
+    "message": "Regel 1"
+  },
+  "line2": {
+    "message": "Regel 2"
+  },
+  "lineVisibility": {
+    "message": "Zichtbaarheid regels"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO staat uit op $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO staat aan"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO staat aan. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO uit"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO uit · druk op $1 om weer aan te zetten"
+  },
+  "lingoOn": {
+    "message": "JIBO aan"
+  },
+  "lingoOnSite": {
+    "message": "JIBO op $1"
+  },
+  "lingoOptions": {
+    "message": "JIBO-opties"
+  },
+  "lingoSettings": {
+    "message": "JIBO-instellingen"
+  },
+  "loadedFont": {
+    "message": "$1 geladen."
+  },
+  "loadingFont": {
+    "message": "Lettertype $1 laden…"
+  },
+  "loadingSubtitles": {
+    "message": "Ondertitels laden…"
+  },
+  "localFontLabel": {
+    "message": "Naam van geïnstalleerd lettertype"
+  },
+  "localFontPlaceholder": {
+    "message": "bijv. PingFang TC, Hiragino Sans, Arial"
+  },
+  "localFontsLoaded": {
+    "message": "$1 geïnstalleerde lettertypen gevonden."
+  },
+  "lookingUp": {
+    "message": "Opzoeken…"
+  },
+  "modeCustomTab": {
+    "message": "Aangepast, bewaard van eerder in dit tabblad"
+  },
+  "modeCustomThisVideo": {
+    "message": "Aangepast voor deze video"
+  },
+  "modeFollowingDefaults": {
+    "message": "Volgens standaard"
+  },
+  "moreSettings": {
+    "message": "Meer instellingen"
+  },
+  "myWords": {
+    "message": "Mijn woorden"
+  },
+  "nativeLanguage": {
+    "message": "Moedertaal"
+  },
+  "nativeLanguageLine2": {
+    "message": "Moedertaal · regel 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix accepteerde het spoelen niet. Gebruik de bediening van de speler."
+  },
+  "noReadableSubtitles": {
+    "message": "Deze video heeft geen leesbare ondertitels."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Nog geen ondertitels gevonden voor deze titel."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Geen ondertitels actief"
+  },
+  "noSubtitlesShowing": {
+    "message": "Er worden geen ondertitels getoond."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Er worden nog geen ondertitels getoond."
+  },
+  "noTracksFound": {
+    "message": "Geen sporen gevonden"
+  },
+  "none": {
+    "message": "Geen"
+  },
+  "notNow": {
+    "message": "Niet nu"
+  },
+  "openScene": {
+    "message": "Scène openen"
+  },
+  "openSettings": {
+    "message": "Instellingen openen"
+  },
+  "openSupportedSite": {
+    "message": "Open een ondersteunde site"
+  },
+  "openThisVideoToContinue": {
+    "message": "Open Deze video om door te gaan."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Andere betekenissen en voorbeelden"
+  },
+  "otherSites": {
+    "message": "Andere sites"
+  },
+  "otherSitesNote": {
+    "message": "JIBO werkt op elke site die je inschakelt."
+  },
+  "packDownload": {
+    "message": "downloaden"
+  },
+  "packDownloading": {
+    "message": "downloaden"
+  },
+  "packReady": {
+    "message": "gereed"
+  },
+  "packUnavailable": {
+    "message": "niet beschikbaar"
+  },
+  "pauseAfterEachLine": {
+    "message": "Pauzeren na elke regel"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Druk op de afspeeltoets van de speler om door te gaan."
+  },
+  "pickLearningHint": {
+    "message": "Kies de taal die je leert."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · vertaling"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · vertaling gestopt"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2-ondertitels"
+  },
+  "popupNoPlayer": {
+    "message": "Speel een titel af op Netflix, Prime Video, HBO Max, Disney+ of YouTube. Was het tabblad al open tijdens de installatie, vernieuw het dan eerst."
+  },
+  "popupReloadTab": {
+    "message": "Vernieuw het streamingtabblad en probeer het opnieuw."
+  },
+  "popupYourLanguages": {
+    "message": "Jouw talen"
+  },
+  "preparingAi": {
+    "message": "de browser AI voorbereiden…"
+  },
+  "preparingTranslation": {
+    "message": "vertaling voorbereiden…"
+  },
+  "pressAKey": {
+    "message": "druk op een toets"
+  },
+  "pressKeyForAction": {
+    "message": "Druk op een toets voor $1."
+  },
+  "quickChromeTranslation": {
+    "message": "vertaling · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Verwijderen uit Mijn woorden"
+  },
+  "rescan": {
+    "message": "Opnieuw scannen"
+  },
+  "resetDefaults": {
+    "message": "Standaard herstellen"
+  },
+  "resetShortcuts": {
+    "message": "Sneltoetsen herstellen"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Talen als standaard opslaan"
+  },
+  "saveToMyWords": {
+    "message": "Opslaan in Mijn woorden"
+  },
+  "savedClickToRemove": {
+    "message": "Opgeslagen. Klik om te verwijderen."
+  },
+  "savedOnDate": {
+    "message": "Opgeslagen op $1"
+  },
+  "setUpLingo": {
+    "message": "JIBO instellen"
+  },
+  "shortcutAutoPause": {
+    "message": "Automatisch pauzeren na elke regel"
+  },
+  "shortcutFirst": {
+    "message": "Regel 1 tonen, vervagen of verbergen"
+  },
+  "shortcutInvalidKey": {
+    "message": "Gebruik een letter, cijfer of leesteken zonder modificatietoetsen."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 verplaatst van $2, die nu uit staat."
+  },
+  "shortcutNext": {
+    "message": "Volgende regel"
+  },
+  "shortcutPrevious": {
+    "message": "Vorige regel"
+  },
+  "shortcutRepeat": {
+    "message": "Regel herhalen"
+  },
+  "shortcutSecond": {
+    "message": "Regel 2 tonen, vervagen of verbergen"
+  },
+  "shortcutToggle": {
+    "message": "JIBO aan- of uitzetten"
+  },
+  "shortcutTranscript": {
+    "message": "Transcript tonen of verbergen"
+  },
+  "shortcutsHint": {
+    "message": "Kies een toets en druk op een nieuwe. Backspace schakelt een sneltoets uit. Sneltoetsen vervangen de toetsen van de speler."
+  },
+  "shortcutsResetDone": {
+    "message": "Sneltoetsen hersteld."
+  },
+  "startVideoThenRescan": {
+    "message": "Start de video en scan daarna opnieuw naar ondertitels."
+  },
+  "stateOffSite": {
+    "message": "Uit · $1"
+  },
+  "stateOnSite": {
+    "message": "Aan · $1"
+  },
+  "subtitlePreview": {
+    "message": "Voorbeeld ondertiteling"
+  },
+  "subtitleSettings": {
+    "message": "Ondertitelinstellingen"
+  },
+  "swapLines": {
+    "message": "Regels omwisselen"
+  },
+  "tabAppearance": {
+    "message": "Weergave"
+  },
+  "tabGeneral": {
+    "message": "Algemeen"
+  },
+  "tabShortcuts": {
+    "message": "Sneltoetsen"
+  },
+  "tabThisVideo": {
+    "message": "Deze video"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Deze titel heeft geen ondertitels in het $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Deze titel heeft geen ondertitels in het $1. de browser kan ze op dit apparaat vertalen."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Deze titel heeft geen ondertitels in het $1 en de browser kan er hier niet naar vertalen."
+  },
+  "toastChooseLanguages": {
+    "message": "Kies de talen die JIBO moet tonen."
+  },
+  "toastLineBlurred": {
+    "message": "Regel $1: vervaagd"
+  },
+  "toastLineHidden": {
+    "message": "Regel $1: verborgen"
+  },
+  "toastLineShown": {
+    "message": "Regel $1: zichtbaar"
+  },
+  "transcript": {
+    "message": "Transcript"
+  },
+  "transcriptEmpty": {
+    "message": "Schakel JIBO in om de regels van deze titel te zien."
+  },
+  "translateAction": {
+    "message": "Vertalen"
+  },
+  "translateFrom": {
+    "message": "Vertalen uit"
+  },
+  "translateInto": {
+    "message": "Vertalen naar"
+  },
+  "translateTo": {
+    "message": "Vertalen naar $1"
+  },
+  "translateToUnavailable": {
+    "message": "Vertalen naar $1 · niet beschikbaar"
+  },
+  "translateWithChrome": {
+    "message": "Vertalen met de browser…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Ondertitelspoor vertalen…"
+  },
+  "translatorDownloadHint": {
+    "message": "de browser kan een taalpakket downloaden de eerste keer dat je een taalpaar gebruikt."
+  },
+  "translatorNoTarget": {
+    "message": "de browser heeft geen doel beschikbaar voor deze bron op dit apparaat."
+  },
+  "translatorUnavailable": {
+    "message": "de browser ingebouwde vertaler is hier niet beschikbaar. Gebruik desktop de browser of nieuwer."
+  },
+  "tryAgain": {
+    "message": "Opnieuw proberen"
+  },
+  "turnLingoOff": {
+    "message": "JIBO uitzetten"
+  },
+  "turnLingoOn": {
+    "message": "JIBO aanzetten"
+  },
+  "turnOn": {
+    "message": "Aanzetten"
+  },
+  "turnOnFor": {
+    "message": "Aanzetten voor"
+  },
+  "turnOnForSite": {
+    "message": "Aanzetten voor $1"
+  },
+  "turnOnLingo": {
+    "message": "JIBO aanzetten"
+  },
+  "unspecifiedLanguage": {
+    "message": "Niet-opgegeven taal"
+  },
+  "useDefaults": {
+    "message": "Standaard gebruiken"
+  },
+  "useProviderTracks": {
+    "message": "Sporen van aanbieder gebruiken"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Vervagen"
+  },
+  "visHide": {
+    "message": "Verbergen"
+  },
+  "visShow": {
+    "message": "Tonen"
+  },
+  "waitingForTracks": {
+    "message": "Wachten op sporen…"
+  },
+  "weightBold": {
+    "message": "Vet"
+  },
+  "weightRegular": {
+    "message": "Normaal"
+  },
+  "weightSemibold": {
+    "message": "Halfvet"
+  },
+  "welcomeBody": {
+    "message": "Kies de taal die je leert en je eigen taal. JIBO toont beide regels op $1 en de andere ondersteunde sites."
+  },
+  "welcomeHeading": {
+    "message": "Twee ondertitels tegelijk"
+  },
+  "wordCard": {
+    "message": "Woordkaart"
+  },
+  "wordCardAiNotice": {
+    "message": "Geschreven door de browser AI op het apparaat. Het kan fouten bevatten."
+  },
+  "wordCardTextSize": {
+    "message": "Tekstgrootte"
+  },
+  "wordCards": {
+    "message": "Woordkaarten"
+  },
+  "wordCardsHint": {
+    "message": "Pauzeer en houd de muisaanwijzer op een woord in regel 1."
+  },
+  "wordCountMany": {
+    "message": "$1 woorden"
+  },
+  "wordCountOne": {
+    "message": "1 woord"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "de browser downloadt wat nodig is de eerste keer dat je een kaart opent."
+  },
+  "wordsEmpty": {
+    "message": "Nog geen opgeslagen woorden. Pauzeer een video, houd de muisaanwijzer op een woord in regel 1 en kies ☆ op de kaart."
+  },
+  "wordsLanguageAria": {
+    "message": "Taal"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Niet beschikbaar voor $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Mijn woorden · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Opgeslagen woorden zoeken"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Zoek woorden, betekenissen en zinnen"
+  },
+  "wordsSupportedHint": {
+    "message": "Werkt wanneer regel 1 $1 is."
+  },
+  "wordsUntranslatable": {
+    "message": "de browser kan kaarten niet naar $1 vertalen op dit apparaat."
+  },
+  "writingExamples": {
+    "message": "Voorbeelden schrijven…"
+  },
+  "yourNote": {
+    "message": "Jouw notitie"
+  }
+}

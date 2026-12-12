@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Tất cả ngôn ngữ"
+  },
+  "allSettings": {
+    "message": "Tất cả cài đặt"
+  },
+  "alsoMeans": {
+    "message": "Nghĩa khác"
+  },
+  "appearanceBackdrop": {
+    "message": "Độ mờ nền"
+  },
+  "appearanceEdge": {
+    "message": "Viền chữ"
+  },
+  "appearanceFirstColor": {
+    "message": "Màu dòng 1"
+  },
+  "appearanceFirstSize": {
+    "message": "Cỡ chữ dòng 1"
+  },
+  "appearanceFont": {
+    "message": "Phông chữ"
+  },
+  "appearanceGap": {
+    "message": "Khoảng cách giữa hai dòng"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Dòng thứ nhất"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Vị trí và độ tương phản"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Dòng thứ hai"
+  },
+  "appearanceGroupTypography": {
+    "message": "Kiểu chữ"
+  },
+  "appearanceOffset": {
+    "message": "Khoảng cách từ đáy"
+  },
+  "appearanceResetDone": {
+    "message": "Đã đặt lại giao diện về mặc định."
+  },
+  "appearanceSecondColor": {
+    "message": "Màu dòng 2"
+  },
+  "appearanceSecondSize": {
+    "message": "Cỡ chữ dòng 2"
+  },
+  "appearanceWeight": {
+    "message": "Độ đậm chữ"
+  },
+  "applyFont": {
+    "message": "Áp dụng"
+  },
+  "applyToThisVideo": {
+    "message": "Áp dụng cho video này"
+  },
+  "autoPauseOff": {
+    "message": "Tự dừng đang tắt"
+  },
+  "autoPauseOn": {
+    "message": "Tự dừng đang bật"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Duyệt phông đã cài"
+  },
+  "cardDownloadPrompt": {
+    "message": "Thẻ từ được tạo bởi AI của trình duyệt trên máy tính này. Cần tải xuống một lần."
+  },
+  "cardNoteMissing": {
+    "message": "Thẻ từ cần trình duyệt trở lên trên máy tính."
+  },
+  "cardNoteUnavailable": {
+    "message": "AI trên thiết bị của trình duyệt không chạy được tại đây. Cần khoảng 22 GB dung lượng trống và card đồ họa mới hoặc 16 GB RAM."
+  },
+  "cardNoteUnsupported": {
+    "message": "Thẻ từ chưa khả dụng cho ngôn ngữ này."
+  },
+  "cardUntranslatable": {
+    "message": "trình duyệt không thể dịch thẻ sang tiếng $1 trên thiết bị này. Hãy chọn ngôn ngữ khác trong Chung."
+  },
+  "checkingLanguagePacks": {
+    "message": "Đang kiểm tra gói ngôn ngữ trên thiết bị này…"
+  },
+  "chooseLanguage": {
+    "message": "Chọn ngôn ngữ"
+  },
+  "chooseLanguages": {
+    "message": "Chọn ngôn ngữ"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Chọn ngôn ngữ của bạn trong phần cài đặt."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Chọn phụ đề cho video này"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "trình duyệt dịch dòng 2 trên thiết bị này khi phim không có phụ đề sẵn."
+  },
+  "closeSettings": {
+    "message": "Đóng cài đặt"
+  },
+  "closeTranscript": {
+    "message": "Đóng bản chép lời"
+  },
+  "closeWordCard": {
+    "message": "Đóng thẻ từ"
+  },
+  "colExamples": {
+    "message": "Ví dụ"
+  },
+  "colForm": {
+    "message": "Dạng từ"
+  },
+  "colLanguage": {
+    "message": "Ngôn ngữ"
+  },
+  "colLink": {
+    "message": "Liên kết"
+  },
+  "colMeaning": {
+    "message": "Nghĩa"
+  },
+  "colMyNote": {
+    "message": "Ghi chú của tôi"
+  },
+  "colOtherMeanings": {
+    "message": "Nghĩa khác"
+  },
+  "colPartOfSpeech": {
+    "message": "Từ loại"
+  },
+  "colReading": {
+    "message": "Cách đọc"
+  },
+  "colSaved": {
+    "message": "Đã lưu"
+  },
+  "colSentence": {
+    "message": "Câu"
+  },
+  "colSentenceTranslation": {
+    "message": "Bản dịch câu"
+  },
+  "colSource": {
+    "message": "Nguồn"
+  },
+  "colUsage": {
+    "message": "Cách dùng"
+  },
+  "colWord": {
+    "message": "Từ"
+  },
+  "confirmDeleteAll": {
+    "message": "Xóa toàn bộ $1 từ đã lưu? Thao tác này không thể hoàn tác."
+  },
+  "customSelectionNote": {
+    "message": "Video này đang dùng lựa chọn riêng và bỏ qua các ngôn ngữ này."
+  },
+  "defaultLanguages": {
+    "message": "Ngôn ngữ mặc định"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Đã lưu ngôn ngữ mặc định."
+  },
+  "deleteAll": {
+    "message": "Xóa tất cả"
+  },
+  "deleteWord": {
+    "message": "Xóa"
+  },
+  "deleteWordAria": {
+    "message": "Xóa $1"
+  },
+  "deletedWords": {
+    "message": "Đã xóa $1 từ."
+  },
+  "dismiss": {
+    "message": "Đóng"
+  },
+  "done": {
+    "message": "Xong"
+  },
+  "download": {
+    "message": "Tải xuống"
+  },
+  "downloadingAiModel": {
+    "message": "Đang tải mô hình AI của trình duyệt · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Đang tải gói ngôn ngữ · $1%"
+  },
+  "edgeOutline": {
+    "message": "Viền nét"
+  },
+  "edgeShadow": {
+    "message": "Đổ bóng"
+  },
+  "errAppearanceStorage": {
+    "message": "trình duyệt không thể lưu hoặc tải giao diện phụ đề của bạn."
+  },
+  "errDeleteAll": {
+    "message": "trình duyệt không thể xóa các từ này."
+  },
+  "errDeleteWord": {
+    "message": "trình duyệt không thể xóa từ này."
+  },
+  "errDownloadAiModel": {
+    "message": "trình duyệt không thể tải mô hình AI. Hãy kiểm tra kết nối và dung lượng trống."
+  },
+  "errLoadGoogleFont": {
+    "message": "Không thể tải Google Font “$1”. Hãy kiểm tra chính tả."
+  },
+  "errLoadSubtitles": {
+    "message": "Không thể tải phụ đề này. Hãy quét lại và thử lại."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Trình duyệt không thể liệt kê phông chữ tại đây. Hãy nhập tên phông chữ ở trên."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "trình duyệt không thể lưu ngôn ngữ mặc định của bạn."
+  },
+  "errSaveNote": {
+    "message": "trình duyệt không thể lưu ghi chú này."
+  },
+  "errSaveSetting": {
+    "message": "trình duyệt không thể lưu cài đặt này."
+  },
+  "errSaveShortcut": {
+    "message": "trình duyệt không thể lưu cài đặt phím tắt của bạn."
+  },
+  "errSaveWord": {
+    "message": "trình duyệt không thể lưu từ này."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Tệp phụ đề quá lớn."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Máy chủ phụ đề này yêu cầu truy cập qua trình phát."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Máy chủ phụ đề trả về $1."
+  },
+  "errWriteCard": {
+    "message": "trình duyệt không thể tạo thẻ này."
+  },
+  "examples": {
+    "message": "Ví dụ"
+  },
+  "exportAnki": {
+    "message": "Xuất cho Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Xuất CSV"
+  },
+  "exportedMany": {
+    "message": "Đã xuất $1 từ."
+  },
+  "exportedOne": {
+    "message": "Đã xuất 1 từ."
+  },
+  "extActionTitle": {
+    "message": "JIBO: bật và chọn ngôn ngữ của bạn"
+  },
+  "extDescription": {
+    "message": "Học ngoại ngữ trên Netflix, YouTube, Prime, Disney+ & HBO Max với phụ đề song ngữ, thẻ từ, Anki & phông chữ tùy chỉnh."
+  },
+  "extName": {
+    "message": "JIBO · Phụ đề song ngữ"
+  },
+  "fontDefault": {
+    "message": "Mặc định"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Phông chữ trên máy…"
+  },
+  "fontMono": {
+    "message": "Đơn cách"
+  },
+  "fontSerif": {
+    "message": "Có chân"
+  },
+  "fontSystem": {
+    "message": "Hệ thống"
+  },
+  "googleFontLabel": {
+    "message": "Tên Google Font"
+  },
+  "googleFontPlaceholder": {
+    "message": "vd. Huninn, Noto Sans, Inter"
+  },
+  "keyOff": {
+    "message": "Tắt"
+  },
+  "keyboardShortcuts": {
+    "message": "Phím tắt"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Tắt tất cả phím tắt mà vẫn giữ các phím đã gán."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Phím khi đang phát video"
+  },
+  "langTaigi": {
+    "message": "Tiếng Đài"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · đã dịch"
+  },
+  "learningLanguage": {
+    "message": "Ngôn ngữ đang học"
+  },
+  "learningLanguageLine1": {
+    "message": "Ngôn ngữ đang học · dòng 1"
+  },
+  "line1": {
+    "message": "Dòng 1"
+  },
+  "line2": {
+    "message": "Dòng 2"
+  },
+  "lineVisibility": {
+    "message": "Hiển thị dòng"
+  },
+  "lingoIsOffOn": {
+    "message": "JIBO đang tắt trên $1"
+  },
+  "lingoIsOn": {
+    "message": "JIBO đang bật"
+  },
+  "lingoIsOnReason": {
+    "message": "JIBO đang bật. $1"
+  },
+  "lingoOff": {
+    "message": "JIBO tắt"
+  },
+  "lingoOffWithShortcut": {
+    "message": "JIBO tắt · nhấn $1 để bật lại"
+  },
+  "lingoOn": {
+    "message": "JIBO bật"
+  },
+  "lingoOnSite": {
+    "message": "JIBO trên $1"
+  },
+  "lingoOptions": {
+    "message": "Tùy chọn JIBO"
+  },
+  "lingoSettings": {
+    "message": "Cài đặt JIBO"
+  },
+  "loadedFont": {
+    "message": "Đã tải $1."
+  },
+  "loadingFont": {
+    "message": "Đang tải phông $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Đang tải phụ đề…"
+  },
+  "localFontLabel": {
+    "message": "Tên phông chữ đã cài đặt"
+  },
+  "localFontPlaceholder": {
+    "message": "vd. PingFang TC, Arial, Segoe UI"
+  },
+  "localFontsLoaded": {
+    "message": "Tìm thấy $1 phông chữ đã cài đặt."
+  },
+  "lookingUp": {
+    "message": "Đang tra cứu…"
+  },
+  "modeCustomTab": {
+    "message": "Tùy chỉnh, giữ từ trước đó trong tab này"
+  },
+  "modeCustomThisVideo": {
+    "message": "Tùy chỉnh cho video này"
+  },
+  "modeFollowingDefaults": {
+    "message": "Theo mặc định"
+  },
+  "moreSettings": {
+    "message": "Thêm cài đặt"
+  },
+  "myWords": {
+    "message": "Từ của tôi"
+  },
+  "nativeLanguage": {
+    "message": "Ngôn ngữ mẹ đẻ"
+  },
+  "nativeLanguageLine2": {
+    "message": "Ngôn ngữ mẹ đẻ · dòng 2"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix không chấp nhận tua. Hãy dùng điều khiển của trình phát."
+  },
+  "noReadableSubtitles": {
+    "message": "Video này không có phụ đề đọc được."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Chưa tìm thấy phụ đề nào cho phim này."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Không có phụ đề đang phát"
+  },
+  "noSubtitlesShowing": {
+    "message": "Không có phụ đề nào đang hiển thị."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Chưa có phụ đề nào hiển thị."
+  },
+  "noTracksFound": {
+    "message": "Không tìm thấy phụ đề"
+  },
+  "none": {
+    "message": "Không có"
+  },
+  "notNow": {
+    "message": "Để sau"
+  },
+  "openScene": {
+    "message": "Mở cảnh"
+  },
+  "openSettings": {
+    "message": "Mở cài đặt"
+  },
+  "openSupportedSite": {
+    "message": "Mở một trang được hỗ trợ"
+  },
+  "openThisVideoToContinue": {
+    "message": "Mở mục Video này để tiếp tục."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Nghĩa khác và ví dụ"
+  },
+  "otherSites": {
+    "message": "Trang web khác"
+  },
+  "otherSitesNote": {
+    "message": "JIBO hoạt động trên từng trang bạn bật."
+  },
+  "packDownload": {
+    "message": "tải về"
+  },
+  "packDownloading": {
+    "message": "đang tải"
+  },
+  "packReady": {
+    "message": "sẵn sàng"
+  },
+  "packUnavailable": {
+    "message": "không khả dụng"
+  },
+  "pauseAfterEachLine": {
+    "message": "Tạm dừng sau mỗi dòng"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Nhấn phím phát của trình phát để tiếp tục."
+  },
+  "pickLearningHint": {
+    "message": "Chọn ngôn ngữ bạn đang học."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · Bản dịch trình duyệt"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · Bản dịch trình duyệt đã dừng"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · Phụ đề $2"
+  },
+  "popupNoPlayer": {
+    "message": "Phát một video trên Netflix, Prime Video, HBO Max, Disney+ hoặc YouTube. Nếu tab đã mở khi cài đặt, hãy tải lại tab trước."
+  },
+  "popupReloadTab": {
+    "message": "Tải lại tab phát video rồi thử lại."
+  },
+  "popupYourLanguages": {
+    "message": "Ngôn ngữ của bạn"
+  },
+  "preparingAi": {
+    "message": "Đang chuẩn bị AI của trình duyệt…"
+  },
+  "preparingTranslation": {
+    "message": "Đang chuẩn bị bản dịch trình duyệt…"
+  },
+  "pressAKey": {
+    "message": "nhấn một phím"
+  },
+  "pressKeyForAction": {
+    "message": "Nhấn một phím cho $1."
+  },
+  "quickChromeTranslation": {
+    "message": "Bản dịch trình duyệt · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Xóa khỏi Từ của tôi"
+  },
+  "rescan": {
+    "message": "Quét lại"
+  },
+  "resetDefaults": {
+    "message": "Khôi phục mặc định"
+  },
+  "resetShortcuts": {
+    "message": "Đặt lại phím tắt"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Lưu ngôn ngữ làm mặc định"
+  },
+  "saveToMyWords": {
+    "message": "Lưu vào Từ của tôi"
+  },
+  "savedClickToRemove": {
+    "message": "Đã lưu. Nhấp để xóa."
+  },
+  "savedOnDate": {
+    "message": "Đã lưu $1"
+  },
+  "setUpLingo": {
+    "message": "Thiết lập JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Tự tạm dừng sau mỗi dòng"
+  },
+  "shortcutFirst": {
+    "message": "Hiện, làm mờ hoặc ẩn dòng 1"
+  },
+  "shortcutInvalidKey": {
+    "message": "Dùng phím chữ cái, chữ số hoặc dấu câu không kèm phím bổ trợ."
+  },
+  "shortcutMovedFrom": {
+    "message": "Đã chuyển $1 từ $2 (hiện đã tắt)."
+  },
+  "shortcutNext": {
+    "message": "Dòng tiếp theo"
+  },
+  "shortcutPrevious": {
+    "message": "Dòng trước"
+  },
+  "shortcutRepeat": {
+    "message": "Lặp lại dòng"
+  },
+  "shortcutSecond": {
+    "message": "Hiện, làm mờ hoặc ẩn dòng 2"
+  },
+  "shortcutToggle": {
+    "message": "Bật hoặc tắt JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Hiện hoặc ẩn bản chép lời"
+  },
+  "shortcutsHint": {
+    "message": "Chọn một phím rồi nhấn phím mới. Backspace để tắt phím tắt. Phím tắt sẽ thay thế phím của trình phát."
+  },
+  "shortcutsResetDone": {
+    "message": "Đã đặt lại phím tắt."
+  },
+  "startVideoThenRescan": {
+    "message": "Phát video rồi quét lại phụ đề."
+  },
+  "stateOffSite": {
+    "message": "Tắt · $1"
+  },
+  "stateOnSite": {
+    "message": "Bật · $1"
+  },
+  "subtitlePreview": {
+    "message": "Xem trước phụ đề"
+  },
+  "subtitleSettings": {
+    "message": "Cài đặt phụ đề"
+  },
+  "swapLines": {
+    "message": "Đổi hai dòng"
+  },
+  "tabAppearance": {
+    "message": "Giao diện"
+  },
+  "tabGeneral": {
+    "message": "Chung"
+  },
+  "tabShortcuts": {
+    "message": "Phím tắt"
+  },
+  "tabThisVideo": {
+    "message": "Video này"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Phim này không có phụ đề $1."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Phim này không có phụ đề $1. trình duyệt có thể dịch trên thiết bị này."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Phim này không có phụ đề $1 và trình duyệt không thể dịch sang ngôn ngữ này tại đây."
+  },
+  "toastChooseLanguages": {
+    "message": "Chọn ngôn ngữ để JIBO hiển thị."
+  },
+  "toastLineBlurred": {
+    "message": "Dòng $1: đã làm mờ"
+  },
+  "toastLineHidden": {
+    "message": "Dòng $1: đã ẩn"
+  },
+  "toastLineShown": {
+    "message": "Dòng $1: đang hiện"
+  },
+  "transcript": {
+    "message": "Bản chép lời"
+  },
+  "transcriptEmpty": {
+    "message": "Bật JIBO để xem lời thoại của phim này."
+  },
+  "translateAction": {
+    "message": "Dịch"
+  },
+  "translateFrom": {
+    "message": "Dịch từ"
+  },
+  "translateInto": {
+    "message": "Dịch sang"
+  },
+  "translateTo": {
+    "message": "Dịch sang $1"
+  },
+  "translateToUnavailable": {
+    "message": "Dịch sang $1 · không khả dụng"
+  },
+  "translateWithChrome": {
+    "message": "Dịch bằng trình duyệt…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Đang dịch phụ đề…"
+  },
+  "translatorDownloadHint": {
+    "message": "trình duyệt có thể tải gói ngôn ngữ ở lần đầu bạn dùng cặp ngôn ngữ."
+  },
+  "translatorNoTarget": {
+    "message": "trình duyệt không có ngôn ngữ đích khả dụng cho nguồn này trên thiết bị này."
+  },
+  "translatorUnavailable": {
+    "message": "Trình dịch tích hợp của trình duyệt không khả dụng tại đây. Hãy dùng trình duyệt trở lên trên máy tính."
+  },
+  "tryAgain": {
+    "message": "Thử lại"
+  },
+  "turnLingoOff": {
+    "message": "Tắt JIBO"
+  },
+  "turnLingoOn": {
+    "message": "Bật JIBO"
+  },
+  "turnOn": {
+    "message": "Bật"
+  },
+  "turnOnFor": {
+    "message": "Bật cho"
+  },
+  "turnOnForSite": {
+    "message": "Bật cho $1"
+  },
+  "turnOnLingo": {
+    "message": "Bật JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Ngôn ngữ chưa xác định"
+  },
+  "useDefaults": {
+    "message": "Dùng mặc định"
+  },
+  "useProviderTracks": {
+    "message": "Dùng phụ đề gốc"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Mờ"
+  },
+  "visHide": {
+    "message": "Ẩn"
+  },
+  "visShow": {
+    "message": "Hiện"
+  },
+  "waitingForTracks": {
+    "message": "Đang chờ phụ đề…"
+  },
+  "weightBold": {
+    "message": "Đậm"
+  },
+  "weightRegular": {
+    "message": "Thường"
+  },
+  "weightSemibold": {
+    "message": "Hơi đậm"
+  },
+  "welcomeBody": {
+    "message": "Chọn ngôn ngữ bạn đang học và ngôn ngữ của bạn. JIBO hiển thị cả hai dòng trên $1 và các trang được hỗ trợ khác."
+  },
+  "welcomeHeading": {
+    "message": "Hai phụ đề cùng lúc"
+  },
+  "wordCard": {
+    "message": "Thẻ từ"
+  },
+  "wordCardAiNotice": {
+    "message": "Do AI trên thiết bị của trình duyệt viết. Có thể có sai sót."
+  },
+  "wordCardTextSize": {
+    "message": "Cỡ chữ"
+  },
+  "wordCards": {
+    "message": "Thẻ từ"
+  },
+  "wordCardsHint": {
+    "message": "Tạm dừng, rồi di chuột lên một từ ở dòng 1."
+  },
+  "wordCountMany": {
+    "message": "$1 từ"
+  },
+  "wordCountOne": {
+    "message": "1 từ"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "trình duyệt sẽ tải những gì cần thiết khi bạn mở thẻ lần đầu."
+  },
+  "wordsEmpty": {
+    "message": "Chưa có từ đã lưu. Hãy tạm dừng video, di chuột lên một từ ở dòng 1 rồi chọn ☆ trên thẻ từ."
+  },
+  "wordsLanguageAria": {
+    "message": "Ngôn ngữ"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Không khả dụng cho $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Từ của tôi · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Tìm từ đã lưu"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Tìm từ, nghĩa và câu"
+  },
+  "wordsSupportedHint": {
+    "message": "Hoạt động khi dòng 1 là $1."
+  },
+  "wordsUntranslatable": {
+    "message": "trình duyệt không thể dịch thẻ sang tiếng $1 trên thiết bị này."
+  },
+  "writingExamples": {
+    "message": "Đang viết ví dụ…"
+  },
+  "yourNote": {
+    "message": "Ghi chú của bạn"
+  }
+}
