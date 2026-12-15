@@ -38,14 +38,17 @@ public final class SafariWebExtensionHandler: NSObject, NSExtensionRequestHandli
             return
         }
 
+        let logger = self.logger
+        nonisolated(unsafe) let payload = message
+        nonisolated(unsafe) let extensionContext = context
         Task {
-            let reply = await AIBridge.shared.handle(message)
+            let reply = await AIBridge.shared.handle(payload)
             if let err = reply["error"] as? String {
                 logger.error("Bridge action failed: \(err, privacy: .public)")
             }
             let item = NSExtensionItem()
             item.userInfo = [SFExtensionMessageKey: reply]
-            context.completeRequest(returningItems: [item], completionHandler: nil)
+            extensionContext.completeRequest(returningItems: [item], completionHandler: nil)
         }
     }
 }

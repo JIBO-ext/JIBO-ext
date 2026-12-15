@@ -270,7 +270,7 @@
     "message": "JIBO: تشغيل واختيار اللغات"
   },
   "extDescription": {
-    "message": "تعلّم اللغات على Netflix وYouTube وPrime وDisney+ وHBO Max بترجمتين وبطاقات كلمات وتصدير Anki وخطوط مخصصة."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): ترجمة مزدوجة وبطاقات ذكية وتصدير Anki على Netflix وYouTube وPrime وDisney+."
   },
   "extName": {
     "message": "JIBO · ترجمة ثنائية اللغة"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "مثل: Huninn, Noto Sans Arabic, Cairo"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO متوقف على $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO قيد التشغيل"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO قيد التشغيل. $1"
+  },
+  "jiboOff": {
+    "message": "إيقاف JIBO"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO متوقف · اضغط $1 لإعادة تشغيله"
+  },
+  "jiboOn": {
+    "message": "تشغيل JIBO"
+  },
+  "jiboOnSite": {
+    "message": "JIBO على $1"
+  },
+  "jiboOptions": {
+    "message": "خيارات JIBO"
+  },
+  "jiboSettings": {
+    "message": "إعدادات JIBO"
   },
   "keyOff": {
     "message": "معطّل"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "ظهور السطرين"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO متوقف على $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO قيد التشغيل"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO قيد التشغيل. $1"
-  },
-  "lingoOff": {
-    "message": "إيقاف JIBO"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO متوقف · اضغط $1 لإعادة تشغيله"
-  },
-  "lingoOn": {
-    "message": "تشغيل JIBO"
-  },
-  "lingoOnSite": {
-    "message": "JIBO على $1"
-  },
-  "lingoOptions": {
-    "message": "خيارات JIBO"
-  },
-  "lingoSettings": {
-    "message": "إعدادات JIBO"
   },
   "loadedFont": {
     "message": "تم تحميل $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "حُفظت في $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "إعداد JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "حاول مجدداً"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "إيقاف JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "تشغيل JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "تشغيل على $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "تشغيل JIBO"
   },
   "unspecifiedLanguage": {

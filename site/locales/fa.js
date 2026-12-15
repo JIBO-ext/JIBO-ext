@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["fa"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["fa"] = {
   "metaTitle": "JIBO · یادگیری زبان با زیرنویس دوزبانه در Chrome & Safari",
   "metaDescription": "Netflix، YouTube، Prime Video، Disney+ و HBO Max را به ابزار یادگیری زبان خود تبدیل کنید. با زیرنویس دوزبانه، میان‌برهای شدوئینگ، کارت‌های واژه فوری، رونوشت همگام و خروجی Anki بیاموزید — ۱۰۰٪ رایگان.",
   "ogTitle": "JIBO · یادگیری زبان با زیرنویس دوزبانه در Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["fa"] = {
   "heroEyebrow": "با فیلم‌ها و سریال‌های محبوبتان زبان بیاموزید.",
   "heroTitle": "با تماشا غرق زبان شوید.{{br}}{{em:در میان خطوط بیاموزید.}}",
   "heroIntro": "Netflix، YouTube، Prime Video، Disney+ و HBO Max را به آزمایشگاه روزمره یادگیری زبان تبدیل کنید. زبان هدف خود (از جمله Taigi) را در کنار زبان خودتان دنبال کنید، برای بررسی هر واژه در بافت جمله مکث کنید و گفت‌وگوهای واقعی را به فلش‌کارت‌های Anki تبدیل کنید. {{strong:۱۰۰٪ رایگان برای همیشه}} و متن‌باز.",
+  "heroNameNote": "{{strong:JIBO}} — از واژهٔ {{em:jī-bō͘}} در زبان تایگی (Taigi، به معنای «زیرنویس») و سرواژهٔ {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "دریافت JIBO",
   "heroSecondary": "ببینید چطور کار می‌کند",
   "compatMadeFor": "ساخته‌شده برای",

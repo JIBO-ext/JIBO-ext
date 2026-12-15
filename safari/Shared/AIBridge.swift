@@ -12,12 +12,28 @@ import UIKit
 public actor AIBridge {
     public static let shared = AIBridge()
 
-    private let availability = LanguageAvailability()
-    private var translationSessions: [String: TranslationSession] = [:]
+    private struct SessionBox: @unchecked Sendable {
+        let session: TranslationSession
+    }
+
+    private var translationSessions: [String: SessionBox] = [:]
 
     private init() {}
 
-    public func handle(_ message: [String: Any]) async -> [String: Any] {
+    private nonisolated func supportedTranslationLanguageIDs() async -> [String] {
+        let availability = LanguageAvailability()
+        return await availability.supportedLanguages.map { $0.minimalIdentifier }
+    }
+
+    private nonisolated func translationStatus(
+        from source: Locale.Language,
+        to target: Locale.Language
+    ) async -> LanguageAvailability.Status {
+        let availability = LanguageAvailability()
+        return await availability.status(from: source, to: target)
+    }
+
+    public func handle(_ message: [String: Any]) async -> [String: any Sendable] {
         guard let action = message["action"] as? String else {
             return ["error": "Missing action."]
         }
@@ -46,8 +62,8 @@ public actor AIBridge {
         }
     }
 
-    private func handleCapabilities() async -> [String: Any] {
-        let transRaw = await availability.supportedLanguages.map { $0.minimalIdentifier }
+    private func handleCapabilities() async -> [String: any Sendable] {
+        let transRaw = await supportedTranslationLanguageIDs()
         let translatorLanguages = LanguageNormalizer.normalizeList(transRaw)
 
         let model = SystemLanguageModel.default
@@ -94,26 +110,26 @@ public actor AIBridge {
         "\(source)>\(target)"
     }
 
-    private func handleTranslatorAvailability(_ message: [String: Any]) async -> [String: Any] {
+    private func handleTranslatorAvailability(_ message: [String: Any]) async -> [String: any Sendable] {
         guard let source = message["sourceLanguage"] as? String,
               let target = message["targetLanguage"] as? String,
               !source.isEmpty, !target.isEmpty, source != target
         else {
             return ["status": "unavailable"]
         }
-        let status = await availability.status(
+        let status = await translationStatus(
             from: LanguageNormalizer.appleLanguage(for: source),
             to: LanguageNormalizer.appleLanguage(for: target)
         )
         return ["status": mapTranslationStatus(status)]
     }
 
-    private func handleTranslatorAvailabilityMany(_ message: [String: Any]) async -> [String: Any] {
+    private func handleTranslatorAvailabilityMany(_ message: [String: Any]) async -> [String: any Sendable] {
         guard let source = message["sourceLanguage"] as? String,
               let targets = message["targets"] as? [String],
               !source.isEmpty
         else {
-            return ["results": [:]]
+            return ["results": [String: String]()]
         }
         let srcLang = LanguageNormalizer.appleLanguage(for: source)
         var results: [String: String] = [:]
@@ -122,7 +138,7 @@ public actor AIBridge {
                 results[target] = "unavailable"
                 continue
             }
-            let status = await availability.status(
+            let status = await translationStatus(
                 from: srcLang,
                 to: LanguageNormalizer.appleLanguage(for: target)
             )
@@ -131,27 +147,27 @@ public actor AIBridge {
         return ["results": results]
     }
 
-    private func handleTranslatorPrepare(_ message: [String: Any]) async -> [String: Any] {
+    private func handleTranslatorPrepare(_ message: [String: Any]) async -> [String: any Sendable] {
         await handleTranslatorAvailability(message)
     }
 
-    private func installedSession(source: String, target: String) async throws -> TranslationSession {
+    private func installedSession(source: String, target: String) async throws -> SessionBox {
         let key = pairKey(source, target)
         if let existing = translationSessions[key] {
             return existing
         }
         let srcLang = LanguageNormalizer.appleLanguage(for: source)
         let dstLang = LanguageNormalizer.appleLanguage(for: target)
-        let status = await availability.status(from: srcLang, to: dstLang)
+        let status = await translationStatus(from: srcLang, to: dstLang)
         guard status == .installed else {
             throw BridgeError.notInstalled
         }
-        let session = TranslationSession(installedSource: srcLang, target: dstLang)
-        translationSessions[key] = session
-        return session
+        let box = SessionBox(session: TranslationSession(installedSource: srcLang, target: dstLang))
+        translationSessions[key] = box
+        return box
     }
 
-    private func handleTranslatorTranslate(_ message: [String: Any]) async -> [String: Any] {
+    private func handleTranslatorTranslate(_ message: [String: Any]) async -> [String: any Sendable] {
         guard let source = message["sourceLanguage"] as? String,
               let target = message["targetLanguage"] as? String,
               let text = message["text"] as? String
@@ -162,8 +178,8 @@ public actor AIBridge {
             return ["text": ""]
         }
         do {
-            let session = try await installedSession(source: source, target: target)
-            let response = try await session.translate(text)
+            let box = try await installedSession(source: source, target: target)
+            let response = try await box.session.translate(text)
             return ["text": response.targetText]
         } catch BridgeError.notInstalled {
             return ["error": "Language pack is not installed yet.", "code": "not_installed"]
@@ -173,7 +189,7 @@ public actor AIBridge {
         }
     }
 
-    private func handleTranslatorBatch(_ message: [String: Any]) async -> [String: Any] {
+    private func handleTranslatorBatch(_ message: [String: Any]) async -> [String: any Sendable] {
         guard let source = message["sourceLanguage"] as? String,
               let target = message["targetLanguage"] as? String,
               let texts = message["texts"] as? [String]
@@ -181,14 +197,14 @@ public actor AIBridge {
             return ["error": "Invalid batch translation request."]
         }
         if texts.isEmpty {
-            return ["texts": []]
+            return ["texts": [String]()]
         }
         do {
-            let session = try await installedSession(source: source, target: target)
+            let box = try await installedSession(source: source, target: target)
             let requests = texts.enumerated().map { index, item in
                 TranslationSession.Request(sourceText: item, clientIdentifier: String(index))
             }
-            let responses = try await session.translations(from: requests)
+            let responses = try await box.session.translations(from: requests)
             var ordered = Array(repeating: "", count: texts.count)
             for (fallbackIndex, response) in responses.enumerated() {
                 if let cid = response.clientIdentifier, let idx = Int(cid), idx >= 0, idx < texts.count {
@@ -206,7 +222,7 @@ public actor AIBridge {
         }
     }
 
-    private func handleLanguageModelAvailability(_ message: [String: Any]) -> [String: Any] {
+    private func handleLanguageModelAvailability(_ message: [String: Any]) -> [String: any Sendable] {
         let model = SystemLanguageModel.default
         let state = mapModelAvailability(model.availability)
         guard state == "available" else {
@@ -222,7 +238,7 @@ public actor AIBridge {
         return ["status": "available"]
     }
 
-    private func handleLanguageModelPrompt(_ message: [String: Any]) async -> [String: Any] {
+    private func handleLanguageModelPrompt(_ message: [String: Any]) async -> [String: any Sendable] {
         let system = (message["system"] as? String) ?? ""
         let prompt = (message["prompt"] as? String) ?? ""
         let history = (message["history"] as? [[String: Any]]) ?? []
@@ -274,7 +290,7 @@ public actor AIBridge {
         }
     }
 
-    private func handleLocalFonts() -> [String: Any] {
+    private func handleLocalFonts() -> [String: any Sendable] {
         #if os(macOS)
         let families = NSFontManager.shared.availableFontFamilies.sorted()
         return ["families": families]
@@ -282,7 +298,7 @@ public actor AIBridge {
         let families = UIFont.familyNames.sorted()
         return ["families": families]
         #else
-        return ["families": []]
+        return ["families": [String]()]
         #endif
     }
 

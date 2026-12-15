@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["lv"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["lv"] = {
   "metaTitle": "JIBO · Apgūstiet valodas ar dubultiem subtitriem pārlūkā Chrome & Safari",
   "metaDescription": "Pārvērtiet Netflix, YouTube, Prime Video, Disney+ un HBO Max par savu valodu apguves rīku. Mācieties ar dubultiem subtitriem, shadowing īsinājumtaustiņiem, tūlītējām vārdu kartītēm, sinhronizētiem transkriptiem un eksportu uz Anki — 100 % bez maksas.",
   "ogTitle": "JIBO · Apgūstiet valodas ar dubultiem subtitriem pārlūkā Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["lv"] = {
   "heroEyebrow": "MĀCIETIES VALODAS AR SERIĀLIEM, KAS JUMS PATĪK.",
   "heroTitle": "Skatieties, lai iedziļinātos.{{br}}{{em:Mācieties starp rindām.}}",
   "heroIntro": "Pārvērtiet Netflix, YouTube, Prime Video, Disney+ un HBO Max par ikdienas valodu apguves laboratoriju. Sekojiet mērķa valodai (tostarp Taigi) līdzās savējai, nopauzējiet, lai izpētītu jebkuru vārdu kontekstā, un pārvērtiet īstus dialogus Anki kartītēs. {{strong:100 % bez maksas uz visiem laikiem}} un atvērtā pirmkoda.",
+  "heroNameNote": "{{strong:JIBO}} — no Taigi valodas vārda {{em:jī-bō͘}} (“subtitri”) un saīsinājums no {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Iegūt JIBO",
   "heroSecondary": "Skatīt, kā tas darbojas",
   "compatMadeFor": "Izveidots priekš",

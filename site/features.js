@@ -115,7 +115,7 @@
       if (!anchor) return;
       const label = anchor.querySelector('.btn-label');
       const arrow = anchor.querySelector('span[aria-hidden="true"]');
-      const dict = window.__LingoSiteLocales?.[document.documentElement.lang] || window.__LingoSiteLocales?.en;
+      const dict = window.__JiboSiteLocales?.[document.documentElement.lang] || window.__JiboSiteLocales?.en;
       if (platform === 'safari-mac') {
         anchor.href = safariZipUrl;
         anchor.removeAttribute('target');

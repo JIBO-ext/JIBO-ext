@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["ro"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["ro"] = {
   "metaTitle": "JIBO · Învață limbi străine cu subtitrări duble în Chrome & Safari",
   "metaDescription": "Transformă Netflix, YouTube, Prime Video, Disney+ și HBO Max în instrumentul tău de învățare a limbilor. Studiază cu subtitrări duble, comenzi pentru shadowing, fișe de cuvinte instantanee, transcrieri sincronizate și export Anki — 100% gratuit.",
   "ogTitle": "JIBO · Învață limbi străine cu subtitrări duble în Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["ro"] = {
   "heroEyebrow": "ÎNVAȚĂ LIMBI STRĂINE CU SERIALELE CARE ÎȚI PLAC.",
   "heroTitle": "Privește pentru imersiune.{{br}}{{em:Învață printre rânduri.}}",
   "heroIntro": "Transformă Netflix, YouTube, Prime Video, Disney+ și HBO Max într-un laborator zilnic de limbi străine. Urmărește limba pe care o înveți (inclusiv Taigi) alături de a ta, pune pauză pentru a studia orice cuvânt în context și transformă dialogurile reale în cartonașe Anki. {{strong:100% gratuit pentru totdeauna}} și open source.",
+  "heroNameNote": "{{strong:JIBO}} — din cuvântul taigi {{em:jī-bō͘}} („subtitrări”) și prescurtare pentru {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Obține JIBO",
   "heroSecondary": "Vezi cum funcționează",
   "compatMadeFor": "Creat pentru",

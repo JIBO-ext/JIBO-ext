@@ -218,6 +218,7 @@ const IntertitleTracks = (() => {
         return true;
       };
       const read = (time) => {
+        if (track.native.mode === 'disabled') track.native.mode = 'hidden';
         const active = [...(track.native.activeCues || [])].filter(
           (c) => c.startTime <= time && c.endTime > time
         );

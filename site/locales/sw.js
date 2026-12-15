@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["sw"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["sw"] = {
   "metaTitle": "JIBO · Jifunze lugha kwa manukuu mawili kwenye Chrome & Safari",
   "metaDescription": "Geuza Netflix, YouTube, Prime Video, Disney+ na HBO Max kuwa zana yako ya kujifunza lugha. Soma kwa manukuu mawili, njia za mkato za shadowing, kadi za maneno papo hapo, nakala zilizooanishwa na kuhamisha kwenda Anki — bure 100%.",
   "ogTitle": "JIBO · Jifunze lugha kwa manukuu mawili kwenye Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["sw"] = {
   "heroEyebrow": "JIFUNZE LUGHA KUPITIA VIPINDI UNAVYOVIPENDA.",
   "heroTitle": "Tazama ili uzame.{{br}}{{em:Jifunze kati ya mistari.}}",
   "heroIntro": "Geuza Netflix, YouTube, Prime Video, Disney+ na HBO Max kuwa maabara ya kila siku ya kujifunza lugha. Fuata lugha unayojifunza (ikiwemo Taigi) pamoja na lugha yako, sitisha ili kuchunguza neno lolote katika muktadha, na geuza mazungumzo halisi kuwa kadi za Anki. {{strong:Bure 100% milele}} na chanzo huria.",
+  "heroNameNote": "{{strong:JIBO}} — kutoka neno la Taigi {{em:jī-bō͘}} (“manukuu”), na kifupi cha {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Pata JIBO",
   "heroSecondary": "Ona jinsi inavyofanya kazi",
   "compatMadeFor": "Imetengenezwa kwa ajili ya",

@@ -270,7 +270,7 @@
     "message": "JIBO : activer et choisir vos langues"
   },
   "extDescription": {
-    "message": "Apprenez sur Netflix, YouTube, Prime, Disney+ et HBO Max avec doubles sous-titres, fiches, export Anki et polices au choix."
+    "message": "Just Immerse, Bilingual Onscreen (taigi jī-bō͘) : doubles sous-titres, fiches IA et Anki sur Netflix, YouTube, Prime, Disney+."
   },
   "extName": {
     "message": "JIBO · Sous-titres bilingues"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "ex. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO est désactivé sur $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO est activé"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO est activé. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO désactivé"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO désactivé · appuyez sur $1 pour le réactiver"
+  },
+  "jiboOn": {
+    "message": "JIBO activé"
+  },
+  "jiboOnSite": {
+    "message": "JIBO sur $1"
+  },
+  "jiboOptions": {
+    "message": "Options de JIBO"
+  },
+  "jiboSettings": {
+    "message": "Paramètres de JIBO"
   },
   "keyOff": {
     "message": "Désactivé"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Visibilité des lignes"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO est désactivé sur $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO est activé"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO est activé. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO désactivé"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO désactivé · appuyez sur $1 pour le réactiver"
-  },
-  "lingoOn": {
-    "message": "JIBO activé"
-  },
-  "lingoOnSite": {
-    "message": "JIBO sur $1"
-  },
-  "lingoOptions": {
-    "message": "Options de JIBO"
-  },
-  "lingoSettings": {
-    "message": "Paramètres de JIBO"
   },
   "loadedFont": {
     "message": "$1 chargée."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Enregistré le $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Configurer JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Réessayer"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Désactiver JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Activer JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Activer pour $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Activer JIBO"
   },
   "unspecifiedLanguage": {

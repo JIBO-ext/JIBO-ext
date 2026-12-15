@@ -270,7 +270,7 @@
     "message": "JIBO: vklopite in izberite jezike"
   },
   "extDescription": {
-    "message": "Učite se jezikov na Netflix, YouTube, Prime, Disney+ in HBO Max z dvojnimi podnapisi, karticami besed, Anki in pisavami po izbiri."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): dvojni podnapisi, AI kartice in Anki za Netflix, YouTube, Prime, Disney+ in Max."
   },
   "extName": {
     "message": "JIBO · Dvojezični podnapisi"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "npr. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO je izklopljen na $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO je vklopljen"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO je vklopljen. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO izkl."
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO izkl. · pritisnite $1 za vklop"
+  },
+  "jiboOn": {
+    "message": "JIBO vkl."
+  },
+  "jiboOnSite": {
+    "message": "JIBO na $1"
+  },
+  "jiboOptions": {
+    "message": "Možnosti JIBO"
+  },
+  "jiboSettings": {
+    "message": "Nastavitve JIBO"
   },
   "keyOff": {
     "message": "Izkl."
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Vidnost vrstic"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO je izklopljen na $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO je vklopljen"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO je vklopljen. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO izkl."
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO izkl. · pritisnite $1 za vklop"
-  },
-  "lingoOn": {
-    "message": "JIBO vkl."
-  },
-  "lingoOnSite": {
-    "message": "JIBO na $1"
-  },
-  "lingoOptions": {
-    "message": "Možnosti JIBO"
-  },
-  "lingoSettings": {
-    "message": "Nastavitve JIBO"
   },
   "loadedFont": {
     "message": "Naloženo: $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Shranjeno $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Nastavi JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Poskusi znova"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Izklopi JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Vklopi JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Vklopi za $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Vklopi JIBO"
   },
   "unspecifiedLanguage": {

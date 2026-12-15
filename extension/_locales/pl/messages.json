@@ -270,7 +270,7 @@
     "message": "JIBO: włącz i wybierz języki"
   },
   "extDescription": {
-    "message": "Ucz się języków na Netflix, YouTube, Prime, Disney+ i HBO Max z podwójnymi napisami, fiszkami, Anki i własnymi czcionkami."
+    "message": "Just Immerse, Bilingual Onscreen (taigi jī-bō͘): podwójne napisy, fiszki AI i Anki w Netflix, YouTube, Prime, Disney+ i Max."
   },
   "extName": {
     "message": "JIBO · Podwójne napisy"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "np. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO jest wył. na $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO jest wł."
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO jest wł. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO wył."
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO wył. · naciśnij $1, aby włączyć"
+  },
+  "jiboOn": {
+    "message": "JIBO wł."
+  },
+  "jiboOnSite": {
+    "message": "JIBO na $1"
+  },
+  "jiboOptions": {
+    "message": "Opcje JIBO"
+  },
+  "jiboSettings": {
+    "message": "Ustawienia JIBO"
   },
   "keyOff": {
     "message": "Wył."
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Widoczność linii"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO jest wył. na $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO jest wł."
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO jest wł. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO wył."
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO wył. · naciśnij $1, aby włączyć"
-  },
-  "lingoOn": {
-    "message": "JIBO wł."
-  },
-  "lingoOnSite": {
-    "message": "JIBO na $1"
-  },
-  "lingoOptions": {
-    "message": "Opcje JIBO"
-  },
-  "lingoSettings": {
-    "message": "Ustawienia JIBO"
   },
   "loadedFont": {
     "message": "Załadowano: $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Zapisano $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Skonfiguruj JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Spróbuj ponownie"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Wyłącz JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Włącz JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Włącz dla $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Włącz JIBO"
   },
   "unspecifiedLanguage": {

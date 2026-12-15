@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["ms"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["ms"] = {
   "metaTitle": "JIBO · Belajar bahasa dengan sarikata dwi-bahasa di Chrome & Safari",
   "metaDescription": "Jadikan Netflix, YouTube, Prime Video, Disney+ dan HBO Max alat pembelajaran bahasa anda. Belajar dengan sarikata dwi-bahasa, pintasan shadowing, kad perkataan segera, transkrip segerak dan eksport Anki — 100% percuma.",
   "ogTitle": "JIBO · Belajar bahasa dengan sarikata dwi-bahasa di Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["ms"] = {
   "heroEyebrow": "BELAJAR BAHASA MELALUI RANCANGAN KEGEMARAN ANDA.",
   "heroTitle": "Tonton untuk menyelami.{{br}}{{em:Belajar di sebalik setiap baris.}}",
   "heroIntro": "Jadikan Netflix, YouTube, Prime Video, Disney+ dan HBO Max makmal pembelajaran bahasa harian anda. Ikuti bahasa sasaran anda (termasuk Taigi) bersama bahasa sendiri, jeda untuk mempelajari sebarang perkataan dalam konteks, dan tukarkan dialog sebenar kepada kad imbas Anki. {{strong:100% percuma selamanya}} dan sumber terbuka.",
+  "heroNameNote": "{{strong:JIBO}} — daripada perkataan Taigi {{em:jī-bō͘}} (“sari kata”), dan singkatan bagi {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Dapatkan JIBO",
   "heroSecondary": "Lihat cara ia berfungsi",
   "compatMadeFor": "Direka untuk",

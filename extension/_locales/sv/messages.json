@@ -270,7 +270,7 @@
     "message": "JIBO: slå på och välj språk"
   },
   "extDescription": {
-    "message": "Lär dig språk på Netflix, YouTube, Prime, Disney+ & HBO Max med dubbla undertexter, ordkort, Anki & egna typsnitt."
+    "message": "Just Immerse, Bilingual Onscreen (taigi jī-bō͘): dubbla undertexter, AI-kort & Anki på Netflix, YouTube, Prime, Disney+ & Max."
   },
   "extName": {
     "message": "JIBO · Tvåspråkiga undertexter"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "t.ex. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO är av på $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO är på"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO är på. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO av"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO av · tryck på $1 för att slå på"
+  },
+  "jiboOn": {
+    "message": "JIBO på"
+  },
+  "jiboOnSite": {
+    "message": "JIBO på $1"
+  },
+  "jiboOptions": {
+    "message": "Alternativ för JIBO"
+  },
+  "jiboSettings": {
+    "message": "Inställningar för JIBO"
   },
   "keyOff": {
     "message": "Av"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Radsynlighet"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO är av på $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO är på"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO är på. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO av"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO av · tryck på $1 för att slå på"
-  },
-  "lingoOn": {
-    "message": "JIBO på"
-  },
-  "lingoOnSite": {
-    "message": "JIBO på $1"
-  },
-  "lingoOptions": {
-    "message": "Alternativ för JIBO"
-  },
-  "lingoSettings": {
-    "message": "Inställningar för JIBO"
   },
   "loadedFont": {
     "message": "Läste in $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Sparad $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Ställ in JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Försök igen"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Stäng av JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Slå på JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Slå på för $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Slå på JIBO"
   },
   "unspecifiedLanguage": {

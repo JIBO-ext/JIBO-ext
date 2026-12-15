@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["ar"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["ar"] = {
   "metaTitle": "JIBO · تعلّم اللغات بترجمة مزدوجة على Chrome & Safari",
   "metaDescription": "حوّل Netflix وYouTube وPrime Video وDisney+ وHBO Max إلى أداتك لتعلّم اللغات. ادرس بترجمة مزدوجة، واختصارات الترديد (Shadowing)، وبطاقات كلمات فورية، ونص حوار متزامن، وتصدير إلى Anki — مجانًا 100%.",
   "ogTitle": "JIBO · تعلّم اللغات بترجمة مزدوجة على Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["ar"] = {
   "heroEyebrow": "تعلّم اللغات من خلال المسلسلات التي تحبها.",
   "heroTitle": "شاهد لتنغمس.{{br}}{{em:وتعلّم ما بين السطور.}}",
   "heroIntro": "حوّل Netflix وYouTube وPrime Video وDisney+ وHBO Max إلى مختبرك اليومي لتعلّم اللغات. تابع اللغة التي تتعلّمها (بما في ذلك Taigi) إلى جانب لغتك، وأوقف الفيديو لتدرس أي كلمة في سياقها، وحوّل الحوارات الحقيقية إلى بطاقات Anki. {{strong:مجاني 100% للأبد}} ومفتوح المصدر.",
+  "heroNameNote": "{{strong:JIBO}} — من كلمة {{em:jī-bō͘}} بلغة تايغي (Taigi، بمعنى «الترجمة النصية»)، واختصار لـ {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "احصل على JIBO",
   "heroSecondary": "شاهد كيف يعمل",
   "compatMadeFor": "مصمم لـ",

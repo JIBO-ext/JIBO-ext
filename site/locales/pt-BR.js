@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["pt-BR"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["pt-BR"] = {
   "metaTitle": "JIBO · Aprenda idiomas com legendas duplas no Chrome & Safari",
   "metaDescription": "Transforme Netflix, YouTube, Prime Video, Disney+ e HBO Max na sua ferramenta para aprender idiomas. Estude com legendas duplas, atalhos de shadowing, cartões de palavras instantâneos, transcrições sincronizadas e exportação para Anki — 100% grátis.",
   "ogTitle": "JIBO · Aprenda idiomas com legendas duplas no Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["pt-BR"] = {
   "heroEyebrow": "APRENDA IDIOMAS COM AS SÉRIES QUE VOCÊ AMA.",
   "heroTitle": "Assista para imergir.{{br}}{{em:Aprenda nas entrelinhas.}}",
   "heroIntro": "Transforme Netflix, YouTube, Prime Video, Disney+ e HBO Max em um laboratório diário de idiomas. Acompanhe o idioma que você está aprendendo (incluindo Taigi) ao lado do seu, pause para estudar qualquer palavra no contexto e transforme diálogos reais em flashcards do Anki. {{strong:100% grátis para sempre}} e open source.",
+  "heroNameNote": "{{strong:JIBO}} — do taigi {{em:jī-bō͘}} (“legendas”) e sigla de {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Baixar JIBO",
   "heroSecondary": "Ver como funciona",
   "compatMadeFor": "Feito para",

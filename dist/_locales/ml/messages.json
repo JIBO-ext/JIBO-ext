@@ -270,7 +270,7 @@
     "message": "JIBO: ഓണാക്കി ഭാഷകൾ തിരഞ്ഞെടുക്കുക"
   },
   "extDescription": {
-    "message": "Netflix, YouTube, Prime, Disney+, HBO Max എന്നിവയിൽ ഡ്യുവൽ സബ്‌ടൈറ്റിൽ, വേഡ് കാർഡ്, Anki, ഇഷ്ട ഫോണ്ട് എന്നിവയാൽ ഭാഷ പഠിക്കൂ."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): Netflix, YouTube, Prime, Disney+-ൽ ഇരട്ട സബ്‌ടൈറ്റിൽ, AI കാർഡ് & Anki."
   },
   "extName": {
     "message": "JIBO · ദ്വിഭാഷാ സബ്‌ടൈറ്റിലുകൾ"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "ഉദാ. Huninn, Noto Sans Malayalam, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "$1-ൽ JIBO ഓഫ് ആണ്"
+  },
+  "jiboIsOn": {
+    "message": "JIBO ഓൺ ആണ്"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO ഓൺ ആണ്. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO ഓഫ്"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO ഓഫ് · വീണ്ടും ഓണാക്കാൻ $1 അമർത്തുക"
+  },
+  "jiboOn": {
+    "message": "JIBO ഓൺ"
+  },
+  "jiboOnSite": {
+    "message": "$1-ൽ JIBO"
+  },
+  "jiboOptions": {
+    "message": "JIBO ഓപ്ഷനുകൾ"
+  },
+  "jiboSettings": {
+    "message": "JIBO ക്രമീകരണങ്ങൾ"
   },
   "keyOff": {
     "message": "ഓഫ്"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "വരിയുടെ ദൃശ്യത"
-  },
-  "lingoIsOffOn": {
-    "message": "$1-ൽ JIBO ഓഫ് ആണ്"
-  },
-  "lingoIsOn": {
-    "message": "JIBO ഓൺ ആണ്"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO ഓൺ ആണ്. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO ഓഫ്"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO ഓഫ് · വീണ്ടും ഓണാക്കാൻ $1 അമർത്തുക"
-  },
-  "lingoOn": {
-    "message": "JIBO ഓൺ"
-  },
-  "lingoOnSite": {
-    "message": "$1-ൽ JIBO"
-  },
-  "lingoOptions": {
-    "message": "JIBO ഓപ്ഷനുകൾ"
-  },
-  "lingoSettings": {
-    "message": "JIBO ക്രമീകരണങ്ങൾ"
   },
   "loadedFont": {
     "message": "$1 ലോഡ് ചെയ്തു."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "$1-ന് സംരക്ഷിച്ചു"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBO സജ്ജീകരിക്കുക"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "വീണ്ടും ശ്രമിക്കുക"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBO ഓഫ് ചെയ്യുക"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBO ഓൺ ചെയ്യുക"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "$1-ൽ ഓണാക്കുക"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBO ഓണാക്കുക"
   },
   "unspecifiedLanguage": {

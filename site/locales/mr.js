@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["mr"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["mr"] = {
   "metaTitle": "JIBO · Chrome & Safari वर दुहेरी सबटायटल्ससह भाषा शिका",
   "metaDescription": "Netflix, YouTube, Prime Video, Disney+ आणि HBO Max ला तुमचे भाषा शिक्षणाचे साधन बनवा. दुहेरी सबटायटल्स, शॅडोइंग शॉर्टकट्स, झटपट शब्द कार्ड्स, सिंक केलेले ट्रान्सक्रिप्ट आणि Anki एक्सपोर्टसह अभ्यास करा — 100% मोफत.",
   "ogTitle": "JIBO · Chrome & Safari वर दुहेरी सबटायटल्ससह भाषा शिका",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["mr"] = {
   "heroEyebrow": "तुमच्या आवडत्या शोद्वारे भाषा शिका.",
   "heroTitle": "पाहता पाहता समरस व्हा.{{br}}{{em:ओळींमधून शिका.}}",
   "heroIntro": "Netflix, YouTube, Prime Video, Disney+ आणि HBO Max ला दैनंदिन भाषा-शिक्षण लॅबमध्ये बदला. तुमच्या स्वतःच्या भाषेसोबत तुमची लक्ष्य भाषा (Taigi सह) पहा, संदर्भात कोणताही शब्द अभ्यासण्यासाठी पॉझ करा आणि खरे संवाद Anki फ्लॅशकार्ड्समध्ये रूपांतरित करा. {{strong:कायमचे 100% मोफत}} आणि ओपन सोर्स.",
+  "heroNameNote": "{{strong:JIBO}} — “सबटायटल्स” असा अर्थ असलेल्या Taigi शब्द {{em:jī-bō͘}} वरून आले आहे आणि {{strong:Just Immerse, Bilingual Onscreen}} चे संक्षिप्त रूप आहे.",
   "heroCta": "JIBO मिळवा",
   "heroSecondary": "ते कसे कार्य करते पहा",
   "compatMadeFor": "यासाठी बनवलेले",

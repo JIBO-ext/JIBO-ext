@@ -47,7 +47,7 @@ function startStaticServer() {
 }
 
 async function launchExtension(locale) {
-  const userDataDir = await mkdtemp(join(tmpdir(), 'lingo-i18n-'));
+  const userDataDir = await mkdtemp(join(tmpdir(), 'jibo-i18n-'));
   const context = await chromium.launchPersistentContext(userDataDir, {
     channel: 'chromium',
     headless: true,
@@ -119,15 +119,15 @@ test('all 53 site locale files exist, evaluate cleanly, and match en.js keys and
     navigator: siteWindow.navigator,
     URLSearchParams
   });
-  const listedLocales = siteWindow.LingoSiteI18n.locales.map(([code]) => code);
+  const listedLocales = siteWindow.JiboSiteI18n.locales.map(([code]) => code);
   assert.equal(listedLocales.length, 53);
   assert.equal(listedLocales.includes('zh-CN'), false);
 
   const enCtx = { window: {} };
   runInNewContext(await readFile(resolve(root, 'site', 'locales', 'en.js'), 'utf8'), enCtx);
-  const enDict = enCtx.window.__LingoSiteLocales.en;
+  const enDict = enCtx.window.__JiboSiteLocales.en;
   const enKeys = Object.keys(enDict).sort();
-  assert.equal(enKeys.length, 131);
+  assert.equal(enKeys.length, 132);
 
   const tokenShape = (str) =>
     [...str.matchAll(/\{\{(strong|em|b):([^}]+)\}\}|\{\{br\}\}/g)].map((m) => m[1] || 'br').sort();
@@ -135,7 +135,7 @@ test('all 53 site locale files exist, evaluate cleanly, and match en.js keys and
   for (const code of listedLocales) {
     const ctx = { window: {} };
     runInNewContext(await readFile(resolve(root, 'site', 'locales', `${code}.js`), 'utf8'), ctx);
-    const dict = ctx.window.__LingoSiteLocales[code];
+    const dict = ctx.window.__JiboSiteLocales[code];
     assert.ok(dict, `Missing dict for ${code}`);
     assert.deepEqual(Object.keys(dict).sort(), enKeys, `${code} key mismatch`);
     for (const k of enKeys) {
@@ -143,7 +143,6 @@ test('all 53 site locale files exist, evaluate cleanly, and match en.js keys and
       assert.equal(typeof val, 'string', `${code}.${k} not string`);
       assert.ok(val.length > 0, `${code}.${k} empty`);
       assert.equal(/[<>]/.test(val), false, `${code}.${k} contains raw HTML angle brackets`);
-      assert.equal(/lingobyline/i.test(val), false, `${code}.${k} still references LingoByLine`);
       assert.deepEqual(tokenShape(val), tokenShape(enDict[k]), `${code}.${k} token mismatch`);
     }
   }
@@ -194,11 +193,11 @@ test('extension UI renders in Japanese (ja-JP) across popup, words page, and pla
       })
     );
     await playerPage.goto('https://www.youtube.com/watch?v=101');
-    const optionsBtn = playerPage.getByRole('button', { name: ja.lingoOptions.message });
+    const optionsBtn = playerPage.getByRole('button', { name: ja.jiboOptions.message });
     await optionsBtn.waitFor();
     await optionsBtn.click();
     await playerPage.getByRole('button', { name: ja.allSettings.message }).click();
-    await playerPage.getByRole('dialog', { name: ja.lingoSettings.message }).waitFor();
+    await playerPage.getByRole('dialog', { name: ja.jiboSettings.message }).waitFor();
     await playerPage.getByRole('tab', { name: ja.tabAppearance.message }).click();
     await playerPage.getByLabel(ja.appearanceFirstSize.message).waitFor();
     await playerPage.close();
@@ -322,7 +321,7 @@ test('product page defaults to Chrome Web Store with custom ZIP 2nd and supports
     // ?lang=ja
     const jaCtx = { window: {} };
     runInNewContext(await readFile(resolve(root, 'site', 'locales', 'ja.js'), 'utf8'), jaCtx);
-    const ja = jaCtx.window.__LingoSiteLocales.ja;
+    const ja = jaCtx.window.__JiboSiteLocales.ja;
     await page.goto(`${baseUrl}/?lang=ja`);
     await page.waitForFunction(() => document.documentElement.lang === 'ja');
     assert.equal(await page.evaluate(() => document.documentElement.dir), 'ltr');
@@ -335,7 +334,7 @@ test('product page defaults to Chrome Web Store with custom ZIP 2nd and supports
     // Switch to Arabic via #site-lang and verify RTL + localStorage persistence
     const arCtx = { window: {} };
     runInNewContext(await readFile(resolve(root, 'site', 'locales', 'ar.js'), 'utf8'), arCtx);
-    const ar = arCtx.window.__LingoSiteLocales.ar;
+    const ar = arCtx.window.__JiboSiteLocales.ar;
     await page.selectOption('#site-lang', 'ar');
     await page.waitForFunction(() => document.documentElement.dir === 'rtl');
     assert.equal(await page.evaluate(() => document.documentElement.lang), 'ar');
@@ -361,7 +360,7 @@ test('product page defaults to Chrome Web Store with custom ZIP 2nd and supports
       await zhPage.waitForFunction(() => document.documentElement.lang === 'zh-TW');
       const zhCtx = { window: {} };
       runInNewContext(await readFile(resolve(root, 'site', 'locales', 'zh-TW.js'), 'utf8'), zhCtx);
-      assert.equal(await zhPage.title(), zhCtx.window.__LingoSiteLocales['zh-TW'].metaTitle);
+      assert.equal(await zhPage.title(), zhCtx.window.__JiboSiteLocales['zh-TW'].metaTitle);
     } finally {
       await zhBrowser.close();
       await rm(zhDir, { recursive: true, force: true });

@@ -270,7 +270,7 @@
     "message": "JIBO: ενεργοποίηση και επιλογή γλωσσών"
   },
   "extDescription": {
-    "message": "Μάθετε γλώσσες σε Netflix, YouTube, Prime, Disney+ & HBO Max με διπλούς υπότιτλους, κάρτες λέξεων, Anki & δικές σας γραμματοσειρές."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): διπλοί υπότιτλοι, κάρτες AI & Anki σε Netflix, YouTube, Prime, Disney+ & Max."
   },
   "extName": {
     "message": "JIBO · Δίγλωσσοι υπότιτλοι"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "π.χ. Huninn, Noto Sans, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "Το JIBO είναι ανενεργό στο $1"
+  },
+  "jiboIsOn": {
+    "message": "Το JIBO είναι ενεργό"
+  },
+  "jiboIsOnReason": {
+    "message": "Το JIBO είναι ενεργό. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO ανενεργό"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO ανενεργό · πατήστε $1 για ενεργοποίηση"
+  },
+  "jiboOn": {
+    "message": "JIBO ενεργό"
+  },
+  "jiboOnSite": {
+    "message": "JIBO στο $1"
+  },
+  "jiboOptions": {
+    "message": "Επιλογές JIBO"
+  },
+  "jiboSettings": {
+    "message": "Ρυθμίσεις JIBO"
   },
   "keyOff": {
     "message": "Ανενεργό"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Ορατότητα γραμμών"
-  },
-  "lingoIsOffOn": {
-    "message": "Το JIBO είναι ανενεργό στο $1"
-  },
-  "lingoIsOn": {
-    "message": "Το JIBO είναι ενεργό"
-  },
-  "lingoIsOnReason": {
-    "message": "Το JIBO είναι ενεργό. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO ανενεργό"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO ανενεργό · πατήστε $1 για ενεργοποίηση"
-  },
-  "lingoOn": {
-    "message": "JIBO ενεργό"
-  },
-  "lingoOnSite": {
-    "message": "JIBO στο $1"
-  },
-  "lingoOptions": {
-    "message": "Επιλογές JIBO"
-  },
-  "lingoSettings": {
-    "message": "Ρυθμίσεις JIBO"
   },
   "loadedFont": {
     "message": "Φορτώθηκε: $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Αποθηκεύτηκε $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Ρύθμιση JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Δοκιμάστε ξανά"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Απενεργοποίηση JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Ενεργοποίηση JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Ενεργοποίηση για $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Ενεργοποίηση JIBO"
   },
   "unspecifiedLanguage": {

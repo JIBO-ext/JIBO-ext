@@ -270,7 +270,7 @@
     "message": "JIBO: zapnout a vybrat jazyky"
   },
   "extDescription": {
-    "message": "Učte se jazyky na Netflix, YouTube, Prime, Disney+ a HBO Max s duálními titulky, slovními kartami, Anki a vlastními písmy."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): dvojité titulky, AI kartičky a Anki na Netflixu, YouTube, Prime, Disney+ a Max."
   },
   "extName": {
     "message": "JIBO · Dvojjazyčné titulky"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "např. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO je na $1 vypnuto"
+  },
+  "jiboIsOn": {
+    "message": "JIBO je zapnuto"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO je zapnuto. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO vypnuto"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO vypnuto · stisknutím $1 jej znovu zapnete"
+  },
+  "jiboOn": {
+    "message": "JIBO zapnuto"
+  },
+  "jiboOnSite": {
+    "message": "JIBO na $1"
+  },
+  "jiboOptions": {
+    "message": "Možnosti JIBO"
+  },
+  "jiboSettings": {
+    "message": "Nastavení JIBO"
   },
   "keyOff": {
     "message": "Vyp."
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Viditelnost řádků"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO je na $1 vypnuto"
-  },
-  "lingoIsOn": {
-    "message": "JIBO je zapnuto"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO je zapnuto. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO vypnuto"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO vypnuto · stisknutím $1 jej znovu zapnete"
-  },
-  "lingoOn": {
-    "message": "JIBO zapnuto"
-  },
-  "lingoOnSite": {
-    "message": "JIBO na $1"
-  },
-  "lingoOptions": {
-    "message": "Možnosti JIBO"
-  },
-  "lingoSettings": {
-    "message": "Nastavení JIBO"
   },
   "loadedFont": {
     "message": "Načteno: $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Uloženo $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Nastavit JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Zkusit znovu"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Vypnout JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Zapnout JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Zapnout pro $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Zapnout JIBO"
   },
   "unspecifiedLanguage": {

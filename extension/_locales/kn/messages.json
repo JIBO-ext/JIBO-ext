@@ -270,7 +270,7 @@
     "message": "JIBO: ಆನ್ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಭಾಷೆಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ"
   },
   "extDescription": {
-    "message": "Netflix, YouTube, Prime, Disney+, HBO Max ನಲ್ಲಿ ದ್ವಿಭಾಷಾ ಸಬ್‌ಟೈಟಲ್, ಪದ ಕಾರ್ಡ್, Anki ಮತ್ತು ಕಸ್ಟಮ್ ಫಾಂಟ್‌ಗಳೊಂದಿಗೆ ಭಾಷೆ ಕಲಿಯಿರಿ."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): Netflix, YouTube, Prime, Disney+ ನಲ್ಲಿ ಎರಡು ಉಪಶೀರ್ಷಿಕೆ, AI ಕಾರ್ಡ್ ಮತ್ತು Anki."
   },
   "extName": {
     "message": "JIBO · ದ್ವಿಭಾಷಾ ಉಪಶೀರ್ಷಿಕೆಗಳು"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "ಉದಾ: Huninn, Noto Sans Kannada, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "$1 ನಲ್ಲಿ JIBO ಆಫ್ ಆಗಿದೆ"
+  },
+  "jiboIsOn": {
+    "message": "JIBO ಆನ್ ಆಗಿದೆ"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO ಆನ್ ಆಗಿದೆ. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO ಆಫ್"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO ಆಫ್ · ಮತ್ತೆ ಆನ್ ಮಾಡಲು $1 ಒತ್ತಿರಿ"
+  },
+  "jiboOn": {
+    "message": "JIBO ಆನ್"
+  },
+  "jiboOnSite": {
+    "message": "$1 ನಲ್ಲಿ JIBO"
+  },
+  "jiboOptions": {
+    "message": "JIBO ಆಯ್ಕೆಗಳು"
+  },
+  "jiboSettings": {
+    "message": "JIBO ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
   },
   "keyOff": {
     "message": "ಆಫ್"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "ಸಾಲಿನ ಗೋಚರತೆ"
-  },
-  "lingoIsOffOn": {
-    "message": "$1 ನಲ್ಲಿ JIBO ಆಫ್ ಆಗಿದೆ"
-  },
-  "lingoIsOn": {
-    "message": "JIBO ಆನ್ ಆಗಿದೆ"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO ಆನ್ ಆಗಿದೆ. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO ಆಫ್"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO ಆಫ್ · ಮತ್ತೆ ಆನ್ ಮಾಡಲು $1 ಒತ್ತಿರಿ"
-  },
-  "lingoOn": {
-    "message": "JIBO ಆನ್"
-  },
-  "lingoOnSite": {
-    "message": "$1 ನಲ್ಲಿ JIBO"
-  },
-  "lingoOptions": {
-    "message": "JIBO ಆಯ್ಕೆಗಳು"
-  },
-  "lingoSettings": {
-    "message": "JIBO ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
   },
   "loadedFont": {
     "message": "$1 ಲೋಡ್ ಆಗಿದೆ."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "$1 ರಂದು ಉಳಿಸಲಾಗಿದೆ"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBO ಹೊಂದಿಸಿ"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBO ಆಫ್ ಮಾಡಿ"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBO ಆನ್ ಮಾಡಿ"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "$1 ಗಾಗಿ ಆನ್ ಮಾಡಿ"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBO ಆನ್ ಮಾಡಿ"
   },
   "unspecifiedLanguage": {

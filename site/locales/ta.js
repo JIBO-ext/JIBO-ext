@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["ta"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["ta"] = {
   "metaTitle": "JIBO · Chrome & Safari இல் இருமொழி வசனங்களுடன் மொழி கற்றுக்கொள்ளுங்கள்",
   "metaDescription": "Netflix, YouTube, Prime Video, Disney+ மற்றும் HBO Max ஐ உங்கள் மொழி கற்றல் கருவியாக மாற்றுங்கள். இருமொழி வசனங்கள், ஷேடோயிங் குறுக்குவழிகள், உடனடி சொல் அட்டைகள், ஒத்திசைக்கப்பட்ட உரை மற்றும் Anki ஏற்றுமதியுடன் கற்றுக்கொள்ளுங்கள் — 100% இலவசம்.",
   "ogTitle": "JIBO · Chrome & Safari இல் இருமொழி வசனங்களுடன் மொழி கற்றுக்கொள்ளுங்கள்",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["ta"] = {
   "heroEyebrow": "நீங்கள் விரும்பும் நிகழ்ச்சிகள் வழியே மொழி கற்றுக்கொள்ளுங்கள்.",
   "heroTitle": "பார்த்து ஆழ்ந்து கற்றுக்கொள்ளுங்கள்.{{br}}{{em:வரிகளுக்கு இடையே கற்றுக்கொள்ளுங்கள்.}}",
   "heroIntro": "Netflix, YouTube, Prime Video, Disney+ மற்றும் HBO Max ஐ உங்கள் அன்றாட மொழி கற்றல் ஆய்வகமாக மாற்றுங்கள். நீங்கள் கற்கும் மொழியை (Taigi உட்பட) உங்கள் மொழியுடன் சேர்த்துப் பாருங்கள், எந்தச் சொல்லையும் சூழலில் அறிய இடைநிறுத்துங்கள், உண்மையான உரையாடல்களை Anki ஃபிளாஷ்கார்டுகளாக மாற்றுங்கள். {{strong:என்றென்றும் 100% இலவசம்}} மற்றும் திறந்த மூல மென்பொருள்.",
+  "heroNameNote": "{{strong:JIBO}} — “துணைத்தலைப்புகள்” எனப் பொருள்படும் Taigi சொல்லான {{em:jī-bō͘}} என்பதிலிருந்து வந்தது; {{strong:Just Immerse, Bilingual Onscreen}} என்பதன் சுருக்கமும் ஆகும்.",
   "heroCta": "JIBO பெறுக",
   "heroSecondary": "எப்படி இயங்குகிறது எனப் பாருங்கள்",
   "compatMadeFor": "இதற்காக உருவாக்கப்பட்டது",

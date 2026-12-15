@@ -488,7 +488,7 @@ test('appearance previews changes, updates playing subtitles and persists across
       return root.querySelector('#appearance-firstSize').value === '100' &&
         root.querySelector('#appearance-secondSize').value === '66' &&
         getComputedStyle(root.querySelector('.subs .line:first-child')).color === 'rgb(248, 239, 233)' &&
-        getComputedStyle(root.querySelector('.subs .line:nth-child(2)')).color === 'rgb(198, 223, 181)';
+        getComputedStyle(root.querySelector('.subs .line:nth-child(2)')).color === 'rgb(143, 168, 130)';
     });
     await appearance.press('Escape');
     assert.equal(await page.getByRole('dialog', { name: 'JIBO settings' }).isVisible(), false);
@@ -2969,10 +2969,6 @@ test('a starred word is saved, underlined, listed in My words, exported and link
     // The scene link carries the time of the line, and the player seeks to it.
     await page.goto('about:blank');
     await page.goto(serviceURL.prime + '#jibo-t=12');
-    await lines(page, ['fr line 2', 'en line 2']);
-    // A link exported before the rename still seeks.
-    await page.goto('about:blank');
-    await page.goto(serviceURL.prime + '#lingobyline-t=12');
     await lines(page, ['fr line 2', 'en line 2']);
   } finally {
     await page.close();

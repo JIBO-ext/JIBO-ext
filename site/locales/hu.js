@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["hu"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["hu"] = {
   "metaTitle": "JIBO · Tanulj nyelveket kettős felirattal Chrome & Safari-ban",
   "metaDescription": "Alakítsd át a Netflixet, YouTube-ot, Prime Videót, Disney+-t és HBO Maxot nyelvtanuló eszközzé. Kettős feliratok, árnyékoló gyorsbillentyűk, szókártyák, szinkronizált átirat és Anki-export — 100%-ban ingyen.",
   "ogTitle": "JIBO · Tanulj nyelveket kettős felirattal Chrome & Safari-ban",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["hu"] = {
   "heroEyebrow": "TANULJ NYELVEKET A KEDVENC SOROZATAIDDAL.",
   "heroTitle": "Nézd és merülj el.{{br}}{{em:Tanulj a sorok között.}}",
   "heroIntro": "Alakítsd át a Netflixet, YouTube-ot, Prime Videót, Disney+-t és HBO Maxot mindennapi nyelvi laborrá. Kövesd a tanult nyelvet (beleértve a Taigi nyelvet is) a sajátod mellett, állítsd meg a videót a szavak kontextusbeli tanulmányozásához, és készíts Anki-kártyákat valódi párbeszédekből. {{strong:100%-ban ingyenes örökre}} és nyílt forráskódú.",
+  "heroNameNote": "{{strong:JIBO}} — a taigi nyelvű {{em:jī-bō͘}} („feliratok”) szóból és a {{strong:Just Immerse, Bilingual Onscreen}} rövidítéséből.",
   "heroCta": "JIBO letöltése",
   "heroSecondary": "Nézd meg, hogyan működik",
   "compatMadeFor": "Támogatott platformok",

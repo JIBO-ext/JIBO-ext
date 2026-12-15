@@ -96,7 +96,7 @@ async function installBridge(worker) {
 }
 
 before(async () => {
-  userDataDir = await mkdtemp(join(tmpdir(), 'lingo-safari-'));
+  userDataDir = await mkdtemp(join(tmpdir(), 'jibo-safari-'));
   context = await chromium.launchPersistentContext(userDataDir, {
     channel: 'chromium',
     headless: true,
@@ -386,5 +386,163 @@ test('m.youtube.com and iPad coarse-pointer touch controls + tap-to-peek work', 
     });
   } finally {
     await page.close();
+  }
+});
+
+test('Safari build works across all 5 video services with single docked controller and All settings', async () => {
+  const worker = context.serviceWorkers()[0];
+  await worker.evaluate(async () => {
+    await chrome.storage.local.clear();
+    await chrome.storage.local.set({
+      'onboarding.done': true,
+      'enabled.netflix': true,
+      'enabled.prime': true,
+      'enabled.disney': true,
+      'enabled.hbo': true,
+      'enabled.youtube': true,
+      'lang.first': 'en',
+      'lang.second': 'zh-Hant'
+    });
+  });
+
+  const services = [
+    {
+      name: 'netflix',
+      url: 'https://www.netflix.com/watch/101',
+      origin: 'https://www.netflix.com/**',
+      controls: '<div class="bar"><button data-uia="control-audio-subtitle">Audio</button><button data-uia="control-fullscreen-enter">FS</button></div>',
+      manifestPath: '/cadmium/manifest/101',
+      manifestBody: JSON.stringify({
+        result: {
+          movieId: 101,
+          timedtexttracks: [
+            { trackId: 'en1', language: 'en', languageDescription: 'English', ttDownloadables: { webvtt: { downloadUrls: { a: 'https://www.netflix.com/en.vtt' } } } },
+            { trackId: 'zh1', language: 'zh-TW', languageDescription: '繁體中文', ttDownloadables: { webvtt: { downloadUrls: { a: 'https://www.netflix.com/zh.vtt' } } } }
+          ]
+        }
+      }),
+      manifestType: 'application/json',
+      boot: `fetch('/cadmium/manifest/101').then(r=>r.json());`
+    },
+    {
+      name: 'prime',
+      url: 'https://www.primevideo.com/detail/101',
+      origin: 'https://www.primevideo.com/**',
+      controls: '<div class="bar"><button class="atvwebplayersdk-subtitleaudiomenu-button">Subs</button><button class="atvwebplayersdk-fullscreen-button">FS</button></div>',
+      manifestPath: '/GetVodPlaybackResources',
+      manifestBody: JSON.stringify({
+        timedTextUrls: {
+          result: {
+            subtitleUrls: [
+              { languageCode: 'en', displayName: 'English', url: 'https://www.primevideo.com/en.vtt' },
+              { languageCode: 'zh-TW', displayName: '繁體中文', url: 'https://www.primevideo.com/zh.vtt' }
+            ]
+          }
+        }
+      }),
+      manifestType: 'application/json',
+      boot: `fetch('/GetVodPlaybackResources?titleId=101').then(r=>r.json());`
+    },
+    {
+      name: 'disney',
+      url: 'https://www.disneyplus.com/play/101',
+      origin: 'https://www.disneyplus.com/**',
+      controls: '<div class="bar"><button class="audio-subtitles-control">Subs</button><button class="fullscreen-icon">FS</button></div>',
+      manifestPath: '/master.m3u8',
+      manifestBody:
+        '#EXTM3U\n' +
+        '#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="subs",LANGUAGE="en",NAME="English",URI="en.m3u8"\n' +
+        '#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="subs",LANGUAGE="zh-TW",NAME="繁體中文",URI="zh.m3u8"\n',
+      manifestType: 'application/vnd.apple.mpegurl',
+      boot: `fetch('/master.m3u8').then(r=>r.text());`
+    },
+    {
+      name: 'hbo',
+      url: 'https://play.hbomax.com/video/watch/101',
+      origin: 'https://play.hbomax.com/**',
+      controls: '<div class="bar"><button data-testid="player-ux-track-selector-button">Subs</button><button data-testid="player-ux-fullscreen-button">FS</button></div>',
+      manifestPath: '/movie.mpd',
+      manifestBody:
+        '<MPD mediaPresentationDuration="PT20S"><Period>' +
+        '<AdaptationSet lang="en" mimeType="text/vtt"><Label>English</Label><SegmentTemplate media="en-$Number$.vtt"><SegmentTimeline><S d="10" r="1"/></SegmentTimeline></SegmentTemplate><Representation id="en"/></AdaptationSet>' +
+        '<AdaptationSet lang="zh-TW" mimeType="text/vtt"><Label>繁體中文</Label><SegmentTemplate media="zh-$Number$.vtt"><SegmentTimeline><S d="10" r="1"/></SegmentTimeline></SegmentTemplate><Representation id="zh"/></AdaptationSet>' +
+        '</Period></MPD>',
+      manifestType: 'application/dash+xml',
+      boot: `const x=new XMLHttpRequest();x.open('GET','/movie.mpd');x.responseType='arraybuffer';x.send();`
+    },
+    {
+      name: 'youtube',
+      url: 'https://www.youtube.com/watch?v=yt101',
+      origin: 'https://www.youtube.com/**',
+      controls: '<div class="ytp-right-controls"><button class="ytp-subtitles-button">CC</button><button class="ytp-fullscreen-button">FS</button></div>',
+      manifestPath: '/api/timedtext',
+      manifestBody: '',
+      manifestType: 'application/json',
+      boot: `window.ytInitialPlayerResponse={videoDetails:{videoId:'yt101'},captions:{playerCaptionsTracklistRenderer:{captionTracks:[
+        {languageCode:'en',vssId:'.en',name:{simpleText:'English'},baseUrl:'https://www.youtube.com/api/timedtext?v=yt101&lang=en'},
+        {languageCode:'zh-TW',vssId:'.zh-TW',name:{simpleText:'繁體中文'},baseUrl:'https://www.youtube.com/api/timedtext?v=yt101&lang=zh-TW'}
+      ]}}};`
+    }
+  ];
+
+  for (const svc of services) {
+    const page = await context.newPage();
+    try {
+      await page.route(svc.origin, async (route) => {
+        const u = new URL(route.request().url());
+        if (svc.name === 'youtube' && u.pathname === '/api/timedtext') {
+          const lang = u.searchParams.get('lang');
+          return route.fulfill({
+            status: 200,
+            contentType: 'application/json',
+            body: JSON.stringify({
+              wireMagic: 'pb3',
+              events: [{ tStartMs: 0, dDurationMs: 8000, segs: [{ utf8: lang === 'en' ? `${svc.name} en` : `${svc.name} 繁中` }] }]
+            })
+          });
+        }
+        if (u.pathname === svc.manifestPath) {
+          return route.fulfill({ status: 200, contentType: svc.manifestType, body: svc.manifestBody });
+        }
+        if (u.pathname === '/en.m3u8') {
+          return route.fulfill({ status: 200, contentType: 'application/vnd.apple.mpegurl', body: '#EXTM3U\n#EXTINF:10,\nen.vtt\n#EXT-X-ENDLIST' });
+        }
+        if (u.pathname === '/zh.m3u8') {
+          return route.fulfill({ status: 200, contentType: 'application/vnd.apple.mpegurl', body: '#EXTM3U\n#EXTINF:10,\nzh.vtt\n#EXT-X-ENDLIST' });
+        }
+        if (u.pathname.startsWith('/en')) {
+          return route.fulfill({ status: 200, contentType: 'text/vtt', body: `WEBVTT\n\n00:00:00.000 --> 00:00:08.000\n${svc.name} en\n` });
+        }
+        if (u.pathname.startsWith('/zh')) {
+          return route.fulfill({ status: 200, contentType: 'text/vtt', body: `WEBVTT\n\n00:00:00.000 --> 00:00:08.000\n${svc.name} 繁中\n` });
+        }
+        const wrapStart = svc.name === 'youtube' ? '<div id="movie_player">' : '<div class="player">';
+        return route.fulfill({
+          status: 200,
+          contentType: 'text/html; charset=utf-8',
+          body: `<!doctype html><html><body>${wrapStart}${videoTag}${svc.controls}</div><script>${svc.boot}</script></body></html>`
+        });
+      });
+
+      await page.goto(svc.url);
+      await page.waitForFunction(
+        (name) => {
+          const lines = [...(document.querySelector('#intertitles-controls')?.shadowRoot?.querySelectorAll('.subs .line') || [])].map((el) => el.textContent);
+          return lines[0] === `${name} en` && lines[1] === `${name} 繁中`;
+        },
+        svc.name
+      );
+
+      // Single docked controller (no duplicates)
+      assert.equal(await page.locator('#intertitles-toggle').count(), 1, `${svc.name}: expected 1 toggle`);
+      assert.equal(await page.locator('#intertitles-controls').count(), 1, `${svc.name}: expected 1 overlay`);
+
+      // Open quick popover and click All settings -> opens JIBO settings
+      await page.getByRole('button', { name: 'JIBO options' }).click();
+      await page.getByRole('button', { name: 'All settings' }).click();
+      await page.getByRole('dialog', { name: 'JIBO settings' }).waitFor();
+    } finally {
+      await page.close();
+    }
   }
 });

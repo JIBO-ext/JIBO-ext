@@ -270,7 +270,7 @@
     "message": "JIBO: укључите и изаберите језике"
   },
   "extDescription": {
-    "message": "Учите језике на Netflix, YouTube, Prime, Disney+ и HBO Max уз двоструке титлове, картице речи, Anki и прилагођене фонтове."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): двоструки титлови, AI картице и Anki за Netflix, YouTube, Prime, Disney+ и Max."
   },
   "extName": {
     "message": "JIBO · Двојезични титлови"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "нпр. Huninn, Noto Sans, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO је искључен на $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO је укључен"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO је укључен. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO искљ."
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO искљ. · притисните $1 за укључивање"
+  },
+  "jiboOn": {
+    "message": "JIBO укљ."
+  },
+  "jiboOnSite": {
+    "message": "JIBO на $1"
+  },
+  "jiboOptions": {
+    "message": "Опције JIBO"
+  },
+  "jiboSettings": {
+    "message": "Подешавања JIBO"
   },
   "keyOff": {
     "message": "Искљ."
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Видљивост редова"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO је искључен на $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO је укључен"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO је укључен. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO искљ."
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO искљ. · притисните $1 за укључивање"
-  },
-  "lingoOn": {
-    "message": "JIBO укљ."
-  },
-  "lingoOnSite": {
-    "message": "JIBO на $1"
-  },
-  "lingoOptions": {
-    "message": "Опције JIBO"
-  },
-  "lingoSettings": {
-    "message": "Подешавања JIBO"
   },
   "loadedFont": {
     "message": "Учитано: $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Сачувано $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Подеси JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Покушај поново"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Искључи JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Укључи JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Укључи за $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Укључи JIBO"
   },
   "unspecifiedLanguage": {

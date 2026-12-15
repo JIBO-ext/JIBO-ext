@@ -270,7 +270,7 @@
     "message": "JIBO: lülita sisse ja vali keeled"
   },
   "extDescription": {
-    "message": "Õpi keeli Netflixis, YouTube’is, Prime’is, Disney+ ja HBO Maxis topeltsubtiitrite, sõnakaartide, Anki ja oma fontidega."
+    "message": "Just Immerse, Bilingual Onscreen (taigi jī-bō͘): topeltsubtiitrid, AI-kaardid ja Anki Netflixis, YouTube’is, Prime’is ja Disney+."
   },
   "extName": {
     "message": "JIBO · Kakskeelsed subtiitrid"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "nt Huninn, Noto Sans, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO on saidil $1 välja lülitatud"
+  },
+  "jiboIsOn": {
+    "message": "JIBO on sees"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO on sees. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO väljas"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO väljas · sisselülitamiseks vajuta $1"
+  },
+  "jiboOn": {
+    "message": "JIBO sees"
+  },
+  "jiboOnSite": {
+    "message": "JIBO saidil $1"
+  },
+  "jiboOptions": {
+    "message": "JIBO valikud"
+  },
+  "jiboSettings": {
+    "message": "JIBO seaded"
   },
   "keyOff": {
     "message": "Väljas"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Ridade nähtavus"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO on saidil $1 välja lülitatud"
-  },
-  "lingoIsOn": {
-    "message": "JIBO on sees"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO on sees. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO väljas"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO väljas · sisselülitamiseks vajuta $1"
-  },
-  "lingoOn": {
-    "message": "JIBO sees"
-  },
-  "lingoOnSite": {
-    "message": "JIBO saidil $1"
-  },
-  "lingoOptions": {
-    "message": "JIBO valikud"
-  },
-  "lingoSettings": {
-    "message": "JIBO seaded"
   },
   "loadedFont": {
     "message": "Laaditud: $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Salvestatud $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Seadista JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Proovi uuesti"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Lülita JIBO välja"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Lülita JIBO sisse"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Lülita sisse saidil $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Lülita JIBO sisse"
   },
   "unspecifiedLanguage": {

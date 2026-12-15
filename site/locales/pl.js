@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["pl"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["pl"] = {
   "metaTitle": "JIBO · Ucz się języków z podwójnymi napisami w Chrome & Safari",
   "metaDescription": "Zmień Netflix, YouTube, Prime Video, Disney+ i HBO Max w narzędzie do nauki języków. Ucz się z podwójnymi napisami, skrótami do shadowingu, natychmiastowymi kartami słówek, zsynchronizowaną transkrypcją i eksportem do Anki — w 100% za darmo.",
   "ogTitle": "JIBO · Ucz się języków z podwójnymi napisami w Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["pl"] = {
   "heroEyebrow": "UCZ SIĘ JĘZYKÓW PRZEZ SERIALE, KTÓRE LUBISZ.",
   "heroTitle": "Oglądaj w immersji.{{br}}{{em:Ucz się między wierszami.}}",
   "heroIntro": "Zmień Netflix, YouTube, Prime Video, Disney+ i HBO Max w codzienne laboratorium językowe. Śledź język, którego się uczysz (w tym Taigi), obok własnego, zatrzymuj odtwarzanie, by sprawdzić dowolne słowo w kontekście, i zamieniaj prawdziwe dialogi w fiszki Anki. {{strong:W 100% za darmo na zawsze}} i open source.",
+  "heroNameNote": "{{strong:JIBO}} — od słowa {{em:jī-bō͘}} w języku taigi („napisy”) i skrót od {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Pobierz JIBO",
   "heroSecondary": "Zobacz, jak to działa",
   "compatMadeFor": "Stworzone dla",

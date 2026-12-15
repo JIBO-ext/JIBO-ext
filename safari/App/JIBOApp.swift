@@ -33,13 +33,37 @@ final class CompanionViewModel: ObservableObject {
     @Published var modelStatusText: String = "Checking…"
     @Published var modelLanguages: [String] = []
     @Published var translationLanguages: [String] = []
-    @Published var sourceCode: String = "es"
-    @Published var targetCode: String = "en"
+    private static let sourceCodeKey = "pack.sourceCode"
+    private static let targetCodeKey = "pack.targetCode"
+
+    @Published var sourceCode: String {
+        didSet { UserDefaults.standard.set(sourceCode, forKey: Self.sourceCodeKey) }
+    }
+    @Published var targetCode: String {
+        didSet { UserDefaults.standard.set(targetCode, forKey: Self.targetCodeKey) }
+    }
     @Published var packStatusText: String = ""
     @Published var translationConfig: TranslationSession.Configuration?
 
     private let extensionBundleID = "app.jibo.safari.extension"
-    private let availability = LanguageAvailability()
+
+    private nonisolated func supportedTranslationLanguageIDs() async -> [String] {
+        let availability = LanguageAvailability()
+        return await availability.supportedLanguages.map { $0.minimalIdentifier }
+    }
+
+    private nonisolated func translationStatus(
+        from source: Locale.Language,
+        to target: Locale.Language
+    ) async -> LanguageAvailability.Status {
+        let availability = LanguageAvailability()
+        return await availability.status(from: source, to: target)
+    }
+
+    init() {
+        self.sourceCode = UserDefaults.standard.string(forKey: Self.sourceCodeKey) ?? "es"
+        self.targetCode = UserDefaults.standard.string(forKey: Self.targetCodeKey) ?? "en"
+    }
 
     func refresh() async {
         #if os(macOS)
@@ -64,7 +88,7 @@ final class CompanionViewModel: ObservableObject {
             }
         }
         modelLanguages = LanguageNormalizer.normalizeList(ai.supportedLanguages.map { $0.minimalIdentifier })
-        let transRaw = await availability.supportedLanguages.map { $0.minimalIdentifier }
+        let transRaw = await supportedTranslationLanguageIDs()
         translationLanguages = LanguageNormalizer.normalizeList(transRaw)
         if !translationLanguages.isEmpty {
             if !translationLanguages.contains(sourceCode) {
@@ -82,7 +106,7 @@ final class CompanionViewModel: ObservableObject {
             packStatusText = "Pick two different languages."
             return
         }
-        let status = await availability.status(
+        let status = await translationStatus(
             from: LanguageNormalizer.appleLanguage(for: sourceCode),
             to: LanguageNormalizer.appleLanguage(for: targetCode)
         )
@@ -156,9 +180,17 @@ struct ContentView: View {
                             }
                         }
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("JIBO for Safari")
-                            .font(.title2.bold())
-                            .foregroundStyle(.white)
+                        HStack(alignment: .firstTextBaseline, spacing: 8) {
+                            Text("JIBO for Safari")
+                                .font(.title2.bold())
+                                .foregroundStyle(.white)
+                            Text("v\(appVersion)")
+                                .font(.caption.weight(.medium))
+                                .foregroundStyle(Color.white.opacity(0.68))
+                                .padding(.horizontal, 7)
+                                .padding(.vertical, 2)
+                                .background(Color.white.opacity(0.10), in: Capsule())
+                        }
                         Text("Bilingual subtitles, Apple Translation & Apple Intelligence")
                             .font(.subheadline)
                             .foregroundStyle(Color.white.opacity(0.72))
@@ -190,6 +222,7 @@ struct ContentView: View {
                         .foregroundStyle(Color.white.opacity(0.82))
                     #endif
                 }
+                .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(16)
                 .background(card, in: RoundedRectangle(cornerRadius: 14))
 
@@ -205,6 +238,7 @@ struct ContentView: View {
                             .foregroundStyle(Color.white.opacity(0.72))
                     }
                 }
+                .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(16)
                 .background(card, in: RoundedRectangle(cornerRadius: 14))
 
@@ -248,6 +282,7 @@ struct ContentView: View {
                         .foregroundStyle(Color.black)
                     }
                 }
+                .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(16)
                 .background(card, in: RoundedRectangle(cornerRadius: 14))
             }
@@ -259,8 +294,9 @@ struct ContentView: View {
             await model.refresh()
         }
         .translationTask(model.translationConfig) { session in
+            nonisolated(unsafe) let translationSession = session
             do {
-                try await session.prepareTranslation()
+                try await translationSession.prepareTranslation()
                 await MainActor.run {
                     model.packStatusText = "Installed and ready for offline use."
                 }
@@ -270,6 +306,10 @@ struct ContentView: View {
                 }
             }
         }
+    }
+
+    private var appVersion: String {
+        (Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String) ?? "1.0.0"
     }
 
     private func displayName(_ code: String) -> String {

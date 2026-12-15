@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["bn"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["bn"] = {
   "metaTitle": "JIBO · Chrome & Safari-এ দ্বৈত সাবটাইটেল দিয়ে ভাষা শিখুন",
   "metaDescription": "Netflix, YouTube, Prime Video, Disney+ এবং HBO Max-কে আপনার ভাষা শেখার টুলে পরিণত করুন। দ্বৈত সাবটাইটেল, শ্যাডোয়িং শর্টকাট, তাৎক্ষণিক ওয়ার্ড কার্ড, সিঙ্ক করা ট্রান্সক্রিপ্ট এবং Anki এক্সপোর্ট দিয়ে শিখুন — ১০০% বিনামূল্যে।",
   "ogTitle": "JIBO · Chrome & Safari-এ দ্বৈত সাবটাইটেল দিয়ে ভাষা শিখুন",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["bn"] = {
   "heroEyebrow": "আপনার প্রিয় শো দেখেই ভাষা শিখুন।",
   "heroTitle": "দেখতে দেখতেই মিশে যান।{{br}}{{em:লাইনের ফাঁকে ফাঁকে শিখুন।}}",
   "heroIntro": "Netflix, YouTube, Prime Video, Disney+ এবং HBO Max-কে আপনার প্রতিদিনের ভাষা শেখার ল্যাবে রূপান্তর করুন। আপনার শেখার ভাষা (Taigi সহ) এবং নিজের ভাষা পাশাপাশি দেখুন, যেকোনো শব্দ প্রসঙ্গ অনুযায়ী বুঝতে পজ করুন, আর বাস্তব সংলাপকে Anki ফ্ল্যাশকার্ডে পরিণত করুন। {{strong:চিরকালের জন্য ১০০% বিনামূল্যে}} ও ওপেন সোর্স।",
+  "heroNameNote": "{{strong:JIBO}} — তাইগি (Taigi) শব্দ {{em:jī-bō͘}} (“সাবটাইটেল”) থেকে এসেছে এবং {{strong:Just Immerse, Bilingual Onscreen}}-এর সংক্ষিপ্ত রূপ।",
   "heroCta": "JIBO নিন",
   "heroSecondary": "কীভাবে কাজ করে দেখুন",
   "compatMadeFor": "যার জন্য তৈরি",

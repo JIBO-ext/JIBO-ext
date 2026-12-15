@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["ml"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["ml"] = {
   "metaTitle": "JIBO · Chrome & Safari-ൽ ഇരട്ട സബ്‌ടൈറ്റിലുകൾ ഉപയോഗിച്ച് ഭാഷകൾ പഠിക്കൂ",
   "metaDescription": "Netflix, YouTube, Prime Video, Disney+, HBO Max എന്നിവയെ നിങ്ങളുടെ ഭാഷാ പഠന ഉപകരണമാക്കൂ. ഇരട്ട സബ്‌ടൈറ്റിലുകൾ, ഷാഡോയിംഗ് ഷോർട്ട്‌കട്ടുകൾ, തൽക്ഷണ വേഡ് കാർഡുകൾ, സിങ്ക് ചെയ്ത ട്രാൻസ്‌ക്രിപ്റ്റുകൾ, Anki എക്‌സ്‌പോർട്ട് എന്നിവയോടെ പഠിക്കൂ — 100% സൗജന്യം.",
   "ogTitle": "JIBO · Chrome & Safari-ൽ ഇരട്ട സബ്‌ടൈറ്റിലുകൾ ഉപയോഗിച്ച് ഭാഷകൾ പഠിക്കൂ",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["ml"] = {
   "heroEyebrow": "നിങ്ങൾ ഇഷ്ടപ്പെടുന്ന ഷോകളിലൂടെ ഭാഷകൾ പഠിക്കൂ.",
   "heroTitle": "കണ്ട് ലയിക്കൂ.{{br}}{{em:വരികൾക്കിടയിൽ പഠിക്കൂ.}}",
   "heroIntro": "Netflix, YouTube, Prime Video, Disney+, HBO Max എന്നിവയെ ദൈനംദിന ഭാഷാ പഠന ലാബാക്കി മാറ്റൂ. നിങ്ങളുടെ ഭാഷയ്ക്കൊപ്പം പഠിക്കുന്ന ഭാഷയും (Taigi ഉൾപ്പെടെ) പിന്തുടരൂ, ഏത് വാക്കും സന്ദർഭത്തിൽ പഠിക്കാൻ പോസ് ചെയ്യൂ, യഥാർത്ഥ സംഭാഷണങ്ങളെ Anki ഫ്ലാഷ്‌കാർഡുകളാക്കൂ. {{strong:എന്നും 100% സൗജന്യം}}, ഓപ്പൺ സോഴ്‌സും.",
+  "heroNameNote": "{{strong:JIBO}} — “സബ്‌ടൈറ്റിലുകൾ” എന്നർത്ഥമുള്ള Taigi പദമായ {{em:jī-bō͘}} എന്നതിൽ നിന്ന് വന്നതും {{strong:Just Immerse, Bilingual Onscreen}} എന്നതിന്റെ ചുരുക്കരൂപവുമാണ്.",
   "heroCta": "JIBO നേടുക",
   "heroSecondary": "പ്രവർത്തനരീതി കാണുക",
   "compatMadeFor": "ഇതിനായി നിർമ്മിച്ചത്",

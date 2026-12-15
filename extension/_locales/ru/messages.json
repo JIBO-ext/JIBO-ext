@@ -270,7 +270,7 @@
     "message": "JIBO: включите и выберите языки"
   },
   "extDescription": {
-    "message": "Учите языки на Netflix, YouTube, Prime, Disney+ и HBO Max: двойные субтитры, карточки слов, Anki и любые шрифты."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): двойные субтитры, карточки ИИ и Anki в Netflix, YouTube, Prime, Disney+ и Max."
   },
   "extName": {
     "message": "JIBO · Двойные субтитры"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "напр. Huninn, Noto Sans, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO выкл. на $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO включён"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO включён. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO выкл."
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO выкл. · нажмите $1, чтобы включить"
+  },
+  "jiboOn": {
+    "message": "JIBO вкл."
+  },
+  "jiboOnSite": {
+    "message": "JIBO на $1"
+  },
+  "jiboOptions": {
+    "message": "Параметры JIBO"
+  },
+  "jiboSettings": {
+    "message": "Настройки JIBO"
   },
   "keyOff": {
     "message": "Выкл."
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Видимость строк"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO выкл. на $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO включён"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO включён. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO выкл."
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO выкл. · нажмите $1, чтобы включить"
-  },
-  "lingoOn": {
-    "message": "JIBO вкл."
-  },
-  "lingoOnSite": {
-    "message": "JIBO на $1"
-  },
-  "lingoOptions": {
-    "message": "Параметры JIBO"
-  },
-  "lingoSettings": {
-    "message": "Настройки JIBO"
   },
   "loadedFont": {
     "message": "Загружен шрифт $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Сохранено $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Настроить JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Повторить"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Выключить JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Включить JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Включить для $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Включить JIBO"
   },
   "unspecifiedLanguage": {

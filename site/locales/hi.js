@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["hi"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["hi"] = {
   "metaTitle": "JIBO · Chrome & Safari पर दोहरे उपशीर्षकों के साथ भाषा सीखें",
   "metaDescription": "Netflix, YouTube, Prime Video, Disney+ और HBO Max को अपने भाषा सीखने के टूल में बदलें। दोहरे उपशीर्षक, शैडोइंग शॉर्टकट, तुरंत शब्द कार्ड, सिंक ट्रांसक्रिप्ट और Anki एक्सपोर्ट के साथ सीखें — 100% मुफ़्त।",
   "ogTitle": "JIBO · Chrome & Safari पर दोहरे उपशीर्षकों के साथ भाषा सीखें",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["hi"] = {
   "heroEyebrow": "अपने पसंदीदा शो के ज़रिए भाषा सीखें।",
   "heroTitle": "देखते हुए डूब जाएं।{{br}}{{em:पंक्तियों के बीच सीखें।}}",
   "heroIntro": "Netflix, YouTube, Prime Video, Disney+ और HBO Max को अपनी रोज़मर्रा की भाषा सीखने की लैब बनाएं। अपनी सीखी जाने वाली भाषा (Taigi सहित) को अपनी भाषा के साथ देखें, किसी भी शब्द को संदर्भ में समझने के लिए पॉज़ करें, और असली संवादों को Anki फ़्लैशकार्ड में बदलें। {{strong:हमेशा के लिए 100% मुफ़्त}} और ओपन सोर्स।",
+  "heroNameNote": "{{strong:JIBO}} — ताइगी (Taigi) शब्द {{em:jī-bō͘}} (“सबटाइटल”) से प्रेरित और {{strong:Just Immerse, Bilingual Onscreen}} का संक्षिप्त रूप।",
   "heroCta": "JIBO प्राप्त करें",
   "heroSecondary": "देखें यह कैसे काम करता है",
   "compatMadeFor": "इनके लिए बनाया गया",

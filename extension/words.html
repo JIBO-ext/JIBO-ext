@@ -25,6 +25,7 @@
       header.top img { width: 40px; height: 40px; }
       h1 { margin: 0; font-size: 24px; line-height: 1.2; letter-spacing: -.03em; }
       header.top p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+      header.top .ver { margin-left: auto; font-size: 12px; color: var(--muted); }
       .tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
       .tools input[type="search"] { flex: 1 1 220px; }
       input[type="search"], select, textarea {
@@ -68,6 +69,7 @@
     <header class="top">
       <img src="icons/128.png" alt="" />
       <div><h1 data-i18n="myWords">My words</h1><p id="count"></p></div>
+      <span class="ver" id="version"></span>
     </header>
     <div class="tools">
       <input type="search" id="search" data-i18n-placeholder="wordsSearchPlaceholder" data-i18n-aria-label="wordsSearchAria" placeholder="Search words, meanings and sentences" aria-label="Search saved words" />

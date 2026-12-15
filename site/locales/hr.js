@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["hr"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["hr"] = {
   "metaTitle": "JIBO · Učite jezike uz dvostruke titlove u pregledniku Chrome & Safari",
   "metaDescription": "Pretvorite Netflix, YouTube, Prime Video, Disney+ i HBO Max u svoj alat za učenje jezika. Učite uz dvostruke titlove, prečace za shadowing, trenutne kartice riječi, sinkronizirane prijepise i izvoz u Anki — 100% besplatno.",
   "ogTitle": "JIBO · Učite jezike uz dvostruke titlove u pregledniku Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["hr"] = {
   "heroEyebrow": "UČITE JEZIKE KROZ SERIJE KOJE VOLITE.",
   "heroTitle": "Gledajte za uranjanje.{{br}}{{em:Učite između redaka.}}",
   "heroIntro": "Pretvorite Netflix, YouTube, Prime Video, Disney+ i HBO Max u svakodnevni jezični laboratorij. Pratite ciljni jezik (uključujući Taigi) uz svoj materinski, pauzirajte kako biste proučili bilo koju riječ u kontekstu i pretvorite stvarne dijaloge u Anki kartice. {{strong:100% besplatno zauvijek}} i otvorenog koda.",
+  "heroNameNote": "{{strong:JIBO}} — od taigi riječi {{em:jī-bō͘}} („titlovi“) i kratica za {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Preuzmite JIBO",
   "heroSecondary": "Pogledajte kako radi",
   "compatMadeFor": "Izrađeno za",

@@ -142,6 +142,7 @@
 			buildPhases = (
 				710000010000000000000002 /* Sources */,
 				720000010000000000000002 /* Resources */,
+				740000010000000000000001 /* Copy Web Extension Resources */,
 			);
 			name = "JIBOExtension (macOS)";
 			productName = JIBOExtension;
@@ -170,6 +171,7 @@
 			buildPhases = (
 				710000010000000000000004 /* Sources */,
 				720000010000000000000004 /* Resources */,
+				740000010000000000000002 /* Copy Web Extension Resources */,
 			);
 			name = "JIBOExtension (iPadOS)";
 			productName = JIBOExtension;
@@ -205,10 +207,37 @@
 
 /* Begin PBXResourcesBuildPhase section */
 		720000010000000000000001 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (100000010000000000000005, ); runOnlyForDeploymentPostprocessing = 0; };
-		720000010000000000000002 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (100000020000000000000005, ); runOnlyForDeploymentPostprocessing = 0; };
+		720000010000000000000002 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 		720000010000000000000003 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (100000030000000000000005, ); runOnlyForDeploymentPostprocessing = 0; };
-		720000010000000000000004 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (100000040000000000000005, ); runOnlyForDeploymentPostprocessing = 0; };
+		720000010000000000000004 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		740000010000000000000001 /* Copy Web Extension Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			inputPaths = ();
+			name = "Copy Web Extension Resources";
+			outputPaths = ();
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nSRC=\"${PROJECT_DIR}/../dist-safari\"\nDST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}\"\nmkdir -p \"$DST\"\n/bin/cp -R \"$SRC/.\" \"$DST/\"\n";
+		};
+		740000010000000000000002 /* Copy Web Extension Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			inputPaths = ();
+			name = "Copy Web Extension Resources";
+			outputPaths = ();
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\nSRC=\"${PROJECT_DIR}/../dist-safari\"\nDST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}\"\nmkdir -p \"$DST\"\n/bin/cp -R \"$SRC/.\" \"$DST/\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		710000010000000000000001 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (100000010000000000000001, 100000010000000000000002, 100000010000000000000003, 100000010000000000000004, ); runOnlyForDeploymentPostprocessing = 0; };

@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["zh-TW"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["zh-TW"] = {
   "metaTitle": "JIBO · 在 Chrome & Safari 上用雙語字幕學語言",
   "metaDescription": "把 Netflix、YouTube、Prime Video、Disney+ 與 HBO Max 變成你的語言學習工具。透過雙語字幕、跟讀快捷鍵、即時單字卡、同步逐字稿與 Anki 匯出輕鬆學習——100% 免費。",
   "ogTitle": "JIBO · 在 Chrome & Safari 上用雙語字幕學語言",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["zh-TW"] = {
   "heroEyebrow": "透過喜愛的影集自然學語言。",
   "heroTitle": "追劇中沉浸。{{br}}{{em:在字裡行間學習。}}",
   "heroIntro": "把 Netflix、YouTube、Prime Video、Disney+ 與 HBO Max 變成每天的語言學習實驗室。將目標語言（包含台語 Taigi）與母語並排顯示，暫停即可在語境中學習任何單字，並把真實對話變成 Anki 記憶卡。{{strong:永久 100% 免費}}且開源。",
+  "heroNameNote": "{{strong:JIBO}} 取自台語（Taigi）白話字 {{em:jī-bō͘}}（「字幕」），同時也是 {{strong:Just Immerse, Bilingual Onscreen}} 的縮寫。",
   "heroCta": "取得 JIBO",
   "heroSecondary": "查看運作方式",
   "compatMadeFor": "適用平台",

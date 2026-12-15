@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["sk"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["sk"] = {
   "metaTitle": "JIBO · Učte sa jazyky s duálnymi titulkami v Chrome & Safari",
   "metaDescription": "Premeňte Netflix, YouTube, Prime Video, Disney+ a HBO Max na nástroj na učenie jazykov. Študujte s duálnymi titulkami, skratkami na tieňovanie, slovnými kartami, synchronizovaným prepisom a exportom do Anki — 100 % zadarmo.",
   "ogTitle": "JIBO · Učte sa jazyky s duálnymi titulkami v Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["sk"] = {
   "heroEyebrow": "UČTE SA JAZYKY PROSTREDNÍCTVOM SERIÁLOV, KTORÉ MÁTE RADI.",
   "heroTitle": "Sledujte a ponorte sa.{{br}}{{em:Učte sa medzi riadkami.}}",
   "heroIntro": "Premeňte Netflix, YouTube, Prime Video, Disney+ a HBO Max na každodenné jazykové laboratórium. Sledujte cieľový jazyk (vrátane Taigi) popri svojom, pozastavte video na štúdium slov v kontexte a premeňte skutočné dialógy na kartičky Anki. {{strong:100 % zadarmo navždy}} a open source.",
+  "heroNameNote": "{{strong:JIBO}} — z tajwančiny (Taigi) zo slova {{em:jī-bō͘}} („titulky“) a skratka pre {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Získať JIBO",
   "heroSecondary": "Pozrite si, ako to funguje",
   "compatMadeFor": "Vytvorené pre",

@@ -270,7 +270,7 @@
     "message": "JIBO: açın ve dillerinizi seçin"
   },
   "extDescription": {
-    "message": "Netflix, YouTube, Prime, Disney+ ve HBO Max’te çift altyazı, kelime kartları, Anki ve özel yazı tipleriyle dil öğrenin."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): Netflix, YouTube, Prime, Disney+ ve Max için çift altyazı, YZ kartları ve Anki."
   },
   "extName": {
     "message": "JIBO · Çift dilli altyazılar"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "örn. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO $1 üzerinde kapalı"
+  },
+  "jiboIsOn": {
+    "message": "JIBO açık"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO açık. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO kapalı"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO kapalı · açmak için $1 tuşuna basın"
+  },
+  "jiboOn": {
+    "message": "JIBO açık"
+  },
+  "jiboOnSite": {
+    "message": "$1 üzerinde JIBO"
+  },
+  "jiboOptions": {
+    "message": "JIBO seçenekleri"
+  },
+  "jiboSettings": {
+    "message": "JIBO ayarları"
   },
   "keyOff": {
     "message": "Kapalı"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Satır görünürlüğü"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO $1 üzerinde kapalı"
-  },
-  "lingoIsOn": {
-    "message": "JIBO açık"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO açık. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO kapalı"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO kapalı · açmak için $1 tuşuna basın"
-  },
-  "lingoOn": {
-    "message": "JIBO açık"
-  },
-  "lingoOnSite": {
-    "message": "$1 üzerinde JIBO"
-  },
-  "lingoOptions": {
-    "message": "JIBO seçenekleri"
-  },
-  "lingoSettings": {
-    "message": "JIBO ayarları"
   },
   "loadedFont": {
     "message": "$1 yüklendi."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "$1 tarihinde kaydedildi"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBO'yu kur"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Tekrar dene"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBO'yu kapat"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBO'yu aç"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "$1 için aç"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBO'yu aç"
   },
   "unspecifiedLanguage": {

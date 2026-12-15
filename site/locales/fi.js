@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["fi"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["fi"] = {
   "metaTitle": "JIBO · Opi kieliä kaksoistekstityksillä Chrome & Safarissa",
   "metaDescription": "Muuta Netflix, YouTube, Prime Video, Disney+ ja HBO Max kieltenoppimistyökaluksesi. Opiskele kaksoistekstityksillä, varjostuspikanäppäimillä, sanakorteilla, synkronoidulla tekstitysluettelolla ja Anki-viennillä — 100 % ilmaiseksi.",
   "ogTitle": "JIBO · Opi kieliä kaksoistekstityksillä Chrome & Safarissa",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["fi"] = {
   "heroEyebrow": "OPI KIELIÄ SARJOISTA, JOISTA PIDÄT.",
   "heroTitle": "Katso ja uppoudu.{{br}}{{em:Opi rivien välistä.}}",
   "heroIntro": "Muuta Netflix, YouTube, Prime Video, Disney+ ja HBO Max arkipäivän kielilaboratorioksi. Seuraa kohdekieltäsi (myös Taigi) oman kielesi rinnalla, pysäytä video sanojen tutkimiseen asiayhteydessä ja muuta aidot repliikit Anki-muistikorteiksi. {{strong:100 % ilmainen ikuisesti}} ja avointa lähdekoodia.",
+  "heroNameNote": "{{strong:JIBO}} — taigin kielen sanasta {{em:jī-bō͘}} (”tekstitykset”) ja lyhenne sanoista {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Hanki JIBO",
   "heroSecondary": "Katso miten se toimii",
   "compatMadeFor": "Tehty alustoille",

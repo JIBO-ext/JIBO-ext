@@ -270,7 +270,7 @@
     "message": "JIBO: įjunkite ir pasirinkite kalbas"
   },
   "extDescription": {
-    "message": "Mokykitės kalbų Netflix, YouTube, Prime, Disney+ ir HBO Max su dvigubais subtitrais, kortelėmis, Anki ir pasirinktais šriftais."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): dvigubi subtitrai, DI kortelės ir Anki per Netflix, YouTube, Prime, Disney+."
   },
   "extName": {
     "message": "JIBO · Dvikalbiai subtitrai"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "pvz., Huninn, Noto Sans, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO išjungta svetainėje $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO įjungta"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO įjungta. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO išjungta"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO išjungta · paspauskite $1, kad vėl įjungtumėte"
+  },
+  "jiboOn": {
+    "message": "JIBO įjungta"
+  },
+  "jiboOnSite": {
+    "message": "JIBO svetainėje $1"
+  },
+  "jiboOptions": {
+    "message": "JIBO parinktys"
+  },
+  "jiboSettings": {
+    "message": "JIBO nustatymai"
   },
   "keyOff": {
     "message": "Išjungta"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Eilučių matomumas"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO išjungta svetainėje $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO įjungta"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO įjungta. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO išjungta"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO išjungta · paspauskite $1, kad vėl įjungtumėte"
-  },
-  "lingoOn": {
-    "message": "JIBO įjungta"
-  },
-  "lingoOnSite": {
-    "message": "JIBO svetainėje $1"
-  },
-  "lingoOptions": {
-    "message": "JIBO parinktys"
-  },
-  "lingoSettings": {
-    "message": "JIBO nustatymai"
   },
   "loadedFont": {
     "message": "Įkeltas $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Išsaugota $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Nustatyti JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Bandyti dar kartą"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Išjungti JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Įjungti JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Įjungti svetainėje $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Įjungti JIBO"
   },
   "unspecifiedLanguage": {

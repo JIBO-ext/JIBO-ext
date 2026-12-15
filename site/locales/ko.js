@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["ko"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["ko"] = {
   "metaTitle": "JIBO · Chrome & Safari에서 이중 자막으로 언어 배우기",
   "metaDescription": "Netflix, YouTube, Prime Video, Disney+, HBO Max를 나만의 언어 학습 도구로 바꾸세요. 이중 자막, 쉐도잉 단축키, 즉시 단어 카드, 동기화 스크립트, Anki 내보내기까지 100% 무료입니다.",
   "ogTitle": "JIBO · Chrome & Safari에서 이중 자막으로 언어 배우기",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["ko"] = {
   "heroEyebrow": "좋아하는 작품으로 배우는 언어.",
   "heroTitle": "보면서 몰입하고,{{br}}{{em:대사 사이에서 배우세요.}}",
   "heroIntro": "Netflix, YouTube, Prime Video, Disney+, HBO Max를 매일의 언어 학습실로 바꿔 보세요. 학습 중인 언어(Taigi 포함)와 모국어를 나란히 보며, 잠시 멈춰 문맥 속 단어를 익히고 실제 대사를 Anki 플래시카드로 만들 수 있습니다. {{strong:평생 100% 무료}}이며 오픈 소스입니다.",
+  "heroNameNote": "{{strong:JIBO}} — 대만어(Taigi)로 ‘자막’을 뜻하는 {{em:jī-bō͘}}에서 유래했으며, {{strong:Just Immerse, Bilingual Onscreen}}의 약자이기도 합니다.",
   "heroCta": "JIBO 받기",
   "heroSecondary": "작동 방식 보기",
   "compatMadeFor": "지원 플랫폼",

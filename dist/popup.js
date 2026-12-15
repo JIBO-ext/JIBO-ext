@@ -3,6 +3,10 @@
   const I = IntertitleI18n;
   const t = I.t;
   I.applyDom();
+  const manifest = (globalThis.browser?.runtime || globalThis.chrome?.runtime)?.getManifest?.();
+  const ver = manifest?.version_name || manifest?.version;
+  const verEl = document.getElementById('version');
+  if (verEl && ver) verEl.textContent = 'v' + ver;
   const status = document.querySelector('[role=status]');
   const state = document.getElementById('state'),
     here = document.getElementById('here'),
@@ -29,7 +33,7 @@
   const switches = {};
   if (current) {
     here.hidden = false;
-    here.querySelector('span').textContent = t('lingoOnSite', P.services[current]);
+    here.querySelector('span').textContent = t('jiboOnSite', P.services[current]);
     hereSwitch.onchange = () => P.set({ ['enabled.' + current]: hereSwitch.checked }).catch(fail);
     switches[current] = hereSwitch;
   }

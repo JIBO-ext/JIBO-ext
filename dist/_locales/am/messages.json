@@ -270,7 +270,7 @@
     "message": "JIBO: አብራና ቋንቋዎችህን ምረጥ"
   },
   "extDescription": {
-    "message": "በNetflix፣ YouTube፣ Prime፣ Disney+ እና HBO Max በሁለት ቋንቋ ጽሑፍ፣ ቃል ካርድ፣ Anki እና በፈለጉት ቅርጸ ቁምፊ ቋንቋ ይማሩ።"
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): ድርብ የግርጌ ጽሑፍ፣ AI ካርዶች እና Anki በNetflix፣ YouTube፣ Prime እና Disney+።"
   },
   "extName": {
     "message": "JIBO · ባለሁለት ቋንቋ የግርጌ ጽሑፎች"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "ለምሳሌ: Huninn, Noto Sans, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO በ$1 ላይ ጠፍቷል"
+  },
+  "jiboIsOn": {
+    "message": "JIBO በርቷል"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO በርቷል። $1"
+  },
+  "jiboOff": {
+    "message": "JIBO ጠፍቷል"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO ጠፍቷል · መልሰው ለማብራት $1ን ይጫኑ"
+  },
+  "jiboOn": {
+    "message": "JIBO በርቷል"
+  },
+  "jiboOnSite": {
+    "message": "JIBO በ$1 ላይ"
+  },
+  "jiboOptions": {
+    "message": "የJIBO አማራጮች"
+  },
+  "jiboSettings": {
+    "message": "የJIBO ቅንብሮች"
   },
   "keyOff": {
     "message": "ጠፍቷል"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "የመስመር ታይነት"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO በ$1 ላይ ጠፍቷል"
-  },
-  "lingoIsOn": {
-    "message": "JIBO በርቷል"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO በርቷል። $1"
-  },
-  "lingoOff": {
-    "message": "JIBO ጠፍቷል"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO ጠፍቷል · መልሰው ለማብራት $1ን ይጫኑ"
-  },
-  "lingoOn": {
-    "message": "JIBO በርቷል"
-  },
-  "lingoOnSite": {
-    "message": "JIBO በ$1 ላይ"
-  },
-  "lingoOptions": {
-    "message": "የJIBO አማራጮች"
-  },
-  "lingoSettings": {
-    "message": "የJIBO ቅንብሮች"
   },
   "loadedFont": {
     "message": "$1 ተጭኗል።"
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "$1 ላይ ተቀምጧል"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBOን ያዋቅሩ"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "እንደገና ሞክር"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBOን አጥፋ"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBOን አብራ"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "ለ$1 አብራ"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBOን አብራ"
   },
   "unspecifiedLanguage": {

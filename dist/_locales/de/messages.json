@@ -270,7 +270,7 @@
     "message": "JIBO: aktivieren und Sprachen wählen"
   },
   "extDescription": {
-    "message": "Sprachen lernen auf Netflix, YouTube, Prime, Disney+ & HBO Max mit Doppel-Untertiteln, Wortkarten, Anki & eigenen Schriften."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): Doppel-Untertitel, KI-Karten & Anki auf Netflix, YouTube, Prime, Disney+ & Max."
   },
   "extName": {
     "message": "JIBO · Zweisprachige Untertitel"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "z. B. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO ist auf $1 aus"
+  },
+  "jiboIsOn": {
+    "message": "JIBO ist an"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO ist an. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO aus"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO aus · $1 zum Aktivieren drücken"
+  },
+  "jiboOn": {
+    "message": "JIBO an"
+  },
+  "jiboOnSite": {
+    "message": "JIBO auf $1"
+  },
+  "jiboOptions": {
+    "message": "JIBO-Optionen"
+  },
+  "jiboSettings": {
+    "message": "JIBO-Einstellungen"
   },
   "keyOff": {
     "message": "Aus"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Zeilensichtbarkeit"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO ist auf $1 aus"
-  },
-  "lingoIsOn": {
-    "message": "JIBO ist an"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO ist an. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO aus"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO aus · $1 zum Aktivieren drücken"
-  },
-  "lingoOn": {
-    "message": "JIBO an"
-  },
-  "lingoOnSite": {
-    "message": "JIBO auf $1"
-  },
-  "lingoOptions": {
-    "message": "JIBO-Optionen"
-  },
-  "lingoSettings": {
-    "message": "JIBO-Einstellungen"
   },
   "loadedFont": {
     "message": "$1 geladen."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Gespeichert $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBO einrichten"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Erneut versuchen"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBO ausschalten"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBO einschalten"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Für $1 einschalten"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBO einschalten"
   },
   "unspecifiedLanguage": {

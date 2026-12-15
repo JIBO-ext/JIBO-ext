@@ -270,7 +270,7 @@
     "message": "JIBO: aktifkan dan pilih bahasa Anda"
   },
   "extDescription": {
-    "message": "Belajar bahasa di Netflix, YouTube, Prime, Disney+ & HBO Max dengan subtitle ganda, kartu kata, Anki & font pilihan."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): subtitel ganda, kartu AI & Anki di Netflix, YouTube, Prime, Disney+ & HBO Max."
   },
   "extName": {
     "message": "JIBO · Subtitle dwibahasa"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "mis. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO nonaktif di $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO aktif"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO aktif. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO nonaktif"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO nonaktif · tekan $1 untuk mengaktifkan"
+  },
+  "jiboOn": {
+    "message": "JIBO aktif"
+  },
+  "jiboOnSite": {
+    "message": "JIBO di $1"
+  },
+  "jiboOptions": {
+    "message": "Opsi JIBO"
+  },
+  "jiboSettings": {
+    "message": "Setelan JIBO"
   },
   "keyOff": {
     "message": "Nonaktif"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Visibilitas baris"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO nonaktif di $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO aktif"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO aktif. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO nonaktif"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO nonaktif · tekan $1 untuk mengaktifkan"
-  },
-  "lingoOn": {
-    "message": "JIBO aktif"
-  },
-  "lingoOnSite": {
-    "message": "JIBO di $1"
-  },
-  "lingoOptions": {
-    "message": "Opsi JIBO"
-  },
-  "lingoSettings": {
-    "message": "Setelan JIBO"
   },
   "loadedFont": {
     "message": "$1 dimuat."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Disimpan $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Atur JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Coba lagi"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Nonaktifkan JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Aktifkan JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Aktifkan untuk $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Aktifkan JIBO"
   },
   "unspecifiedLanguage": {

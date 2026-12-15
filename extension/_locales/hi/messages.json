@@ -270,7 +270,7 @@
     "message": "JIBO: चालू करें और अपनी भाषाएँ चुनें"
   },
   "extDescription": {
-    "message": "Netflix, YouTube, Prime, Disney+ और HBO Max पर डुअल सबटाइटल, वर्ड कार्ड, Anki और मनचाहे फ़ॉन्ट से भाषा सीखें।"
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): Netflix, YouTube, Prime, Disney+ पर दोहरे सबटाइटल, AI कार्ड व Anki।"
   },
   "extName": {
     "message": "JIBO · द्विभाषी उपशीर्षक"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "जैसे: Huninn, Noto Sans Devanagari, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "$1 पर JIBO बंद है"
+  },
+  "jiboIsOn": {
+    "message": "JIBO चालू है"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO चालू है। $1"
+  },
+  "jiboOff": {
+    "message": "JIBO बंद"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO बंद · फिर चालू करने के लिए $1 दबाएँ"
+  },
+  "jiboOn": {
+    "message": "JIBO चालू"
+  },
+  "jiboOnSite": {
+    "message": "$1 पर JIBO"
+  },
+  "jiboOptions": {
+    "message": "JIBO विकल्प"
+  },
+  "jiboSettings": {
+    "message": "JIBO सेटिंग्स"
   },
   "keyOff": {
     "message": "बंद"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "पंक्ति दृश्यता"
-  },
-  "lingoIsOffOn": {
-    "message": "$1 पर JIBO बंद है"
-  },
-  "lingoIsOn": {
-    "message": "JIBO चालू है"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO चालू है। $1"
-  },
-  "lingoOff": {
-    "message": "JIBO बंद"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO बंद · फिर चालू करने के लिए $1 दबाएँ"
-  },
-  "lingoOn": {
-    "message": "JIBO चालू"
-  },
-  "lingoOnSite": {
-    "message": "$1 पर JIBO"
-  },
-  "lingoOptions": {
-    "message": "JIBO विकल्प"
-  },
-  "lingoSettings": {
-    "message": "JIBO सेटिंग्स"
   },
   "loadedFont": {
     "message": "$1 लोड हो गया।"
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "$1 को सहेजा गया"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBO सेटअप करें"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "पुनः प्रयास करें"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBO बंद करें"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBO चालू करें"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "$1 के लिए चालू करें"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBO चालू करें"
   },
   "unspecifiedLanguage": {

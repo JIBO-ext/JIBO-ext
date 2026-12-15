@@ -42,7 +42,7 @@ const IntertitleRuntime = (() => {
 
   function nativeCall(action, payload = {}, signal) {
     if (signal?.aborted) return Promise.reject(abortError());
-    const runtime = globalThis.chrome?.runtime || globalThis.browser?.runtime;
+    const runtime = globalThis.browser?.runtime || globalThis.chrome?.runtime;
     if (!runtime?.sendMessage) {
       return Promise.reject(new Error('Extension runtime messaging is unavailable.'));
     }

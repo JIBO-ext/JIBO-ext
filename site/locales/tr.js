@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["tr"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["tr"] = {
   "metaTitle": "JIBO · Chrome & Safari’da çift altyazıyla dil öğrenin",
   "metaDescription": "Netflix, YouTube, Prime Video, Disney+ ve HBO Max’i dil öğrenme aracınıza dönüştürün. Çift altyazı, shadowing kısayolları, anında kelime kartları, senkronize döküm ve Anki dışa aktarımıyla çalışın — %100 ücretsiz.",
   "ogTitle": "JIBO · Chrome & Safari’da çift altyazıyla dil öğrenin",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["tr"] = {
   "heroEyebrow": "SEVDİĞİNİZ DİZİLERLE DİL ÖĞRENİN.",
   "heroTitle": "İzleyerek içine dalın.{{br}}{{em:Satır aralarında öğrenin.}}",
   "heroIntro": "Netflix, YouTube, Prime Video, Disney+ ve HBO Max’i günlük dil öğrenme laboratuvarınıza dönüştürün. Öğrendiğiniz dili (Taigi dâhil) kendi dilinizin yanında takip edin, herhangi bir kelimeyi bağlamında incelemek için duraklatın ve gerçek diyalogları Anki kartlarına çevirin. {{strong:Sonsuza dek %100 ücretsiz}} ve açık kaynak.",
+  "heroNameNote": "{{strong:JIBO}} — Taigi dilinde “altyazı” anlamına gelen {{em:jī-bō͘}} sözcüğünden ve {{strong:Just Immerse, Bilingual Onscreen}} kısaltmasından gelir.",
   "heroCta": "JIBO’yu Edinin",
   "heroSecondary": "Nasıl çalıştığını görün",
   "compatMadeFor": "Uyumlu platformlar",

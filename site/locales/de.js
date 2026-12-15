@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["de"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["de"] = {
   "metaTitle": "JIBO · Sprachen lernen mit Doppeluntertiteln in Chrome & Safari",
   "metaDescription": "Mach Netflix, YouTube, Prime Video, Disney+ und HBO Max zu deinem Sprachtool. Lerne mit Doppeluntertiteln, Shadowing-Shortcuts, sofortigen Wortkarten, synchronisierten Transkripten und Anki-Export — 100 % kostenlos.",
   "ogTitle": "JIBO · Sprachen lernen mit Doppeluntertiteln in Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["de"] = {
   "heroEyebrow": "LERNE SPRACHEN MIT SERIEN, DIE DU LIEBST.",
   "heroTitle": "Eintauchen beim Schauen.{{br}}{{em:Zwischen den Zeilen lernen.}}",
   "heroIntro": "Mach Netflix, YouTube, Prime Video, Disney+ und HBO Max zu deinem täglichen Sprachlabor. Verfolge deine Zielsprache (einschließlich Taigi) neben deiner eigenen, pausiere, um jedes Wort im Kontext zu verstehen, und verwandle echte Dialoge in Anki-Lernkarten. {{strong:Für immer 100 % kostenlos}} und Open Source.",
+  "heroNameNote": "{{strong:JIBO}} — vom Taigi-Wort {{em:jī-bō͘}} („Untertitel“) und kurz für {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "JIBO holen",
   "heroSecondary": "So funktioniert’s",
   "compatMadeFor": "Gemacht für",

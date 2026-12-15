@@ -270,7 +270,7 @@
     "message": "JIBO: kapcsold be és válassz nyelveket"
   },
   "extDescription": {
-    "message": "Tanulj nyelveket Netflixen, YouTube-on, Prime-on, Disney+-on és HBO Maxon kettős felirattal, kártyákkal, Ankival és saját fonttal."
+    "message": "Just Immerse, Bilingual Onscreen (taigi jī-bō͘): kettős felirat, AI kártyák és Anki a Netflix, YouTube, Prime és Disney+ oldalán."
   },
   "extName": {
     "message": "JIBO · Kétnyelvű feliratok"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "pl. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "A JIBO ki van kapcsolva itt: $1"
+  },
+  "jiboIsOn": {
+    "message": "A JIBO be van kapcsolva"
+  },
+  "jiboIsOnReason": {
+    "message": "A JIBO be van kapcsolva. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO ki"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO ki · nyomd meg a(z) $1 gombot a bekapcsoláshoz"
+  },
+  "jiboOn": {
+    "message": "JIBO be"
+  },
+  "jiboOnSite": {
+    "message": "JIBO itt: $1"
+  },
+  "jiboOptions": {
+    "message": "JIBO beállítások"
+  },
+  "jiboSettings": {
+    "message": "JIBO beállítások"
   },
   "keyOff": {
     "message": "Ki"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Sorok láthatósága"
-  },
-  "lingoIsOffOn": {
-    "message": "A JIBO ki van kapcsolva itt: $1"
-  },
-  "lingoIsOn": {
-    "message": "A JIBO be van kapcsolva"
-  },
-  "lingoIsOnReason": {
-    "message": "A JIBO be van kapcsolva. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO ki"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO ki · nyomd meg a(z) $1 gombot a bekapcsoláshoz"
-  },
-  "lingoOn": {
-    "message": "JIBO be"
-  },
-  "lingoOnSite": {
-    "message": "JIBO itt: $1"
-  },
-  "lingoOptions": {
-    "message": "JIBO beállítások"
-  },
-  "lingoSettings": {
-    "message": "JIBO beállítások"
   },
   "loadedFont": {
     "message": "Betöltve: $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Mentve: $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBO beállítása"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Próbáld újra"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBO kikapcsolása"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBO bekapcsolása"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Bekapcsolás itt: $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBO bekapcsolása"
   },
   "unspecifiedLanguage": {

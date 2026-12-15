@@ -270,7 +270,7 @@
     "message": "JIBO: เปิดใช้งานและเลือกภาษาของคุณ"
   },
   "extDescription": {
-    "message": "เรียนภาษาบน Netflix, YouTube, Prime, Disney+ และ HBO Max ด้วยซับสองภาษา การ์ดคำศัพท์ ส่งออก Anki และฟอนต์ที่ชอบ"
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): ซับสองภาษา การ์ดคำศัพท์ AI และ Anki บน Netflix, YouTube, Prime, Disney+ และ Max"
   },
   "extName": {
     "message": "JIBO · ซับไตเติลสองภาษา"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "เช่น Huninn, Noto Sans Thai, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "ปิด JIBO บน $1 แล้ว"
+  },
+  "jiboIsOn": {
+    "message": "JIBO เปิดอยู่"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO เปิดอยู่ $1"
+  },
+  "jiboOff": {
+    "message": "ปิด JIBO"
+  },
+  "jiboOffWithShortcut": {
+    "message": "ปิด JIBO · กด $1 เพื่อเปิดอีกครั้ง"
+  },
+  "jiboOn": {
+    "message": "เปิด JIBO"
+  },
+  "jiboOnSite": {
+    "message": "JIBO บน $1"
+  },
+  "jiboOptions": {
+    "message": "ตัวเลือก JIBO"
+  },
+  "jiboSettings": {
+    "message": "การตั้งค่า JIBO"
   },
   "keyOff": {
     "message": "ปิด"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "การแสดงบรรทัด"
-  },
-  "lingoIsOffOn": {
-    "message": "ปิด JIBO บน $1 แล้ว"
-  },
-  "lingoIsOn": {
-    "message": "JIBO เปิดอยู่"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO เปิดอยู่ $1"
-  },
-  "lingoOff": {
-    "message": "ปิด JIBO"
-  },
-  "lingoOffWithShortcut": {
-    "message": "ปิด JIBO · กด $1 เพื่อเปิดอีกครั้ง"
-  },
-  "lingoOn": {
-    "message": "เปิด JIBO"
-  },
-  "lingoOnSite": {
-    "message": "JIBO บน $1"
-  },
-  "lingoOptions": {
-    "message": "ตัวเลือก JIBO"
-  },
-  "lingoSettings": {
-    "message": "การตั้งค่า JIBO"
   },
   "loadedFont": {
     "message": "โหลด $1 แล้ว"
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "บันทึกเมื่อ $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "ตั้งค่า JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "ลองอีกครั้ง"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "ปิด JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "เปิด JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "เปิดสำหรับ $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "เปิด JIBO"
   },
   "unspecifiedLanguage": {

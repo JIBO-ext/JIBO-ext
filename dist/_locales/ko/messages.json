@@ -270,7 +270,7 @@
     "message": "JIBO: 켜기 및 언어 선택"
   },
   "extDescription": {
-    "message": "Netflix, YouTube, Prime, Disney+, HBO Max에서 이중 자막, 단어 카드, Anki 내보내기, 자유로운 글꼴로 언어 학습."
+    "message": "Just Immerse, Bilingual Onscreen(대만어 jī-bō͘): Netflix·YouTube·Prime·Disney+·Max 이중 자막, AI 단어 카드, Anki 내보내기."
   },
   "extName": {
     "message": "JIBO · 이중 자막"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "예: Huninn, Noto Sans KR, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "$1에서 JIBO 꺼짐"
+  },
+  "jiboIsOn": {
+    "message": "JIBO 켜짐"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO가 켜져 있습니다. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO 꺼짐"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO 꺼짐 · $1 키로 다시 켜기"
+  },
+  "jiboOn": {
+    "message": "JIBO 켜짐"
+  },
+  "jiboOnSite": {
+    "message": "$1에서 JIBO 켜짐"
+  },
+  "jiboOptions": {
+    "message": "JIBO 옵션"
+  },
+  "jiboSettings": {
+    "message": "JIBO 설정"
   },
   "keyOff": {
     "message": "꺼짐"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "줄 표시"
-  },
-  "lingoIsOffOn": {
-    "message": "$1에서 JIBO 꺼짐"
-  },
-  "lingoIsOn": {
-    "message": "JIBO 켜짐"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO가 켜져 있습니다. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO 꺼짐"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO 꺼짐 · $1 키로 다시 켜기"
-  },
-  "lingoOn": {
-    "message": "JIBO 켜짐"
-  },
-  "lingoOnSite": {
-    "message": "$1에서 JIBO 켜짐"
-  },
-  "lingoOptions": {
-    "message": "JIBO 옵션"
-  },
-  "lingoSettings": {
-    "message": "JIBO 설정"
   },
   "loadedFont": {
     "message": "$1을(를) 불러왔습니다."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "$1 저장됨"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBO 설정"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "다시 시도"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBO 끄기"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBO 켜기"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "$1에서 켜기"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBO 켜기"
   },
   "unspecifiedLanguage": {

@@ -162,9 +162,18 @@ run(
   root
 );
 
-// 4. Copy Info.plists and Safari Web Extension resources
-await cp(resolve(root, 'safari', 'App', 'Info-macOS.plist'), resolve(appContents, 'Info.plist'));
-await cp(resolve(root, 'safari', 'Extension', 'Info-macOS.plist'), resolve(extContents, 'Info.plist'));
+// 4. Copy Info.plists (with synced version) and Safari Web Extension resources
+const versionName = extManifest.version_name || version;
+for (const [srcPlist, dstPlist] of [
+  [resolve(root, 'safari', 'App', 'Info-macOS.plist'), resolve(appContents, 'Info.plist')],
+  [resolve(root, 'safari', 'Extension', 'Info-macOS.plist'), resolve(extContents, 'Info.plist')]
+]) {
+  const xml = (await readFile(srcPlist, 'utf8')).replace(
+    /(<key>CFBundleShortVersionString<\/key>\s*<string>)[^<]*(<\/string>)/,
+    `$1${versionName}$2`
+  );
+  await writeFile(dstPlist, xml, 'utf8');
+}
 for (const entry of await readdir(safariWebDir, { withFileTypes: true })) {
   await cp(resolve(safariWebDir, entry.name), resolve(extResources, entry.name), { recursive: true });
 }

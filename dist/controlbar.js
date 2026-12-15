@@ -33,8 +33,8 @@ const IntertitleControlBar = (() => {
     ],
     disney: [
       {
-        anchor: 'audio-subtitles-control, .audio-subtitles-control, [aria-label*="subtitle" i]',
-        peer: 'toggle-fullscreen, .fullscreen-icon, [aria-label*="full screen" i]',
+        anchor: 'audio-subtitles-control, .audio-subtitles-control, [aria-label*="subtitle" i], [aria-label*="audio" i], [aria-label*="settings" i]',
+        peer: 'toggle-fullscreen, .fullscreen-icon, [aria-label*="full screen" i], [aria-label*="fullscreen" i]',
         deep: true
       }
     ]
@@ -45,10 +45,12 @@ const IntertitleControlBar = (() => {
   };
 
   function visible(el) {
-    return Boolean(el?.isConnected && el.getClientRects().length);
+    if (!el?.isConnected || !el.getClientRects().length) return false;
+    if (el.checkVisibility && !el.checkVisibility({ checkVisibilityCSS: true, checkOpacity: true })) return false;
+    return true;
   }
   // Disney+ renders its controls in open shadow roots.
-  function deepQuery(root, selector, depth = 4) {
+  function deepQuery(root, selector, depth = 8) {
     const hit = [...root.querySelectorAll(selector)].find(visible);
     if (hit || !depth) return hit;
     for (const el of root.querySelectorAll('*'))
@@ -86,16 +88,29 @@ const IntertitleControlBar = (() => {
   function locate(service, video, { deep = true } = {}) {
     if (!video?.isConnected) return null;
     const scope = playerScope(video);
-    for (const rule of [...(adapters[service] || []), generic]) {
+    for (const rule of adapters[service] || [generic]) {
       if (rule.deep && !deep) continue;
       const root = (rule.scope && video.closest(rule.scope)) || scope;
-      const anchor = rule.deep ? deepQuery(root, rule.anchor) : [...root.querySelectorAll(rule.anchor)].find(visible);
+      const anchor = rule.deep
+        ? deepQuery(root, rule.anchor) || (root !== document.body ? deepQuery(document.body, rule.anchor) : null)
+        : [...root.querySelectorAll(rule.anchor)].find(visible);
       if (!anchor) continue;
-      const peer = rule.peer && (rule.deep ? deepQuery(root, rule.peer) : root.querySelector(rule.peer));
+      const peer =
+        rule.peer &&
+        (rule.deep
+          ? deepQuery(root, rule.peer) || (root !== document.body ? deepQuery(document.body, rule.peer) : null)
+          : root.querySelector(rule.peer));
       const spot = placeBefore(anchor, visible(peer) ? peer : null);
       if (!spot.parent) continue;
       const height = anchor.getBoundingClientRect().height;
-      return { ...spot, height: Math.min(56, Math.max(24, height || 36)) };
+      const svg = anchor.querySelector('svg');
+      const sr = svg?.getBoundingClientRect();
+      return {
+        ...spot,
+        anchor,
+        height: Math.min(56, Math.max(24, height || 36)),
+        iconHeight: sr && sr.height >= 12 && sr.height <= 44 ? Math.round(sr.height) : 0
+      };
     }
     return null;
   }

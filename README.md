@@ -2,7 +2,7 @@
 
 JIBO is a browser extension for **Chrome** and **Safari (macOS & iPadOS)** that shows subtitles in two languages at the same time on Netflix, YouTube, Prime Video, Disney+ and HBO Max. Put the language you're learning on top and your own language underneath, and pick up new words from the shows you already watch. Every feature is **100% free forever**. JIBO is open source under the [MIT License](LICENSE).
 
-The name JIBO echoes Tâi-gí Pe̍h-ōe-jī *jī-bō͘*, meaning “subtitles.”
+The name **JIBO** echoes Tâi-gí Pe̍h-ōe-jī *jī-bō͘* (“subtitles”), and stands for **Just Immerse, Bilingual Onscreen**.
 
 For what’s new in **1.0.0**, see the [changelog](CHANGELOG.md).
 
@@ -41,8 +41,6 @@ Building from source? Run `npm run build` and load the **dist** folder instead.
 2. Open **JIBO.app** once. Because the prebuilt app is ad-hoc signed, turn on **Safari › Settings › Developer › Allow unsigned extensions** (first enable **Show features for web developers** in **Safari › Settings › Advanced**).
 3. Turn on **JIBO** in **Safari › Settings › Extensions** and grant access to Netflix, YouTube, Prime Video, Disney+ and HBO Max.
 4. Reload your streaming tab and play something.
-
-**Upgrading from LingoByLine?** JIBO installs as a separate app and extension, so your settings and saved words don't carry over. Export your words from **My words** first. Then turn off LingoByLine in **Safari › Settings › Extensions** and delete **LingoByLine.app** before you turn on JIBO. With both turned on, each site shows two sets of buttons and subtitles.
 
 **Building from source (macOS or iPadOS):**
 

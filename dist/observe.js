@@ -16,6 +16,7 @@
   const netflixManifests = new Map();
   const youtubeManifests = new Map();
   const youtubeCaptions = new Map();
+  let lastDisneyMaster = '';
 
   function publish(packet, path = currentPath(), sequence = ++order) {
     if (path !== currentPath() || (path === route && sequence < accepted)) return;
@@ -119,9 +120,33 @@
           publish({ key: id, tracks }, path, seq);
       }
     }
-    const master = data.stream?.sources?.find((s) => s.complete?.url)?.complete.url;
-    if (master && /disneyplus\./.test(location.hostname)) {
-      publish({ key: master, master }, path, seq);
+    if (/disneyplus\./.test(location.hostname)) {
+      const m3u8s = [];
+      const collectM3u8 = (obj, depth = 7) => {
+        if (!obj || depth < 0) return;
+        if (typeof obj === 'string') {
+          if (/^https:\/\/[^\s"']+\.m3u8(\?|$)/i.test(obj) && !/thumb|trick|iframe|bif/i.test(obj)) m3u8s.push(obj);
+          return;
+        }
+        if (typeof obj !== 'object') return;
+        if (Array.isArray(obj)) {
+          for (const item of obj) collectM3u8(item, depth - 1);
+          return;
+        }
+        if (typeof obj.complete?.url === 'string' && /\.m3u8(\?|$)/i.test(obj.complete.url)) m3u8s.unshift(obj.complete.url);
+        for (const v of Object.values(obj)) collectM3u8(v, depth - 1);
+      };
+      collectM3u8(data.stream || data);
+      const master =
+        data.stream?.sources?.find((s) => s.complete?.url)?.complete.url ||
+        data.stream?.complete?.url ||
+        m3u8s.find((u) => /ctr-all|master|complete/i.test(u)) ||
+        m3u8s.find((u) => !/composite_/i.test(u)) ||
+        m3u8s[0];
+      if (master) {
+        lastDisneyMaster = master;
+        publish({ key: master, master }, /^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:play|video)\//i.test(currentPath()) ? currentPath() : path, seq);
+      }
     }
     if (youtube && data.videoDetails?.videoId) {
       fromYouTube(data, seq);
@@ -151,7 +176,7 @@
     } else if (/^\s*\{/.test(trimmed)) fromJSON(parse(trimmed), url, path, seq);
   }
   const interesting = (url, mime = '') =>
-    /\/cadmium\/manifest\/|\/youtubei\/v1\/player\b|\/api\/timedtext\b|\.mpd\b|\.m3u8\b|Get(?:Vod)?PlaybackResources|playerChromeResources/i.test(
+    /\/cadmium\/manifest\/|\/youtubei\/v1\/player\b|\/api\/timedtext\b|\.mpd\b|\.m3u8\b|\/playback\b|Get(?:Vod)?PlaybackResources|playerChromeResources/i.test(
       url
     ) || /dash\+xml|mpegurl/i.test(mime);
 
@@ -224,7 +249,9 @@
           data?.result?.textTracks ||
           data?.result?.timedtexttracks ||
           data?.timedtexttracks ||
-          data?.stream?.sources
+          data?.stream?.sources ||
+          data?.stream?.complete ||
+          data?.stream?.url
         )
           fromJSON(data, location.href, location.pathname, ++order);
       } catch {}
@@ -467,6 +494,23 @@
     try {
       if (netflix && playerTracks()) return;
       if (youtube && youtubeTracks()) return;
+      if (/disneyplus\./.test(location.hostname)) {
+        const videoSrc = [...document.querySelectorAll('video')]
+          .map((v) => v.currentSrc || v.src)
+          .find((u) => typeof u === 'string' && /\.m3u8(\?|$)/i.test(u));
+        const perfSrc = !videoSrc
+          ? performance
+              .getEntriesByType('resource')
+              .map((e) => e.name)
+              .reverse()
+              .find((u) => typeof u === 'string' && /\.m3u8(\?|$)/i.test(u) && !/composite_|thumb|trick|iframe|bif/i.test(u))
+          : '';
+        const src = videoSrc || lastDisneyMaster || perfSrc;
+        if (src && last?.key !== src) {
+          publish({ key: src, master: src });
+          return;
+        }
+      }
     } catch {}
     if (route === currentPath() && last) emit('catalog', { path: route, ...last });
     else if (netflix) {

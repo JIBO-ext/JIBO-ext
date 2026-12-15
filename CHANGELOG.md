@@ -2,14 +2,12 @@
 
 ## 1.0.0
 
-- First JIBO release after the rebrand from LingoByLine. The name echoes Tâi-gí Pe̍h-ōe-jī *jī-bō͘*, meaning “subtitles.”
-- **Safari.** JIBO is a new app with its own identifiers, so settings and saved words don't carry over from LingoByLine. Export your words first, then remove **LingoByLine.app** before you turn on JIBO.
-- **Open scene** links exported under the earlier name still open at the saved line.
+- First JIBO release. The name echoes Tâi-gí Pe̍h-ōe-jī *jī-bō͘* (“subtitles”), and stands for **Just Immerse, Bilingual Onscreen**.
 
 ## 3.0.0
 
 - **Word card languages.** Word cards use the subtitle languages automatically. The **Explain words in** setting was removed.
-- **Safari for Mac & iPad (`macOS 26+` & `iPadOS 26+`) with Apple built-in AI.** Added native Safari Web Extension support powered by Apple’s on-device `Translation` framework (with 1-click language-pack downloads via the companion `LingoByLine` app) and Apple Intelligence `FoundationModels` (unlocking 15 line-1 Word Card languages, Traditional Chinese `zh-Hant` pause-time word regrouping, and native local font enumeration), plus `m.youtube.com` support, `playsinline` playback, tap-to-peek blurred lines, and coarse-pointer `⏮ / ↻ / ⏭` touch controls on iPad.
+- **Safari for Mac & iPad (`macOS 26+` & `iPadOS 26+`) with Apple built-in AI.** Added native Safari Web Extension support powered by Apple’s on-device `Translation` framework (with 1-click language-pack downloads via the companion `JIBO` app) and Apple Intelligence `FoundationModels` (unlocking 15 line-1 Word Card languages, Traditional Chinese `zh-Hant` pause-time word regrouping, and native local font enumeration), plus `m.youtube.com` support, `playsinline` playback, tap-to-peek blurred lines, and coarse-pointer `⏮ / ↻ / ⏭` touch controls on iPad.
 - **Browser-neutral localization.** Updated all 54 extension locales for Chrome and Safari and added Safari download & setup instructions to the product page.
 - **Internationalization (54 extension locales).** Localized the entire extension UI (popup, player button, options popover, settings, appearance, shortcuts, transcript, word cards, and My words) across 54 locales with automatic RTL layout for Arabic, Hebrew, and Persian.
 - **Google Web Fonts & local installed fonts.** Choose any Google Font by name (loaded in the background service worker so streaming-site CSP never blocks it) or browse and pick any font installed on your computer via Chrome’s Local Font Access API.
@@ -23,12 +21,12 @@
 - **Explanation language.** Choose **Explain words in** under **General**. The default is English. Chrome translates English explanations on your device for supported languages the model cannot write directly.
 - **My words.** Star a card to save the word with its subtitle and scene. Saved words are underlined in later subtitles, including some Japanese inflections. Search or filter the list, add notes, use **Open scene** where available, and export the entries shown as Anki TSV or CSV.
 
-- **New player button.** A two-part button sits in each site's control bar, before its subtitle button: the left half, with the LingoByLine name and logo, turns it on or off, and the right half opens options for the video. Its outline is white when off and green when on, and its tooltip says why when it is on with nothing to show. It floats over the lower right of the video if the control bar can't be found.
-- **First-run card.** The first time you play something, a card asks for your two languages and turns LingoByLine on for all five sites.
+- **New player button.** A two-part button sits in each site's control bar, before its subtitle button: the left half, with the JIBO name and logo, turns it on or off, and the right half opens options for the video. Its outline is white when off and green when on, and its tooltip says why when it is on with nothing to show. It floats over the lower right of the video if the control bar can't be found.
+- **First-run card.** The first time you play something, a card asks for your two languages and turns JIBO on for all five sites.
 - **Toolbar popup.** The popup has a switch for the site you're on, your languages and the other sites again.
 - **On/off switch in the settings header**, visible on every tab.
-- **S turns LingoByLine back on** right after you turn it off on the same page, while the message that confirms it is showing. On a site that is already off, S stays with the site's own player.
-- A short message confirms when LingoByLine is turned on or off.
+- **S turns JIBO back on** right after you turn it off on the same page, while the message that confirms it is showing. On a site that is already off, S stays with the site's own player.
+- A short message confirms when JIBO is turned on or off.
 - Fixed the Appearance sample showing oversized text when part of the video was off screen or the video had not started.
 - **Options popover.** Use the right half of the player button to pick tracks, show, blur or hide each line, and toggle **Pause after each line**, **Transcript** and **Word cards**. Line 2 offers **None** or translation into your native language when available. **All settings** opens the full panel. In a small player or when the button floats, it opens settings directly.
 - Refined the two-line logo and softened the default subtitle colors: line 1 is a warm off-white and line 2 a muted green. Colors you chose yourself are kept.
@@ -38,12 +36,12 @@
 - **Apply to this video** is available only when your choice differs from what is playing.
 - **General** shows when the current video uses a custom selection, with **Use defaults** beside it.
 - **Translation ahead of playback.** A complete subtitle track is translated in the background, a batch of lines at a time, starting from where you are watching. Lines are translated as they play until their batch is ready.
-- The site's own subtitles stay on screen while LingoByLine has nothing to show, for example when a title lacks your learning language.
+- The site's own subtitles stay on screen while JIBO has nothing to show, for example when a title lacks your learning language.
 - **Taigi as a default language.** Taigi is in the language lists and matches a title's Taigi (`nan`) subtitle tracks, in Han characters or Roman Orthography. A site's own name for these tracks, such as "Min Nan Chinese (Taiwan)", reads "Taigi". Chrome has no Taigi translator, so it needs a title that carries Taigi subtitles.
 
 ## 1.1.0
 
-- Renamed Intersubs to LingoByLine and introduced the two-line subtitle logo.
+- Introduced the two-line subtitle logo.
 - Updated the appearance preview to show Japanese above English.
 - Set the default second subtitle line to 66% of the base size. Saved preferences are preserved.
 - Released the source under the MIT License.

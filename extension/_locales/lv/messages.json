@@ -270,7 +270,7 @@
     "message": "JIBO: ieslēdziet un izvēlieties valodas"
   },
   "extDescription": {
-    "message": "Mācieties valodas Netflix, YouTube, Prime, Disney+ un HBO Max ar dubultiem subtitriem, vārdu kartītēm, Anki un brīviem fontiem."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): dubulti subtitri, AI kartītes un Anki pakalpojumos Netflix, YouTube, Prime."
   },
   "extName": {
     "message": "JIBO · Divvalodu subtitri"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "piem., Huninn, Noto Sans, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO izslēgts vietnē $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO ieslēgts"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO ir ieslēgts. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO izslēgts"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO izslēgts · nospiediet $1, lai ieslēgtu"
+  },
+  "jiboOn": {
+    "message": "JIBO ieslēgts"
+  },
+  "jiboOnSite": {
+    "message": "JIBO vietnē $1"
+  },
+  "jiboOptions": {
+    "message": "JIBO opcijas"
+  },
+  "jiboSettings": {
+    "message": "JIBO iestatījumi"
   },
   "keyOff": {
     "message": "Izsl."
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Rindu redzamība"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO izslēgts vietnē $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO ieslēgts"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO ir ieslēgts. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO izslēgts"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO izslēgts · nospiediet $1, lai ieslēgtu"
-  },
-  "lingoOn": {
-    "message": "JIBO ieslēgts"
-  },
-  "lingoOnSite": {
-    "message": "JIBO vietnē $1"
-  },
-  "lingoOptions": {
-    "message": "JIBO opcijas"
-  },
-  "lingoSettings": {
-    "message": "JIBO iestatījumi"
   },
   "loadedFont": {
     "message": "Ielādēts $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Saglabāts $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Iestatīt JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Mēģināt vēlreiz"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Izslēgt JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Ieslēgt JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Ieslēgt vietnē $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Ieslēgt JIBO"
   },
   "unspecifiedLanguage": {

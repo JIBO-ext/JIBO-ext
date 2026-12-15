@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["ru"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["ru"] = {
   "metaTitle": "JIBO · Учите языки с двойными субтитрами в Chrome & Safari",
   "metaDescription": "Превратите Netflix, YouTube, Prime Video, Disney+ и HBO Max в инструмент для изучения языков. Учитесь с двойными субтитрами, горячими клавишами для шэдоуинга, мгновенными карточками слов, синхронной расшифровкой и экспортом в Anki — 100% бесплатно.",
   "ogTitle": "JIBO · Учите языки с двойными субтитрами в Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["ru"] = {
   "heroEyebrow": "УЧИТЕ ЯЗЫКИ ПО СЕРИАЛАМ, КОТОРЫЕ ЛЮБИТЕ.",
   "heroTitle": "Смотрите с погружением.{{br}}{{em:Учитесь между строк.}}",
   "heroIntro": "Превратите Netflix, YouTube, Prime Video, Disney+ и HBO Max в ежедневную языковую лабораторию. Читайте изучаемый язык (включая Taigi) рядом со своим, ставьте на паузу, чтобы разобрать любое слово в контексте, и превращайте живые диалоги в карточки Anki. {{strong:100% бесплатно навсегда}} и с открытым исходным кодом.",
+  "heroNameNote": "{{strong:JIBO}} — от слова {{em:jī-bō͘}} в языке тайги (Taigi, «субтитры») и сокращение от {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Скачать JIBO",
   "heroSecondary": "Как это работает",
   "compatMadeFor": "Создано для",

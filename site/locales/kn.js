@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["kn"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["kn"] = {
   "metaTitle": "JIBO · Chrome & Safari ನಲ್ಲಿ ದ್ವಿಭಾಷಾ ಸಬ್‌ಟೈಟಲ್‌ಗಳೊಂದಿಗೆ ಭಾಷೆಗಳನ್ನು ಕಲಿಯಿರಿ",
   "metaDescription": "Netflix, YouTube, Prime Video, Disney+ ಮತ್ತು HBO Max ಅನ್ನು ನಿಮ್ಮ ಭಾಷಾ ಕಲಿಕೆಯ ಸಾಧನವಾಗಿ ಪರಿವರ್ತಿಸಿ. ದ್ವಿಭಾಷಾ ಸಬ್‌ಟೈಟಲ್‌ಗಳು, ಶ್ಯಾಡೋಯಿಂಗ್ ಶಾರ್ಟ್‌ಕಟ್‌ಗಳು, ತಕ್ಷಣದ ಪದ ಕಾರ್ಡ್‌ಗಳು, ಸಿಂಕ್ ಆದ ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್‌ಗಳು ಮತ್ತು Anki ರಫ್ತಿನೊಂದಿಗೆ ಅಭ್ಯಾಸ ಮಾಡಿ — 100% ಉಚಿತ.",
   "ogTitle": "JIBO · Chrome & Safari ನಲ್ಲಿ ದ್ವಿಭಾಷಾ ಸಬ್‌ಟೈಟಲ್‌ಗಳೊಂದಿಗೆ ಭಾಷೆಗಳನ್ನು ಕಲಿಯಿರಿ",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["kn"] = {
   "heroEyebrow": "ನಿಮಗಿಷ್ಟವಾದ ಶೋಗಳ ಮೂಲಕ ಭಾಷೆಗಳನ್ನು ಕಲಿಯಿರಿ.",
   "heroTitle": "ನೋಡುತ್ತಲೇ ತಲ್ಲೀನರಾಗಿ.{{br}}{{em:ಸಾಲುಗಳ ನಡುವೆ ಕಲಿಯಿರಿ.}}",
   "heroIntro": "Netflix, YouTube, Prime Video, Disney+ ಮತ್ತು HBO Max ಅನ್ನು ನಿಮ್ಮ ದಿನನಿತ್ಯದ ಭಾಷಾ ಕಲಿಕಾ ಪ್ರಯೋಗಾಲಯವಾಗಿ ಪರಿವರ್ತಿಸಿ. ನಿಮ್ಮ ಭಾಷೆಯೊಂದಿಗೆ ನೀವು ಕಲಿಯುತ್ತಿರುವ ಭಾಷೆಯನ್ನು (Taigi ಸೇರಿದಂತೆ) ಅನುಸರಿಸಿ, ಯಾವುದೇ ಪದವನ್ನು ಸಂದರ್ಭದಲ್ಲಿ ಅಧ್ಯಯನ ಮಾಡಲು ಪಾಸ್ ಮಾಡಿ ಮತ್ತು ನಿಜವಾದ ಸಂಭಾಷಣೆಗಳನ್ನು Anki ಫ್ಲ್ಯಾಶ್‌ಕಾರ್ಡ್‌ಗಳಾಗಿ ಪರಿವರ್ತಿಸಿ. {{strong:ಯಾವಾಗಲೂ 100% ಉಚಿತ}} ಮತ್ತು ಓಪನ್ ಸೋರ್ಸ್.",
+  "heroNameNote": "{{strong:JIBO}} — “ಉಪಶೀರ್ಷಿಕೆಗಳು” ಎಂಬ ಅರ್ಥದ Taigi ಪದ {{em:jī-bō͘}} ನಿಂದ ಬಂದಿದೆ ಮತ್ತು {{strong:Just Immerse, Bilingual Onscreen}} ಇದರ ಸಂಕ್ಷಿಪ್ತ ರೂಪವಾಗಿದೆ.",
   "heroCta": "JIBO ಪಡೆಯಿರಿ",
   "heroSecondary": "ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ನೋಡಿ",
   "compatMadeFor": "ಇದಕ್ಕಾಗಿ ನಿರ್ಮಿಸಲಾಗಿದೆ",

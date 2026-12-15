@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["he"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["he"] = {
   "metaTitle": "JIBO · למדו שפות עם כתוביות כפולות ב-Chrome & Safari",
   "metaDescription": "הפכו את Netflix, YouTube, Prime Video, Disney+ ו-HBO Max לכלי ללימוד שפות. למדו עם כתוביות כפולות, קיצורי צללית (Shadowing), כרטיסיות מילים מיידיות, תמלילים מסונכרנים וייצוא ל-Anki — 100% חינם.",
   "ogTitle": "JIBO · למדו שפות עם כתוביות כפולות ב-Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["he"] = {
   "heroEyebrow": "למדו שפות דרך הסדרות שאתם אוהבים.",
   "heroTitle": "צפו כדי להיטמע.{{br}}{{em:למדו בין השורות.}}",
   "heroIntro": "הפכו את Netflix, YouTube, Prime Video, Disney+ ו-HBO Max למעבדת לימוד שפות יומיומית. עקבו אחר שפת היעד שלכם (כולל Taigi) לצד שפתכם, השהו כדי ללמוד כל מילה בהקשר והפכו דיאלוגים אמיתיים לכרטיסיות Anki. {{strong:100% חינם לתמיד}} ובקוד פתוח.",
+  "heroNameNote": "{{strong:JIBO}} — מהמילה {{em:jī-bō͘}} בשפת טאיגי (Taigi, ״כתוביות״), וקיצור של {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "הורידו את JIBO",
   "heroSecondary": "ראו איך זה עובד",
   "compatMadeFor": "מותאם עבור",

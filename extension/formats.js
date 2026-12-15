@@ -207,12 +207,14 @@ const IntertitleFormats = (() => {
       const a = attributes(line);
       if (a.TYPE !== 'SUBTITLES' || !a.URI) continue;
       const id = [a.LANGUAGE, a.NAME, a.FORCED, a.CHARACTERISTICS].join('/');
+      const isForced =
+        a.FORCED === 'YES' ||
+        /(?:forced|(?:^|[\s/_.-])fn(?:$|[\s/_.-]))/i.test([a.NAME, a.CHARACTERISTICS, a['GROUP-ID'], a.URI].filter(Boolean).join(' '));
       tracks.set(id, {
         id,
         lang: a.LANGUAGE,
         label: a.NAME,
-        kind:
-          a.FORCED === 'YES' ? 'Forced' : /transcribes-spoken-dialog/.test(a.CHARACTERISTICS) ? 'CC' : '',
+        kind: isForced ? 'Forced' : /transcribes-spoken-dialog/.test(a.CHARACTERISTICS) ? 'CC' : '',
         url: local(a.URI, url),
         playlist: true
       });
@@ -278,7 +280,8 @@ const IntertitleFormats = (() => {
           .filter((r) => r && !['subtitle', 'main'].includes(r))
           .join(' ');
         const label = first(set, 'Label')?.textContent.trim() || language(lang);
-        const id = [lang, label, kind].join('/');
+        const roleKind = !kind && /(?:forced|(?:^|[\s/_.-])fn(?:$|[\s/_.-]))/i.test(`${label} ${base}`) ? 'forced' : kind;
+        const id = [lang, label, roleKind].join('/');
         const segments = [];
         const templates = nodes.map((n) => first(n, 'SegmentTemplate')).filter(Boolean);
         const list = nodes
@@ -362,7 +365,7 @@ const IntertitleFormats = (() => {
           });
         if (segments.length) {
           if (!result.has(id))
-            result.set(id, { id, lang, label, kind, segments: [], live: mpd.getAttribute('type') === 'dynamic' });
+            result.set(id, { id, lang, label, kind: roleKind, segments: [], live: mpd.getAttribute('type') === 'dynamic' });
           result.get(id).segments.push(...segments);
         }
       }

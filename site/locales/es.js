@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["es"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["es"] = {
   "metaTitle": "JIBO · Aprende idiomas con subtítulos dobles en Chrome & Safari",
   "metaDescription": "Convierte Netflix, YouTube, Prime Video, Disney+ y HBO Max en tu herramienta para aprender idiomas. Estudia con subtítulos dobles, atajos de shadowing, fichas de palabras al instante, transcripción sincronizada y exportación a Anki — 100 % gratis.",
   "ogTitle": "JIBO · Aprende idiomas con subtítulos dobles en Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["es"] = {
   "heroEyebrow": "APRENDE IDIOMAS CON LAS SERIES QUE TE ENCANTAN.",
   "heroTitle": "Sumérgete al ver.{{br}}{{em:Aprende entre líneas.}}",
   "heroIntro": "Convierte Netflix, YouTube, Prime Video, Disney+ y HBO Max en tu laboratorio diario de idiomas. Sigue el idioma que estás aprendiendo (incluido el Taigi) junto al tuyo, pausa para estudiar cualquier palabra en contexto y convierte diálogos reales en tarjetas para Anki. {{strong:100 % gratis para siempre}} y de código abierto.",
+  "heroNameNote": "{{strong:JIBO}} — del taigi {{em:jī-bō͘}} («subtítulos») y sigla de {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Descargar JIBO",
   "heroSecondary": "Ver cómo funciona",
   "compatMadeFor": "Compatible con",

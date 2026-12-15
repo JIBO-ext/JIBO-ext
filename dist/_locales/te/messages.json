@@ -270,7 +270,7 @@
     "message": "JIBO: ఆన్ చేసి మీ భాషలను ఎంచుకోండి"
   },
   "extDescription": {
-    "message": "Netflix, YouTube, Prime, Disney+ & HBO Max లో డ్యూయల్ సబ్‌టైటిల్స్, వర్డ్ కార్డ్స్, Anki & కస్టమ్ ఫాంట్‌లతో భాష నేర్చుకోండి."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): Netflix, YouTube, Prime, Disney+-లో రెండు సబ్‌టైటిల్స్, AI కార్డ్స్ & Anki."
   },
   "extName": {
     "message": "JIBO · ద్విభాషా ఉపశీర్షికలు"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "ఉదా. Huninn, Noto Sans Telugu, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "$1 లో JIBO ఆఫ్‌లో ఉంది"
+  },
+  "jiboIsOn": {
+    "message": "JIBO ఆన్‌లో ఉంది"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO ఆన్‌లో ఉంది. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO ఆఫ్"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO ఆఫ్ · మళ్లీ ఆన్ చేయడానికి $1 నొక్కండి"
+  },
+  "jiboOn": {
+    "message": "JIBO ఆన్"
+  },
+  "jiboOnSite": {
+    "message": "$1 లో JIBO"
+  },
+  "jiboOptions": {
+    "message": "JIBO ఎంపికలు"
+  },
+  "jiboSettings": {
+    "message": "JIBO సెట్టింగ్‌లు"
   },
   "keyOff": {
     "message": "ఆఫ్"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "వరుస దృశ్యమానత"
-  },
-  "lingoIsOffOn": {
-    "message": "$1 లో JIBO ఆఫ్‌లో ఉంది"
-  },
-  "lingoIsOn": {
-    "message": "JIBO ఆన్‌లో ఉంది"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO ఆన్‌లో ఉంది. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO ఆఫ్"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO ఆఫ్ · మళ్లీ ఆన్ చేయడానికి $1 నొక్కండి"
-  },
-  "lingoOn": {
-    "message": "JIBO ఆన్"
-  },
-  "lingoOnSite": {
-    "message": "$1 లో JIBO"
-  },
-  "lingoOptions": {
-    "message": "JIBO ఎంపికలు"
-  },
-  "lingoSettings": {
-    "message": "JIBO సెట్టింగ్‌లు"
   },
   "loadedFont": {
     "message": "$1 లోడ్ అయింది."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "$1 న సేవ్ చేయబడింది"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBO సెట్ చేయండి"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "మళ్లీ ప్రయత్నించండి"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBO ఆఫ్ చేయండి"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBO ఆన్ చేయండి"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "$1 కోసం ఆన్ చేయండి"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBO ఆన్ చేయండి"
   },
   "unspecifiedLanguage": {

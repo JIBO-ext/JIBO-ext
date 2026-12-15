@@ -270,7 +270,7 @@
     "message": "JIBO: روشن کنید و زبان‌های خود را برگزینید"
   },
   "extDescription": {
-    "message": "یادگیری زبان در Netflix، YouTube، Prime، Disney+ و HBO Max با زیرنویس دوزبانه، کارت واژه، Anki و فونت دلخواه."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): زیرنویس دوزبانه، کارت واژه هوشمند و Anki در Netflix، YouTube، Prime و Disney+."
   },
   "extName": {
     "message": "JIBO · زیرنویس دوزبانه"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "مثلاً Huninn, Vazirmatn, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO در $1 خاموش است"
+  },
+  "jiboIsOn": {
+    "message": "JIBO روشن است"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO روشن است. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO خاموش"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO خاموش · برای روشن کردن $1 را بزنید"
+  },
+  "jiboOn": {
+    "message": "JIBO روشن"
+  },
+  "jiboOnSite": {
+    "message": "JIBO در $1"
+  },
+  "jiboOptions": {
+    "message": "گزینه‌های JIBO"
+  },
+  "jiboSettings": {
+    "message": "تنظیمات JIBO"
   },
   "keyOff": {
     "message": "خاموش"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "نمایش خطوط"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO در $1 خاموش است"
-  },
-  "lingoIsOn": {
-    "message": "JIBO روشن است"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO روشن است. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO خاموش"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO خاموش · برای روشن کردن $1 را بزنید"
-  },
-  "lingoOn": {
-    "message": "JIBO روشن"
-  },
-  "lingoOnSite": {
-    "message": "JIBO در $1"
-  },
-  "lingoOptions": {
-    "message": "گزینه‌های JIBO"
-  },
-  "lingoSettings": {
-    "message": "تنظیمات JIBO"
   },
   "loadedFont": {
     "message": "$1 بارگذاری شد."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "ذخیره در $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "راه‌اندازی JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "تلاش دوباره"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "خاموش کردن JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "روشن کردن JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "روشن کردن برای $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "روشن کردن JIBO"
   },
   "unspecifiedLanguage": {

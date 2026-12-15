@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["th"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["th"] = {
   "metaTitle": "JIBO · เรียนภาษาด้วยซับไตเติลสองภาษาบน Chrome & Safari",
   "metaDescription": "เปลี่ยน Netflix, YouTube, Prime Video, Disney+ และ HBO Max ให้เป็นเครื่องมือเรียนภาษาของคุณ ฝึกด้วยซับไตเติลสองภาษา คีย์ลัดฝึกพูดตาม การ์ดคำศัพท์ทันที บทถอดความซิงก์ตามวิดีโอ และส่งออกไปยัง Anki — ฟรี 100%",
   "ogTitle": "JIBO · เรียนภาษาด้วยซับไตเติลสองภาษาบน Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["th"] = {
   "heroEyebrow": "เรียนภาษาผ่านซีรีส์และรายการที่คุณชอบ",
   "heroTitle": "ดูเพื่อซึมซับ{{br}}{{em:เรียนรู้ระหว่างบรรทัด}}",
   "heroIntro": "เปลี่ยน Netflix, YouTube, Prime Video, Disney+ และ HBO Max ให้เป็นห้องทดลองเรียนภาษาในทุกวัน อ่านภาษาที่กำลังเรียน (รวมถึง Taigi) คู่กับภาษาของคุณ หยุดเพื่อศึกษาคำศัพท์ในบริบทจริง และเปลี่ยนบทสนทนาจริงเป็นแฟลชการ์ด Anki {{strong:ฟรี 100% ตลอดไป}} และเป็นโอเพนซอร์ส",
+  "heroNameNote": "{{strong:JIBO}} — มาจากคำว่า {{em:jī-bō͘}} ในภาษาไท่กิ (Taigi, “คำบรรยาย”) และย่อมาจาก {{strong:Just Immerse, Bilingual Onscreen}}",
   "heroCta": "รับ JIBO",
   "heroSecondary": "ดูวิธีใช้งาน",
   "compatMadeFor": "รองรับการใช้งานบน",

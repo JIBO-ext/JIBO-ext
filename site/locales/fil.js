@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["fil"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["fil"] = {
   "metaTitle": "JIBO · Matuto ng wika gamit ang dual subtitle sa Chrome & Safari",
   "metaDescription": "Gawing kasangkapan sa pag-aaral ng wika ang Netflix, YouTube, Prime Video, Disney+ at HBO Max. Mag-aral gamit ang dual subtitle, mga shortcut sa shadowing, agarang word card, naka-sync na transcript, at Anki export — 100% libre.",
   "ogTitle": "JIBO · Matuto ng wika gamit ang dual subtitle sa Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["fil"] = {
   "heroEyebrow": "MATUTO NG WIKA SA PAMAMAGITAN NG MGA PALABAS NA GUSTO MO.",
   "heroTitle": "Manood para mag-immerse.{{br}}{{em:Matuto sa pagitan ng mga linya.}}",
   "heroIntro": "Gawing pang-araw-araw na language-learning lab ang Netflix, YouTube, Prime Video, Disney+ at HBO Max. Sundan ang wikang pinag-aaralan mo (kasama ang Taigi) katabi ng sarili mong wika, mag-pause para pag-aralan ang kahit anong salita sa konteksto, at gawing mga Anki flashcard ang totoong diyalogo. {{strong:100% libre habambuhay}} at open source.",
+  "heroNameNote": "{{strong:JIBO}} — mula sa salitang Taigi na {{em:jī-bō͘}} (“mga subtitle”), at pinaikling {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Kunin ang JIBO",
   "heroSecondary": "Tingnan kung paano ito gumagana",
   "compatMadeFor": "Ginawa para sa",

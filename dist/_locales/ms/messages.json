@@ -270,7 +270,7 @@
     "message": "JIBO: hidupkan dan pilih bahasa anda"
   },
   "extDescription": {
-    "message": "Belajar bahasa di Netflix, YouTube, Prime, Disney+ & HBO Max dengan sari kata dwibahasa, kad perkataan, Anki & fon pilihan."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): sari kata dwibahasa, kad AI & Anki di Netflix, YouTube, Prime, Disney+ & Max."
   },
   "extName": {
     "message": "JIBO · Sarikata dwibahasa"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "cth. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO dimatikan di $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO dihidupkan"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO dihidupkan. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO mati"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO mati · tekan $1 untuk menghidupkan"
+  },
+  "jiboOn": {
+    "message": "JIBO hidup"
+  },
+  "jiboOnSite": {
+    "message": "JIBO di $1"
+  },
+  "jiboOptions": {
+    "message": "Pilihan JIBO"
+  },
+  "jiboSettings": {
+    "message": "Tetapan JIBO"
   },
   "keyOff": {
     "message": "Mati"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Keterlihatan baris"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO dimatikan di $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO dihidupkan"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO dihidupkan. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO mati"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO mati · tekan $1 untuk menghidupkan"
-  },
-  "lingoOn": {
-    "message": "JIBO hidup"
-  },
-  "lingoOnSite": {
-    "message": "JIBO di $1"
-  },
-  "lingoOptions": {
-    "message": "Pilihan JIBO"
-  },
-  "lingoSettings": {
-    "message": "Tetapan JIBO"
   },
   "loadedFont": {
     "message": "$1 dimuatkan."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Disimpan $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Sediakan JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Cuba lagi"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Matikan JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Hidupkan JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Hidupkan untuk $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Hidupkan JIBO"
   },
   "unspecifiedLanguage": {

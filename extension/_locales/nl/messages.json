@@ -270,7 +270,7 @@
     "message": "JIBO: schakel in en kies je talen"
   },
   "extDescription": {
-    "message": "Leer talen op Netflix, YouTube, Prime, Disney+ & HBO Max met dubbele ondertitels, woordkaarten, Anki & eigen lettertypen."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): dubbele ondertitels, AI-kaarten & Anki op Netflix, YouTube, Prime, Disney+."
   },
   "extName": {
     "message": "JIBO · Tweetalige ondertitels"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "bijv. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO staat uit op $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO staat aan"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO staat aan. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO uit"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO uit · druk op $1 om weer aan te zetten"
+  },
+  "jiboOn": {
+    "message": "JIBO aan"
+  },
+  "jiboOnSite": {
+    "message": "JIBO op $1"
+  },
+  "jiboOptions": {
+    "message": "JIBO-opties"
+  },
+  "jiboSettings": {
+    "message": "JIBO-instellingen"
   },
   "keyOff": {
     "message": "Uit"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Zichtbaarheid regels"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO staat uit op $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO staat aan"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO staat aan. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO uit"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO uit · druk op $1 om weer aan te zetten"
-  },
-  "lingoOn": {
-    "message": "JIBO aan"
-  },
-  "lingoOnSite": {
-    "message": "JIBO op $1"
-  },
-  "lingoOptions": {
-    "message": "JIBO-opties"
-  },
-  "lingoSettings": {
-    "message": "JIBO-instellingen"
   },
   "loadedFont": {
     "message": "$1 geladen."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Opgeslagen op $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBO instellen"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Opnieuw proberen"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBO uitzetten"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBO aanzetten"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Aanzetten voor $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBO aanzetten"
   },
   "unspecifiedLanguage": {

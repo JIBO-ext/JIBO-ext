@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["am"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["am"] = {
   "metaTitle": "JIBO · በChrome & Safari ላይ በድርብ የግርጌ ጽሑፎች ቋንቋዎችን ይማሩ",
   "metaDescription": "Netflix፣ YouTube፣ Prime Video፣ Disney+ እና HBO Maxን ወደ ቋንቋ መማሪያ መሳሪያዎ ይቀይሩ። በድርብ የግርጌ ጽሑፎች፣ የshadowing አቋራጮች፣ ፈጣን የቃላት ካርዶች፣ የተቀናጁ ጽሑፎች እና ወደ Anki መላክ ይማሩ — 100% ነፃ።",
   "ogTitle": "JIBO · በChrome & Safari ላይ በድርብ የግርጌ ጽሑፎች ቋንቋዎችን ይማሩ",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["am"] = {
   "heroEyebrow": "በሚወዷቸው ፕሮግራሞች ቋንቋዎችን ይማሩ።",
   "heroTitle": "ለመዋሃድ ይመልከቱ።{{br}}{{em:በመስመሮቹ መካከል ይማሩ።}}",
   "heroIntro": "Netflix፣ YouTube፣ Prime Video፣ Disney+ እና HBO Maxን ወደ ዕለታዊ የቋንቋ መማሪያ ላብራቶሪ ይቀይሩ። የሚማሩትን ቋንቋ (Taigiን ጨምሮ) ከራስዎ ቋንቋ ጎን ለጎን ይከታተሉ፣ ማንኛውንም ቃል በአውዱ ለማጥናት ያቁሙ፣ እና እውነተኛ ውይይቶችን ወደ Anki ፍላሽ ካርዶች ይቀይሩ። {{strong:ለዘላለም 100% ነፃ}} እና ክፍት ምንጭ።",
+  "heroNameNote": "{{strong:JIBO}} — “የግርጌ ጽሑፎች” ከሚለው የTaigi ቃል {{em:jī-bō͘}} እና ከ{{strong:Just Immerse, Bilingual Onscreen}} ምህጻረ ቃል የመጣ ነው።",
   "heroCta": "JIBO ያግኙ",
   "heroSecondary": "እንዴት እንደሚሰራ ይመልከቱ",
   "compatMadeFor": "የተዘጋጀው ለ",

@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["lt"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["lt"] = {
   "metaTitle": "JIBO · Mokykitės kalbų su dvigubais subtitrais naršyklėje Chrome & Safari",
   "metaDescription": "Paverskite Netflix, YouTube, Prime Video, Disney+ ir HBO Max savo kalbų mokymosi įrankiu. Mokykitės su dvigubais subtitrais, shadowing sparčiaisiais klavišais, akimirksniu rodomomis žodžių kortelėmis, sinchronizuotomis transkripcijomis ir eksportu į Anki — 100 % nemokamai.",
   "ogTitle": "JIBO · Mokykitės kalbų su dvigubais subtitrais naršyklėje Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["lt"] = {
   "heroEyebrow": "MOKYKITĖS KALBŲ ŽIŪRĖDAMI MĖGSTAMUS SERIALUS.",
   "heroTitle": "Žiūrėkite, kad pasinertumėte.{{br}}{{em:Mokykitės tarp eilučių.}}",
   "heroIntro": "Paverskite Netflix, YouTube, Prime Video, Disney+ ir HBO Max kasdiene kalbų mokymosi laboratorija. Sekite mokomąją kalbą (įskaitant Taigi) greta savosios, pristabdykite vaizdą, kad išnagrinėtumėte bet kurį žodį kontekste, ir paverskite tikrus dialogus Anki kortelėmis. {{strong:100 % nemokama visam laikui}} ir atvirojo kodo.",
+  "heroNameNote": "{{strong:JIBO}} — iš Taigi kalbos žodžio {{em:jī-bō͘}} („subtitrai“) ir santrumpa nuo {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Gauti JIBO",
   "heroSecondary": "Žiūrėti, kaip veikia",
   "compatMadeFor": "Sukurta",

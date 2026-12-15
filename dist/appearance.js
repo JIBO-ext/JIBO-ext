@@ -55,7 +55,7 @@ const IntertitleAppearance = (() => {
     firstSize: { default: 100, min: 60, max: 160, step: 5, unit: '%', label: t('appearanceFirstSize', null, 'First line size') },
     firstColor: { default: '#f8efe9', label: t('appearanceFirstColor', null, 'First line color') },
     secondSize: { default: 66, min: 60, max: 160, step: 1, unit: '%', label: t('appearanceSecondSize', null, 'Second line size') },
-    secondColor: { default: '#c6dfb5', label: t('appearanceSecondColor', null, 'Second line color') },
+    secondColor: { default: '#8fa882', label: t('appearanceSecondColor', null, 'Second line color') },
     font: {
       default: 'default',
       options: {

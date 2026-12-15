@@ -270,7 +270,7 @@
     "message": "JIBO: washa na uchague lugha zako"
   },
   "extDescription": {
-    "message": "Jifunze lugha kwenye Netflix, YouTube, Prime, Disney+ & HBO Max kwa manukuu mawili, kadi za maneno, Anki na fonti upendazo."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): manukuu mawili, kadi za AI na Anki kwenye Netflix, YouTube, Prime na Disney+."
   },
   "extName": {
     "message": "JIBO · Manukuu ya lugha mbili"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "k.m. Huninn, Noto Sans, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO imezimwa kwenye $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO imewashwa"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO imewashwa. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO imezimwa"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO imezimwa · bonyeza $1 kuwasha tena"
+  },
+  "jiboOn": {
+    "message": "JIBO imewashwa"
+  },
+  "jiboOnSite": {
+    "message": "JIBO kwenye $1"
+  },
+  "jiboOptions": {
+    "message": "Chaguo za JIBO"
+  },
+  "jiboSettings": {
+    "message": "Mipangilio ya JIBO"
   },
   "keyOff": {
     "message": "Zima"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Mwonekano wa mstari"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO imezimwa kwenye $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO imewashwa"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO imewashwa. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO imezimwa"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO imezimwa · bonyeza $1 kuwasha tena"
-  },
-  "lingoOn": {
-    "message": "JIBO imewashwa"
-  },
-  "lingoOnSite": {
-    "message": "JIBO kwenye $1"
-  },
-  "lingoOptions": {
-    "message": "Chaguo za JIBO"
-  },
-  "lingoSettings": {
-    "message": "Mipangilio ya JIBO"
   },
   "loadedFont": {
     "message": "$1 imepakiwa."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Imehifadhiwa $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Sanidi JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Jaribu tena"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Zima JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Washa JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Washa kwa $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Washa JIBO"
   },
   "unspecifiedLanguage": {

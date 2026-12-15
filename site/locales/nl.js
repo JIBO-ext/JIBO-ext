@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["nl"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["nl"] = {
   "metaTitle": "JIBO · Talen leren met dubbele ondertitels in Chrome & Safari",
   "metaDescription": "Maak van Netflix, YouTube, Prime Video, Disney+ en HBO Max jouw tool om talen te leren. Studeer met dubbele ondertitels, shadowing-sneltoetsen, directe woordkaarten, gesynchroniseerde transcripties en Anki-export — 100% gratis.",
   "ogTitle": "JIBO · Talen leren met dubbele ondertitels in Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["nl"] = {
   "heroEyebrow": "LEER TALEN MET DE SERIES WAAR JE VAN HOUDT.",
   "heroTitle": "Kijk en dompel je onder.{{br}}{{em:Leer tussen de regels.}}",
   "heroIntro": "Maak van Netflix, YouTube, Prime Video, Disney+ en HBO Max je dagelijkse taallab. Volg je doeltaal (inclusief Taigi) naast je eigen taal, pauzeer om elk woord in context te bestuderen en zet echte dialogen om in Anki-flashcards. {{strong:Voor altijd 100% gratis}} en open source.",
+  "heroNameNote": "{{strong:JIBO}} — van het Taigi-woord {{em:jī-bō͘}} (“ondertitels”) en kort voor {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Download JIBO",
   "heroSecondary": "Bekijk hoe het werkt",
   "compatMadeFor": "Gemaakt voor",

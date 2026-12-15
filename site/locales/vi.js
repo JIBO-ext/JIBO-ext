@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["vi"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["vi"] = {
   "metaTitle": "JIBO · Học ngôn ngữ với phụ đề kép trên Chrome & Safari",
   "metaDescription": "Biến Netflix, YouTube, Prime Video, Disney+ và HBO Max thành công cụ học ngôn ngữ của bạn. Học với phụ đề kép, phím tắt luyện nói đuổi (shadowing), thẻ từ tức thì, bản chép đồng bộ và xuất Anki — miễn phí 100%.",
   "ogTitle": "JIBO · Học ngôn ngữ với phụ đề kép trên Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["vi"] = {
   "heroEyebrow": "HỌC NGÔN NGỮ QUA NHỮNG BỘ PHIM BẠN YÊU THÍCH.",
   "heroTitle": "Xem để đắm chìm.{{br}}{{em:Học qua từng dòng thoại.}}",
   "heroIntro": "Biến Netflix, YouTube, Prime Video, Disney+ và HBO Max thành phòng thực hành ngôn ngữ mỗi ngày. Theo dõi ngôn ngữ bạn đang học (bao gồm Taigi) song song với tiếng mẹ đẻ, tạm dừng để học mọi từ vựng trong ngữ cảnh và biến hội thoại thực tế thành thẻ ghi nhớ Anki. {{strong:Miễn phí 100% mãi mãi}} và mã nguồn mở.",
+  "heroNameNote": "{{strong:JIBO}} — bắt nguồn từ từ {{em:jī-bō͘}} trong tiếng Taigi (“phụ đề”), đồng thời là viết tắt của {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Tải JIBO",
   "heroSecondary": "Xem cách hoạt động",
   "compatMadeFor": "Tương thích với",

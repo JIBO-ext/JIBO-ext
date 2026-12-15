@@ -270,7 +270,7 @@
     "message": "JIBO: இயக்கி உங்கள் மொழிகளைத் தேர்ந்தெடுக்கவும்"
   },
   "extDescription": {
-    "message": "Netflix, YouTube, Prime, Disney+ & HBO Max-இல் இருமொழி வசனங்கள், சொல் அட்டைகள், Anki & விருப்ப எழுத்துருவுடன் மொழி கற்க."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): Netflix, YouTube, Prime, Disney+-இல் இருமொழி துணைத்தலைப்பு, AI & Anki."
   },
   "extName": {
     "message": "JIBO · இருமொழி வசனங்கள்"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "எ.கா. Huninn, Noto Sans Tamil, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "$1 இல் JIBO முடக்கப்பட்டுள்ளது"
+  },
+  "jiboIsOn": {
+    "message": "JIBO இயக்கப்பட்டுள்ளது"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO இயக்கப்பட்டுள்ளது. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO முடக்கம்"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO முடக்கப்பட்டது · மீண்டும் இயக்க $1 அழுத்தவும்"
+  },
+  "jiboOn": {
+    "message": "JIBO இயக்கம்"
+  },
+  "jiboOnSite": {
+    "message": "$1 இல் JIBO"
+  },
+  "jiboOptions": {
+    "message": "JIBO விருப்பங்கள்"
+  },
+  "jiboSettings": {
+    "message": "JIBO அமைப்புகள்"
   },
   "keyOff": {
     "message": "முடக்கு"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "வரித் தெரிவுநிலை"
-  },
-  "lingoIsOffOn": {
-    "message": "$1 இல் JIBO முடக்கப்பட்டுள்ளது"
-  },
-  "lingoIsOn": {
-    "message": "JIBO இயக்கப்பட்டுள்ளது"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO இயக்கப்பட்டுள்ளது. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO முடக்கம்"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO முடக்கப்பட்டது · மீண்டும் இயக்க $1 அழுத்தவும்"
-  },
-  "lingoOn": {
-    "message": "JIBO இயக்கம்"
-  },
-  "lingoOnSite": {
-    "message": "$1 இல் JIBO"
-  },
-  "lingoOptions": {
-    "message": "JIBO விருப்பங்கள்"
-  },
-  "lingoSettings": {
-    "message": "JIBO அமைப்புகள்"
   },
   "loadedFont": {
     "message": "$1 ஏற்றப்பட்டது."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "$1 அன்று சேமிக்கப்பட்டது"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBO-ஐ அமை"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "மீண்டும் முயற்சி"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBO-ஐ முடக்கு"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBO-ஐ இயக்கு"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "$1 க்கு இயக்கு"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBO-ஐ இயக்கு"
   },
   "unspecifiedLanguage": {

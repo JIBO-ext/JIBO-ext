@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["gu"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["gu"] = {
   "metaTitle": "JIBO · Chrome & Safari પર દ્વિભાષી સબટાઇટલ્સ સાથે ભાષાઓ શીખો",
   "metaDescription": "Netflix, YouTube, Prime Video, Disney+ અને HBO Max ને તમારા ભાષા શીખવાના સાધનમાં બદલો. દ્વિભાષી સબટાઇટલ્સ, શેડોઇંગ શોર્ટકટ્સ, તાત્કાલિક શબ્દ કાર્ડ્સ, સિંક કરેલ ટ્રાન્સક્રિપ્ટ્સ અને Anki એક્સપોર્ટ સાથે અભ્યાસ કરો — 100% મફત.",
   "ogTitle": "JIBO · Chrome & Safari પર દ્વિભાષી સબટાઇટલ્સ સાથે ભાષાઓ શીખો",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["gu"] = {
   "heroEyebrow": "તમારા મનપસંદ શો દ્વારા ભાષાઓ શીખો.",
   "heroTitle": "જોતા જોતા લીન થાઓ.{{br}}{{em:લાઇનો વચ્ચે શીખો.}}",
   "heroIntro": "Netflix, YouTube, Prime Video, Disney+ અને HBO Max ને રોજિંદા ભાષા-શિક્ષણ લૅબમાં ફેરવો. તમારી પોતાની ભાષા સાથે તમારી લક્ષ્ય ભાષા (Taigi સહિત) અનુસરો, સંદર્ભમાં કોઈપણ શબ્દનો અભ્યાસ કરવા પોઝ કરો અને વાસ્તવિક સંવાદોને Anki ફ્લેશકાર્ડ્સમાં બદલો. {{strong:હંમેશા માટે 100% મફત}} અને ઓપન સોર્સ.",
+  "heroNameNote": "{{strong:JIBO}} — “સબટાઇટલ્સ” અર્થ ધરાવતા Taigi શબ્દ {{em:jī-bō͘}} પરથી આવ્યું છે અને {{strong:Just Immerse, Bilingual Onscreen}} નું ટૂંકું રૂપ છે.",
   "heroCta": "JIBO મેળવો",
   "heroSecondary": "કેવી રીતે કામ કરે છે તે જુઓ",
   "compatMadeFor": "માટે બનાવેલ",

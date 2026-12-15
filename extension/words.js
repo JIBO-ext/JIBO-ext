@@ -5,6 +5,10 @@
     I = IntertitleI18n,
     t = I.t;
   I.applyDom();
+  const manifest = (globalThis.browser?.runtime || globalThis.chrome?.runtime)?.getManifest?.();
+  const ver = manifest?.version_name || manifest?.version;
+  const verEl = document.getElementById('version');
+  if (verEl && ver) verEl.textContent = 'JIBO v' + ver;
   const $ = (id) => document.getElementById(id);
   const list = $('list'),
     search = $('search'),

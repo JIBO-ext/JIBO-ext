@@ -270,7 +270,7 @@
     "message": "JIBO: pornește și alege limbile"
   },
   "extDescription": {
-    "message": "Învață limbi pe Netflix, YouTube, Prime, Disney+ și HBO Max cu subtitrări duble, fișe de cuvinte, Anki și fonturi la alegere."
+    "message": "Just Immerse, Bilingual Onscreen (taigi jī-bō͘): subtitrări duble, carduri AI și Anki pe Netflix, YouTube, Prime, Disney+ și Max."
   },
   "extName": {
     "message": "JIBO · Subtitrări bilingve"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "de ex. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO oprit pe $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO pornit"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO pornit. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO oprit"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO oprit · apasă $1 pentru a porni"
+  },
+  "jiboOn": {
+    "message": "JIBO pornit"
+  },
+  "jiboOnSite": {
+    "message": "JIBO pe $1"
+  },
+  "jiboOptions": {
+    "message": "Opțiuni JIBO"
+  },
+  "jiboSettings": {
+    "message": "Setări JIBO"
   },
   "keyOff": {
     "message": "Oprit"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Vizibilitate linii"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO oprit pe $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO pornit"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO pornit. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO oprit"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO oprit · apasă $1 pentru a porni"
-  },
-  "lingoOn": {
-    "message": "JIBO pornit"
-  },
-  "lingoOnSite": {
-    "message": "JIBO pe $1"
-  },
-  "lingoOptions": {
-    "message": "Opțiuni JIBO"
-  },
-  "lingoSettings": {
-    "message": "Setări JIBO"
   },
   "loadedFont": {
     "message": "S-a încărcat $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Salvat pe $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Configurează JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Încearcă din nou"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Oprește JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Pornește JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Pornește pentru $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Pornește JIBO"
   },
   "unspecifiedLanguage": {

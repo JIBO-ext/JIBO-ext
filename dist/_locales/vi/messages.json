@@ -270,7 +270,7 @@
     "message": "JIBO: bật và chọn ngôn ngữ của bạn"
   },
   "extDescription": {
-    "message": "Học ngoại ngữ trên Netflix, YouTube, Prime, Disney+ & HBO Max với phụ đề song ngữ, thẻ từ, Anki & phông chữ tùy chỉnh."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): phụ đề song ngữ, thẻ từ AI & Anki trên Netflix, YouTube, Prime, Disney+ & Max."
   },
   "extName": {
     "message": "JIBO · Phụ đề song ngữ"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "vd. Huninn, Noto Sans, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO đang tắt trên $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO đang bật"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO đang bật. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO tắt"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO tắt · nhấn $1 để bật lại"
+  },
+  "jiboOn": {
+    "message": "JIBO bật"
+  },
+  "jiboOnSite": {
+    "message": "JIBO trên $1"
+  },
+  "jiboOptions": {
+    "message": "Tùy chọn JIBO"
+  },
+  "jiboSettings": {
+    "message": "Cài đặt JIBO"
   },
   "keyOff": {
     "message": "Tắt"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Hiển thị dòng"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO đang tắt trên $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO đang bật"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO đang bật. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO tắt"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO tắt · nhấn $1 để bật lại"
-  },
-  "lingoOn": {
-    "message": "JIBO bật"
-  },
-  "lingoOnSite": {
-    "message": "JIBO trên $1"
-  },
-  "lingoOptions": {
-    "message": "Tùy chọn JIBO"
-  },
-  "lingoSettings": {
-    "message": "Cài đặt JIBO"
   },
   "loadedFont": {
     "message": "Đã tải $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Đã lưu $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Thiết lập JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Thử lại"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Tắt JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Bật JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Bật cho $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Bật JIBO"
   },
   "unspecifiedLanguage": {

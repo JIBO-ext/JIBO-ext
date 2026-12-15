@@ -56,7 +56,7 @@
     ['am', 'አማርኛ']
   ];
   const supported = new Set(locales.map(([code]) => code));
-  const registry = (window.__LingoSiteLocales = window.__LingoSiteLocales || {});
+  const registry = (window.__JiboSiteLocales = window.__JiboSiteLocales || {});
 
   function normalizeLocale(raw) {
     if (!raw) return '';
@@ -191,5 +191,5 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 
-  window.LingoSiteI18n = { locales, setLocale, detectLocale };
+  window.JiboSiteI18n = { locales, setLocale, detectLocale };
 })();

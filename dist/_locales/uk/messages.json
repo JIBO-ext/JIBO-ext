@@ -270,7 +270,7 @@
     "message": "JIBO: увімкніть і виберіть мови"
   },
   "extDescription": {
-    "message": "Вивчайте мови на Netflix, YouTube, Prime, Disney+ і HBO Max: подвійні субтитри, картки слів, Anki та будь-які шрифти."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): подвійні субтитри, картки ШІ та Anki в Netflix, YouTube, Prime, Disney+ і Max."
   },
   "extName": {
     "message": "JIBO · Двомовні субтитри"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "напр. Huninn, Noto Sans, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO вимкнено на $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO увімкнено"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO увімкнено. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO вимк."
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO вимк. · натисніть $1, щоб увімкнути"
+  },
+  "jiboOn": {
+    "message": "JIBO увімк."
+  },
+  "jiboOnSite": {
+    "message": "JIBO на $1"
+  },
+  "jiboOptions": {
+    "message": "Параметри JIBO"
+  },
+  "jiboSettings": {
+    "message": "Налаштування JIBO"
   },
   "keyOff": {
     "message": "Вимк."
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Видимість рядків"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO вимкнено на $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO увімкнено"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO увімкнено. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO вимк."
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO вимк. · натисніть $1, щоб увімкнути"
-  },
-  "lingoOn": {
-    "message": "JIBO увімк."
-  },
-  "lingoOnSite": {
-    "message": "JIBO на $1"
-  },
-  "lingoOptions": {
-    "message": "Параметри JIBO"
-  },
-  "lingoSettings": {
-    "message": "Налаштування JIBO"
   },
   "loadedFont": {
     "message": "Завантажено $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Збережено $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Налаштувати JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Спробувати знову"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Вимкнути JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Увімкнути JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Увімкнути для $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Увімкнути JIBO"
   },
   "unspecifiedLanguage": {

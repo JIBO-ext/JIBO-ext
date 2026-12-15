@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["ja"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["ja"] = {
   "metaTitle": "JIBO · Chrome & Safariで2言語字幕を使って語学学習",
   "metaDescription": "Netflix、YouTube、Prime Video、Disney+、HBO Maxを語学学習ツールに変えましょう。2言語字幕、シャドーイング用ショートカット、即座に表示される単語カード、同期トランスクリプト、Anki書き出しまで完全無料。",
   "ogTitle": "JIBO · Chrome & Safariで2言語字幕を使って語学学習",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["ja"] = {
   "heroEyebrow": "好きな作品で、自然に語学を身につける。",
   "heroTitle": "観ながら没入。{{br}}{{em:セリフの行間で学ぶ。}}",
   "heroIntro": "Netflix、YouTube、Prime Video、Disney+、HBO Maxを毎日の語学学習ラボに変えましょう。学習言語（Taigiを含む）と母語を並べて視聴し、一時停止して文脈の中で単語を確認、生きたセリフをAnkiのフラッシュカードにできます。{{strong:ずっと完全無料}}・オープンソースです。",
+  "heroNameNote": "{{strong:JIBO}} — 台湾語（Taigi）で「字幕」を意味する {{em:jī-bō͘}} に由来し、{{strong:Just Immerse, Bilingual Onscreen}} の略でもあります。",
   "heroCta": "JIBOを入手",
   "heroSecondary": "仕組みを見る",
   "compatMadeFor": "対応サービス",

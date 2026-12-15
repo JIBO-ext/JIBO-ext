@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["en-AU"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["en-AU"] = {
   "metaTitle": "JIBO · Learn languages with dual subtitles on Chrome & Safari",
   "metaDescription": "Turn Netflix, YouTube, Prime Video, Disney+ and HBO Max into your language learning tool. Study with dual subtitles, shadowing shortcuts, instant word cards, synced transcripts, and Anki export — 100% free on Chrome (PC) and Safari (Mac & iPad).",
   "ogTitle": "JIBO · Learn languages with dual subtitles on Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["en-AU"] = {
   "heroEyebrow": "Chrome on PC · Safari on Mac · Safari on iPad",
   "heroTitle": "Watch to immerse.{{br}}{{em:Learn between the lines.}}",
   "heroIntro": "Turn Netflix, YouTube, Prime Video, Disney+ and HBO Max into an everyday language-learning lab. Follow your target language  alongside your own, pause to study any word in context, and turn real dialogue into Anki flashcards. {{strong:100% free forever}} and open source.",
+  "heroNameNote": "{{strong:JIBO}} — from Taigi {{em:jī-bō͘}} (“subtitles”), and short for {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Get JIBO",
   "heroSecondary": "See how it works",
   "compatMadeFor": "Made for",

@@ -270,7 +270,7 @@
     "message": "JIBO: オンにして言語を選択"
   },
   "extDescription": {
-    "message": "Netflix・YouTube・Prime・Disney+・HBO Max で2言語字幕・単語カード・Anki出力・自由なフォントで語学学習。"
+    "message": "Just Immerse, Bilingual Onscreen（台湾語 jī-bō͘）：Netflix・YouTube・Prime・Disney+・HBO Maxの2言語字幕、AI単語カード、Anki書き出し。"
   },
   "extName": {
     "message": "JIBO · バイリンガル字幕"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "例: Huninn, Noto Sans JP, Zen Maru Gothic"
+  },
+  "jiboIsOffOn": {
+    "message": "$1でJIBOはオフです"
+  },
+  "jiboIsOn": {
+    "message": "JIBOはオンです"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBOはオンです。$1"
+  },
+  "jiboOff": {
+    "message": "JIBO オフ"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO オフ · $1で再度オン"
+  },
+  "jiboOn": {
+    "message": "JIBO オン"
+  },
+  "jiboOnSite": {
+    "message": "$1のJIBO"
+  },
+  "jiboOptions": {
+    "message": "JIBO オプション"
+  },
+  "jiboSettings": {
+    "message": "JIBO 設定"
   },
   "keyOff": {
     "message": "オフ"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "行の表示"
-  },
-  "lingoIsOffOn": {
-    "message": "$1でJIBOはオフです"
-  },
-  "lingoIsOn": {
-    "message": "JIBOはオンです"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBOはオンです。$1"
-  },
-  "lingoOff": {
-    "message": "JIBO オフ"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO オフ · $1で再度オン"
-  },
-  "lingoOn": {
-    "message": "JIBO オン"
-  },
-  "lingoOnSite": {
-    "message": "$1のJIBO"
-  },
-  "lingoOptions": {
-    "message": "JIBO オプション"
-  },
-  "lingoSettings": {
-    "message": "JIBO 設定"
   },
   "loadedFont": {
     "message": "$1 を読み込みました。"
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "保存日: $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "JIBOを設定"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "再試行"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "JIBOをオフにする"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "JIBOをオンにする"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "$1でオンにする"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "JIBOをオンにする"
   },
   "unspecifiedLanguage": {

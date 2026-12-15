@@ -42,60 +42,97 @@ const IntertitleLexicon = (() => {
     return (
       'You are a concise, accurate learner’s dictionary for someone learning ' + L + ' from video subtitles. ' +
       'You receive one ' + L + ' subtitle line in which one piece is marked ⟦like this⟧. ' +
-      'Explain the word or fixed expression that the marked piece belongs to, as it is used in that line. ' +
+      'Explain the exact word or fixed expression that contains the marked piece (not a synonym), as used in that line. ' +
       (learn === write
         ? 'Write every explanation, headword, and example sentence in ' + L + '. '
-        : 'Write bilingual explanations in both ' + L + ' (*Learn fields) and ' + W + ' (standard fields), side by side. Write headwords and example sentences in ' + L + '. ') +
+        : 'Strictly separate languages by field: write partOfSpeech, form, meaning, senses, usage, and examples[].translation ONLY in ' + W +
+          (write === 'zh-Hant' ? ' (繁體中文, never English or Simplified Chinese)' : '') +
+          '; write headword, inLine, partOfSpeechLearn, formLearn, meaningLearn, sensesLearn, usageLearn, and examples[].text ONLY in ' + L + '. ') +
       'Keep each answer short. Reply with JSON only.'
     );
   }
   const text = { type: 'string' };
-  const coreSchema = (bilingual) => ({
-    type: 'object',
-    properties: bilingual
-      ? {
-          headword: text,
-          inLine: text,
-          reading: text,
-          partOfSpeech: text,
-          form: text,
-          meaning: text,
-          partOfSpeechLearn: text,
-          formLearn: text,
-          meaningLearn: text
-        }
-      : { headword: text, inLine: text, reading: text, partOfSpeech: text, form: text, meaning: text },
-    required: bilingual
-      ? ['headword', 'inLine', 'reading', 'partOfSpeech', 'form', 'meaning', 'partOfSpeechLearn', 'formLearn', 'meaningLearn']
-      : ['headword', 'inLine', 'reading', 'partOfSpeech', 'form', 'meaning'],
-    additionalProperties: false
-  });
-  const detailSchema = (translated) => ({
-    type: 'object',
-    properties: {
-      senses: { type: 'array', items: text, maxItems: 3 },
-      usage: text,
-      ...(translated
+  const described = (description) => ({ type: 'string', description });
+  const coreSchema = (learn, write) => {
+    const L = called(learn),
+      W = called(write),
+      bilingual = learn !== write,
+      wNote = write === 'zh-Hant' ? 'Traditional Chinese (繁體中文)' : W;
+    return {
+      type: 'object',
+      properties: bilingual
         ? {
-            sensesLearn: { type: 'array', items: text, maxItems: 3 },
-            usageLearn: text
+            headword: described('Dictionary form of the marked word or fixed expression in ' + L),
+            inLine: described('Exact substring from the subtitle line covered by headword, without ⟦⟧'),
+            reading: described(learn === 'ja' ? 'Reading of headword in hiragana' : 'IPA pronunciation of headword'),
+            partOfSpeech: described('Part of speech written ONLY in ' + wNote),
+            form: described('Inflection/grammar note written ONLY in ' + wNote + '; empty string if same as headword'),
+            meaning: described('One short definition of headword in this line, written ONLY in ' + wNote),
+            partOfSpeechLearn: described('Part of speech written ONLY in ' + L),
+            formLearn: described('Inflection/grammar note written ONLY in ' + L + '; empty string if same as headword'),
+            meaningLearn: described('One short learner-friendly definition written ONLY in ' + L)
           }
-        : {}),
-      examples: {
-        type: 'array',
-        minItems: 2,
-        maxItems: 3,
-        items: {
-          type: 'object',
-          properties: translated ? { text, translation: text } : { text },
-          required: translated ? ['text', 'translation'] : ['text'],
-          additionalProperties: false
+        : {
+            headword: described('Dictionary form of the marked word or fixed expression in ' + L),
+            inLine: described('Exact substring from the subtitle line covered by headword, without ⟦⟧'),
+            reading: described(learn === 'ja' ? 'Reading of headword in hiragana' : 'IPA pronunciation of headword'),
+            partOfSpeech: described('Part of speech in ' + L),
+            form: described('Inflection/grammar note in ' + L + '; empty string if same as headword'),
+            meaning: described('One short definition in ' + L)
+          },
+      required: bilingual
+        ? ['headword', 'inLine', 'reading', 'partOfSpeech', 'form', 'meaning', 'partOfSpeechLearn', 'formLearn', 'meaningLearn']
+        : ['headword', 'inLine', 'reading', 'partOfSpeech', 'form', 'meaning'],
+      additionalProperties: false
+    };
+  };
+  const detailSchema = (learn, write) => {
+    const L = called(learn),
+      W = called(write),
+      translated = learn !== write,
+      wNote = write === 'zh-Hant' ? 'Traditional Chinese (繁體中文)' : W;
+    return {
+      type: 'object',
+      properties: {
+        senses: {
+          type: 'array',
+          description: 'Up to 3 other common meanings written ONLY in ' + wNote,
+          items: described('Short meaning written ONLY in ' + wNote),
+          maxItems: 3
+        },
+        usage: described('One short register/usage note written ONLY in ' + wNote + '; empty string if none'),
+        ...(translated
+          ? {
+              sensesLearn: {
+                type: 'array',
+                description: 'Up to 3 other common meanings written ONLY in ' + L,
+                items: described('Short meaning written ONLY in ' + L),
+                maxItems: 3
+              },
+              usageLearn: described('One short register/usage note written ONLY in ' + L + '; empty string if none')
+            }
+          : {}),
+        examples: {
+          type: 'array',
+          minItems: 2,
+          maxItems: 3,
+          items: {
+            type: 'object',
+            properties: translated
+              ? {
+                  text: described('Short natural example sentence in ' + L + ' using the headword'),
+                  translation: described('Natural translation of the example written ONLY in ' + wNote)
+                }
+              : { text: described('Short natural example sentence in ' + L + ' using the headword') },
+            required: translated ? ['text', 'translation'] : ['text'],
+            additionalProperties: false
+          }
         }
-      }
-    },
-    required: translated ? ['senses', 'usage', 'sensesLearn', 'usageLearn', 'examples'] : ['senses', 'usage', 'examples'],
-    additionalProperties: false
-  });
+      },
+      required: translated ? ['senses', 'usage', 'sensesLearn', 'usageLearn', 'examples'] : ['senses', 'usage', 'examples'],
+      additionalProperties: false
+    };
+  };
   function ask({ learn, before, segment, after, hint }, write) {
     const L = called(learn),
       W = called(write),
@@ -330,7 +367,7 @@ const IntertitleLexicon = (() => {
       session = await root.clone({ signal });
       const modelBilingual = learn !== write;
       const bilingual = learn !== explain;
-      const core = parse(await session.prompt(ask(request, write), { signal, responseConstraint: coreSchema(modelBilingual) }));
+      const core = parse(await session.prompt(ask(request, write), { signal, responseConstraint: coreSchema(learn, write) }));
       const learnText = (source, field, max) => bilingual ? clip(source[modelBilingual ? field + 'Learn' : field], max) : '';
       const card = {
         lang: learn,
@@ -355,7 +392,7 @@ const IntertitleLexicon = (() => {
       if (!card.meaning) throw Error('The model returned no meaning.');
       onPart(card, false);
       const details = parse(
-        await session.prompt(more(learn, write), { signal, responseConstraint: detailSchema(modelBilingual) })
+        await session.prompt(more(learn, write), { signal, responseConstraint: detailSchema(learn, write) })
       );
       const full = { ...card };
       for (const sense of Array.isArray(details.senses) ? details.senses.slice(0, 3) : []) {

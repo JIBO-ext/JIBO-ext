@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["et"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["et"] = {
   "metaTitle": "JIBO · Õpi keeli topeltsubtiitritega Chrome & Safari'is",
   "metaDescription": "Muuda Netflix, YouTube, Prime Video, Disney+ ja HBO Max oma keeleõppevahendiks. Õpi topeltsubtiitrite, shadowing-kiirklahvide, koheste sõnakaartide, sünkroonitud transkriptide ja Anki ekspordiga — 100% tasuta.",
   "ogTitle": "JIBO · Õpi keeli topeltsubtiitritega Chrome & Safari'is",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["et"] = {
   "heroEyebrow": "ÕPI KEELI SARJADE ABIL, MIDA ARMASTAD.",
   "heroTitle": "Vaata ja kümble keeles.{{br}}{{em:Õpi ridade vahelt.}}",
   "heroIntro": "Muuda Netflix, YouTube, Prime Video, Disney+ ja HBO Max igapäevaseks keeleõppelaboriks. Jälgi õpitavat keelt (sh Taigi) kõrvuti enda keelega, peata video mis tahes sõna uurimiseks kontekstis ja muuda ehtsad dialoogid Anki mälukaartideks. {{strong:100% tasuta igavesti}} ja avatud lähtekoodiga.",
+  "heroNameNote": "{{strong:JIBO}} — taigi keele sõnast {{em:jī-bō͘}} („subtiitrid“) ja lühend fraasist {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Hangi JIBO",
   "heroSecondary": "Vaata, kuidas see töötab",
   "compatMadeFor": "Loodud platvormidele",

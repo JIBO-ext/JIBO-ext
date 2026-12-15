@@ -43,7 +43,8 @@ const IntertitlePicker = (() => {
     }
     .panel-header, .actions, .video-state { display: flex; align-items: center; gap: 10px; }
     .panel-header { padding: 16px; border-bottom: 1px solid #35443a; }
-    h1 { margin: 0; font-size: 18px; line-height: 1.15; letter-spacing: -.03em; }
+    h1 { margin: 0; font-size: 18px; line-height: 1.15; letter-spacing: -.03em; display: flex; align-items: baseline; gap: 6px; }
+    .panel-header .ver { font-size: 11px; font-weight: 500; color: #bac8bf; letter-spacing: 0; }
     .panel-header small { display: block; margin-top: 3px; color: #bac8bf; font-size: 12px; }
     .mark {
       --mark-stroke: 4.25px; --mark-second-stroke: 3.6px; --mark-gap: 2px; --mark-lower: 2.5px;
@@ -153,7 +154,7 @@ const IntertitlePicker = (() => {
       --position-travel: min(var(--position-span), calc((var(--lower-limit) - var(--lower-origin)) / .4));
       --lower-space: calc(var(--lower-origin) + var(--position-travel) * var(--caption-offset));
       display: flex; flex-direction: column; align-items: center;
-      bottom: calc(var(--video-inset) + var(--lower-space) + var(--gap));
+      bottom: calc(var(--video-inset) + max(var(--bar-clearance, 0px), var(--lower-space)) + var(--gap));
       pointer-events: none; text-align: center;
     }
     .caption-stack > :first-child { flex: none; }
@@ -335,46 +336,55 @@ const IntertitlePicker = (() => {
     :host([data-first="blur"]) .subs .line:nth-child(1):not(.reveal),
     :host([data-second="blur"]) .subs .line:nth-child(2):not(.reveal) { filter: blur(.35em); }
   `);
-  // The player button: [ JIBO logo | options ] in one outlined pill, sized from the site's own controls.
+  // The player button: [ JIBO logo | options ] in one subtle pill, scaled and aligned to the site's own controls.
   const toggleCss = new CSSStyleSheet();
   toggleCss.replaceSync(`
     :host {
       all: initial !important; box-sizing: border-box !important; display: inline-flex !important;
-      align-items: center !important; justify-content: center !important; flex: none !important;
-      height: var(--h, 34px) !important; margin: 0 6px !important; vertical-align: middle !important;
-      position: relative !important; z-index: 1 !important; pointer-events: auto !important;
-      color: #fff !important; cursor: default !important;
+      align-items: center !important; justify-content: center !important; align-self: center !important;
+      flex: none !important; height: var(--h, 36px) !important; margin: 0 8px !important;
+      vertical-align: middle !important; position: relative !important; z-index: 1 !important;
+      transform: translateY(var(--dy, 0px)) !important;
+      pointer-events: auto !important; color: rgb(255 255 255 / .9) !important; cursor: default !important;
     }
-    :host(:not([data-native])) { margin: 0 !important; pointer-events: inherit !important; }
+    :host(:not([data-native])) { margin: 0 !important; transform: none !important; pointer-events: inherit !important; }
     [hidden] { display: none !important; }
     .group {
-      --g: clamp(24px, calc(var(--h, 34px) * .7), 40px);
+      --g: var(--pill-h, clamp(26px, calc(var(--h, 36px) * .76), 34px));
       box-sizing: border-box; display: inline-flex; align-items: stretch; height: var(--g);
-      border: 1.5px solid rgb(255 255 255 / .6); border-radius: 999px;
+      isolation: isolate;
+      border: 1px solid rgb(255 255 255 / .28); border-radius: 999px;
+      background: rgb(16 20 18 / .62);
+      transition: background .15s, border-color .15s, opacity .15s;
     }
-    :host(:not([data-native])) .group { --g: 34px; background: rgb(12 16 14 / .72); }
-    .group[data-state="on"] { border-color: #c0efaf; }
-    .group[data-state="waiting"] { border-color: rgb(192 239 175 / .7); }
+    :host(:not([data-native])) .group { --g: 34px; background: rgb(12 16 14 / .78); border-color: rgb(255 255 255 / .32); }
+    .group[data-state="on"] { border-color: rgb(192 239 175 / .55); background: rgb(18 28 22 / .72); }
+    .group[data-state="waiting"] { border-color: rgb(192 239 175 / .36); background: rgb(18 22 20 / .66); }
     button {
       all: unset; box-sizing: border-box; display: grid; place-items: center; cursor: pointer;
-      width: calc(var(--g) * 1.15); color: inherit;
+      width: calc(var(--g) * 1.12); color: inherit; transition: background .15s;
     }
     .main {
       display: inline-flex; align-items: center; gap: calc(var(--g) * .2); width: auto;
-      padding: 0 calc(var(--g) * .26) 0 calc(var(--g) * .38); border-radius: 999px 0 0 999px;
+      padding: 0 calc(var(--g) * .28) 0 calc(var(--g) * .36); border-radius: 999px 0 0 999px;
     }
-    .name { color: #c0efaf; font: 650 calc(var(--g) * .37)/1 system-ui, sans-serif; letter-spacing: -.01em; white-space: nowrap; }
+    .name {
+      color: rgb(255 255 255 / .88); font: 600 calc(var(--g) * .37)/1 system-ui, -apple-system, sans-serif;
+      letter-spacing: -.01em; white-space: nowrap;
+    }
+    .group:not([data-state="off"]) .name { color: #c0efaf; }
     :host([data-brief]) .name { display: none; }
     :host([data-brief]) .main { padding: 0 calc(var(--g) * .26) 0 calc(var(--g) * .3); }
-    .more { border-radius: 0 999px 999px 0; padding-right: 2px; border-left: 1px solid rgb(255 255 255 / .3); }
-    .group:not([data-state="off"]) .more { border-left-color: rgb(192 239 175 / .45); }
-    button:hover { background: rgb(255 255 255 / .14); }
+    .more { border-radius: 0 999px 999px 0; padding-right: 2px; border-left: 1px solid rgb(255 255 255 / .18); }
+    .group:not([data-state="off"]) .more { border-left-color: rgb(192 239 175 / .3); }
+    button:hover { background: rgb(255 255 255 / .16); }
     button:focus-visible { outline: 2px solid #c0efaf; outline-offset: 2px; }
     svg { display: block; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
-    .main svg { width: calc(var(--g) * .66); height: calc(var(--g) * .66); stroke-width: 1.8; }
-    .more svg { width: calc(var(--g) * .54); height: calc(var(--g) * .54); stroke-width: 2; }
-    /* The name and logo keep their colors. The outline carries the state. */
-    .tile { fill: #c0efaf; stroke: #c0efaf; }
+    .main svg { width: calc(var(--g) * .64); height: calc(var(--g) * .64); stroke-width: 1.8; }
+    .more svg { width: calc(var(--g) * .52); height: calc(var(--g) * .52); stroke-width: 2; }
+    /* Monochrome when off to blend into native controls; soft green when active. */
+    .tile { fill: rgb(255 255 255 / .86); stroke: rgb(255 255 255 / .86); }
+    .group:not([data-state="off"]) .tile { fill: #c0efaf; stroke: #c0efaf; }
     .bars { stroke: #17341f; stroke-width: 2.3; }
   `);
   const stopEvents = [
@@ -450,10 +460,10 @@ const IntertitlePicker = (() => {
       '<path class="bars" d="M6.8 11.3h10.4M9 15.1h6"/></svg>';
     main.setAttribute('aria-label', t('brandName'));
     main.setAttribute('aria-pressed', 'false');
-    more.setAttribute('aria-label', t('lingoOptions'));
+    more.setAttribute('aria-label', t('jiboOptions'));
     more.setAttribute('aria-haspopup', 'dialog');
     more.setAttribute('aria-expanded', 'false');
-    more.title = t('lingoOptions');
+    more.title = t('jiboOptions');
     // Sliders, not a gear: YouTube's own settings gear sits two buttons away.
     more.innerHTML =
       '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 5h-7M10 5H3M21 12h-9M8 12H3M21 19h-5M12 19H3M14 3v4M8 10v4M16 17v4"/></svg>';
@@ -469,7 +479,7 @@ const IntertitlePicker = (() => {
         group.dataset.state = state;
         main.setAttribute('aria-pressed', String(state !== 'off'));
         main.title =
-          state === 'off' ? t('turnLingoOn') : state === 'on' ? t('turnLingoOff') : reason || t('lingoIsOn');
+          state === 'off' ? t('turnJiboOn') : state === 'on' ? t('turnJiboOff') : reason || t('jiboIsOn');
       }
     };
   }
@@ -482,20 +492,24 @@ const IntertitlePicker = (() => {
     const dir = I?.dir?.() || 'ltr';
     const panel = node('section', null, { className: 'panel', hidden: true, dir });
     panel.setAttribute('role', 'dialog');
-    panel.setAttribute('aria-label', t('lingoSettings'));
+    panel.setAttribute('aria-label', t('jiboSettings'));
     const head = node('div', null, { className: 'panel-header' }),
       brand = node('div'),
       icon = node('span', null, { className: 'mark' });
     icon.setAttribute('aria-hidden', 'true');
     icon.append(node('i'), node('i'));
-    brand.append(node('h1', t('brandName')), node('small', provider));
+    const manifest = (globalThis.browser?.runtime || globalThis.chrome?.runtime)?.getManifest?.();
+    const ver = manifest?.version_name || manifest?.version;
+    const titleEl = node('h1', t('brandName'));
+    if (ver) titleEl.append(' ', node('span', 'v' + ver, { className: 'ver' }));
+    brand.append(titleEl, node('small', provider));
     const close = node('button', '×', { className: 'close', title: t('closeSettings') });
     close.setAttribute('aria-label', t('closeSettings'));
     // On or off for this site, on every tab.
     const enabled = node('input', null, { type: 'checkbox', className: 'power' });
     enabled.setAttribute('role', 'switch');
-    enabled.setAttribute('aria-label', t('lingoOnSite', provider));
-    enabled.title = t('lingoOnSite', provider);
+    enabled.setAttribute('aria-label', t('jiboOnSite', provider));
+    enabled.title = t('jiboOnSite', provider);
     head.append(icon, brand, enabled, close);
 
     // General
@@ -697,9 +711,9 @@ const IntertitlePicker = (() => {
       welcomeClose = node('button', '×', { className: 'close', title: t('notNow') }),
       welcomeFirst = field(t('learningLanguage')),
       welcomeSecond = field(t('nativeLanguage')),
-      welcomeStart = node('button', t('turnOnLingo'), { className: 'apply' });
+      welcomeStart = node('button', t('turnOnJibo'), { className: 'apply' });
     welcome.setAttribute('role', 'dialog');
-    welcome.setAttribute('aria-label', t('setUpLingo'));
+    welcome.setAttribute('aria-label', t('setUpJibo'));
     welcomeIcon.setAttribute('aria-hidden', 'true');
     welcomeIcon.append(node('i'), node('i'));
     welcomeClose.setAttribute('aria-label', t('notNow'));
@@ -715,7 +729,7 @@ const IntertitlePicker = (() => {
     // Options for the playing title, opened from the control-bar button. Every change applies at once.
     const quick = node('section', null, { className: 'quick', hidden: true, dir });
     quick.setAttribute('role', 'dialog');
-    quick.setAttribute('aria-label', t('lingoOptions'));
+    quick.setAttribute('aria-label', t('jiboOptions'));
     const quickEnable = node('button', t('turnOnForSite', provider), { className: 'apply turn-on', hidden: true }),
       quickFirst = field(t('line1'), null, 'quick-'),
       quickSecond = field(t('line2'), null, 'quick-'),

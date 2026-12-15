@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["no"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["no"] = {
   "metaTitle": "JIBO · Lær språk med doble undertekster i Chrome & Safari",
   "metaDescription": "Gjør Netflix, YouTube, Prime Video, Disney+ og HBO Max til ditt språklæringsverktøy. Øv med doble undertekster, shadowing-snarveier, ordkort, synkronisert transkripsjon og Anki-eksport — 100 % gratis.",
   "ogTitle": "JIBO · Lær språk med doble undertekster i Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["no"] = {
   "heroEyebrow": "LÆR SPRÅK GJENNOM SERIER DU ELSKER.",
   "heroTitle": "Se for å fordype deg.{{br}}{{em:Lær mellom linjene.}}",
   "heroIntro": "Gjør Netflix, YouTube, Prime Video, Disney+ og HBO Max til ditt daglige språklaboratorium. Følg målspråket ditt (inkludert Taigi) sammen med ditt eget, sett på pause for å studere ord i kontekst, og gjør ekte dialog om til Anki-kort. {{strong:100 % gratis for alltid}} og åpen kildekode.",
+  "heroNameNote": "{{strong:JIBO}} — fra taigi {{em:jī-bō͘}} («undertekster») og forkortelse for {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Få JIBO",
   "heroSecondary": "Se hvordan det fungerer",
   "compatMadeFor": "Laget for",

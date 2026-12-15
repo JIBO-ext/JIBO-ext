@@ -270,7 +270,7 @@
     "message": "JIBO: ota käyttöön ja valitse kielet"
   },
   "extDescription": {
-    "message": "Opi kieliä Netflixissä, YouTubessa, Primessa, Disney+:ssa ja HBO Maxissa kaksoistekstein, sanakortein, Ankiin ja omilla fonteilla."
+    "message": "Just Immerse, Bilingual Onscreen (taigi jī-bō͘): kaksoistekstitys, AI-kortit & Anki Netflixissä, YouTubessa, Primessa & Disney+."
   },
   "extName": {
     "message": "JIBO · Kaksikieliset tekstitykset"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "esim. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO on pois päältä sivustolla $1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO on päällä"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO on päällä. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO pois"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO pois · ota käyttöön painamalla $1"
+  },
+  "jiboOn": {
+    "message": "JIBO päällä"
+  },
+  "jiboOnSite": {
+    "message": "JIBO sivustolla $1"
+  },
+  "jiboOptions": {
+    "message": "JIBO-asetukset"
+  },
+  "jiboSettings": {
+    "message": "JIBO-asetukset"
   },
   "keyOff": {
     "message": "Pois"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Rivien näkyvyys"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO on pois päältä sivustolla $1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO on päällä"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO on päällä. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO pois"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO pois · ota käyttöön painamalla $1"
-  },
-  "lingoOn": {
-    "message": "JIBO päällä"
-  },
-  "lingoOnSite": {
-    "message": "JIBO sivustolla $1"
-  },
-  "lingoOptions": {
-    "message": "JIBO-asetukset"
-  },
-  "lingoSettings": {
-    "message": "JIBO-asetukset"
   },
   "loadedFont": {
     "message": "Ladattu: $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Tallennettu $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "Määritä JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Yritä uudelleen"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "Poista JIBO käytöstä"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "Ota JIBO käyttöön"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "Ota käyttöön sivustolla $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "Ota JIBO käyttöön"
   },
   "unspecifiedLanguage": {

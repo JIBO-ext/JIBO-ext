@@ -270,7 +270,7 @@
     "message": "JIBO：開啟並選擇語言"
   },
   "extDescription": {
-    "message": "在 Netflix、YouTube、Prime、Disney+ 與 HBO Max 用雙語字幕、單字卡、Anki 匯出與自訂字型學語言。"
+    "message": "Just Immerse, Bilingual Onscreen（台語 jī-bō͘ 字幕）：Netflix、YouTube、Prime、Disney+ 與 HBO Max 雙語字幕、AI 單字卡與 Anki 匯出。"
   },
   "extName": {
     "message": "JIBO · 雙語字幕"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "例如：Huninn、Noto Sans TC、Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO 在 $1 上已關閉"
+  },
+  "jiboIsOn": {
+    "message": "JIBO 已開啟"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO 已開啟。$1"
+  },
+  "jiboOff": {
+    "message": "JIBO 已關閉"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO 已關閉 · 按 $1 重新開啟"
+  },
+  "jiboOn": {
+    "message": "JIBO 已開啟"
+  },
+  "jiboOnSite": {
+    "message": "$1 上的 JIBO"
+  },
+  "jiboOptions": {
+    "message": "JIBO 選項"
+  },
+  "jiboSettings": {
+    "message": "JIBO 設定"
   },
   "keyOff": {
     "message": "關閉"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "字幕顯示"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO 在 $1 上已關閉"
-  },
-  "lingoIsOn": {
-    "message": "JIBO 已開啟"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO 已開啟。$1"
-  },
-  "lingoOff": {
-    "message": "JIBO 已關閉"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO 已關閉 · 按 $1 重新開啟"
-  },
-  "lingoOn": {
-    "message": "JIBO 已開啟"
-  },
-  "lingoOnSite": {
-    "message": "$1 上的 JIBO"
-  },
-  "lingoOptions": {
-    "message": "JIBO 選項"
-  },
-  "lingoSettings": {
-    "message": "JIBO 設定"
   },
   "loadedFont": {
     "message": "已載入 $1。"
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "儲存於 $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "設定 JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "再試一次"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "關閉 JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "開啟 JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "為 $1 開啟"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "開啟 JIBO"
   },
   "unspecifiedLanguage": {

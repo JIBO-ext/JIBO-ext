@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["id"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["id"] = {
   "metaTitle": "JIBO · Belajar bahasa dengan subtitle ganda di Chrome & Safari",
   "metaDescription": "Ubah Netflix, YouTube, Prime Video, Disney+, dan HBO Max menjadi alat belajar bahasamu. Belajar dengan subtitle ganda, pintasan shadowing, kartu kata instan, transkrip tersinkron, dan ekspor Anki — 100% gratis.",
   "ogTitle": "JIBO · Belajar bahasa dengan subtitle ganda di Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["id"] = {
   "heroEyebrow": "BELAJAR BAHASA LEWAT TAYANGAN FAVORITMU.",
   "heroTitle": "Tonton untuk menyelami.{{br}}{{em:Belajar di antara baris.}}",
   "heroIntro": "Ubah Netflix, YouTube, Prime Video, Disney+, dan HBO Max menjadi lab belajar bahasa sehari-hari. Ikuti bahasa targetmu (termasuk Taigi) berdampingan dengan bahasamu sendiri, jeda untuk mempelajari kata sesuai konteks, dan ubah dialog nyata menjadi kartu flash Anki. {{strong:100% gratis selamanya}} dan sumber terbuka.",
+  "heroNameNote": "{{strong:JIBO}} — dari kata bahasa Taigi {{em:jī-bō͘}} (“subtitel”), sekaligus singkatan dari {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Dapatkan JIBO",
   "heroSecondary": "Lihat cara kerjanya",
   "compatMadeFor": "Dibuat untuk",

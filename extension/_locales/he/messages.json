@@ -270,7 +270,7 @@
     "message": "JIBO: הפעלה ובחירת שפות"
   },
   "extDescription": {
-    "message": "למדו שפות ב-Netflix, YouTube, Prime, Disney+ ו-HBO Max עם כתוביות כפולות, כרטיסיות מילים, Anki וגופנים מותאמים."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): כתוביות כפולות, כרטיסיות AI וייצוא Anki ב-Netflix, YouTube, Prime ו-Disney+."
   },
   "extName": {
     "message": "JIBO · כתוביות דו-לשוניות"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "לדוגמה: Huninn, Noto Sans Hebrew, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO כבוי ב-$1"
+  },
+  "jiboIsOn": {
+    "message": "JIBO פעיל"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO פעיל. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO כבוי"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO כבוי · לחצו על $1 להפעלה מחדש"
+  },
+  "jiboOn": {
+    "message": "JIBO פעיל"
+  },
+  "jiboOnSite": {
+    "message": "JIBO ב-$1"
+  },
+  "jiboOptions": {
+    "message": "אפשרויות JIBO"
+  },
+  "jiboSettings": {
+    "message": "הגדרות JIBO"
   },
   "keyOff": {
     "message": "כבוי"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "נראות שורות"
-  },
-  "lingoIsOffOn": {
-    "message": "JIBO כבוי ב-$1"
-  },
-  "lingoIsOn": {
-    "message": "JIBO פעיל"
-  },
-  "lingoIsOnReason": {
-    "message": "JIBO פעיל. $1"
-  },
-  "lingoOff": {
-    "message": "JIBO כבוי"
-  },
-  "lingoOffWithShortcut": {
-    "message": "JIBO כבוי · לחצו על $1 להפעלה מחדש"
-  },
-  "lingoOn": {
-    "message": "JIBO פעיל"
-  },
-  "lingoOnSite": {
-    "message": "JIBO ב-$1"
-  },
-  "lingoOptions": {
-    "message": "אפשרויות JIBO"
-  },
-  "lingoSettings": {
-    "message": "הגדרות JIBO"
   },
   "loadedFont": {
     "message": "$1 נטען."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "נשמר ב-$1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "הגדר את JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "נסה שוב"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "כבה את JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "הפעל את JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "הפעל עבור $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "הפעל את JIBO"
   },
   "unspecifiedLanguage": {

@@ -1,5 +1,5 @@
-window.__LingoSiteLocales = window.__LingoSiteLocales || {};
-window.__LingoSiteLocales["el"] = {
+window.__JiboSiteLocales = window.__JiboSiteLocales || {};
+window.__JiboSiteLocales["el"] = {
   "metaTitle": "JIBO · Μάθετε γλώσσες με διπλούς υπότιτλους στο Chrome & Safari",
   "metaDescription": "Μετατρέψτε τα Netflix, YouTube, Prime Video, Disney+ και HBO Max στο εργαλείο εκμάθησης γλωσσών σας. Μελετήστε με διπλούς υπότιτλους, συντομεύσεις shadowing, άμεσες κάρτες λέξεων, συγχρονισμένα κείμενα και εξαγωγή σε Anki — 100% δωρεάν.",
   "ogTitle": "JIBO · Μάθετε γλώσσες με διπλούς υπότιτλους στο Chrome & Safari",
@@ -14,6 +14,7 @@ window.__LingoSiteLocales["el"] = {
   "heroEyebrow": "ΜΑΘΕΤΕ ΓΛΩΣΣΕΣ ΜΕΣΑ ΑΠΟ ΤΙΣ ΣΕΙΡΕΣ ΠΟΥ ΑΓΑΠΑΤΕ.",
   "heroTitle": "Δείτε για εμβύθιση.{{br}}{{em:Μάθετε ανάμεσα στις γραμμές.}}",
   "heroIntro": "Μετατρέψτε τα Netflix, YouTube, Prime Video, Disney+ και HBO Max σε καθημερινό εργαστήριο εκμάθησης γλωσσών. Ακολουθήστε τη γλώσσα-στόχο σας (συμπεριλαμβανομένης της Taigi) δίπλα στη δική σας, κάντε παύση για να μελετήσετε κάθε λέξη στο πλαίσιό της και μετατρέψτε αληθινούς διαλόγους σε κάρτες Anki. {{strong:100% δωρεάν για πάντα}} και ανοιχτού κώδικα.",
+  "heroNameNote": "{{strong:JIBO}} — από τη λέξη {{em:jī-bō͘}} της γλώσσας Taigi («υπότιτλοι») και συντομογραφία του {{strong:Just Immerse, Bilingual Onscreen}}.",
   "heroCta": "Αποκτήστε το JIBO",
   "heroSecondary": "Δείτε πώς λειτουργεί",
   "compatMadeFor": "Σχεδιασμένο για",

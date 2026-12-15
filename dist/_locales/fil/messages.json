@@ -270,7 +270,7 @@
     "message": "JIBO: i-on at piliin ang iyong mga wika"
   },
   "extDescription": {
-    "message": "Mag-aral ng wika sa Netflix, YouTube, Prime, Disney+ & HBO Max gamit ang dual subtitles, word cards, Anki at custom fonts."
+    "message": "Just Immerse, Bilingual Onscreen (Taigi jī-bō͘): dalawang subtitle, AI word card at Anki sa Netflix, YouTube, Prime at Disney+."
   },
   "extName": {
     "message": "JIBO · Dalawahang subtitle"
@@ -298,6 +298,33 @@
   },
   "googleFontPlaceholder": {
     "message": "hal. Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "Naka-off ang JIBO sa $1"
+  },
+  "jiboIsOn": {
+    "message": "Naka-on ang JIBO"
+  },
+  "jiboIsOnReason": {
+    "message": "Naka-on ang JIBO. $1"
+  },
+  "jiboOff": {
+    "message": "Naka-off ang JIBO"
+  },
+  "jiboOffWithShortcut": {
+    "message": "Naka-off ang JIBO · pindutin ang $1 para i-on"
+  },
+  "jiboOn": {
+    "message": "Naka-on ang JIBO"
+  },
+  "jiboOnSite": {
+    "message": "JIBO sa $1"
+  },
+  "jiboOptions": {
+    "message": "Mga opsyon ng JIBO"
+  },
+  "jiboSettings": {
+    "message": "Mga setting ng JIBO"
   },
   "keyOff": {
     "message": "Off"
@@ -331,33 +358,6 @@
   },
   "lineVisibility": {
     "message": "Pagpapakita ng linya"
-  },
-  "lingoIsOffOn": {
-    "message": "Naka-off ang JIBO sa $1"
-  },
-  "lingoIsOn": {
-    "message": "Naka-on ang JIBO"
-  },
-  "lingoIsOnReason": {
-    "message": "Naka-on ang JIBO. $1"
-  },
-  "lingoOff": {
-    "message": "Naka-off ang JIBO"
-  },
-  "lingoOffWithShortcut": {
-    "message": "Naka-off ang JIBO · pindutin ang $1 para i-on"
-  },
-  "lingoOn": {
-    "message": "Naka-on ang JIBO"
-  },
-  "lingoOnSite": {
-    "message": "JIBO sa $1"
-  },
-  "lingoOptions": {
-    "message": "Mga opsyon ng JIBO"
-  },
-  "lingoSettings": {
-    "message": "Mga setting ng JIBO"
   },
   "loadedFont": {
     "message": "Na-load ang $1."
@@ -527,7 +527,7 @@
   "savedOnDate": {
     "message": "Na-save $1"
   },
-  "setUpLingo": {
+  "setUpJibo": {
     "message": "I-set up ang JIBO"
   },
   "shortcutAutoPause": {
@@ -656,10 +656,10 @@
   "tryAgain": {
     "message": "Subukang muli"
   },
-  "turnLingoOff": {
+  "turnJiboOff": {
     "message": "I-off ang JIBO"
   },
-  "turnLingoOn": {
+  "turnJiboOn": {
     "message": "I-on ang JIBO"
   },
   "turnOn": {
@@ -671,7 +671,7 @@
   "turnOnForSite": {
     "message": "I-on para sa $1"
   },
-  "turnOnLingo": {
+  "turnOnJibo": {
     "message": "I-on ang JIBO"
   },
   "unspecifiedLanguage": {

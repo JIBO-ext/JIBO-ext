@@ -1,4 +1,44 @@
 (() => {
+  const instanceId = Math.random().toString(36).slice(2) + ':' + Date.now();
+  let disposed = false,
+    watchInterval,
+    observer,
+    trailing,
+    unsubPrefs,
+    cleanups = [];
+  function teardown() {
+    if (disposed) return;
+    disposed = true;
+    clearInterval(timer);
+    clearInterval(watchInterval);
+    clearTimeout(toastTimer);
+    clearTimeout(trailing);
+    observer?.disconnect();
+    unsubPrefs?.();
+    for (const fn of cleanups) {
+      try {
+        fn();
+      } catch {}
+    }
+    cleanups = [];
+    for (const sr of patchedShadows) {
+      try {
+        sr.adoptedStyleSheets = sr.adoptedStyleSheets.filter((s) => s !== hideShadowNative);
+      } catch {}
+    }
+    patchedShadows.clear();
+    try {
+      stop();
+    } catch {}
+    toggle?.host?.remove();
+    ui?.host?.remove();
+    document.removeEventListener('intertitles:teardown', onTeardown);
+  }
+  function onTeardown(e) {
+    if (e.detail !== instanceId) teardown();
+  }
+  document.dispatchEvent(new CustomEvent('intertitles:teardown', { detail: instanceId }));
+  document.addEventListener('intertitles:teardown', onTeardown);
   const F = IntertitleFormats,
     T = IntertitleTracks,
     P = IntertitlePrefs,
@@ -51,6 +91,7 @@
     key = '',
     signature = '',
     tracks = [],
+    triedFirst = new Set(),
     run,
     timer,
     lastCheck = 0;
@@ -96,7 +137,7 @@
   function mount() {
     // Modal players trap input inside their dialog. Keep our controls in that same subtree.
     const dialog = video?.closest('dialog[open],[aria-modal="true"],[role="dialog"]');
-    const parent = document.fullscreenElement || dialog || document.documentElement;
+    const parent = document.fullscreenElement || document.webkitFullscreenElement || dialog || document.documentElement;
     if (!parent || ui.host.parentNode === parent) return;
     if (ui.host.isConnected && parent.moveBefore) {
       parent.moveBefore(ui.host, null);
@@ -106,14 +147,16 @@
       focused?.focus({ preventScroll: true });
     }
   }
+  const isForced = (t) => /(?:forced|(?:^|[\s/_.-])fn(?:$|[\s/_.-]))/i.test(`${t.kind || ''} ${t.label || ''} ${t.url || ''}`);
   function collect() {
     if (!ui) return;
-    const rank = (t) => (/forced/i.test(t.kind || '') ? 2 : /^auto$/i.test(t.kind || '') ? 1 : 0);
+    const rank = (t) => (isForced(t) ? 2 : /^auto$/i.test(t.kind || '') ? 1 : 0);
     const list = [...catalog].sort((a, b) => rank(a) - rank(b));
     for (const t of video?.textTracks || []) {
       if (!['subtitles', 'captions'].includes(t.kind)) continue;
-      // A player may expose placeholder native tracks alongside its complete manifest.
-      if (catalog.some((c) => c.lang?.toLowerCase() === t.language.toLowerCase())) continue;
+      // A player may expose placeholder native tracks alongside its complete manifest,
+      // but a forced-only manifest track must not shadow a full native captions track.
+      if (catalog.some((c) => !isForced(c) && c.lang?.toLowerCase() === t.language.toLowerCase())) continue;
       if (!nativeIDs.has(t)) nativeIDs.set(t, 'native:' + ++nextNative);
       list.push({
         id: nativeIDs.get(t),
@@ -213,7 +256,7 @@
     for (const field of [ui.first, ui.second, ui.source, ui.target, ui.refresh]) field.disabled = loading;
     const custom = Boolean(customSelection) || carryUsed;
     const mode = !on
-      ? t('lingoIsOffOn', provider)
+      ? t('jiboIsOffOn', provider)
       : customSelection ? t('modeCustomThisVideo')
         : carryUsed ? t('modeCustomTab') : t('modeFollowingDefaults');
     if (ui.videoMode.textContent !== mode) ui.videoMode.textContent = mode;
@@ -386,6 +429,7 @@
     packetStamp = '';
     key = '';
     catalog = [];
+    triedFirst.clear();
     signature = 'reset';
     path = currentPath();
     if (!onWatch() && ui) {
@@ -429,9 +473,39 @@
     .intertitles-started video::-webkit-media-text-track-container,.intertitles-active video::-webkit-media-text-track-container{visibility:hidden!important}
     .intertitles-started :is(.player-timedtext,.atvwebplayersdk-captions-overlay,.atvwebplayersdk-captions-text,.dss-subtitle-renderer,.shaka-text-container,.vjs-text-track-display,.bmpui-ui-subtitle-overlay,[data-testid="subtitles-container"],.ytp-caption-window-container,.caption-window),.intertitles-active :is(.player-timedtext,.atvwebplayersdk-captions-overlay,.atvwebplayersdk-captions-text,.dss-subtitle-renderer,.shaka-text-container,.vjs-text-track-display,.bmpui-ui-subtitle-overlay,[data-testid="subtitles-container"],.ytp-caption-window-container,.caption-window),[data-intertitles-resolving] :is(.ytp-caption-window-container,.caption-window){visibility:hidden!important}
   `);
+  const hideShadowNative = new CSSStyleSheet();
+  hideShadowNative.replaceSync(`
+    video::-webkit-media-text-track-container,.dss-subtitle-renderer,.shaka-text-container,.hive-subtitle-renderer,.vjs-text-track-display,[class*="subtitle-renderer" i],[class*="subtitle-overlay" i],[class*="captions-overlay" i],[data-testid="subtitles-container"]{visibility:hidden!important}
+  `);
+  const patchedShadows = new Set();
+  function walkShadows(root, fn, depth = 8) {
+    if (!root || depth < 0) return;
+    for (const el of root.querySelectorAll('*')) {
+      if (el.shadowRoot && !el.id.startsWith('intertitles-')) {
+        fn(el.shadowRoot);
+        walkShadows(el.shadowRoot, fn, depth - 1);
+      }
+    }
+  }
   // The site's own captions give way while JIBO loads or shows its lines, and stay when it has none to show.
   function syncNativeVisibility() {
-    document.documentElement.classList.toggle('intertitles-started', Boolean(run) && enabledHere());
+    const active = Boolean(run) && enabledHere();
+    document.documentElement.classList.toggle('intertitles-started', active);
+    if (service === 'disney') {
+      if (active) {
+        walkShadows(document.body, (sr) => {
+          if (!sr.adoptedStyleSheets.includes(hideShadowNative)) {
+            sr.adoptedStyleSheets = [...sr.adoptedStyleSheets, hideShadowNative];
+          }
+          patchedShadows.add(sr);
+        });
+      } else {
+        for (const sr of patchedShadows) {
+          sr.adoptedStyleSheets = sr.adoptedStyleSheets.filter((s) => s !== hideShadowNative);
+        }
+        patchedShadows.clear();
+      }
+    }
   }
   function setLine(index, text) {
     const line = ui.lines[index];
@@ -575,6 +649,40 @@
   }
   const disney = location.hostname.endsWith('disneyplus.com');
   let titleTime;
+  const barSelectors = {
+    youtube: '.ytp-chrome-bottom',
+    netflix: '[data-uia="timeline-bar"], [data-uia="timeline"], [data-uia*="scrubber" i], [data-uia="control-audio-subtitle"]',
+    prime: '.atvwebplayersdk-seekbar-container, [class*="seekbar" i], [role="slider"], [aria-label*="seek" i], .atvwebplayersdk-timeindicator-text, .atvwebplayersdk-playpause-button, .atvwebplayersdk-bottompanel-container',
+    hbo: '[data-testid="player-ux-scrubber-track"], [data-testid="player-ux-track-selector-button"], [role="slider"]',
+    disney: '[role="slider"]'
+  };
+  function bottomBarClearance(videoBottom, height, scaleY) {
+    if (height < 260) return 0;
+    if (service === 'youtube') {
+      const mp = document.getElementById('movie_player');
+      if (mp?.classList.contains('ytp-autohide')) return 0;
+    }
+    const sel = barSelectors[service];
+    if (!sel) return 0;
+    const maxLift = Math.min(220, height * 0.35);
+    let top = Infinity;
+    const check = (el) => {
+      if (!el?.isConnected) return;
+      if (el.checkVisibility && !el.checkVisibility({ checkVisibilityCSS: true, checkOpacity: true })) return;
+      const r = el.getBoundingClientRect();
+      if (!r.width || !r.height) return;
+      const dist = (videoBottom - r.top) / scaleY;
+      if (dist >= 24 && dist <= maxLift && r.top < top) top = r.top;
+    };
+    for (const el of document.querySelectorAll(sel)) check(el);
+    if (service === 'disney' && top === Infinity) {
+      walkShadows(document.body, (sr) => {
+        for (const el of sr.querySelectorAll(sel)) check(el);
+      });
+    }
+    if (toggle?.host?.isConnected && toggle.host.dataset.native === 'true') check(toggle.host);
+    return top < Infinity ? Math.ceil((videoBottom - top) / scaleY + 14) : 0;
+  }
   let previewGeometry;
   document.addEventListener('intertitles:clock', (e) => {
     if (Number.isFinite(e.detail)) titleTime = e.detail;
@@ -615,6 +723,11 @@
     ui.subs.style.setProperty('--video-inset', (host.bottom - videoBottom) / scaleY + side.bottom + 'px');
     ui.subs.style.setProperty('--video-height', height - side.bottom + 'px');
     ui.subs.style.setProperty('--size', laneSize + 'px');
+    const clearance = bottomBarClearance(videoBottom, height - side.bottom, scaleY);
+    ui.subs.style.setProperty(
+      '--bar-clearance',
+      clearance ? `calc(${clearance}px + var(--second-reserve))` : '0px'
+    );
     const showing = width && height && !video.ended && !video.seeking && !video.closest('.ad-showing');
     const time = video.currentTime;
     readClock();
@@ -622,7 +735,29 @@
     const top = showing ? s.readers[0](s.native[0] ? time : titleTime) : '',
       second = showing && run === s ? readSecond(s, s.native[1] ? time : titleTime, true) : '';
     if (run !== s) return;
-    const layout = [width, height, ui.appearance.revision, side.right, side.bottom].join(':');
+    if (s.auto && !customSelection && s.selection?.first && s.selection?.second && !s.translate) {
+      if (top) s.firstSeen = true;
+      else if (!s.firstSeen && second) {
+        s.secondSeen ??= new Set();
+        s.secondSeen.add(second);
+        if (s.secondSeen.size >= 3) {
+          s.firstSeen = true;
+          triedFirst.add(s.selection.first.id);
+          const lang = normalize(s.selection.first.lang || '');
+          const alt = tracks.find(
+            (t) =>
+              t.id !== s.selection.second.id &&
+              !triedFirst.has(t.id) &&
+              normalize(t.lang || '') === lang
+          );
+          if (alt) {
+            start({ ...s.selection, first: alt }, true);
+            return;
+          }
+        }
+      }
+    }
+    const layout = [width, height, ui.appearance.revision, side.right, side.bottom, clearance].join(':');
     const changed = layout !== s.layout;
     s.layout = layout;
     if (showing) autoPause(s, s.native[0] ? time : titleTime);
@@ -1150,6 +1285,14 @@
               throw e;
             })
         : Promise.resolve();
+      if (service === 'disney' && !selected.some((t) => t.native)) {
+        for (const nt of video?.textTracks || []) {
+          if (nt.mode === 'showing' && !s.modes.has(nt)) {
+            s.modes.set(nt, nt.mode);
+            nt.mode = 'hidden';
+          }
+        }
+      }
       const read = new Map();
       for (const t of selected) {
         if (read.has(t.id)) continue;
@@ -1250,10 +1393,11 @@
   function match(code, exclude) {
     if (!code) return;
     const candidates = tracks.filter((t) => t.id !== exclude && normalize(t.lang || '') === code);
-    return candidates.find((t) => !/forced/i.test(t.kind || '')) || candidates[0];
+    return candidates.find((t) => !isForced(t)) || candidates[0];
   }
   function autoStart(force = false) {
     if (!ui || !video || run || loading || !enabledHere() || !autoAllowed() || !onWatch()) return;
+    if (service === 'youtube' && video.closest('.ad-showing')) return;
     if (customSelection) {
       if (autoState.done && !force) return;
       if (!tracks.length) return;
@@ -1333,9 +1477,9 @@
     P.set({ [enabledKey]: on }).catch(() => toast(t('errSaveSetting')));
     if (!on) {
       const code = P.get('shortcuts.enabled') && playerPage() && P.get('shortcut.toggle');
-      toast(code ? t('lingoOffWithShortcut', P.keyLabel(code)) : t('lingoOff'));
+      toast(code ? t('jiboOffWithShortcut', P.keyLabel(code)) : t('jiboOff'));
       turnedOffHere = true;
-    } else if (ui.toast.hidden) toast(t('lingoOn'));
+    } else if (ui.toast.hidden) toast(t('jiboOn'));
   }
   // The button shows whether subtitles are on, and whether there is anything to show.
   let notice = '';
@@ -1348,7 +1492,7 @@
       : !customSelection && !carryUsed && !P.get('lang.first')
         ? t('chooseLanguagesInSettings')
         : notice || t(tracks.length ? 'noSubtitlesShowing' : 'noSubtitlesFoundYet');
-    toggle.setState('waiting', t('lingoIsOnReason', why));
+    toggle.setState('waiting', t('jiboIsOnReason', why));
   }
   // First run: no learning language yet, and the card has not been answered.
   const welcomeDue = () => !P.get('lang.first') && !P.get('onboarding.done');
@@ -1423,14 +1567,30 @@
       barSeen = true;
       host.dataset.native = 'true';
       host.style.setProperty('--h', spot.height + 'px');
+      if (spot.iconHeight) {
+        host.style.setProperty('--pill-h', Math.round(Math.max(26, Math.min(34, spot.iconHeight * 1.25))) + 'px');
+      } else {
+        host.style.removeProperty('--pill-h');
+      }
       if (host.parentNode !== spot.parent || host.nextSibling !== spot.before) {
         const focused = host.shadowRoot.activeElement;
         spot.parent.insertBefore(host, spot.before);
         focused?.focus({ preventScroll: true });
       }
+      // Align vertical center with the sibling anchor icon so taller/top-aligned flex rows never push JIBO low.
+      host.style.setProperty('--dy', '0px');
+      const ref = spot.anchor?.querySelector('svg') || spot.anchor;
+      if (ref?.isConnected) {
+        const rr = ref.getBoundingClientRect(),
+          hr = host.getBoundingClientRect();
+        if (rr.height && hr.height) {
+          const dy = Math.round(rr.top + rr.height / 2 - (hr.top + hr.height / 2));
+          if (Math.abs(dy) >= 2 && Math.abs(dy) <= 14) host.style.setProperty('--dy', dy + 'px');
+        }
+      }
       return true;
     }
-    if (barSeen && !host.shadowRoot.activeElement && !quickOpen()) {
+    if (barSeen && !host.shadowRoot.activeElement?.matches(':focus-visible') && !quickOpen()) {
       // The player hides its controls while idle. Ours hides with them, and must not stay behind on its own.
       if (host.parentNode !== ui.float && host.getClientRects().length) host.remove();
       return true;
@@ -1438,6 +1598,8 @@
     if (host.parentNode !== ui.float) {
       delete host.dataset.native;
       host.style.removeProperty('--h');
+      host.style.removeProperty('--pill-h');
+      host.style.removeProperty('--dy');
       ui.float.append(host);
     }
     return false;
@@ -1884,7 +2046,7 @@
     };
   }
   // The Open scene link of a saved word carries the time of its line. Links exported under the earlier name still work.
-  let sceneTime = Number(/(?:^#|&)(?:jibo|lingobyline)-t=(\d+(?:\.\d+)?)/.exec(location.hash)?.[1] ?? NaN);
+  let sceneTime = Number(/(?:^#|&)jibo-t=(\d+(?:\.\d+)?)/.exec(location.hash)?.[1] ?? NaN);
   if (!Number.isFinite(sceneTime)) sceneTime = undefined;
   let hintVersion = 0;
   async function syncWordsHint() {
@@ -1996,7 +2158,8 @@
 
   let toggle;
   function ensure() {
-    if (ui) return;
+    if (ui || disposed) return;
+    for (const stale of document.querySelectorAll('#intertitles-controls, #intertitles-toggle')) stale.remove();
     ui = IntertitlePicker.create(provider, service);
     toggle = IntertitlePicker.createToggle();
     ui.float.append(toggle.host);
@@ -2141,9 +2304,23 @@
       characterData: true,
       subtree: true
     });
+    let quickPointerDown = false;
+    ui.quick.addEventListener('pointerdown', () => {
+      quickPointerDown = true;
+    });
+    const clearQuickPointer = () => {
+      quickPointerDown = false;
+    };
+    window.addEventListener('pointerup', clearQuickPointer, true);
+    window.addEventListener('pointercancel', clearQuickPointer, true);
+    cleanups.push(
+      () => window.removeEventListener('pointerup', clearQuickPointer, true),
+      () => window.removeEventListener('pointercancel', clearQuickPointer, true)
+    );
     ui.quick.addEventListener('focusout', () =>
       setTimeout(() => {
-        if (!ui.quick.contains(ui.shadow.activeElement) && !toggle.host.shadowRoot.activeElement) closeQuick();
+        if (!quickPointerDown && !ui.quick.contains(ui.shadow.activeElement) && !toggle.host.shadowRoot.activeElement)
+          closeQuick();
       })
     );
     ui.quick.addEventListener('keydown', (e) => {
@@ -2152,10 +2329,18 @@
         closeQuick(true);
       }
     });
+    let wakeDockTimer;
+    const wakeDock = () => {
+      if (disposed || service !== 'disney' || !barSeen || toggle.host.isConnected) return;
+      requestAnimationFrame(() => !disposed && place('deep'));
+      clearTimeout(wakeDockTimer);
+      wakeDockTimer = setTimeout(() => !disposed && !toggle.host.isConnected && place('deep'), 150);
+    };
     document.addEventListener(
       'pointerdown',
       (e) => {
         if (quickOpen() && !e.composedPath().some((n) => n === ui.quick || n === toggle.host)) closeQuick();
+        wakeDock();
       },
       true
     );
@@ -2180,17 +2365,24 @@
         if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) {
           pointerUntil = performance.now() + 2500;
           if (!ui.float.hidden && ui.float.classList.contains('idle')) place('layout');
+          wakeDock();
         }
         if (e.pointerType !== 'touch' && !matchMedia('(pointer: coarse)').matches) reveal(e);
       },
       { capture: true, passive: true }
     );
-    document.addEventListener('fullscreenchange', () => {
+    const onFullscreen = () => {
       mount();
       render();
       place();
-    });
-    P.subscribe(onPrefs);
+    };
+    document.addEventListener('fullscreenchange', onFullscreen);
+    document.addEventListener('webkitfullscreenchange', onFullscreen);
+    cleanups.push(
+      () => document.removeEventListener('fullscreenchange', onFullscreen),
+      () => document.removeEventListener('webkitfullscreenchange', onFullscreen)
+    );
+    unsubPrefs = P.subscribe(onPrefs);
     syncPrefs();
   }
   function startTimer() {
@@ -2238,6 +2430,7 @@
   let lastWatch = 0,
     waits = 0;
   function watch() {
+    if (disposed) return;
     const now = findVideo();
     if ((!now && !video) || !playerPage(now)) {
       if (path !== currentPath()) resetRoute();
@@ -2259,30 +2452,32 @@
     autoStart();
   }
   Promise.all([P.ready, carryReady]).then(() => {
+    if (disposed) return;
     refreshTargets();
     watch();
-    setInterval(watch, 1000);
+    watchInterval = setInterval(watch, 1000);
     let pending = false,
-      lastMutation = 0,
-      trailing;
+      lastMutation = 0;
     const ours = (n) => n === ui?.host || n === toggle?.host;
     // Players rebuild their control bars and move videos into dialogs. Follow within a frame.
-    new MutationObserver((records) => {
-      if (pending || !ui) return;
+    observer = new MutationObserver((records) => {
+      if (disposed || pending || !ui) return;
       if (records.every((r) => [...r.addedNodes, ...r.removedNodes].every(ours))) return;
       pending = true;
       requestAnimationFrame(() => {
         pending = false;
+        if (disposed) return;
         // A docked button stays put: only what floats over the video is repositioned.
         if (toggle.host.isConnected && toggle.host.dataset.native) return place('layout');
         // Once the bar is known, only look for it again. Finding the video is left to the interval.
-        if (barSeen) return place('quick');
+        if (barSeen) return place(service === 'disney' ? 'deep' : 'quick');
         // Reposition immediately and throttle finding a video that the player inserted or moved.
         const wait = 250 - (performance.now() - lastMutation);
         if (wait > 0) {
           place('quick');
           trailing ??= setTimeout(() => {
             trailing = undefined;
+            if (disposed) return;
             lastMutation = performance.now();
             watch();
           }, wait);
@@ -2291,7 +2486,8 @@
         lastMutation = performance.now();
         watch();
       });
-    }).observe(document.documentElement, { childList: true, subtree: true });
+    });
+    observer.observe(document.documentElement, { childList: true, subtree: true });
   });
 
   globalThis.intertitlesPlayer = {
@@ -2303,6 +2499,7 @@
     }
   };
   chrome.runtime.onMessage.addListener((m, _sender, respond) => {
+    if (disposed) return;
     if (m.type === 'ping-player') {
       respond({ score: globalThis.intertitlesPlayer.score() });
       return;
