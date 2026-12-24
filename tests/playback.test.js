@@ -97,6 +97,39 @@ test('Taigi track names are replaced whole in any browser language, and untagged
   assert.deepEqual(['en-US', 'zh-TW', 'nb', 'nan-Latn'].map(world.P.normalize), ['en', 'zh-Hant', 'no', 'nan']);
 });
 
+test('forced tracks are found by their own names and file names, never by the rest of a URL', async () => {
+  const formats = (await readFile(new URL('../extension/formats.js', import.meta.url), 'utf8')) + ';globalThis.F = IntertitleFormats;';
+  const world = { navigator: { language: 'en' }, Intl, TextDecoder, URL };
+  runInNewContext(formats, world);
+  const F = world.F;
+  assert.equal(F.forcedName('Forced', 'English'), true);
+  assert.equal(F.forcedName('', 'English - FN'), true);
+  assert.equal(F.forcedName('CC', 'English'), false);
+  assert.equal(F.forcedName(undefined, 'Reinforcement'), false);
+  const media = (name, uri, extra = '') =>
+    '#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="subs",LANGUAGE="en",NAME="' + name + '"' + extra + ',URI="' + uri + '"';
+  const read = (lines, url) => Array.from(F.hlsTracks(['#EXTM3U', ...lines].join('\n'), url), (t) => [t.id, t.label, t.kind]);
+  // Disney+ gives a forced track the same attributes as the full one. Both stay in the list.
+  const pair = read(
+    [media('English', 'r/composite_en_NORMAL_x.m3u8'), media('English', 'r/composite_en_FORCED_x.m3u8')],
+    'https://cdn.example/title/ctr-all.m3u8'
+  );
+  assert.deepEqual(pair.map(([, label, kind]) => [label, kind]), [['English', ''], ['English', 'Forced']]);
+  assert.equal(new Set(pair.map(([id]) => id)).size, 2);
+  assert.deepEqual(
+    read([media('English', 'en.m3u8', ',FORCED=YES'), media('English', 'en-full.m3u8', ',FORCED=NO')], 'https://cdn.example/m.m3u8').map(
+      ([, , kind]) => kind
+    ),
+    ['Forced', '']
+  );
+  // A video id, a folder or a signed token that happens to hold "fn" or "forced" marks nothing.
+  const signed = read(
+    [media('English', 'https://cdn.example/v/ab-fn_Cd/forced-x9/en.m3u8?sig=a_fn-b&k=_forced_')],
+    'https://cdn.example/ab-fn_cd/master.m3u8?token=x_fn-y'
+  );
+  assert.deepEqual(signed.map(([, , kind]) => kind), ['']);
+});
+
 function vtt(lang, start = 0, localMap = '') {
   const cue = (s) => '00:00:' + String(s).padStart(2, '0') + '.000';
   return (
@@ -1800,6 +1833,15 @@ test('the toggle sits before the YouTube CC button, shows its state and returns 
     await page.waitForFunction(
       () => document.querySelector('.ytp-settings-button')?.previousElementSibling?.id === 'intertitles-toggle'
     );
+
+    // YouTube fades its idle bar and keeps it in the page. The button stays in it and fades with it.
+    await page.evaluate(() => {
+      document.getElementById('movie_player').classList.add('ytp-autohide');
+      document.querySelector('.ytp-chrome-controls').style.opacity = '0';
+    });
+    await page.waitForTimeout(1500);
+    assert.equal(await page.locator('.ytp-right-controls > #intertitles-toggle').count(), 1);
+    assert.equal(await toggle.getAttribute('data-native'), 'true');
   } finally {
     await page.close();
   }
@@ -1851,6 +1893,100 @@ test('the toggle sits before the Netflix audio and subtitles button, and floats 
     await page.waitForFunction(() => document.querySelector('#intertitles-toggle').hasAttribute('data-brief'));
     assert.equal(await name(), 'none');
     assert.equal(await page.getByRole('button', { name: 'JIBO options' }).isVisible(), true);
+  } finally {
+    await page.close();
+  }
+});
+
+test('the toggle still finds a place in the bar when a site renames its own controls', async () => {
+  const netflix = fixture('netflix');
+  netflix.script =
+    "const shell=document.createElement('div');const held=document.querySelector('video');held.before(shell);shell.append(held);" +
+    netflix.script +
+    `
+    const row = document.createElement('div');
+    row.style.cssText = 'display:flex;align-items:center;width:720px;height:64px';
+    row.innerHTML = '<div style="flex:1"></div><button aria-label="Subtitles and audio" style="width:64px;height:64px">Audio</button><button aria-label="Enter full screen" style="width:64px;height:64px">FS</button>';
+    shell.append(row);
+  `;
+  const page = await load('netflix', netflix, { settings: false });
+  try {
+    await page.waitForFunction(
+      () => document.querySelector('[aria-label="Subtitles and audio"]').previousElementSibling?.id === 'intertitles-toggle'
+    );
+    assert.equal(await page.locator('#intertitles-toggle').getAttribute('data-native'), 'true');
+  } finally {
+    await page.close();
+  }
+});
+
+test('an automatic start that finds line 1 empty tries another full track, never a forced one, and returns to its first pick', async () => {
+  const disney = fixture('disney');
+  const media = (lang, name, uri) =>
+    '#EXT-X-MEDIA:TYPE=SUBTITLES,GROUP-ID="subs",LANGUAGE="' + lang + '",NAME="' + name + '",URI="' + uri + '"';
+  // The forced track shares every attribute with the full one, as on Disney+.
+  disney.files['/master.m3u8'] = [
+    '#EXTM3U',
+    media('fr', 'Français', 'r/composite_fr_NORMAL_a.m3u8'),
+    media('fr', 'Français', 'r/composite_fr_FORCED_a.m3u8'),
+    media('fr', 'Français SDH', 'r/composite_fr_SDH_a.m3u8'),
+    media('en', 'English', 'en.m3u8')
+  ].join('\n');
+  const map = (i) => 'WEBVTT\nX-TIMESTAMP-MAP=LOCAL:00:00:00.000,MPEGTS:' + ((i - 1) * 900000 + 90000) + '\n\n';
+  const stamp = (s) => '00:00:0' + s.toFixed(3);
+  const playlist = (name) => '#EXTM3U\n#EXTINF:10,\n' + name + '-1.vtt\n#EXTINF:10,\n' + name + '-2.vtt\n#EXT-X-ENDLIST';
+  // Line 2 speaks six times before either full French track says anything.
+  disney.files['/en-1.vtt'] =
+    map(1) + ['a', 'b', 'c', 'd', 'e', 'f'].map((n, i) => stamp(i * 1.5) + ' --> ' + stamp(i * 1.5 + 1.2) + '\nen ' + n).join('\n\n');
+  for (const [name, first, late] of [
+    ['NORMAL', '', 'fr late'],
+    ['SDH', '', 'fr sdh late'],
+    ['FORCED', 'fr forced', '']
+  ]) {
+    const base = '/r/composite_fr_' + name + '_a';
+    disney.files[base + '.m3u8'] = playlist('composite_fr_' + name + '_a');
+    disney.files[base + '-1.vtt'] = map(1) + (first ? '00:00:00.000 --> 00:00:09.500\n' + first : '');
+    disney.files[base + '-2.vtt'] = map(2) + (late ? '00:00:00.000 --> 00:00:08.000\n' + late : '');
+  }
+  const page = await load('disney', disney, {
+    prefs: { 'enabled.disney': true, 'lang.first': 'fr', 'lang.second': 'en' },
+    settings: false
+  });
+  try {
+    const picked = () =>
+      page.evaluate(() =>
+        [...document.querySelector('#intertitles-controls').shadowRoot.querySelectorAll('select')]
+          .map((select) => select.selectedOptions[0]?.textContent || '')
+          .join('|')
+      );
+    const pickIs = (pattern, wanted) =>
+      page.waitForFunction(
+        ([source, wanted]) =>
+          [...document.querySelector('#intertitles-controls').shadowRoot.querySelectorAll('select')].some((select) =>
+            new RegExp(source, 'i').test(select.selectedOptions[0]?.textContent || '')
+          ) === wanted,
+        [pattern, wanted]
+      );
+    const say = async (n, i) => {
+      await seek(page, i * 1.5 + 0.5);
+      await lines(page, ['', 'en ' + n]);
+    };
+    await say('a', 0);
+    assert.doesNotMatch(await picked(), /SDH|forced/i);
+    await say('b', 1);
+    await say('c', 2);
+    // Three lines under an empty line 1: the other full track gets a turn.
+    await pickIs('SDH', true);
+    await say('d', 3);
+    await say('e', 4);
+    await say('f', 5);
+    // It is empty too. The forced track is no better pick, so the first one comes back and stays.
+    await pickIs('SDH', false);
+    assert.doesNotMatch(await picked(), /forced/i);
+    await seek(page, 12);
+    await lines(page, ['fr late', 'en line 2']);
+    await page.waitForTimeout(600);
+    assert.doesNotMatch(await picked(), /SDH|forced/i);
   } finally {
     await page.close();
   }

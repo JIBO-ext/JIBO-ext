@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "所有語言"
+  },
+  "allSettings": {
+    "message": "全部設定"
+  },
+  "alsoMeans": {
+    "message": "其他意思"
+  },
+  "appearanceBackdrop": {
+    "message": "背景不透明度"
+  },
+  "appearanceEdge": {
+    "message": "文字邊á"
+  },
+  "appearanceFirstColor": {
+    "message": "第一行色水"
+  },
+  "appearanceFirstSize": {
+    "message": "第一行字號"
+  },
+  "appearanceFont": {
+    "message": "字型"
+  },
+  "appearanceGap": {
+    "message": "行距"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "第一行"
+  },
+  "appearanceGroupPlacement": {
+    "message": "位置kap對比度"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "第二行"
+  },
+  "appearanceGroupTypography": {
+    "message": "排版"
+  },
+  "appearanceOffset": {
+    "message": "離下底ê距離"
+  },
+  "appearanceResetDone": {
+    "message": "外觀已經重設做預設值。"
+  },
+  "appearanceSecondColor": {
+    "message": "第二行色水"
+  },
+  "appearanceSecondSize": {
+    "message": "第二行字號"
+  },
+  "appearanceWeight": {
+    "message": "字體粗細"
+  },
+  "applyFont": {
+    "message": "套用"
+  },
+  "applyToThisVideo": {
+    "message": "套用到這支影片"
+  },
+  "autoPauseOff": {
+    "message": "自動暫停已經關"
+  },
+  "autoPauseOn": {
+    "message": "自動暫停已經開"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "瀏覽已經安裝ê字型"
+  },
+  "cardDownloadPrompt": {
+    "message": "單字卡是由裝置端AI生成，頭一擺使用需要完成一擺性設定。"
+  },
+  "cardNoteMissing": {
+    "message": "單字卡需要這台裝置支援裝置端AI。"
+  },
+  "cardNoteUnavailable": {
+    "message": "這台裝置無法度執行裝置端AI，請檢查系統需求kap AI設定。"
+  },
+  "cardNoteUnsupported": {
+    "message": "這種語言暫時無支援單字卡。"
+  },
+  "cardUntranslatable": {
+    "message": "這台裝置無法度kā單字卡翻譯做$1。請tī「一般」內底選擇其他語言。"
+  },
+  "checkingLanguagePacks": {
+    "message": "當leh檢查這台裝置頂面ê語言包…"
+  },
+  "chooseLanguage": {
+    "message": "選擇語言"
+  },
+  "chooseLanguages": {
+    "message": "選擇語言"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "請tī設定內底選擇你ê語言。"
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "為這支影片選擇字幕"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "若影片無第二行語言ê字幕，會使用裝置端翻譯。"
+  },
+  "closeSettings": {
+    "message": "關掉設定"
+  },
+  "closeTranscript": {
+    "message": "關掉逐字稿"
+  },
+  "closeWordCard": {
+    "message": "關掉單字卡"
+  },
+  "colExamples": {
+    "message": "例句"
+  },
+  "colForm": {
+    "message": "原形"
+  },
+  "colLanguage": {
+    "message": "語言"
+  },
+  "colLink": {
+    "message": "連結"
+  },
+  "colMeaning": {
+    "message": "意思"
+  },
+  "colMyNote": {
+    "message": "我ê筆記"
+  },
+  "colOtherMeanings": {
+    "message": "其他意思"
+  },
+  "colPartOfSpeech": {
+    "message": "詞性"
+  },
+  "colReading": {
+    "message": "發音"
+  },
+  "colSaved": {
+    "message": "收藏日期"
+  },
+  "colSentence": {
+    "message": "句子"
+  },
+  "colSentenceTranslation": {
+    "message": "句子翻譯"
+  },
+  "colSource": {
+    "message": "來源"
+  },
+  "colUsage": {
+    "message": "用法"
+  },
+  "colWord": {
+    "message": "單字"
+  },
+  "confirmDeleteAll": {
+    "message": "Beh刪除全部$1個已經收藏ê單字無？這ê動作無法度復原。"
+  },
+  "customSelectionNote": {
+    "message": "這支影片當leh使用自訂選擇，bē套用chiah-ê預設語言。"
+  },
+  "defaultLanguages": {
+    "message": "預設語言"
+  },
+  "defaultLanguagesSaved": {
+    "message": "預設語言已經儲存。"
+  },
+  "deleteAll": {
+    "message": "全部刪除"
+  },
+  "deleteWord": {
+    "message": "刪除"
+  },
+  "deleteWordAria": {
+    "message": "刪除$1"
+  },
+  "deletedWords": {
+    "message": "已經刪除$1個單字。"
+  },
+  "dismiss": {
+    "message": "關掉"
+  },
+  "done": {
+    "message": "完成"
+  },
+  "download": {
+    "message": "下載"
+  },
+  "downloadingAiModel": {
+    "message": "當leh下載裝置端AI模型 · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "當leh下載語言包 · $1%"
+  },
+  "edgeOutline": {
+    "message": "外框"
+  },
+  "edgeShadow": {
+    "message": "陰影"
+  },
+  "errAppearanceStorage": {
+    "message": "無法度儲存ia̍h-sī載入字幕外觀設定。"
+  },
+  "errDeleteAll": {
+    "message": "無法度刪除chiah-ê單字。"
+  },
+  "errDeleteWord": {
+    "message": "無法度刪除這ê單字。"
+  },
+  "errDownloadAiModel": {
+    "message": "無法度下載裝置端AI模型，請檢查網路連線kap空間。"
+  },
+  "errLoadGoogleFont": {
+    "message": "無法度載入Google Font「$1」。請檢查拼字。"
+  },
+  "errLoadSubtitles": {
+    "message": "無法度載入這份字幕。請重新掃描koh試一擺。"
+  },
+  "errLocalFontsUnavailable": {
+    "message": "瀏覽器無法度tī chia列出已經安裝ê字型。請tī頂面直接輸入字型名稱。"
+  },
+  "errSaveDefaultLanguages": {
+    "message": "無法度儲存你ê預設語言。"
+  },
+  "errSaveNote": {
+    "message": "無法度儲存這篇筆記。"
+  },
+  "errSaveSetting": {
+    "message": "無法度儲存這項設定。"
+  },
+  "errSaveShortcut": {
+    "message": "無法度儲存你ê快捷鍵設定。"
+  },
+  "errSaveWord": {
+    "message": "無法度儲存這ê單字。"
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "字幕檔案siuⁿ大。"
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "這ê字幕伺服器需要透過播放器chiah ē-tàng取用。"
+  },
+  "errSubtitleServerStatus": {
+    "message": "字幕伺服器回傳$1。"
+  },
+  "errWriteCard": {
+    "message": "無法度生成這張單字卡。"
+  },
+  "examples": {
+    "message": "例句"
+  },
+  "exportAnki": {
+    "message": "匯出到Anki（TSV）"
+  },
+  "exportCsv": {
+    "message": "匯出CSV"
+  },
+  "exportedMany": {
+    "message": "已經匯出$1個單字。"
+  },
+  "exportedOne": {
+    "message": "已經匯出1個單字。"
+  },
+  "extActionTitle": {
+    "message": "JIBO：開啟並選擇你ê語言"
+  },
+  "extDescription": {
+    "message": "Just Immerse, Bilingual Onscreen（台語jī-bō͘）：tī Netflix、YouTube、Prime、Disney+ kap Max使用雙語字幕、AI單字卡kap Anki匯出。"
+  },
+  "extName": {
+    "message": "JIBO · 雙語字幕"
+  },
+  "fontDefault": {
+    "message": "預設"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "本機字型…"
+  },
+  "fontMono": {
+    "message": "等寬字"
+  },
+  "fontSerif": {
+    "message": "明體"
+  },
+  "fontSystem": {
+    "message": "系統"
+  },
+  "googleFontLabel": {
+    "message": "Google Font名稱"
+  },
+  "googleFontPlaceholder": {
+    "message": "比論：Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO tī $1已經關"
+  },
+  "jiboIsOn": {
+    "message": "JIBO已經開"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO已經開。$1"
+  },
+  "jiboOff": {
+    "message": "JIBO已經關"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO已經關 · 揤$1重新開啟"
+  },
+  "jiboOn": {
+    "message": "JIBO已經開"
+  },
+  "jiboOnSite": {
+    "message": "Tī $1開啟JIBO"
+  },
+  "jiboOptions": {
+    "message": "JIBO選項"
+  },
+  "jiboSettings": {
+    "message": "JIBO設定"
+  },
+  "keyOff": {
+    "message": "關"
+  },
+  "keyboardShortcuts": {
+    "message": "鍵盤快捷鍵"
+  },
+  "keyboardShortcutsHint": {
+    "message": "關掉所有快捷鍵，m̄-koh保留你設定ê按鍵。"
+  },
+  "keysWhileTitlePlays": {
+    "message": "影片播放時ê按鍵"
+  },
+  "langTaigi": {
+    "message": "台語"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · 已經翻譯"
+  },
+  "learningLanguage": {
+    "message": "學習語言"
+  },
+  "learningLanguageLine1": {
+    "message": "學習語言 · 第一行"
+  },
+  "line1": {
+    "message": "第一行"
+  },
+  "line2": {
+    "message": "第二行"
+  },
+  "lineVisibility": {
+    "message": "字幕顯示"
+  },
+  "loadedFont": {
+    "message": "已經載入$1。"
+  },
+  "loadingFont": {
+    "message": "當leh載入字型$1…"
+  },
+  "loadingSubtitles": {
+    "message": "當leh載入字幕…"
+  },
+  "localFontLabel": {
+    "message": "已經安裝ê字型名稱"
+  },
+  "localFontPlaceholder": {
+    "message": "比論：PingFang TC, GenYoMin2 TW, Arial"
+  },
+  "localFontsLoaded": {
+    "message": "揣tio̍h $1種已經安裝ê字型。"
+  },
+  "lookingUp": {
+    "message": "當leh查詢…"
+  },
+  "modeCustomTab": {
+    "message": "自訂，沿用這ê分頁進前ê設定"
+  },
+  "modeCustomThisVideo": {
+    "message": "這支影片專用自訂"
+  },
+  "modeFollowingDefaults": {
+    "message": "套用預設值"
+  },
+  "moreSettings": {
+    "message": "Koh-khah chōe設定"
+  },
+  "myWords": {
+    "message": "我ê單字"
+  },
+  "nativeLanguage": {
+    "message": "母語"
+  },
+  "nativeLanguageLine2": {
+    "message": "母語 · 第二行"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix無接受跳轉。請使用播放器本身ê控制鍵。"
+  },
+  "noReadableSubtitles": {
+    "message": "這支影片無thang讀取ê字幕。"
+  },
+  "noSubtitlesFoundYet": {
+    "message": "這支影片猶未揣tio̍h任何字幕。"
+  },
+  "noSubtitlesPlaying": {
+    "message": "無當leh播放ê字幕"
+  },
+  "noSubtitlesShowing": {
+    "message": "目前無顯示字幕。"
+  },
+  "noSubtitlesShowingYet": {
+    "message": "猶未顯示字幕。"
+  },
+  "noTracksFound": {
+    "message": "揣無字幕軌"
+  },
+  "none": {
+    "message": "無"
+  },
+  "notNow": {
+    "message": "暫時mài"
+  },
+  "openScene": {
+    "message": "開場景"
+  },
+  "openSettings": {
+    "message": "開設定"
+  },
+  "openSupportedSite": {
+    "message": "請開支援ê網站"
+  },
+  "openThisVideoToContinue": {
+    "message": "請開「這支影片」繼續操作。"
+  },
+  "otherMeaningsAndExamples": {
+    "message": "其他意思kap例句"
+  },
+  "otherSites": {
+    "message": "其他網站"
+  },
+  "otherSitesNote": {
+    "message": "JIBO會tī你開啟ê逐ê網站運作。"
+  },
+  "packDownload": {
+    "message": "下載"
+  },
+  "packDownloading": {
+    "message": "下載中"
+  },
+  "packReady": {
+    "message": "準備好"
+  },
+  "packUnavailable": {
+    "message": "無法度使用"
+  },
+  "pauseAfterEachLine": {
+    "message": "逐句了後暫停"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "揤播放器ê播放鍵繼續。"
+  },
+  "pickLearningHint": {
+    "message": "選擇你當leh學習ê語言。"
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · 裝置端翻譯"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · 裝置端翻譯已經停止"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2字幕"
+  },
+  "popupNoPlayer": {
+    "message": "請tī Netflix、Prime Video、HBO Max、Disney+ ia̍h-sī YouTube播放影片。若安裝時分頁已經開--leh，請先重新載入。"
+  },
+  "popupReloadTab": {
+    "message": "請重新載入串流分頁，chiah koh試一擺。"
+  },
+  "popupYourLanguages": {
+    "message": "你ê語言"
+  },
+  "preparingAi": {
+    "message": "當leh準備裝置端AI…"
+  },
+  "preparingTranslation": {
+    "message": "當leh準備裝置端翻譯…"
+  },
+  "pressAKey": {
+    "message": "揤一ê按鍵"
+  },
+  "pressKeyForAction": {
+    "message": "請為「$1」揤一ê按鍵。"
+  },
+  "quickChromeTranslation": {
+    "message": "裝置端翻譯 · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Tùi「我ê單字」移除"
+  },
+  "rescan": {
+    "message": "重新掃描"
+  },
+  "resetDefaults": {
+    "message": "重設做預設值"
+  },
+  "resetShortcuts": {
+    "message": "重設快捷鍵"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Kā語言儲存做預設值"
+  },
+  "saveToMyWords": {
+    "message": "收藏到「我ê單字」"
+  },
+  "savedClickToRemove": {
+    "message": "已經收藏。點擊thang移除。"
+  },
+  "savedOnDate": {
+    "message": "收藏tī $1"
+  },
+  "setUpJibo": {
+    "message": "設定JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "逐句了後自動暫停"
+  },
+  "shortcutFirst": {
+    "message": "顯示、模糊ia̍h-sī隱藏第一行"
+  },
+  "shortcutInvalidKey": {
+    "message": "請使用無配合修飾鍵ê字母、數字ia̍h-sī標點鍵。"
+  },
+  "shortcutMovedFrom": {
+    "message": "$1已經tùi「$2」移--過-來，原本ê功能已經關掉。"
+  },
+  "shortcutNext": {
+    "message": "後一句"
+  },
+  "shortcutPrevious": {
+    "message": "前一句"
+  },
+  "shortcutRepeat": {
+    "message": "重播這句"
+  },
+  "shortcutSecond": {
+    "message": "顯示、模糊ia̍h-sī隱藏第二行"
+  },
+  "shortcutToggle": {
+    "message": "開啟ia̍h-sī關掉JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "顯示ia̍h-sī隱藏逐字稿"
+  },
+  "shortcutsHint": {
+    "message": "選擇一ê按鍵，chiah koh揤新ê按鍵。揤Backspace ē-sái關掉快捷鍵。快捷鍵會取代播放器原本ê按鍵功能。"
+  },
+  "shortcutsResetDone": {
+    "message": "快捷鍵已經重設。"
+  },
+  "startVideoThenRescan": {
+    "message": "請先播放影片，chiah koh重新掃描字幕。"
+  },
+  "stateOffSite": {
+    "message": "已經關 · $1"
+  },
+  "stateOnSite": {
+    "message": "已經開 · $1"
+  },
+  "subtitlePreview": {
+    "message": "字幕預覽"
+  },
+  "subtitleSettings": {
+    "message": "字幕設定"
+  },
+  "swapLines": {
+    "message": "互換第一kap第二行"
+  },
+  "tabAppearance": {
+    "message": "外觀"
+  },
+  "tabGeneral": {
+    "message": "一般"
+  },
+  "tabShortcuts": {
+    "message": "快捷鍵"
+  },
+  "tabThisVideo": {
+    "message": "這支影片"
+  },
+  "titleHasNoSubtitles": {
+    "message": "這支影片無$1字幕。"
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "這支影片無$1字幕，m̄-koh ē-sái tī這台裝置翻譯。"
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "這支影片無$1字幕，而且這台裝置無法度翻譯做hit種語言。"
+  },
+  "toastChooseLanguages": {
+    "message": "請選擇JIBO beh顯示ê語言。"
+  },
+  "toastLineBlurred": {
+    "message": "第$1行：模糊"
+  },
+  "toastLineHidden": {
+    "message": "第$1行：隱藏"
+  },
+  "toastLineShown": {
+    "message": "第$1行：顯示"
+  },
+  "transcript": {
+    "message": "逐字稿"
+  },
+  "transcriptEmpty": {
+    "message": "開啟JIBO chiah ē-tàng看tio̍h這支影片ê字幕。"
+  },
+  "translateAction": {
+    "message": "翻譯"
+  },
+  "translateFrom": {
+    "message": "翻譯來源"
+  },
+  "translateInto": {
+    "message": "翻譯做"
+  },
+  "translateTo": {
+    "message": "翻譯做$1"
+  },
+  "translateToUnavailable": {
+    "message": "翻譯做$1 · 無法度使用"
+  },
+  "translateWithChrome": {
+    "message": "Tī裝置頂面翻譯…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "當leh翻譯字幕軌…"
+  },
+  "translatorDownloadHint": {
+    "message": "頭一擺使用一對語言時，可能需要下載語言包。"
+  },
+  "translatorNoTarget": {
+    "message": "這台裝置無thang hō͘這ê來源使用ê目標語言。"
+  },
+  "translatorUnavailable": {
+    "message": "這搭無法度使用內建裝置端翻譯。"
+  },
+  "tryAgain": {
+    "message": "Koh試一擺"
+  },
+  "turnJiboOff": {
+    "message": "關掉JIBO"
+  },
+  "turnJiboOn": {
+    "message": "開啟JIBO"
+  },
+  "turnOn": {
+    "message": "開啟"
+  },
+  "turnOnFor": {
+    "message": "開啟網站"
+  },
+  "turnOnForSite": {
+    "message": "Tī $1開啟"
+  },
+  "turnOnJibo": {
+    "message": "開啟JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "無指定語言"
+  },
+  "useDefaults": {
+    "message": "使用預設值"
+  },
+  "useProviderTracks": {
+    "message": "使用平台字幕軌"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "模糊"
+  },
+  "visHide": {
+    "message": "隱藏"
+  },
+  "visShow": {
+    "message": "顯示"
+  },
+  "waitingForTracks": {
+    "message": "當leh等字幕軌…"
+  },
+  "weightBold": {
+    "message": "粗體"
+  },
+  "weightRegular": {
+    "message": "標準"
+  },
+  "weightSemibold": {
+    "message": "中粗"
+  },
+  "welcomeBody": {
+    "message": "選擇你當leh學習ê語言kap你家己ê母語。JIBO會tī $1 kap其他支援ê網站同時顯示兩行字幕。"
+  },
+  "welcomeHeading": {
+    "message": "同時看兩行字幕"
+  },
+  "wordCard": {
+    "message": "單字卡"
+  },
+  "wordCardAiNotice": {
+    "message": "由裝置端AI生成，內容可能有錯誤。"
+  },
+  "wordCardTextSize": {
+    "message": "文字大細"
+  },
+  "wordCards": {
+    "message": "單字卡"
+  },
+  "wordCardsHint": {
+    "message": "暫停了後，kā游標停tī第一行ê單字頂面。"
+  },
+  "wordCountMany": {
+    "message": "$1個單字"
+  },
+  "wordCountOne": {
+    "message": "1個單字"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "頭一擺開單字卡時，會下載需要ê資源。"
+  },
+  "wordsEmpty": {
+    "message": "猶未有收藏ê單字。暫停影片，kā游標停tī第一行ê單字頂面，chiah tī卡頂面點☆。"
+  },
+  "wordsLanguageAria": {
+    "message": "語言"
+  },
+  "wordsNotAvailableFor": {
+    "message": "無支援$1。$2"
+  },
+  "wordsPageTitle": {
+    "message": "我ê單字 · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "揣已經收藏ê單字"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "揣單字、意思kap例句"
+  },
+  "wordsSupportedHint": {
+    "message": "第一行是$1 ê時陣ē-tàng使用。"
+  },
+  "wordsUntranslatable": {
+    "message": "這台裝置無法度kā單字卡翻譯做$1。"
+  },
+  "writingExamples": {
+    "message": "當leh寫例句…"
+  },
+  "yourNote": {
+    "message": "你ê筆記"
+  }
+}

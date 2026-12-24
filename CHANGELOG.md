@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.1
+
+- **Disney+.** Subtitles are found again on the current player, the button docks in its control bar, and the site's own captions give way while JIBO shows its lines. Forced-narrative tracks are listed as **Forced** and are no longer picked ahead of a full track.
+- **Subtitles clear the control bar.** While a player's seek bar is showing, both lines move up above it.
+- **An empty line 1 gets another try.** When an automatic start finds no text in the learning-language track, JIBO tries another full track in the same language, and returns to its first pick when that one is empty too.
+- **Refined player button.** A quieter pill, sized and aligned to each site's own icons. It keeps a place in the control bar when a site renames its controls.
+- **Version number** in the popup, the settings header and **My words**.
+- **Safari.** Fullscreen keeps the subtitles and controls on the video, and a reloaded extension replaces its earlier copy on an open tab without losing keyboard shortcuts.
+- YouTube: subtitles no longer start during an ad.
+- Download links, the Xcode project and the Safari apps follow the extension’s version (`scripts/sync-version.mjs`).
+
 ## 1.0.0
 
 - First JIBO release. The name echoes Tâi-gí Pe̍h-ōe-jī *jī-bō͘* (“subtitles”), and stands for **Just Immerse, Bilingual Onscreen**.

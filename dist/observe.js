@@ -7,8 +7,19 @@
   if (youtube && window !== top) return;
   const watchVideoId = () =>
     youtube && location.pathname === '/watch' ? new URLSearchParams(location.search).get('v') || '' : '';
-  const currentPath = () =>
+  const readPath = () =>
     youtube && location.pathname === '/watch' ? '/watch?v=' + watchVideoId() : location.pathname;
+  // pathSince: when the address last changed, as noticed at the next request, packet or scan.
+  let pathSeen = readPath(),
+    pathSince = 0;
+  const currentPath = () => {
+    const now = readPath();
+    if (now !== pathSeen) {
+      pathSeen = now;
+      pathSince = globalThis.performance?.now() ?? 0;
+    }
+    return now;
+  };
   let last,
     route = currentPath(),
     order = 0,
@@ -16,7 +27,10 @@
   const netflixManifests = new Map();
   const youtubeManifests = new Map();
   const youtubeCaptions = new Map();
-  let lastDisneyMaster = '';
+  const disney = /disneyplus\./.test(location.hostname);
+  const disneyPlay = (path) => /^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:play|video)\//i.test(path);
+  // { url, path }: the master playlist named by the playback JSON, and the page it was read for.
+  let disneyMaster;
 
   function publish(packet, path = currentPath(), sequence = ++order) {
     if (path !== currentPath() || (path === route && sequence < accepted)) return;
@@ -120,7 +134,7 @@
           publish({ key: id, tracks }, path, seq);
       }
     }
-    if (/disneyplus\./.test(location.hostname)) {
+    if (disney) {
       const m3u8s = [];
       const collectM3u8 = (obj, depth = 7) => {
         if (!obj || depth < 0) return;
@@ -144,8 +158,10 @@
         m3u8s.find((u) => !/composite_/i.test(u)) ||
         m3u8s[0];
       if (master) {
-        lastDisneyMaster = master;
-        publish({ key: master, master }, /^\/(?:[a-z]{2}(?:-[a-z]{2})?\/)?(?:play|video)\//i.test(currentPath()) ? currentPath() : path, seq);
+        const here = currentPath(),
+          owner = disneyPlay(here) ? here : path;
+        disneyMaster = { url: master, path: owner };
+        publish({ key: master, master }, owner, seq);
       }
     }
     if (youtube && data.videoDetails?.videoId) {
@@ -242,7 +258,7 @@
     return open.apply(this, args);
   };
 
-  if (netflix || /disneyplus\./.test(location.hostname)) {
+  if (netflix || disney) {
     const inspect = (data) => {
       try {
         if (
@@ -494,19 +510,30 @@
     try {
       if (netflix && playerTracks()) return;
       if (youtube && youtubeTracks()) return;
-      if (/disneyplus\./.test(location.hostname)) {
+      if (disney) {
+        const here = currentPath();
+        // A master belongs to the title it was read for, and never to the next one. One read on a
+        // details page, just before its player opened, belongs to that player.
+        if (disneyMaster && disneyMaster.path !== here) {
+          if (disneyPlay(here) && !disneyPlay(disneyMaster.path)) disneyMaster.path = here;
+          else disneyMaster = undefined;
+        }
         const videoSrc = [...document.querySelectorAll('video')]
           .map((v) => v.currentSrc || v.src)
           .find((u) => typeof u === 'string' && /\.m3u8(\?|$)/i.test(u));
-        const perfSrc = !videoSrc
-          ? performance
-              .getEntriesByType('resource')
-              .map((e) => e.name)
-              .reverse()
-              .find((u) => typeof u === 'string' && /\.m3u8(\?|$)/i.test(u) && !/composite_|thumb|trick|iframe|bif/i.test(u))
-          : '';
-        const src = videoSrc || lastDisneyMaster || perfSrc;
-        if (src && last?.key !== src) {
+        // Requests made before this address belong to an earlier title.
+        const perfSrc =
+          !videoSrc && !disneyMaster
+            ? performance
+                .getEntriesByType('resource')
+                .filter((e) => e.startTime >= pathSince)
+                .map((e) => e.name)
+                .reverse()
+                .find((u) => typeof u === 'string' && /\.m3u8(\?|$)/i.test(u) && !/composite_|thumb|trick|iframe|bif/i.test(u))
+            : '';
+        const src = videoSrc || disneyMaster?.url || perfSrc;
+        // The same master is published again when it was accepted under an earlier address.
+        if (src && (last?.key !== src || route !== here)) {
           publish({ key: src, master: src });
           return;
         }

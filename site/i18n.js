@@ -22,6 +22,8 @@
     ['ja', '日本語'],
     ['ko', '한국어'],
     ['zh-TW', '中文'],
+    ['nan-Latn', 'Tâi-gí Pe̍h-ōe-jī'],
+    ['nan-Hant', '台語漢羅'],
     ['vi', 'Tiếng Việt'],
     ['th', 'ไทย'],
     ['id', 'Bahasa Indonesia'],
@@ -78,6 +80,9 @@
     if (lang === 'zh') {
       if (script === 'Hans' || region === 'CN' || region === 'SG') return '';
       return 'zh-TW';
+    }
+    if (lang === 'nan') {
+      return script === 'Latn' ? 'nan-Latn' : 'nan-Hant';
     }
     if (lang === 'pt') return region === 'PT' ? 'pt-PT' : 'pt-BR';
     if (lang === 'es' && region && region !== 'ES') return 'es-419';

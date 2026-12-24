@@ -4,23 +4,21 @@
     watchInterval,
     observer,
     trailing,
-    unsubPrefs,
-    cleanups = [];
+    unsubPrefs;
+  // Every listener on the page (window, document, the video) is registered with this signal,
+  // so a replaced copy of this script stops answering keys, pointers and catalogs.
+  const life = new AbortController(),
+    alive = life.signal;
   function teardown() {
     if (disposed) return;
     disposed = true;
+    life.abort();
     clearInterval(timer);
     clearInterval(watchInterval);
     clearTimeout(toastTimer);
     clearTimeout(trailing);
     observer?.disconnect();
     unsubPrefs?.();
-    for (const fn of cleanups) {
-      try {
-        fn();
-      } catch {}
-    }
-    cleanups = [];
     for (const sr of patchedShadows) {
       try {
         sr.adoptedStyleSheets = sr.adoptedStyleSheets.filter((s) => s !== hideShadowNative);
@@ -32,13 +30,13 @@
     } catch {}
     toggle?.host?.remove();
     ui?.host?.remove();
-    document.removeEventListener('intertitles:teardown', onTeardown);
+    try {
+      chrome.runtime.onMessage.removeListener(onMessage);
+    } catch {}
   }
   function onTeardown(e) {
     if (e.detail !== instanceId) teardown();
   }
-  document.dispatchEvent(new CustomEvent('intertitles:teardown', { detail: instanceId }));
-  document.addEventListener('intertitles:teardown', onTeardown);
   const F = IntertitleFormats,
     T = IntertitleTracks,
     P = IntertitlePrefs,
@@ -48,6 +46,10 @@
     t = I.t;
   const youtube = location.hostname === 'www.youtube.com' || location.hostname === 'm.youtube.com';
   if (youtube && window !== top) return;
+  // An earlier copy of this script (after a re-injection) gives way to this one. Frames that
+  // returned above have nothing to tear down.
+  document.dispatchEvent(new CustomEvent('intertitles:teardown', { detail: instanceId }));
+  document.addEventListener('intertitles:teardown', onTeardown, { signal: alive });
   const onWatch = () => !youtube || location.pathname === '/watch';
   const currentPath = () =>
     youtube && location.pathname === '/watch'
@@ -91,7 +93,9 @@
     key = '',
     signature = '',
     tracks = [],
+    // Line 1 tracks an automatic start found empty in this title, and the one it began with.
     triedFirst = new Set(),
+    firstOrigin,
     run,
     timer,
     lastCheck = 0;
@@ -147,10 +151,12 @@
       focused?.focus({ preventScroll: true });
     }
   }
-  const isForced = (t) => /(?:forced|(?:^|[\s/_.-])fn(?:$|[\s/_.-]))/i.test(`${t.kind || ''} ${t.label || ''} ${t.url || ''}`);
+  // By its kind and label only: a URL can hold "forced" or "fn" in a video id or a signed token.
+  const isForced = (t) => F.forcedName(t.kind, t.label);
+  const isAuto = (t) => /^auto$/i.test(t.kind || '');
   function collect() {
     if (!ui) return;
-    const rank = (t) => (isForced(t) ? 2 : /^auto$/i.test(t.kind || '') ? 1 : 0);
+    const rank = (t) => (isForced(t) ? 2 : isAuto(t) ? 1 : 0);
     const list = [...catalog].sort((a, b) => rank(a) - rank(b));
     for (const t of video?.textTracks || []) {
       if (!['subtitles', 'captions'].includes(t.kind)) continue;
@@ -410,7 +416,7 @@
       if (version === scanVersion) packetStamp = '';
     }
   }
-  document.addEventListener('intertitles:catalog', receive);
+  document.addEventListener('intertitles:catalog', receive, { signal: alive });
   // A custom pick belongs to its title. Its language pair stays with the tab for the ones after it.
   function leaveTitle() {
     customSelection = undefined;
@@ -419,6 +425,8 @@
     editingSelection = trackLoadError = translationProblem = false;
     autoVersion++;
     autoState = {};
+    triedFirst.clear();
+    firstOrigin = undefined;
   }
   function resetRoute() {
     leaveTitle();
@@ -429,7 +437,6 @@
     packetStamp = '';
     key = '';
     catalog = [];
-    triedFirst.clear();
     signature = 'reset';
     path = currentPath();
     if (!onWatch() && ui) {
@@ -656,6 +663,26 @@
     hbo: '[data-testid="player-ux-scrubber-track"], [data-testid="player-ux-track-selector-button"], [role="slider"]',
     disney: '[role="slider"]'
   };
+  // Disney+ keeps its sliders in open shadow roots. render() asks every 80 ms, so the roots that
+  // held one are asked again, and the whole page is walked at most once a second.
+  const sliderRoots = new Set();
+  let sliderWalk = 0;
+  function shadowSliders(selector, check) {
+    for (const root of sliderRoots) {
+      if (!root.host?.isConnected) sliderRoots.delete(root);
+      else for (const el of root.querySelectorAll(selector)) check(el);
+    }
+  }
+  function findSliderRoots(selector) {
+    sliderWalk = performance.now();
+    let found = false;
+    walkShadows(document.body, (root) => {
+      if (sliderRoots.has(root) || !root.querySelector(selector)) return;
+      sliderRoots.add(root);
+      found = true;
+    });
+    return found;
+  }
   function bottomBarClearance(videoBottom, height, scaleY) {
     if (height < 260) return 0;
     if (service === 'youtube') {
@@ -676,17 +703,20 @@
     };
     for (const el of document.querySelectorAll(sel)) check(el);
     if (service === 'disney' && top === Infinity) {
-      walkShadows(document.body, (sr) => {
-        for (const el of sr.querySelectorAll(sel)) check(el);
-      });
+      shadowSliders(sel, check);
+      if (top === Infinity && performance.now() - sliderWalk > 1000 && findSliderRoots(sel)) shadowSliders(sel, check);
     }
     if (toggle?.host?.isConnected && toggle.host.dataset.native === 'true') check(toggle.host);
     return top < Infinity ? Math.ceil((videoBottom - top) / scaleY + 14) : 0;
   }
   let previewGeometry;
-  document.addEventListener('intertitles:clock', (e) => {
-    if (Number.isFinite(e.detail)) titleTime = e.detail;
-  });
+  document.addEventListener(
+    'intertitles:clock',
+    (e) => {
+      if (Number.isFinite(e.detail)) titleTime = e.detail;
+    },
+    { signal: alive }
+  );
   function render() {
     const s = run;
     if (!video || (!s?.readers && ui.panel.hidden)) return;
@@ -735,6 +765,9 @@
     const top = showing ? s.readers[0](s.native[0] ? time : titleTime) : '',
       second = showing && run === s ? readSecond(s, s.native[1] ? time : titleTime, true) : '';
     if (run !== s) return;
+    // Line 2 has shown three lines and line 1 none: the automatic pick may be an empty track.
+    // Another full track in the same language gets a turn. Forced and auto-generated tracks are
+    // never a better pick, and when no other track has text either, the first pick comes back.
     if (s.auto && !customSelection && s.selection?.first && s.selection?.second && !s.translate) {
       if (top) s.firstSeen = true;
       else if (!s.firstSeen && second) {
@@ -742,16 +775,21 @@
         s.secondSeen.add(second);
         if (s.secondSeen.size >= 3) {
           s.firstSeen = true;
-          triedFirst.add(s.selection.first.id);
-          const lang = normalize(s.selection.first.lang || '');
-          const alt = tracks.find(
-            (t) =>
-              t.id !== s.selection.second.id &&
-              !triedFirst.has(t.id) &&
-              normalize(t.lang || '') === lang
-          );
-          if (alt) {
-            start({ ...s.selection, first: alt }, true);
+          const current = s.selection.first;
+          firstOrigin ??= current.id;
+          triedFirst.add(current.id);
+          const lang = normalize(current.lang || '');
+          const next =
+            tracks.find(
+              (t) =>
+                t.id !== s.selection.second.id &&
+                !triedFirst.has(t.id) &&
+                !isForced(t) &&
+                !isAuto(t) &&
+                normalize(t.lang || '') === lang
+            ) || (current.id !== firstOrigin && tracks.find((t) => t.id === firstOrigin));
+          if (next) {
+            start({ ...s.selection, first: next }, true);
             return;
           }
         }
@@ -991,8 +1029,8 @@
       toast(t(on ? 'autoPauseOn' : 'autoPauseOff'));
     } else navigate(action);
   }
-  addEventListener('keydown', shortcut, true);
-  addEventListener('blur', () => swallowed.clear());
+  addEventListener('keydown', shortcut, { capture: true, signal: alive });
+  addEventListener('blur', () => swallowed.clear(), { signal: alive });
   addEventListener(
     'keyup',
     (e) => {
@@ -1000,7 +1038,7 @@
       e.preventDefault();
       e.stopImmediatePropagation();
     },
-    true
+    { capture: true, signal: alive }
   );
   function syncShortcuts() {
     for (const [action, key] of Object.entries(ui.shortcutKeys)) {
@@ -1556,7 +1594,8 @@
   let barSeen = false,
     pointerUntil = 0;
   // The button lives in the player's own control bar when one is found, and floats over the video otherwise.
-  // mode 'layout' keeps a docked button where it is. 'quick' looks for the bar without walking shadow roots.
+  // mode 'layout' keeps a docked button where it is. 'quick' looks for the bar without walking shadow roots:
+  // on Disney+ it only looks again in the shadow root where the bar was last found.
   function dock(box, mode) {
     const host = toggle.host;
     // A small player has no room for the name.
@@ -2045,7 +2084,7 @@
       );
     };
   }
-  // The Open scene link of a saved word carries the time of its line. Links exported under the earlier name still work.
+  // The Open scene link of a saved word carries the time of its line.
   let sceneTime = Number(/(?:^#|&)jibo-t=(\d+(?:\.\d+)?)/.exec(location.hash)?.[1] ?? NaN);
   if (!Number.isFinite(sceneTime)) sceneTime = undefined;
   let hintVersion = 0;
@@ -2132,7 +2171,7 @@
       (e) => {
         if (card && !e.composedPath().some((n) => n === panel || n === line)) closeCard();
       },
-      true
+      { capture: true, signal: alive }
     );
     addEventListener(
       'keydown',
@@ -2142,7 +2181,7 @@
         e.stopImmediatePropagation();
         closeCard();
       },
-      true
+      { capture: true, signal: alive }
     );
   }
 
@@ -2166,7 +2205,7 @@
     document.adoptedStyleSheets = [...document.adoptedStyleSheets, hideNative];
     syncNativeVisibility();
     if (youtube) {
-      for (const event of ['yt-navigate-finish', 'popstate']) window.addEventListener(event, () => scan());
+      for (const event of ['yt-navigate-finish', 'popstate']) window.addEventListener(event, () => scan(), { signal: alive });
     }
     ui.close.onclick = close;
     ui.done.onclick = close;
@@ -2311,12 +2350,8 @@
     const clearQuickPointer = () => {
       quickPointerDown = false;
     };
-    window.addEventListener('pointerup', clearQuickPointer, true);
-    window.addEventListener('pointercancel', clearQuickPointer, true);
-    cleanups.push(
-      () => window.removeEventListener('pointerup', clearQuickPointer, true),
-      () => window.removeEventListener('pointercancel', clearQuickPointer, true)
-    );
+    window.addEventListener('pointerup', clearQuickPointer, { capture: true, signal: alive });
+    window.addEventListener('pointercancel', clearQuickPointer, { capture: true, signal: alive });
     ui.quick.addEventListener('focusout', () =>
       setTimeout(() => {
         if (!quickPointerDown && !ui.quick.contains(ui.shadow.activeElement) && !toggle.host.shadowRoot.activeElement)
@@ -2342,7 +2377,7 @@
         if (quickOpen() && !e.composedPath().some((n) => n === ui.quick || n === toggle.host)) closeQuick();
         wakeDock();
       },
-      true
+      { capture: true, signal: alive }
     );
     for (const select of [ui.welcomeFirst, ui.welcomeSecond]) select.onchange = syncWelcome;
     ui.welcomeStart.onclick = () => {
@@ -2369,19 +2404,15 @@
         }
         if (e.pointerType !== 'touch' && !matchMedia('(pointer: coarse)').matches) reveal(e);
       },
-      { capture: true, passive: true }
+      { capture: true, passive: true, signal: alive }
     );
     const onFullscreen = () => {
       mount();
       render();
       place();
     };
-    document.addEventListener('fullscreenchange', onFullscreen);
-    document.addEventListener('webkitfullscreenchange', onFullscreen);
-    cleanups.push(
-      () => document.removeEventListener('fullscreenchange', onFullscreen),
-      () => document.removeEventListener('webkitfullscreenchange', onFullscreen)
-    );
+    document.addEventListener('fullscreenchange', onFullscreen, { signal: alive });
+    document.addEventListener('webkitfullscreenchange', onFullscreen, { signal: alive });
     unsubPrefs = P.subscribe(onPrefs);
     syncPrefs();
   }
@@ -2451,7 +2482,7 @@
     place();
     autoStart();
   }
-  Promise.all([P.ready, carryReady]).then(() => {
+  Promise.all([P.ready, I.ready, carryReady]).then(() => {
     if (disposed) return;
     refreshTargets();
     watch();
@@ -2470,7 +2501,7 @@
         // A docked button stays put: only what floats over the video is repositioned.
         if (toggle.host.isConnected && toggle.host.dataset.native) return place('layout');
         // Once the bar is known, only look for it again. Finding the video is left to the interval.
-        if (barSeen) return place(service === 'disney' ? 'deep' : 'quick');
+        if (barSeen) return place('quick');
         // Reposition immediately and throttle finding a video that the player inserted or moved.
         const wait = 250 - (performance.now() - lastMutation);
         if (wait > 0) {
@@ -2498,7 +2529,7 @@
       return v ? area(v) || v.offsetWidth * v.offsetHeight : 0;
     }
   };
-  chrome.runtime.onMessage.addListener((m, _sender, respond) => {
+  function onMessage(m, _sender, respond) {
     if (disposed) return;
     if (m.type === 'ping-player') {
       respond({ score: globalThis.intertitlesPlayer.score() });
@@ -2508,5 +2539,6 @@
       open(['general', 'tracks', 'appearance', 'shortcuts'].includes(m.tab) ? m.tab : 'general');
       respond(true);
     }
-  });
+  }
+  chrome.runtime.onMessage.addListener(onMessage);
 })();

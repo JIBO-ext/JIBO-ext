@@ -21,7 +21,9 @@
       [hidden] { display: none !important; }
       body { width: 320px; margin: 0; padding: 16px; }
       header { display: flex; align-items: center; gap: 11px; margin-bottom: 14px; }
-      header img { width: 34px; height: 34px; }
+      header img { width: 34px; height: 34px; flex: none; }
+      header > div { min-width: 0; flex: 1; }
+      #ui-lang { width: auto; max-width: 118px; min-height: 28px; margin-top: 0; padding: 2px 6px; font-size: 11px; flex: none; }
       h1 { margin: 0; font-size: 17px; line-height: 1.2; letter-spacing: -.03em; display: flex; align-items: baseline; gap: 6px; }
       .ver { font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
       header p { margin: 2px 0 0; color: var(--muted); font-size: 12px; }
@@ -74,6 +76,7 @@
     <header>
       <img src="icons/48.png" alt="" />
       <div><h1>JIBO <span class="ver" id="version"></span></h1><p id="state"></p></div>
+      <select id="ui-lang" data-i18n-aria-label="wordsLanguageAria" aria-label="Language"></select>
     </header>
     <label class="switch hero" id="here" hidden><span></span><input type="checkbox" role="switch" /></label>
     <h2 data-i18n="popupYourLanguages">Your languages</h2>

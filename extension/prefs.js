@@ -22,14 +22,14 @@ const IntertitlePrefs = (() => {
   const wordCardTextSizes = [85, 100, 120, 140];
   // Keyboard shortcuts by KeyboardEvent.code, Language Reactor style. '' turns one off.
   const shortcuts = {
-    previous: { label: t('shortcutPrevious', null, 'Previous line'), default: 'KeyA' },
-    next: { label: t('shortcutNext', null, 'Next line'), default: 'KeyD' },
-    repeat: { label: t('shortcutRepeat', null, 'Repeat line'), default: 'KeyR' },
-    toggle: { label: t('shortcutToggle', null, 'Turn JIBO on or off'), default: 'KeyS' },
-    first: { label: t('shortcutFirst', null, 'Show, blur or hide line 1'), default: 'Digit1' },
-    second: { label: t('shortcutSecond', null, 'Show, blur or hide line 2'), default: 'Digit2' },
-    autoPause: { label: t('shortcutAutoPause', null, 'Auto-pause after each line'), default: 'KeyP' },
-    transcript: { label: t('shortcutTranscript', null, 'Show or hide the transcript'), default: 'KeyQ' }
+    previous: { get label() { return t('shortcutPrevious', null, 'Previous line'); }, default: 'KeyA' },
+    next: { get label() { return t('shortcutNext', null, 'Next line'); }, default: 'KeyD' },
+    repeat: { get label() { return t('shortcutRepeat', null, 'Repeat line'); }, default: 'KeyR' },
+    toggle: { get label() { return t('shortcutToggle', null, 'Turn JIBO on or off'); }, default: 'KeyS' },
+    first: { get label() { return t('shortcutFirst', null, 'Show, blur or hide line 1'); }, default: 'Digit1' },
+    second: { get label() { return t('shortcutSecond', null, 'Show, blur or hide line 2'); }, default: 'Digit2' },
+    autoPause: { get label() { return t('shortcutAutoPause', null, 'Auto-pause after each line'); }, default: 'KeyP' },
+    transcript: { get label() { return t('shortcutTranscript', null, 'Show or hide the transcript'); }, default: 'KeyQ' }
   };
   const keyCode = /^(Key[A-Z]|Digit[0-9]|Comma|Period|Slash|Semicolon|Quote|BracketLeft|BracketRight|Backslash|Minus|Equal|Backquote)?$/;
   function keyLabel(code) {
@@ -64,7 +64,10 @@ const IntertitlePrefs = (() => {
     if (code === 'nan') return t('langTaigi', null, 'Taigi');
     try {
       const uiLocale = globalThis.IntertitleI18n?.locale?.() || navigator.language;
-      return new Intl.DisplayNames([uiLocale], { type: 'language' }).of(code === 'zh-Hant' ? 'zh' : code) || code;
+      const displayLocales = /^nan\b/i.test(uiLocale)
+        ? [uiLocale, /Latn/i.test(uiLocale) ? 'en' : 'zh-TW']
+        : [uiLocale];
+      return new Intl.DisplayNames(displayLocales, { type: 'language' }).of(code === 'zh-Hant' ? 'zh' : code) || code;
     } catch {
       return code;
     }

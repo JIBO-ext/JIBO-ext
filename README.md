@@ -4,7 +4,7 @@ JIBO is a browser extension for **Chrome** and **Safari (macOS & iPadOS)** that 
 
 The name **JIBO** echoes Tâi-gí Pe̍h-ōe-jī *jī-bō͘* (“subtitles”), and stands for **Just Immerse, Bilingual Onscreen**.
 
-For what’s new in **1.0.0**, see the [changelog](CHANGELOG.md).
+For what’s new in **1.0.1**, see the [changelog](CHANGELOG.md).
 
 ## What you can do
 
@@ -26,7 +26,7 @@ Install from the **[Chrome Web Store](https://chromewebstore.google.com/detail/k
 
 Or install manually from the ZIP package:
 
-1. Download [JIBO-Chrome-1.0.0.zip](https://jibo-ext.github.io/downloads/JIBO-Chrome-1.0.0.zip) and unzip it.
+1. Download [JIBO-Chrome-1.0.1.zip](https://jibo-ext.github.io/downloads/JIBO-Chrome-1.0.1.zip) and unzip it.
 2. In Chrome on your computer (version 120 or newer), type `chrome://extensions` in the address bar and turn on **Developer mode** at the top right.
 3. Click **Load unpacked** and choose the folder you unzipped.
 4. Reload any open streaming tab and play something. A card over the video asks for your two languages, and the JIBO button appears in the player's control bar.
@@ -37,14 +37,14 @@ Building from source? Run `npm run build` and load the **dist** folder instead.
 
 **macOS 26.0+ (Quick install from ZIP):**
 
-1. Download [JIBO-Safari-1.0.0.zip](https://jibo-ext.github.io/downloads/JIBO-Safari-1.0.0.zip), unzip it, and move **JIBO.app** to Applications.
+1. Download [JIBO-Safari-1.0.1.zip](https://jibo-ext.github.io/downloads/JIBO-Safari-1.0.1.zip), unzip it, and move **JIBO.app** to Applications.
 2. Open **JIBO.app** once. Because the prebuilt app is ad-hoc signed, turn on **Safari › Settings › Developer › Allow unsigned extensions** (first enable **Show features for web developers** in **Safari › Settings › Advanced**).
 3. Turn on **JIBO** in **Safari › Settings › Extensions** and grant access to Netflix, YouTube, Prime Video, Disney+ and HBO Max.
 4. Reload your streaming tab and play something.
 
 **Building from source (macOS or iPadOS):**
 
-- **Mac (no Xcode required):** Run `npm run build:safari` to compile `build/JIBO.app` with `swiftc`, ad-hoc sign it, and generate `dist-safari/` and `downloads/JIBO-Safari-1.0.0.zip`.
+- **Mac (no Xcode required):** Run `npm run build:safari` to compile `build/JIBO.app` with `swiftc`, ad-hoc sign it, and generate `dist-safari/` and `downloads/JIBO-Safari-1.0.1.zip`.
 - **Mac & iPad (Xcode):** Open [safari/JIBO.xcodeproj](safari/JIBO.xcodeproj) in Xcode and build the **JIBO (macOS)** or **JIBO (iPadOS)** target (requires macOS 26.0+ / iPadOS 26.0+).
 
 ## Turn it on

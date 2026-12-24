@@ -10,8 +10,10 @@ import { chromium } from 'playwright';
 const root = resolve(import.meta.dirname, '..');
 const extDir = resolve(root, 'extension');
 const storeUrl = 'https://chromewebstore.google.com/detail/kbfdhgjmniakpjeamfgcnhbaeebafmga';
-const chromeZipUrl = 'https://jibo-ext.github.io/downloads/JIBO-Chrome-1.0.0.zip';
-const safariZipUrl = 'https://jibo-ext.github.io/downloads/JIBO-Safari-1.0.0.zip';
+// The download links follow the extension's version (scripts/sync-version.mjs).
+const { version } = JSON.parse(await readFile(resolve(root, 'extension', 'manifest.json'), 'utf8'));
+const chromeZipUrl = `https://jibo-ext.github.io/downloads/JIBO-Chrome-${version}.zip`;
+const safariZipUrl = `https://jibo-ext.github.io/downloads/JIBO-Safari-${version}.zip`;
 
 const mimeTypes = {
   '.html': 'text/html; charset=utf-8',
@@ -66,8 +68,21 @@ async function launchExtension(locale) {
   };
 }
 
-test('all 54 extension _locales messages.json files are complete and synced with locales.js (no zh_CN)', async () => {
+test('download links, the README, the Xcode project and the Info.plists follow the manifest version', async () => {
+  const { syncVersion } = await import('../scripts/sync-version.mjs');
+  assert.deepEqual((await syncVersion({ check: true })).stale, [], 'Run node scripts/sync-version.mjs.');
+  for (const plist of ['App/Info-macOS.plist', 'App/Info-iOS.plist', 'Extension/Info-macOS.plist', 'Extension/Info-iOS.plist'])
+    assert.match(
+      await readFile(resolve(root, 'safari', plist), 'utf8'),
+      /<key>CFBundleShortVersionString<\/key>\s*<string>\$\(MARKETING_VERSION\)<\/string>/,
+      plist
+    );
+  assert.ok((await readFile(resolve(root, 'CHANGELOG.md'), 'utf8')).includes('\n## ' + version + '\n'), 'CHANGELOG has no entry for ' + version);
+});
+
+test('all 54 extension _locales + 2 extra Taigi locales are complete and synced with locales.js (no zh_CN)', async () => {
   const localesRoot = resolve(extDir, '_locales');
+  const extraRoot = resolve(extDir, 'extra_locales');
   const dirs = (await readdir(localesRoot, { withFileTypes: true }))
     .filter((d) => d.isDirectory())
     .map((d) => d.name)
@@ -75,12 +90,23 @@ test('all 54 extension _locales messages.json files are complete and synced with
   assert.equal(dirs.length, 54);
   assert.equal(dirs.includes('zh_CN'), false);
 
+  const extraDirs = (await readdir(extraRoot, { withFileTypes: true }))
+    .filter((d) => d.isDirectory())
+    .map((d) => d.name)
+    .sort();
+  assert.deepEqual(extraDirs, ['nan_Hant', 'nan_Latn']);
+
+  const allSources = [
+    ...dirs.map((loc) => [loc, resolve(localesRoot, loc, 'messages.json')]),
+    ...extraDirs.map((loc) => [loc, resolve(extraRoot, loc, 'messages.json')])
+  ].sort((a, b) => a[0].localeCompare(b[0]));
+
   const en = JSON.parse(await readFile(resolve(localesRoot, 'en', 'messages.json'), 'utf8'));
   const enKeys = Object.keys(en).sort();
   assert.equal(enKeys.length, 256);
 
-  for (const loc of dirs) {
-    const data = JSON.parse(await readFile(resolve(localesRoot, loc, 'messages.json'), 'utf8'));
+  for (const [loc, msgPath] of allSources) {
+    const data = JSON.parse(await readFile(msgPath, 'utf8'));
     assert.deepEqual(Object.keys(data).sort(), enKeys, `${loc} key mismatch`);
     for (const k of enKeys) {
       const msg = data[k]?.message;
@@ -95,9 +121,9 @@ test('all 54 extension _locales messages.json files are complete and synced with
   const bundlesCtx = {};
   runInNewContext(await readFile(resolve(extDir, 'locales.js'), 'utf8'), bundlesCtx);
   const bundles = bundlesCtx.__IntertitleLocales;
-  assert.deepEqual(Object.keys(bundles).sort(), dirs);
-  for (const loc of dirs) {
-    const data = JSON.parse(await readFile(resolve(localesRoot, loc, 'messages.json'), 'utf8'));
+  assert.deepEqual(Object.keys(bundles).sort(), allSources.map(([loc]) => loc));
+  for (const [loc, msgPath] of allSources) {
+    const data = JSON.parse(await readFile(msgPath, 'utf8'));
     for (const k of enKeys) {
       const resolved = bundles[loc]?.[k] ?? bundles.en[k];
       assert.equal(resolved, data[k].message, `locales.js mismatch at ${loc}.${k}`);
@@ -105,7 +131,7 @@ test('all 54 extension _locales messages.json files are complete and synced with
   }
 });
 
-test('all 53 site locale files exist, evaluate cleanly, and match en.js keys and tokens (no zh-CN)', async () => {
+test('all 55 site locale files exist, evaluate cleanly, and match en.js keys and tokens (no zh-CN)', async () => {
   const siteI18nSrc = await readFile(resolve(root, 'site', 'i18n.js'), 'utf8');
   const siteWindow = {
     location: { search: '' },
@@ -120,8 +146,10 @@ test('all 53 site locale files exist, evaluate cleanly, and match en.js keys and
     URLSearchParams
   });
   const listedLocales = siteWindow.JiboSiteI18n.locales.map(([code]) => code);
-  assert.equal(listedLocales.length, 53);
+  assert.equal(listedLocales.length, 55);
   assert.equal(listedLocales.includes('zh-CN'), false);
+  assert.equal(listedLocales.includes('nan-Latn'), true);
+  assert.equal(listedLocales.includes('nan-Hant'), true);
 
   const enCtx = { window: {} };
   runInNewContext(await readFile(resolve(root, 'site', 'locales', 'en.js'), 'utf8'), enCtx);
@@ -233,7 +261,40 @@ test('extension UI renders in Arabic (ar) with RTL direction and supports ?lang=
   }
 });
 
-test('product page defaults to Chrome Web Store with custom ZIP 2nd and supports 53 languages and RTL', async () => {
+test('extension UI supports Taigi POJ (nan-Latn) and Taigi Han-Lo (nan-Hant) via popup switcher and ?lang', async () => {
+  const poj = JSON.parse(await readFile(resolve(extDir, 'extra_locales', 'nan_Latn', 'messages.json'), 'utf8'));
+  const hanlo = JSON.parse(await readFile(resolve(extDir, 'extra_locales', 'nan_Hant', 'messages.json'), 'utf8'));
+  const ext = await launchExtension('en-US');
+  try {
+    const popup = await ext.context.newPage();
+    await popup.goto(`chrome-extension://${ext.extensionId}/popup.html`);
+    await popup.locator('#ui-lang').selectOption('nan-Latn');
+    await popup.getByRole('heading', { name: poj.popupYourLanguages.message }).waitFor();
+    assert.equal(await popup.evaluate(() => document.documentElement.lang), 'nan-Latn');
+
+    // Persisted ui.lang applies to words.html automatically
+    const words = await ext.context.newPage();
+    await words.goto(`chrome-extension://${ext.extensionId}/words.html`);
+    assert.equal(await words.evaluate(() => document.documentElement.lang), 'nan-Latn');
+    await words.getByRole('heading', { name: poj.myWords.message }).waitFor();
+
+    // Switch to Taigi Han-Lo in popup
+    await popup.locator('#ui-lang').selectOption('nan-Hant');
+    await popup.getByRole('heading', { name: hanlo.popupYourLanguages.message }).waitFor();
+    assert.equal(await popup.evaluate(() => document.documentElement.lang), 'nan-Hant');
+
+    // ?lang=nan-Hant and ?lang=nan-Latn override directly
+    await words.goto(`chrome-extension://${ext.extensionId}/words.html?lang=nan-Hant`);
+    assert.equal(await words.evaluate(() => document.documentElement.lang), 'nan-Hant');
+    await words.getByRole('heading', { name: hanlo.myWords.message }).waitFor();
+    await words.close();
+    await popup.close();
+  } finally {
+    await ext.close();
+  }
+});
+
+test('product page defaults to Chrome Web Store with custom ZIP 2nd and supports 55 languages and RTL', async () => {
   const { server, baseUrl } = await startStaticServer();
   const userDataDir = await mkdtemp(join(tmpdir(), 'jibo-site-'));
   let enCtx;
@@ -246,7 +307,7 @@ test('product page defaults to Chrome Web Store with custom ZIP 2nd and supports
     const page = await enCtx.newPage();
     await page.goto(baseUrl);
 
-    assert.equal(await page.locator('#site-lang option').count(), 53);
+    assert.equal(await page.locator('#site-lang option').count(), 55);
     assert.equal(await page.locator('.feature-item').count(), 6);
     assert.ok(
       (await page.locator('link[href*="family=Huninn"]').count()) > 0,
@@ -330,6 +391,23 @@ test('product page defaults to Chrome Web Store with custom ZIP 2nd and supports
     assert.equal(await page.locator('#panel-chrome .button-dark .btn-label').textContent(), ja.storeCta);
     assert.equal(await page.locator('#panel-chrome .install-method-head h3').textContent(), ja.storeMethodTitle);
     assert.equal(await page.locator('#custom-install .custom-install-title').textContent(), ja.customInstallTitle);
+
+    // ?lang=nan-Latn (Tâi-gí Pe̍h-ōe-jī) and #site-lang=nan-Hant (台語漢羅)
+    const pojCtx = { window: {} };
+    runInNewContext(await readFile(resolve(root, 'site', 'locales', 'nan-Latn.js'), 'utf8'), pojCtx);
+    const pojSite = pojCtx.window.__JiboSiteLocales['nan-Latn'];
+    await page.goto(`${baseUrl}/?lang=nan-Latn`);
+    await page.waitForFunction(() => document.documentElement.lang === 'nan-Latn');
+    assert.equal(await page.title(), pojSite.metaTitle);
+    assert.equal(await page.locator('#panel-chrome .button-dark .btn-label').textContent(), pojSite.storeCta);
+
+    const hanloCtx = { window: {} };
+    runInNewContext(await readFile(resolve(root, 'site', 'locales', 'nan-Hant.js'), 'utf8'), hanloCtx);
+    const hanloSite = hanloCtx.window.__JiboSiteLocales['nan-Hant'];
+    await page.selectOption('#site-lang', 'nan-Hant');
+    await page.waitForFunction(() => document.documentElement.lang === 'nan-Hant');
+    assert.equal(await page.title(), hanloSite.metaTitle);
+    assert.equal(await page.locator('#panel-chrome .button-dark .btn-label').textContent(), hanloSite.storeCta);
 
     // Switch to Arabic via #site-lang and verify RTL + localStorage persistence
     const arCtx = { window: {} };

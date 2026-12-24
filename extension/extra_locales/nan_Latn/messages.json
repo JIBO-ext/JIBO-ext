@@ -1,0 +1,770 @@
+{
+  "allLanguages": {
+    "message": "Só͘-ū gí-giân"
+  },
+  "allSettings": {
+    "message": "Choân-pō͘ siat-tēng"
+  },
+  "alsoMeans": {
+    "message": "Kî-thaⁿ ì-sù"
+  },
+  "appearanceBackdrop": {
+    "message": "Pōe-kéng put-thàu-bêng-tō͘"
+  },
+  "appearanceEdge": {
+    "message": "Bûn-jī piⁿ-á"
+  },
+  "appearanceFirstColor": {
+    "message": "Tē 1 hâng sek-chúi"
+  },
+  "appearanceFirstSize": {
+    "message": "Tē 1 hâng jī-hō"
+  },
+  "appearanceFont": {
+    "message": "Jī-hêng"
+  },
+  "appearanceGap": {
+    "message": "Hâng-kī"
+  },
+  "appearanceGroupFirstLine": {
+    "message": "Tē 1 hâng"
+  },
+  "appearanceGroupPlacement": {
+    "message": "Ūi-tì kap tùi-pí-tō͘"
+  },
+  "appearanceGroupSecondLine": {
+    "message": "Tē 2 hâng"
+  },
+  "appearanceGroupTypography": {
+    "message": "Pâi-pán"
+  },
+  "appearanceOffset": {
+    "message": "Lī ē-tóe ê kī-lî"
+  },
+  "appearanceResetDone": {
+    "message": "Gōa-koan í-keng tiông-siat chò ī-siat-ta̍t."
+  },
+  "appearanceSecondColor": {
+    "message": "Tē 2 hâng sek-chúi"
+  },
+  "appearanceSecondSize": {
+    "message": "Tē 2 hâng jī-hō"
+  },
+  "appearanceWeight": {
+    "message": "Jī-thé chho͘-sè"
+  },
+  "applyFont": {
+    "message": "Thò-iōng"
+  },
+  "applyToThisVideo": {
+    "message": "Thò-iōng kàu chit ki iáⁿ-phìⁿ"
+  },
+  "autoPauseOff": {
+    "message": "Chū-tōng chiām-thêng í-keng koaiⁿ"
+  },
+  "autoPauseOn": {
+    "message": "Chū-tōng chiām-thêng í-keng khui"
+  },
+  "brandName": {
+    "message": "JIBO"
+  },
+  "browseLocalFonts": {
+    "message": "Liû-lám í-keng an-chong ê jī-hêng"
+  },
+  "cardDownloadPrompt": {
+    "message": "Tan-jī-khah sī iû chong-tì-toan AI seng-sêng, thâu chi̍t pái sú-iōng su-iàu oân-sêng chi̍t pái sèng siat-tēng."
+  },
+  "cardNoteMissing": {
+    "message": "Tan-jī-khah su-iàu chit tâi chong-tì chi-oān chong-tì-toan AI."
+  },
+  "cardNoteUnavailable": {
+    "message": "Chit tâi chong-tì bô-hoat-tō͘ chip-hêng chong-tì-toan AI. Chhiáⁿ kiám-cha hē-thóng su-kiû kap AI siat-tēng."
+  },
+  "cardNoteUnsupported": {
+    "message": "Chit chióng gí-giân chiām-sî bô chi-oān tan-jī-khah."
+  },
+  "cardUntranslatable": {
+    "message": "Chit tâi chong-tì bô-hoat-tō͘ kā tan-jī-khah hoan-e̍k chò $1. Chhiáⁿ tī \"It-poaⁿ\" lāi-té soán-te̍k kî-thaⁿ gí-giân."
+  },
+  "checkingLanguagePacks": {
+    "message": "Tng-leh kiám-cha chit tâi chong-tì téng-bīn ê gí-giân-pau…"
+  },
+  "chooseLanguage": {
+    "message": "Soán-te̍k gí-giân"
+  },
+  "chooseLanguages": {
+    "message": "Soán-te̍k gí-giân"
+  },
+  "chooseLanguagesInSettings": {
+    "message": "Chhiáⁿ tī siat-tēng lāi-té soán-te̍k lí ê gí-giân."
+  },
+  "chooseSubtitlesForVideo": {
+    "message": "Ūi chit ki iáⁿ-phìⁿ soán-te̍k jī-bō͘"
+  },
+  "chromeTranslateDeviceHint": {
+    "message": "Nā iáⁿ-phìⁿ bô tē 2 hâng gí-giân ê jī-bō͘, ē sú-iōng chong-tì-toan hoan-e̍k."
+  },
+  "closeSettings": {
+    "message": "Koaiⁿ-tiāu siat-tēng"
+  },
+  "closeTranscript": {
+    "message": "Koaiⁿ-tiāu ti̍t-jī-kó"
+  },
+  "closeWordCard": {
+    "message": "Koaiⁿ-tiāu tan-jī-khah"
+  },
+  "colExamples": {
+    "message": "Lē-kù"
+  },
+  "colForm": {
+    "message": "Goân-hêng"
+  },
+  "colLanguage": {
+    "message": "Gí-giân"
+  },
+  "colLink": {
+    "message": "Liân-kiat"
+  },
+  "colMeaning": {
+    "message": "Ì-sù"
+  },
+  "colMyNote": {
+    "message": "Góa ê pit-kì"
+  },
+  "colOtherMeanings": {
+    "message": "Kî-thaⁿ ì-sù"
+  },
+  "colPartOfSpeech": {
+    "message": "Sû-sèng"
+  },
+  "colReading": {
+    "message": "Hoat-im"
+  },
+  "colSaved": {
+    "message": "Siu-chông ji̍t-kî"
+  },
+  "colSentence": {
+    "message": "Kù-chú"
+  },
+  "colSentenceTranslation": {
+    "message": "Kù-chú hoan-e̍k"
+  },
+  "colSource": {
+    "message": "Lâi-goân"
+  },
+  "colUsage": {
+    "message": "Iōng-hoat"
+  },
+  "colWord": {
+    "message": "Tan-jī"
+  },
+  "confirmDeleteAll": {
+    "message": "Beh san-tû choân-pō͘ $1 ê í-keng siu-chông ê tan-jī bô? Chit ê tōng-chok bô-hoat-tō͘ ho̍k-goân."
+  },
+  "customSelectionNote": {
+    "message": "Chit ki iáⁿ-phìⁿ tng-leh sú-iōng chū-tēng soán-te̍k, bē thò-iōng chiah-ê ī-siat gí-giân."
+  },
+  "defaultLanguages": {
+    "message": "Ī-siat gí-giân"
+  },
+  "defaultLanguagesSaved": {
+    "message": "Ī-siat gí-giân í-keng thú-chûn."
+  },
+  "deleteAll": {
+    "message": "Choân-pō͘ san-tû"
+  },
+  "deleteWord": {
+    "message": "San-tû"
+  },
+  "deleteWordAria": {
+    "message": "San-tû $1"
+  },
+  "deletedWords": {
+    "message": "Í-keng san-tû $1 ê tan-jī."
+  },
+  "dismiss": {
+    "message": "Koaiⁿ-tiāu"
+  },
+  "done": {
+    "message": "Oân-sêng"
+  },
+  "download": {
+    "message": "Hā-chài"
+  },
+  "downloadingAiModel": {
+    "message": "Tng-leh hā-chài chong-tì-toan AI bô͘-hêng · $1%"
+  },
+  "downloadingLanguagePack": {
+    "message": "Tng-leh hā-chài gí-giân-pau · $1%"
+  },
+  "edgeOutline": {
+    "message": "Gōa-khong"
+  },
+  "edgeShadow": {
+    "message": "Im-iáⁿ"
+  },
+  "errAppearanceStorage": {
+    "message": "Bô-hoat-tō͘ thú-chûn ia̍h-sī chài-ji̍p jī-bō͘ gōa-koan siat-tēng."
+  },
+  "errDeleteAll": {
+    "message": "Bô-hoat-tō͘ san-tû chiah-ê tan-jī."
+  },
+  "errDeleteWord": {
+    "message": "Bô-hoat-tō͘ san-tû chit ê tan-jī."
+  },
+  "errDownloadAiModel": {
+    "message": "Bô-hoat-tō͘ hā-chài chong-tì-toan AI bô͘-hêng. Chhiáⁿ kiám-cha bāng-lō͘ liân-sòaⁿ kap khong-kan."
+  },
+  "errLoadGoogleFont": {
+    "message": "Bô-hoat-tō͘ chài-ji̍p Google Font \"$1\". Chhiáⁿ kiám-cha pheng-jī."
+  },
+  "errLoadSubtitles": {
+    "message": "Bô-hoat-tō͘ chài-ji̍p chit hūn jī-bō͘. Chhiáⁿ tiông-sin sàu-biâu koh chhì chi̍t pái."
+  },
+  "errLocalFontsUnavailable": {
+    "message": "Liû-lám-khì bô-hoat-tō͘ tī chia lia̍t-chhut í-keng an-chong ê jī-hêng. Chhiáⁿ tī téng-bīn ti̍t-chiap su-ji̍p jī-hêng miâ-chheng."
+  },
+  "errSaveDefaultLanguages": {
+    "message": "Bô-hoat-tō͘ thú-chûn lí ê ī-siat gí-giân."
+  },
+  "errSaveNote": {
+    "message": "Bô-hoat-tō͘ thú-chûn chit phìⁿ pit-kì."
+  },
+  "errSaveSetting": {
+    "message": "Bô-hoat-tō͘ thú-chûn chit hāng siat-tēng."
+  },
+  "errSaveShortcut": {
+    "message": "Bô-hoat-tō͘ thú-chûn lí ê khoài-chia̍t-kiān siat-tēng."
+  },
+  "errSaveWord": {
+    "message": "Bô-hoat-tō͘ thú-chûn chit ê tan-jī."
+  },
+  "errSubtitleDocumentTooLarge": {
+    "message": "Jī-bō͘ tóng-àn siuⁿ tōa."
+  },
+  "errSubtitleServerRequiresPlayer": {
+    "message": "Chit ê jī-bō͘ sū-ho̍k-khì su-iàu thàu-kòe pò͘-hòng-khì chiah ē-tàng chhú-iōng."
+  },
+  "errSubtitleServerStatus": {
+    "message": "Jī-bō͘ sū-ho̍k-khì hôe-thoân $1."
+  },
+  "errWriteCard": {
+    "message": "Bô-hoat-tō͘ seng-sêng chit tiuⁿ tan-jī-khah."
+  },
+  "examples": {
+    "message": "Lē-kù"
+  },
+  "exportAnki": {
+    "message": "Hōe-chhut kàu Anki (TSV)"
+  },
+  "exportCsv": {
+    "message": "Hōe-chhut CSV"
+  },
+  "exportedMany": {
+    "message": "Í-keng hōe-chhut $1 ê tan-jī."
+  },
+  "exportedOne": {
+    "message": "Í-keng hōe-chhut 1 ê tan-jī."
+  },
+  "extActionTitle": {
+    "message": "JIBO: khui-khí pēng soán-te̍k lí ê gí-giân"
+  },
+  "extDescription": {
+    "message": "Just Immerse, Bilingual Onscreen (Tâi-gí jī-bō͘): tī Netflix, YouTube, Prime, Disney+ kap Max sú-iōng siang-gí jī-bō͘, AI tan-jī-khah kap Anki hōe-chhut."
+  },
+  "extName": {
+    "message": "JIBO · Siang-gí jī-bō͘"
+  },
+  "fontDefault": {
+    "message": "Ī-siat"
+  },
+  "fontGoogle": {
+    "message": "Google Font…"
+  },
+  "fontLocal": {
+    "message": "Pún-ki jī-hêng…"
+  },
+  "fontMono": {
+    "message": "Téng-khoan-jī"
+  },
+  "fontSerif": {
+    "message": "Bêng-thé"
+  },
+  "fontSystem": {
+    "message": "Hē-thóng"
+  },
+  "googleFontLabel": {
+    "message": "Google Font miâ-chheng"
+  },
+  "googleFontPlaceholder": {
+    "message": "Pí-lūn: Huninn, Noto Sans TC, Inter"
+  },
+  "jiboIsOffOn": {
+    "message": "JIBO tī $1 í-keng koaiⁿ"
+  },
+  "jiboIsOn": {
+    "message": "JIBO í-keng khui"
+  },
+  "jiboIsOnReason": {
+    "message": "JIBO í-keng khui. $1"
+  },
+  "jiboOff": {
+    "message": "JIBO í-keng koaiⁿ"
+  },
+  "jiboOffWithShortcut": {
+    "message": "JIBO í-keng koaiⁿ · chhi̍h $1 tiông-sin khui-khí"
+  },
+  "jiboOn": {
+    "message": "JIBO í-keng khui"
+  },
+  "jiboOnSite": {
+    "message": "Tī $1 khui-khí JIBO"
+  },
+  "jiboOptions": {
+    "message": "JIBO soán-hāng"
+  },
+  "jiboSettings": {
+    "message": "JIBO siat-tēng"
+  },
+  "keyOff": {
+    "message": "Koaiⁿ"
+  },
+  "keyboardShortcuts": {
+    "message": "Kiān-pôaⁿ khoài-chia̍t-kiān"
+  },
+  "keyboardShortcutsHint": {
+    "message": "Koaiⁿ-tiāu só͘-ū khoài-chia̍t-kiān, m̄-koh pó-liû lí siat-tēng ê àn-kiān."
+  },
+  "keysWhileTitlePlays": {
+    "message": "Iáⁿ-phìⁿ pò͘-hòng sî ê àn-kiān"
+  },
+  "langTaigi": {
+    "message": "Tâi-gí"
+  },
+  "langTranslatedSuffix": {
+    "message": "$1 · í-keng hoan-e̍k"
+  },
+  "learningLanguage": {
+    "message": "Ha̍k-si̍p gí-giân"
+  },
+  "learningLanguageLine1": {
+    "message": "Ha̍k-si̍p gí-giân · tē 1 hâng"
+  },
+  "line1": {
+    "message": "Tē 1 hâng"
+  },
+  "line2": {
+    "message": "Tē 2 hâng"
+  },
+  "lineVisibility": {
+    "message": "Jī-bō͘ hián-sī"
+  },
+  "loadedFont": {
+    "message": "Í-keng chài-ji̍p $1."
+  },
+  "loadingFont": {
+    "message": "Tng-leh chài-ji̍p jī-hêng $1…"
+  },
+  "loadingSubtitles": {
+    "message": "Tng-leh chài-ji̍p jī-bō͘…"
+  },
+  "localFontLabel": {
+    "message": "Í-keng an-chong ê jī-hêng miâ-chheng"
+  },
+  "localFontPlaceholder": {
+    "message": "Pí-lūn: PingFang TC, GenYoMin2 TW, Arial"
+  },
+  "localFontsLoaded": {
+    "message": "Chhōe-tio̍h $1 chióng í-keng an-chong ê jī-hêng."
+  },
+  "lookingUp": {
+    "message": "Tng-leh cha-sûn…"
+  },
+  "modeCustomTab": {
+    "message": "Chū-tēng, iân-iōng chit ê hun-ia̍h chìn-chêng ê siat-tēng"
+  },
+  "modeCustomThisVideo": {
+    "message": "Chit ki iáⁿ-phìⁿ choan-iōng chū-tēng"
+  },
+  "modeFollowingDefaults": {
+    "message": "Thò-iōng ī-siat-ta̍t"
+  },
+  "moreSettings": {
+    "message": "Koh-khah chōe siat-tēng"
+  },
+  "myWords": {
+    "message": "Góa ê tan-jī"
+  },
+  "nativeLanguage": {
+    "message": "Bó-gí"
+  },
+  "nativeLanguageLine2": {
+    "message": "Bó-gí · tē 2 hâng"
+  },
+  "netflixSeekRejected": {
+    "message": "Netflix bô chiap-siū thiàu-choán. Chhiáⁿ sú-iōng pò͘-hòng-khì pún-sin ê khòng-chè-kiān."
+  },
+  "noReadableSubtitles": {
+    "message": "Chit ki iáⁿ-phìⁿ bô thang tha̍k-chhú ê jī-bō͘."
+  },
+  "noSubtitlesFoundYet": {
+    "message": "Chit ki iáⁿ-phìⁿ iáu-bōe chhōe-tio̍h jīm-hô jī-bō͘."
+  },
+  "noSubtitlesPlaying": {
+    "message": "Bô tng-leh pò͘-hòng ê jī-bō͘"
+  },
+  "noSubtitlesShowing": {
+    "message": "Bo̍k-chiân bô hián-sī jī-bō͘."
+  },
+  "noSubtitlesShowingYet": {
+    "message": "Iáu-bōe hián-sī jī-bō͘."
+  },
+  "noTracksFound": {
+    "message": "Chhōe bô jī-bō͘-kúi"
+  },
+  "none": {
+    "message": "Bô"
+  },
+  "notNow": {
+    "message": "Chiām-sî mài"
+  },
+  "openScene": {
+    "message": "Khui tiûⁿ-kéng"
+  },
+  "openSettings": {
+    "message": "Khui siat-tēng"
+  },
+  "openSupportedSite": {
+    "message": "Chhiáⁿ khui chi-oān ê bāng-chām"
+  },
+  "openThisVideoToContinue": {
+    "message": "Chhiáⁿ khui \"Chit ki iáⁿ-phìⁿ\" kè-sio̍k chhau-chok."
+  },
+  "otherMeaningsAndExamples": {
+    "message": "Kî-thaⁿ ì-sù kap lē-kù"
+  },
+  "otherSites": {
+    "message": "Kî-thaⁿ bāng-chām"
+  },
+  "otherSitesNote": {
+    "message": "JIBO ē tī lí khui-khí ê ta̍k ê bāng-chām ūn-chok."
+  },
+  "packDownload": {
+    "message": "hā-chài"
+  },
+  "packDownloading": {
+    "message": "hā-chài tiong"
+  },
+  "packReady": {
+    "message": "chún-pī hó"
+  },
+  "packUnavailable": {
+    "message": "bô-hoat-tō͘ sú-iōng"
+  },
+  "pauseAfterEachLine": {
+    "message": "Ta̍k kù liáu-āu chiām-thêng"
+  },
+  "pauseAfterEachLineHint": {
+    "message": "Chhi̍h pò͘-hòng-khì ê pò͘-hòng-kiān kè-sio̍k."
+  },
+  "pickLearningHint": {
+    "message": "Soán-te̍k lí tng-leh ha̍k-si̍p ê gí-giân."
+  },
+  "playingChromeTranslation": {
+    "message": "$1 · Chong-tì-toan hoan-e̍k"
+  },
+  "playingChromeTranslationStopped": {
+    "message": "$1 · Chong-tì-toan hoan-e̍k í-keng thêng-chí"
+  },
+  "playingProviderSubtitles": {
+    "message": "$1 · $2 jī-bō͘"
+  },
+  "popupNoPlayer": {
+    "message": "Chhiáⁿ tī Netflix, Prime Video, HBO Max, Disney+ ia̍h-sī YouTube pò͘-hòng iáⁿ-phìⁿ. Nā an-chong sî hun-ia̍h í-keng khui--leh, chhiáⁿ seng tiông-sin chài-ji̍p."
+  },
+  "popupReloadTab": {
+    "message": "Chhiáⁿ tiông-sin chài-ji̍p chhoàn-liû hun-ia̍h, chiah koh chhì chi̍t pái."
+  },
+  "popupYourLanguages": {
+    "message": "Lí ê gí-giân"
+  },
+  "preparingAi": {
+    "message": "Tng-leh chún-pī chong-tì-toan AI…"
+  },
+  "preparingTranslation": {
+    "message": "Tng-leh chún-pī chong-tì-toan hoan-e̍k…"
+  },
+  "pressAKey": {
+    "message": "chhi̍h chi̍t ê àn-kiān"
+  },
+  "pressKeyForAction": {
+    "message": "Chhiáⁿ ūi \"$1\" chhi̍h chi̍t ê àn-kiān."
+  },
+  "quickChromeTranslation": {
+    "message": "Chong-tì-toan hoan-e̍k · $1"
+  },
+  "removeFromMyWords": {
+    "message": "Tùi \"Góa ê tan-jī\" î-tû"
+  },
+  "rescan": {
+    "message": "Tiông-sin sàu-biâu"
+  },
+  "resetDefaults": {
+    "message": "Tiông-siat chò ī-siat-ta̍t"
+  },
+  "resetShortcuts": {
+    "message": "Tiông-siat khoài-chia̍t-kiān"
+  },
+  "saveLanguagesAsDefaults": {
+    "message": "Kā gí-giân thú-chûn chò ī-siat-ta̍t"
+  },
+  "saveToMyWords": {
+    "message": "Siu-chông kàu \"Góa ê tan-jī\""
+  },
+  "savedClickToRemove": {
+    "message": "Í-keng siu-chông. Tiám-kek thang î-tû."
+  },
+  "savedOnDate": {
+    "message": "Siu-chông tī $1"
+  },
+  "setUpJibo": {
+    "message": "Siat-tēng JIBO"
+  },
+  "shortcutAutoPause": {
+    "message": "Ta̍k kù liáu-āu chū-tōng chiām-thêng"
+  },
+  "shortcutFirst": {
+    "message": "Hián-sī, bô͘-hô͘ ia̍h-sī ún-chông tē 1 hâng"
+  },
+  "shortcutInvalidKey": {
+    "message": "Chhiáⁿ sú-iōng bô phòe-ha̍p siu-sek-kiān ê jī-bó, sò͘-jī ia̍h-sī piau-tiám-kiān."
+  },
+  "shortcutMovedFrom": {
+    "message": "$1 í-keng tùi \"$2\" î--kòe-lâi, goân-pún ê kong-lêng í-keng koaiⁿ-tiāu."
+  },
+  "shortcutNext": {
+    "message": "Āu chi̍t kù"
+  },
+  "shortcutPrevious": {
+    "message": "Chêng chi̍t kù"
+  },
+  "shortcutRepeat": {
+    "message": "Tiông-pò͘ chit kù"
+  },
+  "shortcutSecond": {
+    "message": "Hián-sī, bô͘-hô͘ ia̍h-sī ún-chông tē 2 hâng"
+  },
+  "shortcutToggle": {
+    "message": "Khui-khí ia̍h-sī koaiⁿ-tiāu JIBO"
+  },
+  "shortcutTranscript": {
+    "message": "Hián-sī ia̍h-sī ún-chông ti̍t-jī-kó"
+  },
+  "shortcutsHint": {
+    "message": "Soán-te̍k chi̍t ê àn-kiān, chiah koh chhi̍h sin ê àn-kiān. Chhi̍h Backspace ē-sái koaiⁿ-tiāu khoài-chia̍t-kiān. Khoài-chia̍t-kiān ē chhú-tāi pò͘-hòng-khì goân-pún ê àn-kiān kong-lêng."
+  },
+  "shortcutsResetDone": {
+    "message": "Khoài-chia̍t-kiān í-keng tiông-siat."
+  },
+  "startVideoThenRescan": {
+    "message": "Chhiáⁿ seng pò͘-hòng iáⁿ-phìⁿ, chiah koh tiông-sin sàu-biâu jī-bō͘."
+  },
+  "stateOffSite": {
+    "message": "Í-keng koaiⁿ · $1"
+  },
+  "stateOnSite": {
+    "message": "Í-keng khui · $1"
+  },
+  "subtitlePreview": {
+    "message": "Jī-bō͘ ī-lám"
+  },
+  "subtitleSettings": {
+    "message": "Jī-bō͘ siat-tēng"
+  },
+  "swapLines": {
+    "message": "Hō͘-ōaⁿ tē 1 kap tē 2 hâng"
+  },
+  "tabAppearance": {
+    "message": "Gōa-koan"
+  },
+  "tabGeneral": {
+    "message": "It-poaⁿ"
+  },
+  "tabShortcuts": {
+    "message": "Khoài-chia̍t-kiān"
+  },
+  "tabThisVideo": {
+    "message": "Chit ki iáⁿ-phìⁿ"
+  },
+  "titleHasNoSubtitles": {
+    "message": "Chit ki iáⁿ-phìⁿ bô $1 jī-bō͘."
+  },
+  "titleHasNoSubtitlesCanTranslate": {
+    "message": "Chit ki iáⁿ-phìⁿ bô $1 jī-bō͘, m̄-koh ē-sái tī chit tâi chong-tì hoan-e̍k."
+  },
+  "titleHasNoSubtitlesCannotTranslate": {
+    "message": "Chit ki iáⁿ-phìⁿ bô $1 jī-bō͘, jî-chhiáⁿ chit tâi chong-tì bô-hoat-tō͘ hoan-e̍k chò hit chióng gí-giân."
+  },
+  "toastChooseLanguages": {
+    "message": "Chhiáⁿ soán-te̍k JIBO beh hián-sī ê gí-giân."
+  },
+  "toastLineBlurred": {
+    "message": "Tē $1 hâng: bô͘-hô͘"
+  },
+  "toastLineHidden": {
+    "message": "Tē $1 hâng: ún-chông"
+  },
+  "toastLineShown": {
+    "message": "Tē $1 hâng: hián-sī"
+  },
+  "transcript": {
+    "message": "Ti̍t-jī-kó"
+  },
+  "transcriptEmpty": {
+    "message": "Khui-khí JIBO chiah ē-tàng khòaⁿ-tio̍h chit ki iáⁿ-phìⁿ ê jī-bō͘."
+  },
+  "translateAction": {
+    "message": "Hoan-e̍k"
+  },
+  "translateFrom": {
+    "message": "Hoan-e̍k lâi-goân"
+  },
+  "translateInto": {
+    "message": "Hoan-e̍k chò"
+  },
+  "translateTo": {
+    "message": "Hoan-e̍k chò $1"
+  },
+  "translateToUnavailable": {
+    "message": "Hoan-e̍k chò $1 · bô-hoat-tō͘ sú-iōng"
+  },
+  "translateWithChrome": {
+    "message": "Tī chong-tì téng-bīn hoan-e̍k…"
+  },
+  "translatingSubtitleTrack": {
+    "message": "Tng-leh hoan-e̍k jī-bō͘-kúi…"
+  },
+  "translatorDownloadHint": {
+    "message": "Thâu chi̍t pái sú-iōng chi̍t tùi gí-giân sî, khó-lêng su-iàu hā-chài gí-giân-pau."
+  },
+  "translatorNoTarget": {
+    "message": "Chit tâi chong-tì bô thang hō͘ chit ê lâi-goân sú-iōng ê bo̍k-piau gí-giân."
+  },
+  "translatorUnavailable": {
+    "message": "Chit tah bô-hoat-tō͘ sú-iōng lāi-kiàn chong-tì-toan hoan-e̍k."
+  },
+  "tryAgain": {
+    "message": "Koh chhì chi̍t pái"
+  },
+  "turnJiboOff": {
+    "message": "Koaiⁿ-tiāu JIBO"
+  },
+  "turnJiboOn": {
+    "message": "Khui-khí JIBO"
+  },
+  "turnOn": {
+    "message": "Khui-khí"
+  },
+  "turnOnFor": {
+    "message": "Khui-khí bāng-chām"
+  },
+  "turnOnForSite": {
+    "message": "Tī $1 khui-khí"
+  },
+  "turnOnJibo": {
+    "message": "Khui-khí JIBO"
+  },
+  "unspecifiedLanguage": {
+    "message": "Bô chí-tēng gí-giân"
+  },
+  "useDefaults": {
+    "message": "Sú-iōng ī-siat-ta̍t"
+  },
+  "useProviderTracks": {
+    "message": "Sú-iōng pêng-tâi jī-bō͘-kúi"
+  },
+  "visAriaLabel": {
+    "message": "$1 $2"
+  },
+  "visBlur": {
+    "message": "Bô͘-hô͘"
+  },
+  "visHide": {
+    "message": "Ún-chông"
+  },
+  "visShow": {
+    "message": "Hián-sī"
+  },
+  "waitingForTracks": {
+    "message": "Tng-leh tán jī-bō͘-kúi…"
+  },
+  "weightBold": {
+    "message": "Chho͘-thé"
+  },
+  "weightRegular": {
+    "message": "Piau-chún"
+  },
+  "weightSemibold": {
+    "message": "Tiong-chho͘"
+  },
+  "welcomeBody": {
+    "message": "Soán-te̍k lí tng-leh ha̍k-si̍p ê gí-giân kap lí ka-kī ê bó-gí. JIBO ē tī $1 kap kî-thaⁿ chi-oān ê bāng-chām tâng-sî hián-sī nn̄g hâng jī-bō͘."
+  },
+  "welcomeHeading": {
+    "message": "Tâng-sî khòaⁿ nn̄g hâng jī-bō͘"
+  },
+  "wordCard": {
+    "message": "Tan-jī-khah"
+  },
+  "wordCardAiNotice": {
+    "message": "Iû chong-tì-toan AI seng-sêng, lōe-iông khó-lêng ū chhò-gō͘."
+  },
+  "wordCardTextSize": {
+    "message": "Bûn-jī tōa-sè"
+  },
+  "wordCards": {
+    "message": "Tan-jī-khah"
+  },
+  "wordCardsHint": {
+    "message": "Chiām-thêng liáu-āu, kā chńg-thâu-á ia̍h kng-piau thêng tī tē 1 hâng ê tan-jī téng-bīn."
+  },
+  "wordCountMany": {
+    "message": "$1 ê tan-jī"
+  },
+  "wordCountOne": {
+    "message": "1 ê tan-jī"
+  },
+  "wordsDownloadFirstTime": {
+    "message": "Thâu chi̍t pái khui tan-jī-khah sî, ē hā-chài su-iàu ê chu-goân."
+  },
+  "wordsEmpty": {
+    "message": "Iáu-bōe ū siu-chông ê tan-jī. Chiām-thêng iáⁿ-phìⁿ, kā kng-piau thêng tī tē 1 hâng ê tan-jī téng-bīn, chiah tī khah téng-bīn tiám ☆."
+  },
+  "wordsLanguageAria": {
+    "message": "Gí-giân"
+  },
+  "wordsNotAvailableFor": {
+    "message": "Bô chi-oān $1. $2"
+  },
+  "wordsPageTitle": {
+    "message": "Góa ê tan-jī · JIBO"
+  },
+  "wordsSearchAria": {
+    "message": "Chhōe í-keng siu-chông ê tan-jī"
+  },
+  "wordsSearchPlaceholder": {
+    "message": "Chhōe tan-jī, ì-sù kap lē-kù"
+  },
+  "wordsSupportedHint": {
+    "message": "Tē 1 hâng sī $1 ê sî-chūn ē-tàng sú-iōng."
+  },
+  "wordsUntranslatable": {
+    "message": "Chit tâi chong-tì bô-hoat-tō͘ kā tan-jī-khah hoan-e̍k chò $1."
+  },
+  "writingExamples": {
+    "message": "Tng-leh siá lē-kù…"
+  },
+  "yourNote": {
+    "message": "Lí ê pit-kì"
+  }
+}

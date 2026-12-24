@@ -4,6 +4,7 @@
     W = IntertitleWordStore,
     I = IntertitleI18n,
     t = I.t;
+  await I.ready;
   I.applyDom();
   const manifest = (globalThis.browser?.runtime || globalThis.chrome?.runtime)?.getManifest?.();
   const ver = manifest?.version_name || manifest?.version;

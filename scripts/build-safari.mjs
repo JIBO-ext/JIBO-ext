@@ -3,6 +3,7 @@ import { cp, mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { buildLocales } from './build-locales.mjs';
 import { neutralizeLocales } from './neutralize-locales.mjs';
+import { syncVersion } from './sync-version.mjs';
 
 function run(cmd, args, cwd) {
   execFileSync(cmd, args, { cwd, stdio: 'inherit' });
@@ -14,6 +15,7 @@ function capture(cmd, args) {
 
 await neutralizeLocales();
 await buildLocales();
+await syncVersion();
 
 const root = resolve(import.meta.dirname, '..');
 const source = resolve(root, 'extension');
@@ -35,7 +37,7 @@ const extResources = resolve(extContents, 'Resources');
 await rm(safariWebDir, { recursive: true, force: true });
 await mkdir(safariWebDir, { recursive: true });
 for (const entry of await readdir(source, { withFileTypes: true })) {
-  if (entry.name === '.DS_Store') continue;
+  if (entry.name === '.DS_Store' || entry.name === 'extra_locales') continue;
   await cp(resolve(source, entry.name), resolve(safariWebDir, entry.name), { recursive: true });
 }
 await cp(resolve(root, 'LICENSE'), resolve(safariWebDir, 'LICENSE'));
@@ -162,7 +164,8 @@ run(
   root
 );
 
-// 4. Copy Info.plists (with synced version) and Safari Web Extension resources
+// 4. Copy Info.plists and Safari Web Extension resources. The plists read $(MARKETING_VERSION),
+// which only Xcode expands, so the version is written in here.
 const versionName = extManifest.version_name || version;
 for (const [srcPlist, dstPlist] of [
   [resolve(root, 'safari', 'App', 'Info-macOS.plist'), resolve(appContents, 'Info.plist')],

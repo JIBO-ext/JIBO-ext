@@ -45,13 +45,17 @@ const IntertitleControlBar = (() => {
   };
 
   function visible(el) {
-    if (!el?.isConnected || !el.getClientRects().length) return false;
-    if (el.checkVisibility && !el.checkVisibility({ checkVisibilityCSS: true, checkOpacity: true })) return false;
-    return true;
+    return Boolean(el?.isConnected && el.getClientRects().length);
+  }
+  // Disney+ keeps its idle controls in the DOM at opacity 0, where they must not count as a place to dock.
+  // Other players (YouTube) fade the whole bar, and the docked toggle fades with it.
+  function showing(el) {
+    if (!visible(el)) return false;
+    return !el.checkVisibility || el.checkVisibility({ checkVisibilityCSS: true, checkOpacity: true });
   }
   // Disney+ renders its controls in open shadow roots.
   function deepQuery(root, selector, depth = 8) {
-    const hit = [...root.querySelectorAll(selector)].find(visible);
+    const hit = [...root.querySelectorAll(selector)].find(showing);
     if (hit || !depth) return hit;
     for (const el of root.querySelectorAll('*'))
       // Our own overlay and toggle carry matching labels. They are never the player's controls.
@@ -84,23 +88,36 @@ const IntertitleControlBar = (() => {
     return own;
   }
 
+  // Where a deep rule last found each control. A walk through every shadow root is too costly to
+  // repeat on each DOM change, so the quick check only looks in that root again.
+  const remembered = new Map();
+  function deepFind(root, selector, walk) {
+    if (!walk) {
+      const known = remembered.get(selector);
+      if (!known || !(known === document || known.host?.isConnected)) return;
+      return [...known.querySelectorAll(selector)].find(showing);
+    }
+    const hit = deepQuery(root, selector) || (root !== document.body ? deepQuery(document.body, selector) : undefined);
+    if (hit) remembered.set(selector, hit.getRootNode());
+    return hit;
+  }
+
   // deep: false skips shadow-root walks, for checks that run on every DOM change.
   function locate(service, video, { deep = true } = {}) {
     if (!video?.isConnected) return null;
     const scope = playerScope(video);
-    for (const rule of adapters[service] || [generic]) {
-      if (rule.deep && !deep) continue;
+    const own = adapters[service] || [];
+    // A service with a deep rule hides its controls in place, so its generic fallback also wants them showing.
+    const seen = own.some((rule) => rule.deep) ? showing : visible;
+    // The generic rule comes last: it still finds a place when a service renames its own controls.
+    for (const rule of [...own, generic]) {
       const root = (rule.scope && video.closest(rule.scope)) || scope;
       const anchor = rule.deep
-        ? deepQuery(root, rule.anchor) || (root !== document.body ? deepQuery(document.body, rule.anchor) : null)
-        : [...root.querySelectorAll(rule.anchor)].find(visible);
+        ? deepFind(root, rule.anchor, deep)
+        : [...root.querySelectorAll(rule.anchor)].find(seen);
       if (!anchor) continue;
-      const peer =
-        rule.peer &&
-        (rule.deep
-          ? deepQuery(root, rule.peer) || (root !== document.body ? deepQuery(document.body, rule.peer) : null)
-          : root.querySelector(rule.peer));
-      const spot = placeBefore(anchor, visible(peer) ? peer : null);
+      const peer = rule.peer && (rule.deep ? deepFind(root, rule.peer, deep) : root.querySelector(rule.peer));
+      const spot = placeBefore(anchor, seen(peer) ? peer : null);
       if (!spot.parent) continue;
       const height = anchor.getBoundingClientRect().height;
       const svg = anchor.querySelector('svg');

@@ -2,6 +2,7 @@
   const P = IntertitlePrefs;
   const I = IntertitleI18n;
   const t = I.t;
+  await I.ready;
   I.applyDom();
   const manifest = (globalThis.browser?.runtime || globalThis.chrome?.runtime)?.getManifest?.();
   const ver = manifest?.version_name || manifest?.version;
@@ -16,7 +17,8 @@
   const first = document.getElementById('first'),
     second = document.getElementById('second'),
     swap = document.getElementById('swap'),
-    openButton = document.getElementById('open');
+    openButton = document.getElementById('open'),
+    uiLang = document.getElementById('ui-lang');
   const fail = () => (status.textContent = t('errSaveSetting'));
   document.getElementById('words').onclick = () => {
     chrome.tabs.create({ url: chrome.runtime.getURL('words.html') });
@@ -69,6 +71,25 @@
     second.value = P.get('lang.second');
     swap.disabled = !P.get('lang.first') || !P.get('lang.second');
     hint.hidden = Boolean(P.get('lang.first'));
+  }
+  function renderUiLang() {
+    if (!uiLang) return;
+    const opts = [new Option(t('fontDefault'), '')];
+    for (const [code, label] of I.uiLocales) opts.push(new Option(label, code));
+    uiLang.replaceChildren(...opts);
+    uiLang.value = I.overrideLocale();
+  }
+  renderUiLang();
+  if (uiLang) {
+    uiLang.onchange = async () => {
+      await I.setLocale(uiLang.value);
+      I.applyDom();
+      renderUiLang();
+      if (current) here.querySelector('span').textContent = t('jiboOnSite', P.services[current]);
+      document.getElementById('services-title').textContent = current ? t('otherSites') : t('turnOnFor');
+      sync();
+      if (openButton.disabled) status.textContent = t('popupNoPlayer');
+    };
   }
   first.onchange = () => P.set({ 'lang.first': first.value }).catch(fail);
   second.onchange = () => P.set({ 'lang.second': second.value }).catch(fail);

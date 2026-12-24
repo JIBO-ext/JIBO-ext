@@ -201,15 +201,21 @@ const IntertitleFormats = (() => {
       [...s.matchAll(/([A-Z0-9-]+)=("[^"]*"|[^,\r\n]*)/g)].map((m) => [m[1], m[2].replace(/^"|"$/g, '')])
     );
   }
+  // A forced-narrative track, by its own names (kind, label, role). Never by a whole URL: a video id
+  // or a signed token can hold "forced" or "fn" by chance.
+  const forcedName = (...names) => /(?:forced|(?:^|[\s/_.-])fn(?:$|[\s/_.-]))/i.test(names.filter(Boolean).join(' '));
+  // Disney+ marks some forced tracks only in the playlist's file name: composite_en_FORCED_….m3u8.
+  const forcedFile = (address) =>
+    /(?:^|_)forced(?:_|\.|$)/i.test(String(address || '').split(/[?#]/)[0].split('/').pop());
   function hlsTracks(text, url) {
     const tracks = new Map();
     for (const line of text.split(/\r?\n/).filter((l) => l.startsWith('#EXT-X-MEDIA:'))) {
       const a = attributes(line);
       if (a.TYPE !== 'SUBTITLES' || !a.URI) continue;
-      const id = [a.LANGUAGE, a.NAME, a.FORCED, a.CHARACTERISTICS].join('/');
       const isForced =
-        a.FORCED === 'YES' ||
-        /(?:forced|(?:^|[\s/_.-])fn(?:$|[\s/_.-]))/i.test([a.NAME, a.CHARACTERISTICS, a['GROUP-ID'], a.URI].filter(Boolean).join(' '));
+        a.FORCED === 'YES' || forcedName(a.NAME, a.CHARACTERISTICS, a['GROUP-ID']) || forcedFile(a.URI);
+      // A forced track found by its file name shares every attribute with the full track beside it.
+      const id = [a.LANGUAGE, a.NAME, isForced && a.FORCED !== 'YES' ? 'FORCED' : a.FORCED, a.CHARACTERISTICS].join('/');
       tracks.set(id, {
         id,
         lang: a.LANGUAGE,
@@ -280,7 +286,8 @@ const IntertitleFormats = (() => {
           .filter((r) => r && !['subtitle', 'main'].includes(r))
           .join(' ');
         const label = first(set, 'Label')?.textContent.trim() || language(lang);
-        const roleKind = !kind && /(?:forced|(?:^|[\s/_.-])fn(?:$|[\s/_.-]))/i.test(`${label} ${base}`) ? 'forced' : kind;
+        const ownBase = [set, rep].map((n) => first(n, 'BaseURL')?.textContent.trim()).find(Boolean);
+        const roleKind = !kind && (forcedName(label) || forcedFile(ownBase)) ? 'forced' : kind;
         const id = [lang, label, roleKind].join('/');
         const segments = [];
         const templates = nodes.map((n) => first(n, 'SegmentTemplate')).filter(Boolean);
@@ -384,6 +391,7 @@ const IntertitleFormats = (() => {
     trackName,
     hlsTracks,
     hlsSegments,
-    dashTracks
+    dashTracks,
+    forcedName
   };
 })();
